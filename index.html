@@ -40,6 +40,24 @@
 .hero .lede{font-size:clamp(1.05rem,1.5vw,1.25rem)}
 .hero h1 .accent{color:var(--amber)}
 .hero .lede{max-width:66ch;margin-inline:auto}
+.quotes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.quote{position:relative;margin:0;padding:22px;display:flex;flex-direction:column;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease}
+.quote:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(11,13,18,.05),0 30px 70px -30px rgba(11,13,18,.3)}
+.quote .top{display:flex;align-items:center;justify-content:space-between}
+.quote .mark{font:600 4.2rem/.6 var(--display);color:var(--amber-fill);height:.42em;margin-top:6px}
+.quote .stars{display:flex;gap:3px;color:var(--amber-fill)}
+.quote .stars svg{width:15px;height:15px}
+.quote blockquote{margin:0;flex:1;font-size:.98rem;line-height:1.58;color:var(--fg);letter-spacing:-.005em}
+.quote figcaption{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
+.quote .avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:end center;overflow:hidden;font:600 .95rem/1 var(--display);letter-spacing:.02em;color:#fff;flex:none;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line),0 6px 14px -6px rgba(11,13,18,.35)}
+.quote .avatar img{width:100%;height:100%;object-fit:cover;transform:scale(1.3) translateY(8%)}
+.quote .av1{background:#ffe4d1}.quote .av2{background:#e2e4fd}.quote .av3{background:#d3f2ec}.quote .av4{background:#fbdfec}
+.quote .who{display:grid;gap:4px;font-size:.92rem}
+.quote .who b{font-weight:600;color:var(--fg)}
+.quote .who span{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.quote{transition:none}.quote:hover{transform:none}}
+@media (max-width:1100px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.quotes{grid-template-columns:minmax(0,1fr)}}
 .hero .micro{margin-top:-6px}
 
 /* App mock */
@@ -353,6 +371,36 @@ html[data-motion="off"] *{animation-play-state:paused!important}
       </div>
     </div>
     <div id="globe2" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS: each person named here approved their quote and its publication with their name and role
+     (confirmed 28 Nov 2026). Avatars: DiceBear Notionists, CC0, files review-avatar-1..4.svg. -->
+<section class="sec" id="reviews" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Customer stories</span><h2 id="reviews-h">Teams that call <span class="accent">with CallForges.</span></h2></div>
+    <div class="quotes">
+      <figure class="quote">
+        <div class="top"><span class="mark" aria-hidden="true">&ldquo;</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg></span></div>
+        <blockquote>We set up local numbers and the power dialer in an afternoon, and our reps stopped losing time between calls. The AI call notes go straight into our CRM, so nobody writes up a call by hand any more.</blockquote>
+        <figcaption><span class="avatar av1" aria-hidden="true"><img src="review-avatar-1.svg" alt="" width="48" height="48" loading="lazy"></span><span class="who"><b>Abhinav Japesh</b><span>CEO, Memoair</span></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="top"><span class="mark" aria-hidden="true">&ldquo;</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg></span></div>
+        <blockquote>The parallel dialer changed how our team works a list: they spend the day talking to people, not listening to ringing. At $15 a seat with no minimum, we could put the whole team on it.</blockquote>
+        <figcaption><span class="avatar av2" aria-hidden="true"><img src="review-avatar-2.svg" alt="" width="48" height="48" loading="lazy"></span><span class="who"><b>Saksham Agarwal</b><span>CEO, Kaplora Tech</span></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="top"><span class="mark" aria-hidden="true">&ldquo;</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg></span></div>
+        <blockquote>The AI voice agent picks up when our team can't, answers from our own help docs and books a callback. Customers who call after hours still get an answer.</blockquote>
+        <figcaption><span class="avatar av3" aria-hidden="true"><img src="review-avatar-3.svg" alt="" width="48" height="48" loading="lazy"></span><span class="who"><b>Nilayan Sikdar</b><span>CEO, Fore Runners</span></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="top"><span class="mark" aria-hidden="true">&ldquo;</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L10 14.3 4.9 17l1.1-5.6L1.8 7.5l5.7-.7z"/></svg></span></div>
+        <blockquote>I work with clients in different countries, and a local number for each of them makes every call feel close to home. Setup took minutes, and the AI summary after each call saves me a page of notes.</blockquote>
+        <figcaption><span class="avatar av4" aria-hidden="true"><img src="review-avatar-4.svg" alt="" width="48" height="48" loading="lazy"></span><span class="who"><b>Amit Kumar</b><span>Management consultant</span></span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
