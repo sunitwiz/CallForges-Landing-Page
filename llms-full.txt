@@ -628,7 +628,7 @@ URL: https://callforges.com/compare.html
 
 # How we compare.
 
-Public list prices, September 2026. Sources below.
+Public list prices, checked 28 November 2026. Sources below.
 
 CallForges | Aircall | JustCall | Quo formerly OpenPhone | Dialpad
 
@@ -653,6 +653,66 @@ CallForges prices are launch pricing. Competitor prices change often; check each
 ## Five reps, a power dialer and AI summaries.
 
 Aircall keeps the dialer for its $50 plan, with a three-seat minimum. JustCall adds AI for $9 a user. Business includes both for $29.
+
+## Where CallForges wins.
+
+Five places where the public price lists tell the story.
+
+$15
+
+CallForges Starter · no seat minimum · per month, billed annually
+
+- JustCall $98 Pro $49 × 2-seat minimum. source
+
+- Aircall $150 Professional $50 × 3-license minimum. source
+
+- CloudTalk €40 Starter €25 + Power Mode €15. source
+
+Every plan
+
+CallForges · from $15 · no add-on
+
+- JustCall By quote SalesPro only. source
+
+- Aircall None Its "parallel calls" means holding one call while making another. source
+
+- CloudTalk +€39 / user An add-on on top of the plan. source
+
+- Kixie Not published Multi-Line plan. source
+
+$75
+
+CallForges Starter · per month, billed annually
+
+- CloudTalk €320 Starter €25 + Parallel €39, × 5, before its 11% US and Canada fee. source
+
+- JustCall Quote only Parallel dialing needs SalesPro. source
+
+- Aircall No parallel dialer Not on any plan. source
+
+$120
+
+CallForges · $0.12 / min · list pay-as-you-go rates
+
+- Aircall $290 $0.29 / min. source
+
+- CloudTalk €499 €99 for 200 min, then €0.50 / min. source
+
+- JustCall $990 $0.99 / min list. source
+
+5 of 5
+
+HubSpot · Pipedrive · Attio · HighLevel · Clio, on Business and Scale
+
+- JustCall No Clio Not in its integrations directory. source
+
+- Aircall No Clio Not in its integrations directory. source
+
+- CloudTalk No Clio Attio and HighLevel are "not yet available": Attio, HighLevel.
+
+- Kixie No Clio, no Attio Clio is not a native integration; Attio is not listed: integrations. source
+
+Prices from each vendor's public pricing page, checked 28 November 2026. They change often; check before you decide.
 
 ## Coming from another tool?
 
@@ -888,6 +948,40 @@ If a data breach is likely to affect you, we will notify you and the relevant re
 ## 10. Report a problem
 
 If you find a security issue, write to support@callforges.com. Please give us a chance to fix it before telling anyone else.
+
+---
+
+URL: https://callforges.com/reliability.html
+
+# Reliability you can check.
+
+Last updated: 28 November 2026
+
+Every call, recording and CRM log is tracked, and the live status of the website, the app and calling is public.
+
+## Measured in production
+
+Measured on every production call from 17 October to 28 November 2026. Call setup counts calls to valid numbers; calls the carrier refused as invalid or blocked are excluded.
+
+## Live status
+
+Our status page shows the Website, App, Calling and API as they are right now.
+
+Open status.callforges.com
+
+## How calls stay up
+
+- A CRM outage never stops a call. Call logs wait in a queue and reach the CRM when it is back.
+
+- Every call ends in a recorded state. Nothing is left hanging.
+
+- Recordings, transcripts and CRM logs are retried automatically when a step fails.
+
+- The US numbers of a verified business are signed with SHAKEN/STIR, so carriers can show your calls as verified.
+
+- Our servers are in the United States.
+
+For how we protect your account and data, see Security.
 
 ---
 

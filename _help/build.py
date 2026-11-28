@@ -567,6 +567,7 @@ LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/a
              ('Product', 'ai-agent.html', '/ai-agent.html'), ('Product', 'pricing.html', '/pricing.html'),
              ('Product', 'compare.html', '/compare.html'), ('For AI agents', 'for-agents.html', '/for-agents.html'),
              ('Optional', 'contact.html', '/contact.html'), ('Optional', 'security.html', '/security.html'),
+             ('Optional', 'reliability.html', '/reliability.html'),
              ('Optional', 'fair-usage.html', '/fair-usage.html'), ('Optional', 'terms.html', '/terms.html'),
              ('Optional', 'privacy.html', '/privacy.html')]
 LLM_SUMMARY = ('CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and '

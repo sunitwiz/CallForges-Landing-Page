@@ -115,6 +115,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 - [Contact](https://callforges.com/contact.html): Contact the CallForges team for sales, support, billing, legal or privacy questions about our cloud dialer and AI voice agent.
 - [Security](https://callforges.com/security.html): How CallForges protects your data: where it is stored, encryption, access control, connected CRMs such as Clio, recordings, backups and how to report a problem.
+- [Reliability](https://callforges.com/reliability.html): Call setup, recordings, transcripts and CRM logs measured in production, a 99.9% uptime target and a public status page for the website, app and calling.
 - [Fair Usage Policy](https://callforges.com/fair-usage.html): How free minutes, per-minute billing and fair usage work on CallForges plans, including trial minutes, AI agent minutes and auto dialer use.
 - [Terms & Conditions](https://callforges.com/terms.html): Terms and Conditions for CallForges cloud calling, auto dialer, call recording, AI transcription and AI voice agent services.
 - [Privacy Policy](https://callforges.com/privacy.html): How CallForges collects, uses, shares and protects personal information, including call recordings, transcripts and AI processing.
