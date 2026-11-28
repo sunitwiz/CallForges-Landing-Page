@@ -6,7 +6,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Product
 
-- [Cloud Dialer, Auto Dialer & AI Voice Agent](https://callforges.com/): CallForges is a cloud phone with local US, UK and Australian numbers, a power auto dialer, AI call notes and an AI voice agent that picks up 24/7.
+- [Cloud Dialer, Auto Dialer & AI Voice Agent](https://callforges.com/): CallForges is AI-first calling that helps sales reps hit target and support reps nail each call, with an auto dialer, SMS and AI voice agents.
 - [Auto Dialer](https://callforges.com/auto-dialer.html): The CallForges auto dialer calls your list from a local number in each contact's hours. Power and parallel dialing, voicemail drop and CRM sync from $15 per user.
 - [AI Voice Agent](https://callforges.com/ai-agent.html): The CallForges AI voice agent answers your line 24/7 in 30+ languages, from your own help docs, and books callbacks. 100 agent minutes per user on Business.
 - [Pricing](https://callforges.com/pricing.html): CallForges plans start at $15 per user with no seat minimum. 100 to 1,000 free minutes a month for calls to and from the US, UK, Australia and Canada.

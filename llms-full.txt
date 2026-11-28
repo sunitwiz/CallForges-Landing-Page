@@ -10,9 +10,9 @@ This file holds the text of the website and the help center. The blog posts are 
 
 URL: https://callforges.com/
 
-# Call like a local.
+# Your reps, upgraded with AI
 
-Local US, UK and Australian numbers, an auto dialer, and an AI agent that picks up 24/7.
+AI-first calling that helps sales reps hit target and support reps nail each call, with SMS and voice agents.
 
 14-day trial · 50 min inbound + 50 min outbound · No card required
 

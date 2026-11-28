@@ -176,7 +176,7 @@ def shot_figures(sec, slug):
 
 def head(title, desc, path, ld, image=None):
     url = SITE + path
-    image = image or SITE + '/og-image.png'
+    image = image or SITE + '/og-image.png?v=2'
     t, d = html.escape(title), html.escape(desc)
     return f'''<!doctype html>
 <html lang="en">
@@ -419,7 +419,7 @@ for name in sorted(os.listdir(BLOG_SRC)) if os.path.isdir(BLOG_SRC) else []:
                   'shown_mod': f'{int(ud)} {MONTHS[int(umo) - 1]} {uy}' if upd != meta['date'] else '',
                   'takeaways': box.group(1) if box else '',
                   'body': body[box.end():] if box else body,
-                  'image': f'{SITE}/blog/img/{name[:-5]}.png' if cover else SITE + '/og-image.png'})
+                  'image': f'{SITE}/blog/img/{name[:-5]}.png' if cover else SITE + '/og-image.png?v=2'})
 
 
 def first_committed(slug):
