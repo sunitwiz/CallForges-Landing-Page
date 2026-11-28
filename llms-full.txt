@@ -638,27 +638,27 @@ Seat minimum | None | 3 seats | 2 seats | None listed | 1 seat Pro plan: 3
 
 Power / auto dialer | From Starter, $15 Power and parallel dialing | From Professional, $50 | From Pro, $49 Predictive on SalesPro, custom quote | Not listed in plans | Not in Standard or Pro
 
-AI transcripts & summaries | Transcripts on all plans, billed per minute Summaries from Business | $9 / user add-on | $9 / user add-on AI coaching on Pro Plus, $89 | Business plan and up | Included on all plans
+AI transcripts & summaries | Transcripts on all plans, billed per minute Summaries from Business | Summaries included on Professional Add-on on Essentials | $9 / user add-on AI coaching on Pro Plus, $89 | Business plan and up | Included on all plans
 
-AI Voice Agent | $0.12 / min 100 min / user included on Business | From $0.49 / min 50 min / license included | From $0.15 / min | Sona agent 10 calls / month free, paid tiers after | AI Agents Pricing on request
+AI Voice Agent | $0.12 / min 100 min / user included on Business | $0.29 / min 50 min / month included | $0.99 / min Lower volume rates through sales | Sona agent 10 calls / month free, paid tiers after | AI Agents Pricing on request
 
 International calling | 100–1,000 free min / user / month By plan, for US, UK, AU & Canada. Per minute after. | Bundles, except Custom plan | US & Canada included by default | Pay per call outside US & Canada | Add-on with 1,500-minute monthly cap
 
 SMS | On all plans, billed per message Two-way, 30+ countries. US numbers register with the carriers. | Included on all plans 14 countries, 4,000 outbound / user / month | 500–1,000 segments / user US & Canada, by plan | Unlimited in US & Canada Fair use. $19.50 registration, then $1.50–$3 / month | Built-in messaging Limits not listed
 
-5 reps with dialer + AI per month, annual | $145 | ~$295 | ~$290 | No dialer | No dialer in core plans
+5 reps with dialer + AI per month, annual | $145 | ~$250 | ~$290 | No dialer | No dialer in core plans
 
 CallForges prices are launch pricing. Competitor prices change often; check each vendor's pricing page before you decide.
 
 ## Five reps, a power dialer and AI summaries.
 
-Aircall and JustCall charge extra for the dialer and AI. Business includes both.
+Aircall keeps the dialer for its $50 plan, with a three-seat minimum. JustCall adds AI for $9 a user. Business includes both for $29.
 
 ## Coming from another tool?
 
 ### Keep the power dialer. Drop the add-ons.
 
-No three-seat minimum, no $9 per-user AI add-on (transcripts are billed per minute), and AI agent minutes at a quarter of the pay-as-you-go rate. Port your Aircall numbers and keep them live until the move completes.
+No three-seat minimum, the power dialer from $15 instead of $50, and AI agent minutes at $0.12 instead of $0.29. Port your Aircall numbers and keep them live until the move completes.
 
 ### The same dialer workflow, with AI on the plan.
 
