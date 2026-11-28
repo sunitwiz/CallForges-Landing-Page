@@ -52,6 +52,24 @@ Your morning call block starts here.
 
 Three examples. CallForges follows every contact's local time, wherever they are.
 
+## Teams that call with CallForges.
+
+> We set up local numbers and the power dialer in an afternoon, and our reps stopped losing time between calls. The AI call notes go straight into our CRM, so nobody writes up a call by hand any more.
+
+Abhinav Japesh CEO, Memoair
+
+> The parallel dialer changed how our team works a list: they spend the day talking to people, not listening to ringing. At $15 a seat with no minimum, we could put the whole team on it.
+
+Saksham Agarwal CEO, Kaplora Tech
+
+> The AI voice agent picks up when our team can't, answers from our own help docs and books a callback. Customers who call after hours still get an answer.
+
+Nilayan Sikdar CEO, Fore Runners
+
+> I work with clients in different countries, and a local number for each of them makes every call feel close to home. Setup took minutes, and the AI summary after each call saves me a page of notes.
+
+Amit Kumar Management consultant
+
 ## Start at $15 a seat.
 
 No seat minimum. Set your team size and see what you'd pay.
