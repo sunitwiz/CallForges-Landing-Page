@@ -955,33 +955,33 @@ URL: https://callforges.com/reliability.html
 
 # Reliability you can check.
 
-Last updated: 28 November 2026
+Every call, recording and CRM log is tracked, and the live status of the website, the app and calling is public. Updated 28 November 2026.
 
-Every call, recording and CRM log is tracked, and the live status of the website, the app and calling is public.
+## Measured in production.
 
-## Measured in production
+Every production call from 17 October to 28 November 2026.
 
-Measured on every production call from 17 October to 28 November 2026. Call setup counts calls to valid numbers; calls the carrier refused as invalid or blocked are excluded.
+Call setup counts calls to valid numbers; calls the carrier refused as invalid or blocked are excluded.
 
-## Live status
+## Live status.
 
-Our status page shows the Website, App, Calling and API as they are right now.
+Our status page shows the website, the app, and calling and the API as they are right now.
 
 Open status.callforges.com
 
-## How calls stay up
+## How calls stay up.
 
 - A CRM outage never stops a call. Call logs wait in a queue and reach the CRM when it is back.
 
 - Every call ends in a recorded state. Nothing is left hanging.
 
-- Recordings, transcripts and CRM logs are retried automatically when a step fails.
+- Failed steps are retried automatically. Recordings, transcripts and CRM logs try again on their own.
 
-- The US numbers of a verified business are signed with SHAKEN/STIR, so carriers can show your calls as verified.
+- Verified caller ID in the US. The US numbers of a verified business are signed with SHAKEN/STIR, so carriers can show your calls as verified.
 
-- Our servers are in the United States.
+- Servers in the United States. Our servers and the storage for call recordings are in the United States.
 
-For how we protect your account and data, see Security.
+- Your account and data. How we protect them is on our Security page.
 
 ---
 

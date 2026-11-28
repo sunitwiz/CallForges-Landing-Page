@@ -31,21 +31,20 @@
 <link rel="stylesheet" href="site.css">
 
 <style>
-.legal{max-width:760px;padding-block:clamp(48px,7vw,88px) clamp(64px,9vw,120px)}
-.legal h1{font-size:clamp(2.4rem,5vw,4rem);margin:14px 0 10px}
-.legal-meta{font:.82rem/1.4 var(--mono);color:var(--dim);margin-bottom:20px}
-.legal p,.legal li{color:var(--muted);line-height:1.7}
-.legal p{margin:0 0 16px}
-.legal strong{color:var(--fg);font-weight:600}
-.legal h2{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.01em;margin:44px 0 14px;color:var(--fg)}
-.legal ul,.legal ol{padding-left:22px;margin:0 0 16px;display:grid;gap:8px}
-.legal a{color:var(--fg);text-underline-offset:3px}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 16px}
-.stat{padding:22px;display:grid;gap:8px;align-content:start}
-.stat b{font:600 clamp(2rem,6vw,3rem)/1 var(--display);letter-spacing:-.02em;color:var(--fg)}
-.stat span{font:.8rem/1.4 var(--mono);color:var(--dim)}
-.legal .micro{line-height:1.5}
-.legal a.btn-primary{color:#fff}
+.c-hero{padding-block:clamp(56px,8vw,96px) 40px;display:grid;gap:20px;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stats.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px}
+.stat{padding:26px;display:grid;gap:12px;align-content:start}
+.stat b{font:600 clamp(2.4rem,5vw,3.6rem)/1 var(--display);letter-spacing:-.02em;color:var(--win)}
+.stat span{font:500 .74rem/1.4 var(--mono);color:var(--teal);letter-spacing:.12em;text-transform:uppercase}
+.note{margin:18px 0 0;max-width:780px}
+.ups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.ups li{padding:26px;display:grid;gap:8px;align-content:start}
+.ups b{font:600 1.08rem/1.35 var(--display);color:var(--fg)}
+.ups span{color:var(--muted);line-height:1.6}
+.ups a{color:var(--fg);text-underline-offset:3px}
+@media (max-width:980px){.stats,.ups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.stats,.stats.two,.ups{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://callforges.com/#org","name":"CallForges","url":"https://callforges.com/","logo":"https://callforges.com/logo.png","email":"support@callforges.com"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://callforges.com/"},{"@type":"ListItem","position":2,"name":"Reliability","item":"https://callforges.com/reliability.html"}]}]}</script>
 </head>
@@ -75,40 +74,46 @@
 </header>
 
 <main id="main">
-<article class="wrap legal">
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Reliability</li></ol></nav>
+<section class="wrap">
+  <div class="c-hero">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Reliability</li></ol></nav>
 <span class="eyebrow">Trust</span>
-<h1>Reliability you can <span class="accent">check.</span></h1>
-<p class="legal-meta">Last updated: 28 November 2026</p>
-<p>Every call, recording and CRM log is tracked, and the live status of the website, the app and calling is public.</p>
+    <h1 style="font-size:clamp(2.6rem,6vw,5rem)">Reliability you can <span class="accent">check.</span></h1>
+    <p class="lede">Every call, recording and CRM log is tracked, and the live status of the website, the app and calling is public. Updated 28 November 2026.</p>
+  </div>
+</section>
 
-<h2 id="measured">Measured in production</h2>
-<div class="stats">
-  <div class="stat panel"><b>99.9%+</b><span>Call setup success</span></div>
-  <div class="stat panel"><b>99.9%+</b><span>Recordings saved</span></div>
-  <div class="stat panel"><b>99.9%+</b><span>Transcripts delivered</span></div>
-  <div class="stat panel"><b>99.9%+</b><span>CRM call logs delivered</span></div>
-</div>
-<p class="micro">Measured on every production call from 17 October to 28 November 2026. Call setup counts calls to valid numbers; calls the carrier refused as invalid or blocked are excluded.</p>
+<section class="sec wrap" style="padding-top:clamp(32px,5vw,64px)" id="measured">
+  <div class="sec-head"><h2>Measured in <span class="accent">production.</span></h2><p class="lede">Every production call from 17 October to 28 November 2026.</p></div>
+  <div class="stats">
+    <div class="stat panel"><b>99.9%+</b><span>Call setup success</span></div>
+    <div class="stat panel"><b>99.9%+</b><span>Recordings saved</span></div>
+    <div class="stat panel"><b>99.9%+</b><span>Transcripts delivered</span></div>
+    <div class="stat panel"><b>99.9%+</b><span>CRM call logs delivered</span></div>
+  </div>
+  <p class="micro note">Call setup counts calls to valid numbers; calls the carrier refused as invalid or blocked are excluded.</p>
+</section>
 
-<h2 id="status">Live status</h2>
-<div class="stats">
-  <div class="stat panel"><b>99.9%</b><span>Uptime target</span></div>
-  <div class="stat panel"><b>3 min</b><span>Checked every 3 minutes from outside our network</span></div>
-</div>
-<p>Our status page shows the Website, App, Calling and API as they are right now.</p>
-<p><a class="btn btn-primary" href="https://status.callforges.com" target="_blank" rel="noopener">Open status.callforges.com</a></p>
+<section class="sec wrap" style="padding-top:0" id="status">
+  <div class="sec-head"><h2>Live <span class="accent">status.</span></h2><p class="lede">Our status page shows the website, the app, and calling and the API as they are right now.</p></div>
+  <div class="stats two">
+    <div class="stat panel"><b>99.9%</b><span>Uptime target</span></div>
+    <div class="stat panel"><b>3 min</b><span>Checked from outside our network</span></div>
+  </div>
+  <p style="margin:28px 0 0"><a class="btn btn-primary" href="https://status.callforges.com" target="_blank" rel="noopener">Open status.callforges.com</a></p>
+</section>
 
-<h2 id="how">How calls stay up</h2>
-<ul>
-  <li><strong>A CRM outage never stops a call.</strong> Call logs wait in a queue and reach the CRM when it is back.</li>
-  <li><strong>Every call ends in a recorded state.</strong> Nothing is left hanging.</li>
-  <li><strong>Recordings, transcripts and CRM logs are retried</strong> automatically when a step fails.</li>
-  <li><strong>The US numbers of a verified business are signed with SHAKEN/STIR</strong>, so carriers can show your calls as verified.</li>
-  <li><strong>Our servers are in the United States.</strong></li>
-</ul>
-<p>For how we protect your account and data, see <a href="security.html">Security</a>.</p>
-</article>
+<section class="sec wrap" style="padding-top:0" id="how">
+  <div class="sec-head"><h2>How calls stay <span class="accent">up.</span></h2></div>
+  <ul class="ups">
+    <li class="panel"><b>A CRM outage never stops a call.</b><span>Call logs wait in a queue and reach the CRM when it is back.</span></li>
+    <li class="panel"><b>Every call ends in a recorded state.</b><span>Nothing is left hanging.</span></li>
+    <li class="panel"><b>Failed steps are retried automatically.</b><span>Recordings, transcripts and CRM logs try again on their own.</span></li>
+    <li class="panel"><b>Verified caller ID in the US.</b><span>The US numbers of a verified business are signed with SHAKEN/STIR, so carriers can show your calls as verified.</span></li>
+    <li class="panel"><b>Servers in the United States.</b><span>Our servers and the storage for call recordings are in the United States.</span></li>
+    <li class="panel"><b>Your account and data.</b><span>How we protect them is on our <a href="security.html">Security</a> page.</span></li>
+  </ul>
+</section>
 </main>
 
 <footer class="foot">

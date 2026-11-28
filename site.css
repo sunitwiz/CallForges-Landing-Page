@@ -164,3 +164,4 @@ thead th.us{color:var(--amber)}
 .crumbs a{color:var(--muted);text-decoration:none}
 .crumbs a:hover{color:var(--fg);text-decoration:underline}
 .crumbs [aria-current]{color:var(--fg)}
+.legal .crumbs ol{display:flex;padding-left:0;gap:8px}
