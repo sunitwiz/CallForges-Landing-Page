@@ -119,6 +119,8 @@ section{position:relative}
 /* Final CTA */
 .final .panel{padding:clamp(36px,7vw,96px);display:grid;gap:24px;justify-items:start;background:var(--fg);color:#fff;border:0;overflow:hidden;position:relative}
 .final .panel .lede{color:rgba(255,255,255,.7)}
+.accent{color:var(--amber)}
+.final .panel .accent{color:var(--amber-fill)}
 .final .panel .eyebrow{color:rgba(255,255,255,.7)}
 .final .panel .btn-primary{background:#fff;color:var(--fg)}
 .final .panel .btn-primary:hover{background:#e9ebef}
