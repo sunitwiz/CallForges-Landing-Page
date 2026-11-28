@@ -1,6 +1,6 @@
 # CallForges
 
-> CallForges is a cloud phone system for sales and support teams: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
+> CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
 
 The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing.html. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.html.
 

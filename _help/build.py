@@ -569,7 +569,7 @@ LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/a
              ('Optional', 'contact.html', '/contact.html'), ('Optional', 'security.html', '/security.html'),
              ('Optional', 'fair-usage.html', '/fair-usage.html'), ('Optional', 'terms.html', '/terms.html'),
              ('Optional', 'privacy.html', '/privacy.html')]
-LLM_SUMMARY = ('CallForges is a cloud phone system for sales and support teams: local numbers in the US, UK, Canada and '
+LLM_SUMMARY = ('CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and '
                'Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and '
                'CRM call logging. Every plan starts with a 14-day free trial.')
 LLM_ABOUT = ('The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: '
