@@ -40,6 +40,11 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
   those pages and the help articles (blog posts stay out, to keep it readable). A new top-level page goes into
   `LLM_PAGES` and, by hand, into `sitemap.xml`.
 - No `.md` files at the root: GitHub Pages runs Jekyll, which would turn `index.md` into `index.html`.
+- Search engines hear about every push through IndexNow (Bing, Yandex, Seznam, Naver; ChatGPT search reads Bing).
+  `.github/workflows/indexnow.yml` runs `_help/indexnow.py` on each push to `main`: it waits until callforges.com
+  serves the pushed version, then sends the changed pages (deleted ones too). Never rename or delete
+  `213dd4b49a3b908b1abc29b31e1773cd.txt`: it is the IndexNow key. Running the workflow by hand sends every page in the
+  sitemap. Bing Webmaster Tools and Google Search Console both have the site and its sitemap.
 
 ## Help center articles
 
