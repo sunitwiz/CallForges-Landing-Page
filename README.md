@@ -32,7 +32,7 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
 ## For AI agents
 
 - Every page's footer has a "For AI agents" column: Connect AI tools (`/for-agents.html`), `llms.txt`,
-  `llms-full.txt` and the sitemap. A new page copies the footer of `fair-usage.html`, which has it.
+  `llms-full.txt`, the sitemap and `robots.txt`. A new page copies the footer of `fair-usage.html`, which has it.
 - `/for-agents.html` explains the two files and how to connect an AI tool to a workspace through the app's MCP server
   (`https://api.callforges.com/mcp`, and `/mcp/key` for a key). Its steps follow the app's Settings → MCP access screen.
 - Never edit `llms.txt` or `llms-full.txt` by hand: `python3 _help/build.py` writes them. `llms.txt` lists the pages in
