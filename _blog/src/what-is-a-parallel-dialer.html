@@ -1,74 +1,86 @@
 <!--
-title: What is a parallel dialer?
-desc: A parallel dialer rings several leads at once and connects you to the first who answers. How it works, when two answer, and the US and UK calling rules.
+title: Parallel dialer: what it is and how parallel dialing works
+desc: A parallel dialer rings several leads at once and connects you to the first who answers. How one cycle works, who it fits, the rules and what it costs.
 date: 2026-11-17
+updated: 2026-11-29
+kicker: Calling
 -->
-<p class="lead">An SDR has 400 company main lines from an old trade-show list. On a one-line dialer, most of the hour goes to six rings and a voicemail greeting, over and over. A parallel dialer is an auto dialer that rings several of those leads at once and connects you to the first who picks up. It hangs up the other lines, so on a list where most calls go unanswered, more of your hour goes to talking.</p>
+<p class="lead">A parallel dialer is an auto dialer that rings several leads at once for one rep and connects the rep to the first person who answers. The moment someone picks up, it hangs up the other lines, so on a list where most calls ring out, more of the hour goes to talking. Picture an SDR with 400 company main lines from an old trade-show list: on a one-line dialer, most of that hour is six rings and a voicemail greeting, over and over.</p>
 
 <div class="takeaways"><strong>Key takeaways</strong><ul>
   <li>A parallel dialer rings a few leads at once for one rep, puts the first answer through and hangs up the rest.</li>
   <li>It pays off on big cold business lists where most calls ring out. Warm leads and consumer lists belong on a power dialer.</li>
-  <li>When two people answer together, the second gets hung up on. US and UK rules target that call, so ring few lines.</li>
+  <li>When two people answer together, the second gets hung up on, and US and UK abandoned-call rules target that call.</li>
 </ul></div>
 
-<h2 id="how-it-works">How does a parallel dialer work?</h2>
-<p>Your own line connects first, so leads ring only while you're ready to talk. Then the dialer works the list in batches:</p>
+<h2 id="how-it-works">How parallel dialing works, one cycle at a time</h2>
+<p>A parallel dialer works in cycles, each ending in at most one conversation. Here's one cycle on a three-line campaign:</p>
 <ol>
-  <li>It rings the next few leads together. You pick how many lines.</li>
-  <li>When a line ends without an answer, it rings the next lead in its place, so the batch stays full.</li>
-  <li>The first person who answers is put through to you, with their contact page open, and the dialer hangs up the other lines at once.</li>
-  <li>After the call you log the outcome, a short countdown runs, and the next round starts.</li>
+  <li>You start the session, and your own line connects before any lead rings, so whoever answers reaches a rep who's already there.</li>
+  <li>The dialer rings the next three leads on your list at the same time.</li>
+  <li>A line that rings out, gets a busy signal or fails is replaced by the next lead, so three phones keep ringing.</li>
+  <li>The first person who answers is put through to you, with their contact page open. The dialer hangs up every other line in the same moment.</li>
+  <li>If a voicemail box answers and machine detection is on, the dialer plays your recorded voicemail drop to it and keeps hunting without you.</li>
+  <li>When you hang up, you log the outcome, a short countdown runs, and the next cycle starts.</li>
 </ol>
-<p>On a one-line dialer you wait through each miss in turn; here the misses ring side by side. As an example, say one lead in ten picks up. One line at a time, you sit through about ten calls for each conversation. With three lines ringing together, you're talking after about four rounds.</p>
-<p>The trade is preparation: you can't read up on a lead before you know who'll answer.</p>
+<p>Say one lead in ten picks up, as an example. On one line you sit through about ten calls in a row for each conversation; on three lines those misses ring side by side, so you're talking after three or four rounds. You pay for that speed in preparation, since you can't read up on a lead before you know who'll answer.</p>
 
-<h2 id="two-answer">What happens when two leads answer at once?</h2>
-<p>You get the first, and the dialer hangs up on the second. From their side, they picked up and the line went dead.</p>
-<p>CallForges marks that lead cancelled. It does the same to a lead still ringing when another answers first, and to the lines ringing when you pause right away.</p>
-<p>By default, a cancelled lead isn't called again in that campaign, or you can send it back to the bottom of the list a set number of times. More lines and a list that answers well both mean more cuts, so we'd start at two lines, with re-dial off unless the list is short. If a session leaves a pile of cancelled leads on the campaign's list, ring one line fewer next time; <a href="/blog/parallel-dialer-setup#lines">How many lines should you ring at once?</a> works through the maths.</p>
+<h2 id="two-answer">What happens to the other answers</h2>
+<p>Only one lead reaches you per cycle, and the dialer cuts the rest. A lead still ringing when someone else answers is hung up mid-ring. If two people pick up at the same moment, the second one hears the line go dead.</p>
+<p>CallForges marks each cut lead as cancelled, including a lead who answers when nobody is free and the lines ringing when you pause at once. By default a cancelled lead isn't called again in that campaign, or you can send it back to the bottom of the list up to five times. More lines and a list that answers well both mean more cuts, so we'd start at two lines with re-dials off. <a href="/blog/parallel-dialer-setup#lines">How many lines should you ring at once?</a> works through the maths.</p>
 
-<h2 id="is-it-legal">Is parallel dialing legal?</h2>
-<p>It can be, and who you call decides most of it. These rules protect the person who answers and then gets hung up on.</p>
+<h2 id="who-should-use-it">Who a parallel dialer fits, and who it doesn't</h2>
+<p>It fits any rep with a lot of numbers and a low chance that any one of them answers: SDRs on big cold business-to-business lists of main lines and old trade-show contacts, or agencies running outbound for clients.</p>
+<p>Keep consumer lists in the US or the UK off it, for the legal reasons below, and warm leads too. Inbound leads and booked callbacks answer more often, so they collide more, and a warm lead you hang up on is an expensive mistake. A short list of named accounts doesn't need it either. Those lists belong on a <a href="/blog/what-is-a-power-dialer">power dialer</a>, which rings one lead at a time (<a href="/blog/power-dialer-vs-parallel-dialer">power dialer vs parallel dialer</a> compares the two). We decide per list: if most calls ring out and losing the odd lead to a hang-up is fine, parallel; if every lead matters, power.</p>
+
+<h2 id="is-it-legal">Is parallel dialing legal? The abandoned-call rules</h2>
+<p>It can be, and who you call decides most of it. These rules bind the seller or telemarketer making the calls, which is you.</p>
 <h3>United States: two federal rules</h3>
-<p>Both are law. Under the FTC's <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4" target="_blank" rel="noopener">Telemarketing Sales Rule (16 CFR 310.4, as amended in 2024)</a>, a call is abandoned when a person answers and isn't connected to a sales representative within two seconds of finishing their greeting. Abandoning calls is prohibited, and the rule's safe harbor protects a seller only if it meets every part of it:</p>
+<p>Both are law. Under the FTC's <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4" target="_blank" rel="noopener">Telemarketing Sales Rule (16 CFR 310.4, as amended in 2024)</a>, a call is abandoned when a person answers and isn't connected to a sales representative within two seconds of finishing their greeting. Abandoning calls is prohibited, and the safe harbor covers a seller only if it meets all four parts:</p>
 <ul>
   <li>no more than 3 percent of calls answered by a person are abandoned, per campaign, over each 30-day period;</li>
   <li>an unanswered call rings for at least 15 seconds or four rings;</li>
   <li>when no rep is free within two seconds, a recorded message gives the seller's name and phone number;</li>
   <li>records show all of this.</li>
 </ul>
-<p><a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.6" target="_blank" rel="noopener">Most calls between a telemarketer and a business are exempt</a>, but calls selling nondurable office or cleaning supplies are covered. The FTC's guide, <a href="https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule" target="_blank" rel="noopener">Complying with the Telemarketing Sales Rule</a>, also treats a call to a business line that pitches an employee something for personal use as covered.</p>
-<p>The FCC's rule under the TCPA, <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200" target="_blank" rel="noopener">47 CFR 64.1200 (as amended in 2025)</a>, sets a similar 3 percent limit and two-second test for telemarketing calls, requires an identification and opt-out message, and bars hanging up an unanswered call before 15 seconds or four rings. Its text has no business-to-business exemption, so check it with counsel even for B2B lists.</p>
+<p><a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.6" target="_blank" rel="noopener">Most calls between a telemarketer and a business are exempt</a>, but calls selling nondurable office or cleaning supplies are covered, and so is a call to a business line that pitches an employee something for their own use (<a href="https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule" target="_blank" rel="noopener">FTC, Complying with the Telemarketing Sales Rule</a>).</p>
+<p>The FCC's rule under the TCPA, <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200" target="_blank" rel="noopener">47 CFR 64.1200 (eCFR, 2026)</a>, sets the same 3 percent limit over 30 days and the same two seconds for telemarketing calls answered live. It also requires an identification and opt-out message, and at least 15 seconds or four rings before an unanswered call is dropped. Its text has no business-to-business exemption, so check it with counsel even for B2B lists.</p>
 <h3>United Kingdom: Ofcom's policy on silent and abandoned calls</h3>
-<p>This one is a regulator's enforcement policy, made under the Communications Act 2003. Ofcom's <a href="https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/7837-review-of-how-we-use-persistent-misuse-powers/summary/persistent-misuse-policy-statement.pdf" target="_blank" rel="noopener">statement of policy on persistent misuse</a>, which applies from 1 March 2017, treats silent and abandoned calls as misuse and says callers should make neither. A silent call includes one where the caller hangs up as soon as, or shortly after, the person picks up, with no message. An abandoned call is one where a recorded message plays because no agent is free. Ofcom sees silent calls as the more harmful kind.</p>
-<p>If agents run short, Ofcom expects a message within two seconds that says who called and gives a number to ring to decline further calls. In picking cases, it may weigh:</p>
-<ul>
-  <li>the abandoned call rate;</li>
-  <li>calls cut off before they have rung for 15 seconds;</li>
-  <li>repeat calls to the same number within 72 hours, without a live agent guaranteed;</li>
-  <li>answering machine detection that mistakes a person for a machine.</li>
-</ul>
-<p>The statement is written mainly about consumers, but Ofcom's powers cover harm to "someone else, especially consumers", and it sets out no exemption for business numbers.</p>
-<h3>What this means for a CallForges parallel campaign</h3>
-<p>Under those definitions, a second answer that the dialer hangs up is an abandoned call for the TSR and a silent call for Ofcom. A line still ringing when another lead answers is hung up at once, which can be before 15 seconds. We point the parallel dialer at business-to-business calling, where the TSR mostly does not apply, and we'd put consumer lists in the US or the UK on the power dialer, which keeps you on the line for every call. Whoever you call, set do-not-call and calling hours on the campaign. Consent, calling hours and do-not-call rules are your responsibility under the CallForges <a href="/terms.html#dialer">Terms</a>.</p>
-<p class="note">This is general information, not legal advice. The rules depend on who you call, what you sell and where. Check with a lawyer who knows telemarketing law before you run any auto dialer on consumer lists.</p>
+<p>Ofcom's <a href="https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/7837-review-of-how-we-use-persistent-misuse-powers/summary/persistent-misuse-policy-statement.pdf" target="_blank" rel="noopener">statement of policy on persistent misuse</a> is a regulator's enforcement policy under the Communications Act 2003, and it applies from 1 March 2017. Callers should make neither silent nor abandoned calls, it says. A call the caller cuts off as soon as, or shortly after, the person picks up counts as silent, and Ofcom sees silent calls as the more harmful kind. When agents run short, Ofcom expects a message within two seconds saying who called, with a number to decline further calls, and it may weigh calls cut off before they've rung for 15 seconds. The statement sets out no exemption for business numbers.</p>
+<h3>What this means for a parallel campaign</h3>
+<p>A second answer that the dialer hangs up is an abandoned call for the TSR and a silent call for Ofcom. A line hung up because another lead answered may not have rung for 15 seconds. So we point the parallel dialer at business-to-business calling, where the TSR mostly doesn't apply, and put consumer lists in the US or the UK on the power dialer. Consent, calling hours and do-not-call rules are your responsibility under the CallForges <a href="/terms.html#dialer">Terms</a>.</p>
+<p class="note">This is general information, not legal advice. Check with a lawyer who knows telemarketing law before you run any auto dialer on consumer lists.</p>
 
-<h2 id="who-should-use-it">Who should use a parallel dialer?</h2>
-<p>Teams with a lot of numbers and a low chance that any one answers: SDRs on big business-to-business lists, agencies running outbound for clients, and founders who block an hour for prospecting.</p>
-<p>Keep consumer lists in the US or the UK off it, for the reasons above, and warm leads too. Inbound leads and booked callbacks answer more, so they collide more, and a warm lead you hang up on is an expensive mistake. We decide per list: if most calls ring out and losing the odd lead to a hang-up is fine, parallel; if every lead matters, power.</p>
+<h2 id="cost">What does a parallel dialer cost?</h2>
+<p>Across the dialers that publish a price, parallel seats ran about $95 to $249 per rep a month billed annually in 2026, and up to $299 month to month (<a href="https://hackceleration.com/labs/pricing-index/power-dialer-pricing" target="_blank" rel="noopener">Hack'celeration pricing index, 2026</a>). Others quote it, or sell it as an add-on:</p>
+<table>
+  <thead>
+    <tr><th>Dialer</th><th>Parallel dialing, per rep a month</th><th>Seat minimum</th></tr>
+  </thead>
+  <tbody>
+    <tr class="cf"><td>CallForges<span class="pick">Our pick</span></td><td>On every plan, from $15 billed annually ($19 monthly)</td><td>None</td></tr>
+    <tr><td><a href="https://www.cloudtalk.io/pricing/" target="_blank" rel="noopener">CloudTalk</a></td><td>A €39 add-on, on top of a plan from €25 billed annually</td><td>1 (Expert: 3)</td></tr>
+    <tr><td><a href="https://www.orum.com/pricing" target="_blank" rel="noopener">Orum</a></td><td>On request</td><td>9</td></tr>
+    <tr><td><a href="https://www.nooks.ai/pricing" target="_blank" rel="noopener">Nooks</a></td><td>Custom quote</td><td>Not listed</td></tr>
+  </tbody>
+</table>
+<p>We make CallForges, so it's first on this list. Competitor prices are from each company's own pricing page, checked 29 November 2026. CallForges plans also include 100, 500 or 1,000 free minutes per user a month for calls to and from the US, UK, Canada and Australia (<a href="/pricing.html">pricing</a>). Calls that ring out or get a busy signal aren't billed (<a href="/fair-usage.html">Fair Usage Policy</a>), and on a parallel dialer that's most of your dials.</p>
 
-<h2 id="set-up">Set up a parallel dialer in CallForges</h2>
-<p>Campaigns start with a paid plan. One user runs a parallel campaign at a time, with the CallForges tab open.</p>
+<h2 id="callforges">Parallel dialing in CallForges</h2>
+<p>We believe CallForges is the best parallel dialer for a small team working cold lists: no lead rings before you're on the line, and the power dialer comes on the same plan for the lists that need it. Campaigns start with a paid plan:</p>
 <ol>
-  <li>Open <strong>Campaigns</strong> and click <strong>Create campaign</strong>.</li>
-  <li>Under <strong>Dialer Type</strong>, choose <strong>Parallel Dialer</strong>. You can't change it later, so pick it per list.</li>
-  <li>Set <strong>Number of parallel calls</strong> and <strong>Re-dial cancelled leads</strong> (<strong>Never</strong> is the default), and pick a <strong>Voicemail drop</strong> if you've recorded one.</li>
-  <li>Under <strong>Call Via</strong>, pick the number your leads see and set the <strong>Cooldown duration between two calls</strong>. Under <strong>Audience</strong>, pick a contact list or upload a CSV with a phone number column.</li>
-  <li>Turn on <strong>Respect Do-Not-Call (DNC) lists</strong> and <strong>Use the lead/contact's local time zone to call during their active hours</strong>, then click <strong>Create Campaign</strong>.</li>
-  <li>Open the campaign, allow your microphone, and click <strong>Start Campaign</strong>.</li>
+  <li>Open <strong>Campaigns</strong>, click <strong>Create campaign</strong> and, under <strong>Dialer Type</strong>, choose <strong>Parallel Dialer</strong>.</li>
+  <li>Set <strong>Number of parallel calls</strong> and <strong>Re-dial cancelled leads</strong> (<strong>Never</strong> is the default), and pick a <strong>Voicemail drop</strong> if you've recorded one. It plays only with <strong>Auto machine detection</strong> on in <strong>Settings → Dialer settings</strong>.</li>
+  <li>Under <strong>Call Via</strong>, pick the number your leads see. Under <strong>Audience</strong>, pick a contact list or upload a CSV.</li>
+  <li>Turn on <strong>Respect Do-Not-Call (DNC) lists</strong> and <strong>Use the lead/contact's local time zone to call during their active hours</strong>, click <strong>Create Campaign</strong>, then <strong>Start Campaign</strong>.</li>
 </ol>
-<p>The session bar shows the live lines (<strong>3/3 lines</strong>), and cut leads show <strong>Cancelled</strong>. For a break, <strong>Pause now</strong> hangs up the ringing lines and <strong>Pause after this round</strong> lets them finish. The voicemail drop plays only with <strong>Auto machine detection</strong> on in <strong>Settings → Dialer settings</strong>, and the dialer moves on without you. With it off, a machine counts as an answer and is put through to you, and the dialer hangs up the leads still ringing.</p>
-<p>Every field is in <a href="/help/articles/how-the-parallel-dialer-works">How the parallel dialer works</a> and <a href="/help/articles/create-a-campaign">Create a campaign</a>.</p>
+<p>The session bar shows the live lines (<strong>3/3 lines</strong>), and cut leads show <strong>Cancelled</strong>. For a break, <strong>Pause now</strong> hangs up the ringing lines and <strong>Pause after this round</strong> lets them finish; a call you're on is never cut. Every field is in <a href="/help/articles/how-the-parallel-dialer-works">How the parallel dialer works</a>.</p>
 
-<p>We built the CallForges parallel dialer for that SDR with a cold list and an hour, and the leads it cuts can go into a follow-up campaign. Every paid plan includes the parallel and the power dialer, from $15 per user a month billed annually, and dialer calls use minutes like manual calls (<a href="/pricing.html">pricing</a>, <a href="/auto-dialer.html">auto dialer</a>). <a href="https://app.callforges.com/signup">Start a free trial</a> to get your number and try calling first: 14 days, no card to start.</p>
-<p>Read next: <a href="/blog/parallel-dialer-setup">How to set up a parallel dialer</a>, <a href="/blog/parallel-dialer-for-outreach">Parallel dialer for outreach: when it pays off</a> and <a href="/blog/power-dialer-vs-parallel-dialer">Power dialer vs parallel dialer</a>.</p>
+<h2 id="faq">Questions about parallel dialers</h2>
+<h3>Are parallel dialers worth it?</h3>
+<p>On a big cold list, yes: if, say, nine in ten calls ring out, running those misses side by side gives a rep more conversations in the same hour. On warm leads, a power dialer does the job without cutting anyone off.</p>
+<h3>What is the best parallel dialer?</h3>
+<p>For a small team on cold business lists, we think CallForges. Both dialers and voicemail drop come on every plan from $15 per user a month billed annually, with no seat minimum, where Orum needs nine seats and CloudTalk charges €39 per user for its parallel add-on.</p>
+
+<p>We built the CallForges parallel dialer for that SDR with a cold list and an hour. <a href="https://app.callforges.com/signup">Start your free trial</a> to get your free local number and make your first calls: 14 days, no card needed. Campaigns turn on when you pick a plan.</p>
+<p>Read next: <a href="/blog/parallel-dialer-setup">How to set up a parallel dialer</a>, <a href="/blog/parallel-dialer-for-outreach">Parallel dialer for outreach: when it pays off</a>, <a href="/blog/power-dialer-vs-parallel-dialer">Power dialer vs parallel dialer</a> and <a href="/blog/dialer-dropping-calls">Dialer keeps dropping calls: what to check first</a>.</p>

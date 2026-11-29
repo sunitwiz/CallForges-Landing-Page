@@ -1,0 +1,84 @@
+<!--
+title: What is call routing and how do you set it up?
+desc: Call routing decides who rings when someone calls your business, and where the call goes if nobody answers. How it works, its types and how to set it up.
+date: 2026-11-29
+kicker: Workflows
+-->
+<p class="lead">Call routing is the set of rules that decides where an incoming call goes: which person or team rings, in what order, and what happens when nobody picks up. It can sort calls by the hour or by the key the caller presses. Picture 8:05 on a Monday at a five-person moving company: a quote request, a customer whose truck is late and a supplier all call at once. The person nearest the phone grabs one, and the other two ring out. Routing gives each call a path before anyone touches a phone.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Call routing runs each call through a few checks, from whether you're open to where the call goes when nobody answers.</li>
+  <li>Most small teams need two rules to start: ring the right people in open hours, and send everything else to voicemail or the person on call.</li>
+  <li>Call forwarding is one thing routing can do. Routing is the whole path a call takes, from the first ring to the last fallback.</li>
+</ul></div>
+
+<h2 id="how-it-works">How does call routing work?</h2>
+<p>A call runs through a short list of checks, top to bottom, the moment it reaches your number. Each check picks the next step.</p>
+<ol>
+  <li>The call arrives on your business number.</li>
+  <li>A time check asks whether you're open. Weekdays 8 to 6 take one path, and nights, weekends and holidays take another.</li>
+  <li>A phone menu, if you have one, asks the caller to press a key, say 1 for a quote and 2 for a move that's already booked.</li>
+  <li>A ring step rings the people on that path: everyone at once, or one after another.</li>
+  <li>If nobody picks up, the call takes its fallback, such as a queue with hold music, a forward to a mobile or voicemail.</li>
+</ol>
+<p>Plan the fallback first. Say the late-truck customer calls at 12:30 while both dispatchers are at lunch. With no fallback, the phone rings out and they call back angrier, or call another mover. Even voicemail gives them somewhere to go.</p>
+
+<h2 id="types">Types of call routing</h2>
+<p>The types are the choices inside each step: how calls get sorted, and who rings in what order. One flow can mix several.</p>
+<table>
+  <thead><tr><th>Type</th><th>How it sends the call</th><th>Good for</th></tr></thead>
+  <tbody>
+    <tr><td>Time-based routing</td><td>By day and hour, with holidays handled on their own</td><td>Every business with opening hours</td></tr>
+    <tr><td>Ring all (simultaneous ringing)</td><td>Rings everyone on the step at once; the first to answer gets it</td><td>Small teams where anyone can help</td></tr>
+    <tr><td>Ring in order (a hunt group)</td><td>One person after another, top to bottom</td><td>One main person with backups</td></tr>
+    <tr><td>Round robin</td><td>Starts after whoever answered last, so calls are shared evenly</td><td>Sales teams sharing new leads</td></tr>
+    <tr><td>Least busy first</td><td>Starts with whoever answered the fewest calls recently</td><td>Busy support lines</td></tr>
+    <tr><td>Phone menu (IVR)</td><td>By the key the caller presses</td><td>Calls that need different teams or languages</td></tr>
+    <tr><td>Extensions</td><td>The caller types a person's or team's extension</td><td>Callers who know who they want</td></tr>
+    <tr><td>Call queue</td><td>Holds callers with music while everyone's busy, then connects them in order</td><td>Rush hours</td></tr>
+  </tbody>
+</table>
+<p>Each ring order has a cost. Ring all interrupts the whole team for every call, so it suits a small office better than a sales floor. Round robin and ring in order keep the others free, but a caller waits through each person's rings before the next one starts. We'd keep each person's ring to about 20 seconds so that wait stays small.</p>
+<p>Keep a phone menu to three or four keys. Our guide to <a href="/blog/what-is-an-ivr">what an IVR is</a> covers when a small business needs one, and when it's better without.</p>
+
+<h2 id="vs-forwarding">Call routing vs call forwarding</h2>
+<p>Call forwarding sends calls from one number to another number, such as your mobile. Call routing is the whole set of rules for a number, and forwarding is one step it can take.</p>
+<p>You'll feel the gap once you hire. Forwarding everything to the owner's mobile works on day one. By the third hire, the owner answers calls meant for someone else, at 9pm too. Routing lets you forward only the calls that need it, say emergencies after 6pm to whoever's on call, while day calls ring the office.</p>
+
+<h2 id="plan">Plan your call flow before you build it</h2>
+<p>Write the flow down first, one line per step, before you open any software. Four questions cover it:</p>
+<ol>
+  <li>When are you open, and which days are holidays?</li>
+  <li>Who should answer which calls? List the reasons people call you, not the job titles on your team.</li>
+  <li>In what order should they ring, and for how long each?</li>
+  <li>Where does a call go when nobody picks up, in open hours and after?</li>
+</ol>
+<p>For the moving company, the plan fits on a sticky note. Weekdays 8 to 6, a two-key menu: 1 rings the sales reps in round robin for quotes, 2 rings both dispatchers at once for booked moves. Nobody free means voicemail. Nights and weekends go to an AI agent that answers the common questions and books a callback for the morning.</p>
+<p>Our opinion: if anyone on your team can take any call, skip the menu. Ring everyone in open hours and send the rest to voicemail or the on-call phone. The mover needs a menu because quotes and late trucks go to different people. Then call your own number, once in open hours and once at 10pm, and listen to what your customers hear.</p>
+
+<h2 id="callforges">How to set up call routing in CallForges</h2>
+<p>In CallForges, routing is a call workflow: one flow per number, drawn as steps on a canvas. One workflow can serve many numbers. Every new or ported number starts on <strong>Direct line</strong>, the <strong>System default</strong>, which rings the number's owner and teams, then takes a voicemail. Owners and admins build workflows.</p>
+<ol>
+  <li>Open <strong>Workflows</strong>, click <strong>New workflow</strong> and pick a template, such as <strong>Business hours + voicemail</strong>, or <strong>Start from scratch</strong>. Click <strong>Use template</strong>.</li>
+  <li>Set your hours in the <strong>Time rule</strong>, in your time zone. Calls outside every slot take <strong>At any other time</strong>. Add a <strong>Date rule</strong> for each holiday.</li>
+  <li>Click a <strong>Ring users or teams</strong> step. Under <strong>Ring to</strong>, choose <strong>Number owner</strong>, <strong>Users</strong> or <strong>Teams</strong>. Pick a <strong>Ringing order</strong>, such as <strong>Ring in round robin</strong> or <strong>Ring idle</strong> (least busy first), and set <strong>Ring for</strong>.</li>
+  <li>Click <strong>+</strong> under the step's <strong>Unanswered</strong> path and add the fallback: <strong>Queue</strong>, <strong>Forward call</strong> or <strong>Voicemail</strong>. For nights, add the <strong>AI voice agent</strong> step, from the <strong>CallForges AI</strong> section, on <strong>At any other time</strong>.</li>
+  <li>Click <strong>Save draft</strong>, then <strong>Publish</strong>. A draft never takes calls, and Publish lists anything that needs fixing first.</li>
+  <li>Click <strong>Numbers</strong>, pick your numbers and click <strong>Save numbers</strong>.</li>
+</ol>
+<p>A ring step skips anyone who can't take the call right now, such as someone on another call or outside their working hours. If nobody can take the call, it goes straight to the <strong>Unanswered</strong> path, so callers don't sit through rings nobody will answer. Calls in progress finish on the version they started on, so you can publish at midday.</p>
+<p>The AI voice agent answers only from the sources you give it and says it's an automated assistant. It hands the caller to your team when they ask, books a callback when it can't help, and speaks 30+ languages. It comes with every paid plan at $0.12 a minute, and Business includes 100 agent minutes per user a month, pooled. To text a caller after a missed call, add a <strong>Send SMS</strong> step on the <strong>Unanswered</strong> path; it needs a paid plan and, for a US number, texting registration first (<a href="/blog/what-is-missed-call-text-back">what missed call text back is</a>).</p>
+<p>Business hours and voicemail come with every plan, and the <strong>IVR menu</strong> comes with Business and Scale (<a href="/pricing.html">see pricing</a>). <a href="/help/articles/build-a-call-workflow">Build a call workflow</a> has every step and setting, and <a href="/blog/how-to-set-up-ivr">How to set up an IVR phone menu</a> walks through a menu.</p>
+
+<h2 id="faq">Questions about call routing</h2>
+<h3>What is call routing software?</h3>
+<p>It's the part of a business phone system, also called a call routing system, where you set the rules yourself: your hours, who rings and the fallback. You build the flow on a screen, and calls follow it with nobody at a switchboard.</p>
+<h3>What is IVR call routing?</h3>
+<p>It's routing by the key the caller presses in a phone menu, such as 1 for sales and 2 for support. Each key leads to its own ring step or fallback.</p>
+<h3>What is call routing on an iPhone?</h3>
+<p>That's a different thing. Call Audio Routing, under Settings &gt; Accessibility &gt; Touch, picks where you hear a call: the iPhone speaker, a Bluetooth headset or a hearing device (<a href="https://support.apple.com/guide/iphone/call-audio-routing-iph29145acf1/ios" target="_blank" rel="noopener">Apple iPhone User Guide, checked 2026</a>). Business call routing decides who gets the call in the first place.</p>
+<h3>Can one business number ring several phones?</h3>
+<p>Yes. A ring step can ring several people or a whole team at once, and a forward can send the call on to a mobile when nobody at the office answers.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Pick the business hours template, set your hours and call your own number tonight. The AI voice agent starts once you choose a plan.</p>
+<p>Read next: <a href="/blog/what-is-an-ivr">What is an IVR? A plain-English guide</a>, <a href="/blog/how-to-set-up-ivr">How to set up an IVR phone menu</a>, <a href="/blog/after-hours-answering">After-hours answering for small businesses</a> and <a href="/blog/car-dealership-phone-system">Car dealership phone system: sales, service, parts routing</a>.</p>

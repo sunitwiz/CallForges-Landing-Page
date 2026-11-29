@@ -51,7 +51,10 @@
   <url><loc>https://callforges.com/help/articles/pipedrive-integration</loc><lastmod>2026-10-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/highlevel-integration</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/clio-integration</loc><lastmod>2026-11-07</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/blog</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/dialer-dropping-calls</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/check-if-number-flagged-as-spam</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/what-is-call-routing</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/dialer-for-law-firms-clio</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/dialpad-vs-aircall</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/register-business-with-carriers</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
@@ -100,7 +103,7 @@
   <url><loc>https://callforges.com/blog/what-is-missed-call-text-back</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/more-calls-per-hour</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/what-is-an-ai-receptionist</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/auto-dialer-cost</loc><lastmod>2026-11-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/auto-dialer-cost</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/parallel-dialer-setup</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/insurance-agent-number-flagged-spam</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/why-callforges-is-the-best-dialer</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
@@ -110,6 +113,6 @@
   <url><loc>https://callforges.com/blog/power-dialer-vs-predictive-dialer</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/what-is-a-power-dialer</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/what-is-an-auto-dialer</loc><lastmod>2026-11-27</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/power-dialer-vs-parallel-dialer</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/what-is-a-parallel-dialer</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/what-is-a-parallel-dialer</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/power-dialer-vs-parallel-dialer</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
 </urlset>

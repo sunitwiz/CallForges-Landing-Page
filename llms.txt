@@ -50,6 +50,9 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Dialer keeps dropping calls: what to check first](https://callforges.com/blog/dialer-dropping-calls): When your dialer keeps dropping calls, first find out who ended each one. The real causes, from your own connection to parallel lines, and the fix for each.
+- [How to check if your number is flagged as spam](https://callforges.com/blog/check-if-number-flagged-as-spam): Call phones on AT&T, T-Mobile and Verizon from the number, watch its pickup rate against your other numbers, and ask the people you call. Here's how.
+- [What is call routing and how do you set it up?](https://callforges.com/blog/what-is-call-routing): Call routing decides who rings when someone calls your business, and where the call goes if nobody answers. How it works, its types and how to set it up.
 - [Clio sales dialer: a dialer for law firms that use Clio](https://callforges.com/blog/dialer-for-law-firms-clio): A Clio sales dialer calls your list and logs each call in Clio Manage, on the contact and its one open matter. Who a firm may call, and how to set it up.
 - [Dialpad vs Aircall: pricing, dialers and a better pick](https://callforges.com/blog/dialpad-vs-aircall): Dialpad is cheaper to start and Aircall has the cheaper power dialer. CallForges beats both for teams that dial: both dialers on every plan from $15 a user.
 - [How to get STIR/SHAKEN verification for your phone number](https://callforges.com/blog/register-business-with-carriers): STIR/SHAKEN verification comes from the phone company that carries your calls. What to have ready, the steps in CallForges, and how long level A takes.
@@ -108,8 +111,8 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Power dialer vs predictive dialer: what's the difference?](https://callforges.com/blog/power-dialer-vs-predictive-dialer): A power dialer rings one lead per rep; a predictive dialer rings more leads than you have free agents. Which suits a small team, and the dropped-call rules.
 - [What is a power dialer?](https://callforges.com/blog/what-is-a-power-dialer): A power dialer calls your leads one after another, so the next call starts when the last one ends. How it works, who it suits and how to set one up.
 - [What is an auto dialer? How it works, step by step](https://callforges.com/blog/what-is-an-auto-dialer): An auto dialer calls the numbers on your list and puts a rep through when someone answers. How it works step by step, the main types and what to look for.
-- [Power dialer vs parallel dialer: which one should your team use?](https://callforges.com/blog/power-dialer-vs-parallel-dialer): A power dialer rings one lead at a time, a parallel dialer rings several. Which one fits cold B2B lists, warm leads and consumer calls, and the trade-off.
-- [What is a parallel dialer?](https://callforges.com/blog/what-is-a-parallel-dialer): A parallel dialer rings several leads at once and connects you to the first who answers. How it works, when two answer, and the US and UK calling rules.
+- [Parallel dialer: what it is and how parallel dialing works](https://callforges.com/blog/what-is-a-parallel-dialer): A parallel dialer rings several leads at once and connects you to the first who answers. How one cycle works, who it fits, the rules and what it costs.
+- [Power dialer vs parallel dialer: which should you use?](https://callforges.com/blog/power-dialer-vs-parallel-dialer): A power dialer rings one lead at a time; a parallel dialer rings several and connects the first who answers. Which to use for each list, side by side.
 
 ## Optional
 
