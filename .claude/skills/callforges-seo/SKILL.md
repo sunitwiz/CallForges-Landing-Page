@@ -154,7 +154,7 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 
 | # | Item | Who | Status |
 |---|---|---|---|
-| A1 | Software directories: Capterra, GetApp and Software Advice (one Gartner listing feeds all three), AlternativeTo, SaaSHub, SourceForge, Crozdesk. G2 is claimed (1 review): more reviews help. Owner, 2026-11-28: leave Crunchbase and Product Hunt | owner creates each account; the agent writes every listing's text | todo |
+| A1 | Software directories: Capterra, GetApp and Software Advice (one Gartner listing feeds all three), AlternativeTo, SaaSHub, SourceForge, Crozdesk. G2 is claimed (1 review): more reviews help. Owner, 2026-11-28: leave Crunchbase and Product Hunt | owner creates each account; the agent writes every listing's text | drafts ready 2026-11-29 in `~/Documents/CallForges.nosync/Listings/` (Gartner-Digital-Markets, AlternativeTo, SaaSHub, SourceForge); owner submits |
 | A2 | CRM marketplace listings (HubSpot, Pipedrive, Attio, HighLevel, Clio) each link to callforges.com; ask each CRM to add us to its integrations or partners page | owner, with agent copy | todo |
 | A3 | Get added to "best parallel dialer", "best power dialer" and "best AI receptionist" lists on other sites: find the ranking articles, then a short pitch to each author. These lists are what AI assistants quote | agent finds and drafts; owner sends | todo |
 | A4 | Founder quotes for journalists (Qwoted, Featured, Help a B2B Writer): sales calling, spam labels, 10DLC | owner | todo |
