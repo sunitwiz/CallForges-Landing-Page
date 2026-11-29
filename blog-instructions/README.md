@@ -12,6 +12,8 @@ instructions any other way. If anything here disagrees with an older note or fil
    read them again; a new skill folder needs a session restart.
 2. Then run the **blogskill** skill: it takes today's posts from the queue. How to write each post is the
    **callforges-blog** skill. Both live in `.claude/skills/`; this file gives them their context.
+3. For SEO and AEO (Search Console, Bing, indexing, rankings, AI assistants, what to do next) use the
+   **callforges-seo** skill: what is done, how to check, the results log and the backlog.
 
 ## 2. Why the blog exists
 

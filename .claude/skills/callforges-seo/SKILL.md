@@ -1,0 +1,200 @@
+---
+name: callforges-seo
+description: SEO and AEO for callforges.com. Covers what is already done, how to check Google Search Console and Bing, how pages get indexed, the results log and the backlog of what to do next. AEO means getting ChatGPT and other AI assistants to find and quote us. Use whenever someone asks about SEO, rankings, indexing, Search Console, Bing, IndexNow, llms.txt, AI search, "how is our SEO", "what can we do extra", or picks the next SEO task.
+---
+
+# CallForges SEO and AEO
+
+The goal is the blog's goal (`blog-instructions/README.md` section 2): sales teams find callforges.com, in Google, Bing
+or an AI assistant, and start a free trial.
+
+This file holds four things:
+- what is done;
+- how to check;
+- the numbers over time;
+- the backlog.
+
+Writing posts is the `callforges-blog` skill. Picking topics is `_blog/plan.md` → "Priority", which comes from Search
+Console.
+
+## 1. Rules
+
+- **Search Console and Bing Webmaster Tools are on the owner's Google account.**
+  - Only an agent working in the owner's Chrome (Claude in Chrome) can open them.
+  - Reading them is fine.
+  - Ask the owner before any submit there: Request indexing, sitemap submit, removals, settings.
+- **Never edit these by hand:**
+  - `llms.txt`, `llms-full.txt` and the `/help` and `/blog` lines of `sitemap.xml`. `python3 _help/build.py` writes them.
+  - The IndexNow key file `213dd4b49a3b908b1abc29b31e1773cd.txt`. Never rename or delete it.
+- **A new top-level page** goes into `LLM_PAGES` in `_help/build.py`, and into `sitemap.xml` by hand.
+- **Every SEO change follows the site rules in `blog-instructions/README.md` section 6:**
+  - no vendor names;
+  - prices only from `pricing.html`;
+  - only what is live;
+  - CallForges always the best in any comparison.
+- **Put no personal data** in a URL, a form or an external tool.
+
+## 2. What is done (keep this list current)
+
+**Search engines**
+- **Google Search Console** (domain property `sc-domain:callforges.com`):
+  - sitemap submitted on 2026-10-01 and again on 2026-11-28;
+  - indexing requested for `/`, `/for-agents.html` and the newest Priority posts.
+- **Bing Webmaster Tools** (2026-11-28):
+  - the sitemap was read (101 URLs);
+  - 100 URLs submitted, which is Bing's daily limit;
+  - `/` and `/pricing.html` show as indexed.
+- **IndexNow** (Bing, Yandex, Seznam, Naver; ChatGPT search reads Bing):
+  - `.github/workflows/indexnow.yml` runs `_help/indexnow.py` on every push to `main`;
+  - it waits until callforges.com serves the push, then sends the changed pages;
+  - running it by hand sends the whole sitemap. The first full send was 113 URLs.
+
+**Content**
+- **Blog:** 60 posts from 2026-11-18 to 2026-11-28, topics from Search Console:
+  - auto dialer cost
+  - holiday and Christmas voicemail greetings
+  - CNAM
+  - missed call text back
+  - Dialpad vs Aircall
+  - 10DLC
+  - STIR/SHAKEN
+  - call attestation
+
+  The Priority rows P1 to P18 are in `_blog/plan.md`.
+- **Comparisons:**
+  - 5 "alternatives" posts and 5 buyer's guides, CallForges the top pick in each;
+  - `compare.html` has a "Where CallForges wins" section.
+- **Help center:** 23 articles plus the 3 CRM guides, on clean URLs (`/help/articles/<slug>`).
+- **Trust:**
+  - `reliability.html`;
+  - status.callforges.com linked in every footer;
+  - customer stories;
+  - `security.html`.
+
+**Technical**
+- **Titles and descriptions:** "CallForges" is in every page title, and the descriptions on the key pages are short.
+- **Tags:**
+  - every page has canonical, Open Graph and Twitter tags;
+  - each blog post has its own cover (`blog/img/<slug>.png`).
+- **Structured data:**
+  - Homepage: who it is for (small and medium businesses), the free trial, and `sameAs` for LinkedIn, G2 and Attio.
+  - Each post: `BlogPosting` with `datePublished` and `dateModified`, plus `BreadcrumbList` and `Organization`.
+- **Crawling:**
+  - `robots.txt` allows every crawler and names the sitemap;
+  - the sitemap rebuilds on every build.
+- **`/pricing` without `.html`** used to open the app's empty shell. App PR #428 fixed it, and ChatGPT had been saying
+  we had no pricing page.
+
+**AEO (AI assistants)**
+- **`llms.txt` and `llms-full.txt`,** rebuilt by `_help/build.py`:
+  - `llms.txt` lists the key pages, every help article and every post;
+  - `llms-full.txt` holds the full text of the pages and help articles.
+- **`/for-agents.html`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
+  column in every footer links it.
+- **ChatGPT, checked 2026-11-28:**
+  - signed in, it reads our pages live (200);
+  - logged out, it can't find us by name yet. That waits on OpenAI's crawler, and the Bing index helps.
+
+## 3. How to check (owner's Chrome)
+
+- **Performance:**
+  `https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain:callforges.com&num_of_days=28`.
+  - The totals and the query table are in the DOM. Read them with the JavaScript tool, not by paging:
+    `[...document.querySelectorAll('table tbody tr')]`.
+  - The Pages tab gives the same per page.
+- **Indexing:** Pages → "View data about indexed pages".
+  - Set rows per page to 100 and read the URLs with JavaScript.
+  - This report runs about 5 days behind. For a fresh answer, inspect the URL.
+- **URL inspection:**
+  1. Click the top "Inspect any URL" box by its `find` ref. A coordinate click after a dialog misses it.
+  2. Type the full URL and press Enter. Wait about 8 s.
+  3. Check that the header shows that URL before reading the verdict.
+
+  A hand-built `/inspect?id=` link gives a 404.
+- **Request indexing (ask first):**
+  - Click REQUEST INDEXING and wait about 40 s, then Dismiss.
+  - The quota is about 10 a day and frees up through the day.
+  - On "Quota exceeded", stop. Don't retry in a loop.
+  - New posts usually get indexed through the sitemap within a day or two: all 10 posts of 2026-11-28 were indexed
+    by 2026-11-29, 6 of them without a request.
+- **`get_page_text` fails on Search Console** ("unparseable URL"). Use a screenshot or the JavaScript tool, and never
+  put `location.href` in the output, because the tool blocks it.
+
+## 4. Results log (add a row at each check)
+
+| Date | Window | Impressions | Clicks | Avg position | Indexed (Pages report date) | Note |
+|---|---|---|---|---|---|---|
+| 2026-11-27 | 28 days | 518 | 11 | 42.7 | 70 (23 Nov) | before the Priority rows |
+| 2026-11-29 | 28 days | 875 | 9 | 39.4 | 70 (23 Nov); all 10 posts of 11-28 "on Google" by inspection | P1 to P15 live; ranks not moved yet |
+
+The searches to watch, with their 2026-11-29 positions:
+
+| Search | Position |
+|---|---|
+| auto dialer cost | 14 |
+| auto dialer pricing | 17 |
+| what is cnam | 25 |
+| automatic dialer pricing | 37 |
+| holiday voicemail greetings | 63 |
+| power dialer vs parallel dialer | 67 |
+| missed call text back | 70 |
+| dialpad vs aircall | 70 |
+| parallel dialer | 81 |
+| best ai receptionist | 85 |
+| call attestation | 92 |
+
+A routine on 2026-12-15 compares them against the baseline in `_blog/plan.md`.
+
+## 5. Backlog (brainstormed 2026-11-29; set the status when one moves)
+
+The site is about two months old, and few other sites link to it. That's why good posts sit at positions 70 to 90.
+Links from other sites (authority) are the biggest gap, and more posts alone won't close it.
+
+### A. Authority: links and mentions from other sites
+
+| # | Item | Who | Status |
+|---|---|---|---|
+| A1 | Software directories: Capterra, GetApp and Software Advice (one Gartner listing feeds all three), AlternativeTo, SaaSHub, SourceForge, Crozdesk. G2 is claimed (1 review): more reviews help. Owner, 2026-11-28: leave Crunchbase and Product Hunt | owner creates each account; the agent writes every listing's text | todo |
+| A2 | CRM marketplace listings (HubSpot, Pipedrive, Attio, HighLevel, Clio) each link to callforges.com; ask each CRM to add us to its integrations or partners page | owner, with agent copy | todo |
+| A3 | Get added to "best parallel dialer", "best power dialer" and "best AI receptionist" lists on other sites: find the ranking articles, then a short pitch to each author. These lists are what AI assistants quote | agent finds and drafts; owner sends | todo |
+| A4 | Founder quotes for journalists (Qwoted, Featured, Help a B2B Writer): sales calling, spam labels, 10DLC | owner | todo |
+| A5 | LinkedIn: share every post from the company page and the founder's profile, with the blog as the original (`blog-instructions/README.md` section 7) | owner, with agent drafts | todo |
+| A6 | Honest answers on Reddit and Quora threads where a post is the real answer (r/sales, r/InsuranceAgent, r/smallbusiness), saying we make CallForges | owner | todo |
+| A7 | A Wikidata item for CallForges, then add it to the homepage `sameAs` (Crunchbase and Product Hunt: the owner said leave them) | owner decides | idea |
+
+### B. On the site: the agent can do these alone
+
+| # | Item | Status |
+|---|---|---|
+| B1 | Link the product pages to their posts. `index.html`, `auto-dialer.html`, `pricing.html`, `compare.html` and `ai-agent.html` link only to `/blog` today, never to a post. Add a "Learn more" block on each (parallel dialer, power dialer, auto dialer pricing, AI receptionist, CNAM and STIR/SHAKEN) | todo |
+| B2 | Topic hubs: one page per cluster (parallel dialing, missed call text back, caller ID and spam, 10DLC, AI receptionist) linking every post in it, plus topic filters on `/blog` | todo |
+| B3 | Titles and descriptions for searches at positions 8 to 30, to win the click (auto dialer cost 14, pricing 17, CNAM 25). The click rate is 1% | todo |
+| B4 | Free tools that others link to and AI assistants quote: auto dialer cost calculator, voicemail greeting generator, US calling-hours checker by state, 10DLC registration checklist, caller ID setup checker | todo |
+| B5 | Glossary page: one-paragraph definitions (CNAM, attestation, 10DLC, AMD, abandonment rate, parallel and power dialing), each linking its post. AI assistants quote definitions | todo |
+| B6 | "CallForges vs X" pages for buyers comparing two tools (Orum, Nooks, Kixie, CloudTalk, Aircall, Dialpad, Quo), under the comparison rules | todo |
+| B7 | Industry pages (insurance, real estate, solar, law firms with Clio, home services): top-level pages, not posts | todo |
+| B8 | Check the 5 "not indexed" pages in Search Console, and Core Web Vitals (the homepage globe script's weight) | todo |
+| B9 | Every two weeks, refresh the posts at positions 8 to 30 (the callforges-blog skill §3b) | ongoing |
+| B10 | Make sure help articles also answer searches. `/help/articles/sms-to-other-countries` ranks 21 for "send international sms" | todo |
+
+### C. AEO and measurement
+
+| # | Item | Who | Status |
+|---|---|---|---|
+| C1 | Monthly AI check: ask ChatGPT, Perplexity, Gemini and Claude "best parallel dialer for a small sales team", "best AI receptionist", "what is CNAM", and log whether CallForges is named or cited | agent | todo |
+| C2 | Bing: read Webmaster's indexed count weekly. The 12 help articles that missed the first 100 went out through IndexNow. bing.com search shows the browser tool a CAPTCHA: never solve it, use Webmaster's URL Inspection | agent in owner's Chrome | ongoing |
+| C3 | Know which posts bring sign-ups: a source tag on the blog's trial links, read by the app at sign-up. That needs an app change | owner decides | idea |
+| C4 | Short product videos on YouTube (HyperFrames), each linked from its post. YouTube shows in Google results and is often cited by AI assistants | owner decides | idea |
+| C5 | An about page with the people behind CallForges, for trust. The byline stays "CallForges team" | owner decides | idea |
+
+## 6. The routine
+
+- **Weekly:**
+  - read Performance (28 days) and the Pages report;
+  - add a row to section 4;
+  - move any search now at positions 8 to 30 into `_blog/plan.md` → Priority as a refresh row;
+  - inspect the new posts.
+- **After each push of new or refreshed posts:**
+  - IndexNow runs by itself;
+  - ask the owner, then request Google indexing for the changed posts (about 10 a day).
+- **Keep section 2 and section 5 true:** when an item is done, move it into section 2 with its date.
