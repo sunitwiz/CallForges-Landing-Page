@@ -50,7 +50,7 @@ Console.
   - running it by hand sends the whole sitemap. The first full send was 113 URLs.
 
 **Content**
-- **Blog:** 60 posts from 2026-11-18 to 2026-11-28, topics from Search Console:
+- **Blog:** 63 posts from 2026-11-18 to 2026-11-29 (2026-11-29: call routing, checking a spam flag, dropped calls; the parallel dialer posts and auto dialer pricing refreshed for their searches), topics from Search Console:
   - auto dialer cost
   - holiday and Christmas voicemail greetings
   - CNAM
