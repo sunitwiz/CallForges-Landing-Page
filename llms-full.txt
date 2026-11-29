@@ -104,6 +104,20 @@ We help prevent it. Register your business once in the Compliance center: your U
 
 100 to 1,000 free minutes per user each month for calls to and from the US, UK, Australia and Canada (inbound and outbound), depending on your plan. After that, per minute, and each call's cost shows in Billing after the call. Fair usage policy
 
+## Guides.
+
+- What is a parallel dialer?
+
+- Power dialer vs parallel dialer
+
+- What is an auto dialer?
+
+- What is an AI receptionist?
+
+- How to set up missed call text back
+
+- Phone number reputation and spam labels
+
 ## Your next customer is in another time zone.
 
 No card required · Cancel anytime
@@ -190,6 +204,22 @@ You are. Calling windows help you call inside working hours, but consent, callin
 
 Yes. Import lists from CSV or your CRM. We port your numbers for you, including during your free trial. Porting a US number costs $10.
 
+## Dialer guides.
+
+- What is an auto dialer?
+
+- What is a parallel dialer?
+
+- What is a power dialer?
+
+- Power dialer vs parallel dialer
+
+- How to set up a parallel dialer
+
+- How much does an auto dialer cost?
+
+- Dialer keeps dropping calls: what to check
+
 ## Your next fifty calls, without the clicking.
 
 Load a list, pick power or parallel, and start talking. Free for 14 days, no card to start; campaigns start with your plan.
@@ -253,6 +283,18 @@ Yes. The agent tells callers they're speaking with an automated assistant, and t
 ### How is it billed?
 
 Per minute the agent spends on the call, at $0.12. Business includes 100 agent minutes per user each month and Scale includes 250, pooled across your account. Once a call is transferred to a person, the rest uses normal calling minutes.
+
+## Agent guides.
+
+- What is an AI voice agent?
+
+- What is an AI receptionist?
+
+- How to set up an AI receptionist
+
+- AI voice agent pricing
+
+- Best AI voice agents for small business
 
 ## Tonight's calls, answered.
 
@@ -636,6 +678,16 @@ Yes. An upgrade or an added seat is charged to your card at once, only for the r
 
 Monthly plans cancel anytime. Annual plans can change or downgrade at renewal.
 
+## Pricing guides.
+
+- Auto dialer pricing: what a dialer costs
+
+- AI voice agent pricing
+
+- How much does an AI receptionist cost?
+
+- 10DLC registration fees and approval times
+
 ## Try Business free for 14 days.
 
 No card required to start.
@@ -749,6 +801,22 @@ Quo is a good fit for small teams talking to US customers. When you need an auto
 ### Dialpad-level AI, plus the dialer.
 
 Dialpad's AI is strong. CallForges adds the auto dialer to the core plan and includes up to 1,000 free minutes a month with simple per-minute rates after that.
+
+## More comparisons.
+
+- Best power dialers for cold calling
+
+- Best AI receptionist for small business
+
+- Best business phone system for small business
+
+- Aircall alternatives for small teams
+
+- Dialpad alternatives for small business
+
+- Dialpad vs Aircall
+
+- OpenPhone (now Quo) alternatives
 
 ## Where these numbers come from.
 

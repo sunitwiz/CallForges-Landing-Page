@@ -105,6 +105,13 @@ section{position:relative}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 0 24px;color:var(--muted);max-width:64ch}
 
+/* Guides: links to blog posts, ruled like the FAQ */
+.guides{list-style:none;padding:0;margin:0;display:grid;border-top:1px solid var(--line)}
+.guides li{border-bottom:1px solid var(--line)}
+.guides a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 6px 22px 0;font:600 1.1rem/1.35 var(--display);letter-spacing:-.01em;text-decoration:none}
+.guides a::after{content:"→";content:"→"/"";flex:none;font:400 1.2rem/1 var(--mono);color:var(--dim);transition:transform .15s ease,color .15s ease}
+.guides a:hover::after{transform:translateX(3px);color:var(--amber)}
+
 /* Footer */
 .foot{border-top:1px solid var(--line);padding-block:56px 40px;background:#fff}
 .foot-grid{display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:32px}
