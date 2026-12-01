@@ -162,6 +162,7 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | A5 | LinkedIn: share every post from the company page and the founder's profile, with the blog as the original (`blog-instructions/README.md` section 7) | owner, with agent drafts | todo |
 | A6 | Honest answers on Reddit and Quora threads where a post is the real answer (r/sales, r/InsuranceAgent, r/smallbusiness), saying we make CallForges | owner | todo |
 | A7 | A Wikidata item for CallForges, then add it to the homepage `sameAs` (Crunchbase and Product Hunt: the owner said leave them) | owner decides | idea |
+| A8 | Our own data study, such as "best time to cold call: answer rates by hour", from anonymized totals across our call logs (no names, no numbers). Original numbers earn links from sales blogs and reporters | owner decides (customer data, totals only) | idea, 2026-12-02 |
 
 ### B. On the site: the agent can do these alone
 
@@ -177,6 +178,8 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | B8 | Check the 5 "not indexed" pages in Search Console, and Core Web Vitals (the homepage globe script's weight) | todo |
 | B9 | Every two weeks, refresh the posts at positions 8 to 30 (the callforges-blog skill §3b) | ongoing |
 | B10 | Make sure help articles also answer searches. `/help/articles/sms-to-other-countries` ranks 21 for "send international sms" | todo |
+| B11 | Area code pages for local numbers ("267 area code: get a local Philadelphia number"): cities, time zone, overlays, and local caller ID. Start with 20 big US area codes, each with real facts, and watch whether Google keeps them | idea, 2026-12-02 |
+| B12 | Pace: 3 or 4 new posts a day after 2026-12-02 (20 went out on 12-01 and 12-02), plus refreshes of posts with impressions. Google left about 10 posts of 11-26 to 11-28 out of the index | rule |
 
 ### C. AEO and measurement
 

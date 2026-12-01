@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=block">
+<style>
+  /* Site colours. Keep the white ground: the post puts a border and a shadow around the image. */
+  :root{--fg:#0b0d12;--muted:#565d6b;--line:#e3e5ea;--panel:#f0f2f5;--amber:#ad4708;--amber-fill:#ff8a3d;--teal:#066b5b;--rose:#c23a52}
+  *{box-sizing:border-box;margin:0}
+  body{width:1000px;background:#fff;color:var(--fg);font:400 24px/1.3 "Geist","Helvetica Neue",Arial,sans-serif;padding:40px 44px 44px}
+  h3{font-weight:600;font-size:38px;letter-spacing:-.03em;line-height:1.1;margin-bottom:8px}
+  .sub{color:var(--muted);font-size:23px;margin-bottom:26px}
+  .cols{display:flex;gap:22px;align-items:stretch}
+  .col{flex:1 1 0;min-width:0;border:2px solid var(--line);border-radius:20px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px}
+  .label{display:block;font:500 18px/1 "Geist Mono",Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+  .menu{background:var(--panel);border-radius:14px;padding:14px 16px;font-size:23px;font-weight:500;line-height:1.3}
+  .down{text-align:center;color:var(--amber-fill);font-size:30px;line-height:1}
+  .path{border:2px solid var(--line);border-radius:14px;padding:12px 16px}
+  .path .key{display:block;font-weight:600;font-size:25px;letter-spacing:-.02em}
+  .path .who{display:block;color:var(--muted);font-size:21px;margin-top:3px}
+  .path.team{border-color:var(--teal)}
+  .path.team .key{color:var(--teal)}
+  .path.agent{border-color:var(--amber-fill)}
+  .path.agent .key{color:var(--amber)}
+  .path.urgent{border-color:var(--rose)}
+  .path.urgent .key{color:var(--rose)}
+</style>
+</head>
+<body>
+<h3>One number, two languages, every hour</h3>
+<p class="sub">How an immigration firm's line answers each caller</p>
+<div class="cols">
+  <div class="col">
+    <span class="label">Office hours</span>
+    <div class="menu">"For English, press 1. Para español, oprima 2."</div>
+    <div class="down" aria-hidden="true">↓</div>
+    <div class="path team"><span class="key">1 · English</span><span class="who">The intake team, in round robin</span></div>
+    <div class="path team"><span class="key">2 · Español</span><span class="who">The Spanish-speaking team</span></div>
+    <div class="path agent"><span class="key">Line busy, or no key</span><span class="who">The AI voice agent, in the caller's language</span></div>
+  </div>
+  <div class="col">
+    <span class="label">Nights, weekends, holidays</span>
+    <div class="menu">One key in both languages: a detained relative or a hearing tomorrow</div>
+    <div class="down" aria-hidden="true">↓</div>
+    <div class="path urgent"><span class="key">1 · Urgent</span><span class="who">Forwarded to the on-call lawyer's mobile</span></div>
+    <div class="path agent"><span class="key">No key</span><span class="who">The AI voice agent answers in 30+ languages and books a callback</span></div>
+  </div>
+</div>
+</body>
+</html>

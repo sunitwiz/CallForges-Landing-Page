@@ -1,0 +1,96 @@
+<!--
+title: Auto repair shop missed calls: a setup for a small shop
+desc: A small auto repair shop misses calls when everyone's under a car or at the counter. The phone setup that catches them, the approval-call rules and the cost.
+date: 2026-12-02
+kicker: Workflows
+-->
+<p class="lead">An auto repair shop misses calls when the people who could answer are under a car or at the counter with a customer. The fix for a small shop is one call workflow: the counter rings first, a call nobody picks up goes to an AI voice agent during the day, and a caller who rings after you close gets a text. Picture a two-bay shop at 10:40 on a Tuesday, with a car on each lift, the service writer halfway through a brake estimate at the counter, and the phone ringing for the fourth time in ten minutes.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best phone setup for auto repair shops</p>
+<ul>
+  <li>A call nobody picks up can go to an AI voice agent that says it's an automated assistant, answers from your own hours and prices, and books a callback.</li>
+  <li>After you close, a missed call gets a text from the shop's own number, on every paid plan.</li>
+  <li>Plans start at $15 per user a month billed annually. Business, at $29, includes 100 AI agent minutes per user, pooled.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>At a small shop, calls go unanswered when both people who could pick up have their hands full: drop-offs, mid-morning and pickups.</li>
+  <li>An AI agent can answer hours and fixed prices and take a callback request. It can't see your repair orders or approve work.</li>
+  <li>In California, extra work approved by phone goes on the work order with who approved it, when, and the number you called.</li>
+</ul></div>
+
+<h2 id="day">A day of calls at a two-bay shop</h2>
+<p>Missed calls bunch up at the hours when nobody's free. Sort last month's by the hour and you'll see your own peaks. A typical Tuesday, as an example:</p>
+<table>
+  <thead>
+    <tr><th>When</th><th>The calls</th><th>Who's free</th><th>Where they should go</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>7:30 to 9</td><td>Drop-offs, "can you fit me in today?"</td><td>The service writer, with a line at the counter</td><td>The counter, then the AI agent, which takes the car and the problem</td></tr>
+    <tr><td>9 to 11:30</td><td>"Is my car ready?", "how much is an oil change?"</td><td>Nobody: the owner's on a lift, the writer is building estimates</td><td>The AI agent, for hours and fixed prices, and a callback for status</td></tr>
+    <tr><td>11:30 to 3</td><td>Your own calls out, to approve extra work</td><td>The service writer</td><td>A person, with a note on the work order</td></tr>
+    <tr><td>3 to 6</td><td>Pickups, "are you open till 6?"</td><td>Everyone's at the counter</td><td>The AI agent</td></tr>
+    <tr><td>After close</td><td>"Can you look at it tomorrow?"</td><td>Nobody</td><td>Voicemail, then a text from the shop's number</td></tr>
+  </tbody>
+</table>
+<p>A developer who built an AI receptionist for her brother's shop wrote that he's "under the hood all day" and "misses 100+ calls a week". In her words, "the customer hangs up and calls someone else" (<a href="https://www.itsthatlady.dev/blog/building-an-ai-receptionist-for-my-brother/" target="_blank" rel="noopener">itsthatlady.dev, 2026</a>).</p>
+
+<h2 id="agent-or-person">Which calls the AI agent takes, and which stay with your service writer</h2>
+<p>The agent answers only from the documents you give it, so give it what's the same for every car:</p>
+<ul>
+  <li>your hours, holidays and address;</li>
+  <li>the makes and jobs you take, and the ones you send elsewhere;</li>
+  <li>fixed prices, such as an oil change or your diagnostic fee;</li>
+  <li>your rule for everything else: "We price repairs after we look at the car. We'll call you back to talk it through."</li>
+</ul>
+<p>That last line gives it a true answer to "how much for brakes?", the trap in <a href="/blog/ai-receptionist-wrong-answers">AI receptionist making things up</a>. It can't see your repair orders, so "is my car ready?" ends in a callback request with the caller's name and car. We'd text customers when the car's done, so fewer of them ring to ask.</p>
+<p>Approvals and quotes for a repair nobody has looked at stay with a person, because both put your shop's word on a price. We'd give the agent the daytime overflow, where the other choice is a voicemail nobody hears until the end of the day, and send a text after hours, when a caller already expects to wait until morning. The trade-off is that some callers hang up on any automated voice; <a href="/blog/callers-hang-up-on-ai-receptionist">Callers hang up on AI receptionists</a> covers what keeps them on the line.</p>
+
+<h2 id="approval-calls">Approval calls: what California asks you to write down</h2>
+<p>California's repair rules say how a shop records a customer's approval, by phone included. They apply to every automotive repair dealer, meaning anyone who repairs or diagnoses motor vehicles for pay, and they're law: a state statute and the Bureau of Automotive Repair's regulations (<a href="https://bar.ca.gov/wir" target="_blank" rel="noopener">Bureau of Automotive Repair, Write It Right, 2026</a>).</p>
+<ul>
+  <li>You record the customer's authorization on the estimate before any repair starts.</li>
+  <li>Before extra work beyond the estimate, or any extra charge, you write a revised work order and contact the customer for approval by phone, text or email.</li>
+  <li>You record a phone approval with the date and time, the name of the person who approved, and the number you called. For a text approval, it's the number you texted.</li>
+  <li>You keep text and email approvals with the estimate records for at least three years.</li>
+</ul>
+<p>Other states have their own repair laws, so check with your state's agency. Your call history holds the date, time and number of every approval call; the name of whoever said yes goes on the work order.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="callforges">How to set it up in CallForges</h2>
+<p>One call workflow on the shop's number handles all of it (<a href="/help/articles/build-a-call-workflow">Build a call workflow</a>):</p>
+<ol>
+  <li>Open <strong>Workflows</strong>, click <strong>New workflow</strong>, pick <strong>Business hours + voicemail</strong> and click <strong>Use template</strong>. Set the <strong>Time rule</strong> to your shop hours, Saturday morning included.</li>
+  <li>On the open-hours path, click the <strong>Ring users or teams</strong> step. Under <strong>Ring to</strong>, choose <strong>Users</strong> and add the service writer and the owner. Set <strong>Ringing order</strong> to <strong>Ring all</strong> and <strong>Ring for</strong> to about 20 seconds. Anyone who isn't set to <strong>Available</strong> is skipped, so the owner's phone stays quiet while he's on a lift.</li>
+  <li>On that step's <strong>Unanswered</strong> path, add the <strong>AI voice agent</strong> step from <strong>CallForges AI</strong>, and give it your hours, makes and fixed prices.</li>
+  <li>For <strong>At any other time</strong>, keep the <strong>Voicemail</strong> and add a <strong>Send SMS</strong> step after it, with <strong>Send SMS from</strong> set to <strong>Incoming call number</strong>. For example: "Thanks for calling [Shop]. We open at 7:30. Text your car's year, make and model and what it's doing. Reply STOP to opt out."</li>
+  <li>Add a <strong>Date rule</strong> for the days you're closed, so they follow the after-hours path.</li>
+  <li>Click <strong>Save draft</strong>, then <strong>Publish</strong>. Click <strong>Numbers</strong>, pick the shop's number and click <strong>Save numbers</strong>.</li>
+</ol>
+<p>The text step and the AI voice agent start with a paid plan, and a US number has to be registered for texting before it sends. <a href="/blog/set-up-missed-call-text-back">How to set up missed call text back</a> walks through both. Then call the shop at lunch and let it ring out, the way a customer would.</p>
+
+<h2 id="cost">What it costs a two-bay shop</h2>
+<p>Take the shop above with two users on Business, billed annually (<a href="/pricing.html">pricing</a>), and say the agent picks up 6 calls a day, 22 days a month, at about 2 minutes each.</p>
+<table>
+  <thead>
+    <tr><th>Item</th><th>A month</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Two Business seats at $29</td><td>$58.00</td></tr>
+    <tr><td>AI agent: 264 minutes, 200 from the pool (100 per user), 64 at $0.12</td><td>$7.68</td></tr>
+    <tr><td>Texting registration: the monthly fee for one approved campaign</td><td>$10.00</td></tr>
+    <tr><td>Total, before texts</td><td>$75.68</td></tr>
+  </tbody>
+</table>
+<p>Texts are billed per message from your credits, and the registration costs $19.50 once, when you submit it. Each seat comes with a free local number and 500 free minutes a month for calls to and from the US, UK, Canada and Australia. On Starter ($15 a user) every agent minute is billed, $31.68 here. We'd still pick Business for a shop on the phone all day, since two people on the phones can use up Starter's 100 free minutes each before the month ends.</p>
+
+<h2 id="faq">Questions shop owners ask</h2>
+<h3 id="answering-service">Do I need an auto repair answering service?</h3>
+<p>We don't think most small shops do. An answering service pays a person to take messages on your overflow. The AI voice agent takes them from your own hours and prices at $0.12 a minute, and the text covers the calls after close.</p>
+<h3 id="hang-up">Will customers hang up on an AI receptionist?</h3>
+<p>Some will. A Hacker News thread about an AI receptionist built for a mechanic shop drew 319 comments in March 2026, many of them on that question (<a href="https://news.ycombinator.com/item?id=47487536" target="_blank" rel="noopener">Hacker News, 2026</a>). The CallForges agent says it's an automated assistant at the start of every call, and the caller can reach a person or leave a message at any point.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Build the workflow and register the number for texting during the trial; the agent and the text go live with a plan.</p>
+<p>Read next: <a href="/blog/what-is-an-ai-receptionist">What is an AI receptionist?</a>, <a href="/blog/set-up-missed-call-text-back">Missed call text back: how it works and how to set it up</a>, <a href="/blog/callers-hang-up-on-ai-receptionist">Callers hang up on AI receptionists: how to keep them on</a> and <a href="/blog/ai-receptionist-wrong-answers">AI receptionist making things up: how to stop wrong answers</a>.</p>
