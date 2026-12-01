@@ -127,6 +127,7 @@ Console.
 | 2026-11-27 | 28 days | 518 | 11 | 42.7 | 70 (23 Nov) | before the Priority rows |
 | 2026-11-29 | 28 days | 875 | 9 | 39.4 | 70 (23 Nov); all 10 posts of 11-28 "on Google" by inspection | P1 to P15 live; ranks not moved yet |
 | 2026-12-01 | 28 days | 1,240 | 7 | 40.3 | 100 indexed, 25 not; 17 "Crawled, currently not indexed", among them 10 posts of 11-26 and 11-28 (inspection of `new-number-flagged-as-spam`: not on Google, last crawl 26 Nov) | impressions up 42% in 2 days; Google is slow to keep fresh posts: write distinct posts, link them from older ones |
+| 2026-12-02 | (no new numbers) | | | | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
 
 The searches to watch, with their 2026-11-29 positions:
 
@@ -159,7 +160,7 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | A2 | CRM marketplace listings (HubSpot, Pipedrive, Attio, HighLevel, Clio) each link to callforges.com; ask each CRM to add us to its integrations or partners page | owner, with agent copy | todo |
 | A3 | Get added to "best parallel dialer", "best power dialer" and "best AI receptionist" lists on other sites: find the ranking articles, then a short pitch to each author. These lists are what AI assistants quote | agent finds and drafts; owner sends | todo |
 | A4 | Founder quotes for journalists (Qwoted, Featured, Help a B2B Writer): sales calling, spam labels, 10DLC | owner | todo |
-| A5 | LinkedIn: share every post from the company page and the founder's profile, with the blog as the original (`blog-instructions/README.md` section 7) | owner, with agent drafts | todo |
+| A5 | LinkedIn: share every post from the company page and the founder's profile, with the blog as the original (`blog-instructions/README.md` section 7) | owner, with agent drafts | owner, 2026-12-02: no LinkedIn posts for now; agents don't draft them |
 | A6 | Honest answers on Reddit and Quora threads where a post is the real answer (r/sales, r/InsuranceAgent, r/smallbusiness), saying we make CallForges | owner | todo |
 | A7 | A Wikidata item for CallForges, then add it to the homepage `sameAs` (Crunchbase and Product Hunt: the owner said leave them) | owner decides | idea |
 | A8 | Our own data study, such as "best time to cold call: answer rates by hour", from anonymized totals across our call logs (no names, no numbers). Original numbers earn links from sales blogs and reporters | owner decides (customer data, totals only) | idea, 2026-12-02 |

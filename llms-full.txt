@@ -378,6 +378,8 @@ Billed annually. $59 billed monthly.
 
 50+ seats or a contact-center setup? Talk to us about volume rates, dedicated numbers and custom SLAs.
 
+To price a whole month with minutes, extra numbers and AI agent time, try our auto dialer cost calculator.
+
 ## What your team would pay.
 
 ## Everything in each plan.
@@ -689,6 +691,100 @@ Monthly plans cancel anytime. Annual plans can change or downgrade at renewal.
 - 10DLC registration fees and approval times
 
 ## Try Business free for 14 days.
+
+No card required to start.
+
+---
+
+URL: https://callforges.com/auto-dialer-cost-calculator.html
+
+# Auto dialer cost calculator.
+
+Enter your team, its dials and its talk time to see what a month and a year cost on each CallForges plan: seats, calling minutes, AI agent minutes and extra numbers. Every price comes from our pricing page.
+
+## Your team
+
+No seat minimum.
+
+50 or more seats? Talk to us about volume rates.
+
+Days your reps make calls.
+
+Calls in and out both count. Type your own figure, or work it out from your dials below.
+
+Work it out from your dials
+
+6 conversations × 2 min + 12 voicemails × 1 min = 24 min a day.
+
+Each user gets one local number free. Extra local US, UK, Canada and Australia numbers are $5 a month each.
+
+Minutes the agent spends talking. After it transfers a call to a person, the rest counts as a normal call.
+
+A forwarded call uses minutes for each leg, so these count twice.
+
+## Your month on each plan
+
+Your team uses 2,400 minutes a month. Business covers them for $160 a month ($1,920 a year), the cheapest plan that fits.
+
+Billed annually, these Business seats cost $600 less a year than billed monthly.
+
+Item | Starter $15 per user Your plan Cheapest fit | Business $29 per user Your plan Cheapest fit | Scale $45 per user Your plan Cheapest fit
+
+Seats | $75 5 × $15 | $145 5 × $29 | $225 5 × $45
+
+Free calling minutes | 500 2,400 used | 2,500 2,400 used | 5,000 2,400 used
+
+Minutes past the pool | 1,900 from credits | 0 | 0
+
+AI agent minutes included | 0 pay per minute | 500 100 per user | 1,250 250 per user
+
+AI agent minutes billed | $0 0 min × $0.12 | $0 0 min × $0.12 | $0 0 min × $0.12
+
+Extra numbers | $15 3 × $5 | $15 3 × $5 | $15 3 × $5
+
+Total a month | $90 + 1,900 min from credits | $160 all minutes included | $240 all minutes included
+
+Total a year | $1,080 + minutes from credits | $1,920 12 × the month | $2,880 12 × the month
+
+Cost per conversation | $0.15 + minutes | $0.27 600 a month | $0.40 600 a month
+
+- Free minutes cover calls to and from the US, UK, Canada and Australia. Calls to other countries are billed per minute and aren’t in this estimate.
+
+- Minutes past the pool are billed per minute from your credits, at the rate shown in the app, so the totals leave them out. Each call’s cost shows in Billing after the call.
+
+- Each connected call is rounded up to the next full minute, a call answered by voicemail counts as at least 1 minute, and calls that don’t connect aren’t billed. Rules from our fair usage policy.
+
+## How to estimate talk minutes
+
+Start from an ordinary day, not your best one. Count the dials one rep makes, the share that reach a person and how long those conversations last. Sixty dials at a 10% connect rate with two-minute conversations is 12 minutes of talk. Then add voicemail: a call a machine answers counts as at least a minute, so 12 voicemails add 12 more. Calls that ring out or get a busy signal aren’t billed. Add the calls your reps take too, because inbound minutes come out of the same pool, and count a forwarded call twice, once for each leg.
+
+## What drives dialer cost
+
+Seats, minutes and numbers make up most of the bill. Seats are the easy part: the plan’s price times your reps, with no seat minimum. Minutes are where a bill surprises people, since a busy rep can talk through a small pool by the middle of the month. On CallForges the pool is shared, the plan’s minutes times your paid seats, so a quiet rep’s minutes cover a busy one’s. Every user gets one free local US, UK, Canada or Australia number, and extra numbers start at $5 a month. An AI voice agent’s minutes are counted apart from calling minutes and cost $0.12 a minute once the plan’s agent minutes run out. Starter includes none.
+
+## A worked example
+
+The calculator opens on this team. Five reps make 60 dials a day for 20 working days. One dial in ten reaches a person for two minutes and one in five reaches voicemail, so each rep uses 24 minutes a day and the team uses 2,400 a month. Starter’s pool holds 500 of those minutes, leaving 1,900 to pay from credits. Business includes 2,500, so everything fits: five seats at $29 billed annually come to $145, three extra numbers add $15, and the month costs $160, or $1,920 a year. Those 6,000 dials buy 600 conversations, about 27 cents each.
+
+## Questions about auto dialer cost
+
+### How much does an auto dialer cost per month?
+
+On CallForges, $15 to $45 per user a month billed annually, or $19 to $59 billed monthly, with the power dialer, the parallel dialer and voicemail drop on every plan. Each seat adds 100 to 1,000 free minutes to your team’s pool. Minutes past the pool, calls to other countries and extra numbers come on top.
+
+### Do unused minutes roll over?
+
+No. The pool resets at the start of each billing month.
+
+### What happens when the team uses up the pool?
+
+Calls to and from the US, UK, Canada and Australia are then billed per minute from your credits, at the rate shown in the app, and each call’s cost shows in Billing after the call.
+
+### Can I try CallForges before paying?
+
+Yes. The 14-day free trial needs no card and includes a free local number and 50 inbound and 50 outbound minutes. Dialer campaigns start with your plan.
+
+## Try CallForges free for 14 days.
 
 No card required to start.
 

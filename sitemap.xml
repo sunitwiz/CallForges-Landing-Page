@@ -4,6 +4,7 @@
   <url><loc>https://callforges.com/auto-dialer.html</loc><lastmod>2026-10-31</lastmod><priority>0.9</priority></url>
   <url><loc>https://callforges.com/ai-agent.html</loc><lastmod>2026-10-31</lastmod><priority>0.9</priority></url>
   <url><loc>https://callforges.com/pricing.html</loc><lastmod>2026-10-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://callforges.com/auto-dialer-cost-calculator.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://callforges.com/compare.html</loc><lastmod>2026-10-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://callforges.com/contact.html</loc><lastmod>2026-10-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/terms.html</loc><lastmod>2026-10-01</lastmod><priority>0.3</priority></url>
@@ -52,16 +53,24 @@
   <url><loc>https://callforges.com/help/articles/highlevel-integration</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/clio-integration</loc><lastmod>2026-11-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/blog</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/texting-candidates-recruiters</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/dialers-and-calling</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/call-routing</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/ai-voice-agents</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/numbers-and-caller-id</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/texting</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/alternatives</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/buyers-guide</loc><lastmod>2026-11-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/industries</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/agency-number-per-client</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/cpa-tax-season-phone-plan</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/funeral-home-on-call-forwarding</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/after-hours-answering-law-firms</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/real-estate-team-round-robin</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/tenant-text-line-property-managers</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/immigration-law-firm-multilingual-intake</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/auto-repair-shop-missed-calls</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/funeral-home-on-call-forwarding</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/immigration-law-firm-multilingual-intake</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/texting-candidates-recruiters</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/roofers-keep-your-business-number</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/real-estate-team-round-robin</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/cpa-tax-season-phone-plan</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/tenant-text-line-property-managers</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/10dlc-for-law-firms</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/cnam-registration</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/campaign-retry-rules</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>

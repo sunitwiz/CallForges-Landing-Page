@@ -5,7 +5,8 @@ a section whose screenshot is missing is built without one. An article source pl
 with <figure data-shot="<name>.png">Caption.</figure>; the build fails if help/img/<name>.png is missing. fair-usage.html gives the site nav and
 footer; the help pages add an "Ask AI" link to that nav, to /help#ask. The assistant lives in /help itself
 (help/assistant.js): the question box, the conversation and the "Talk to a person" form, all in the page.
-It also builds the blog (blog.html, blog/<slug>.html) from _blog/src/<slug>.html, with the plain site nav."""
+It also builds the blog (blog.html, blog/<slug>.html) from _blog/src/<slug>.html, with the plain site nav, and a
+hub page per blog topic plus one by industry (blog/topics/<topic>.html)."""
 import html
 import json
 import os
@@ -458,28 +459,195 @@ def blog_figures(body, slug):
 BLOG_TOPICS = {'calling': 'Dialers and calling', 'voice agents': 'AI voice agents', 'sms': 'Texting', 'messaging': 'Texting',
                'workflows': 'Call routing', 'numbers': 'Numbers and caller ID', 'reliability': 'Numbers and caller ID'}
 
+# One hub page per /blog topic, at /blog/topics/<topic id>, in this order on /blog. A topic without an entry here
+# stops the build: write its h1, its meta description (160 characters at most) and an intro of 80 to 150 words.
+BLOG_HUBS = {
+    'Dialers and calling': {
+        'h1': 'Dialers and outbound calling',
+        'desc': 'Guides to dialers: how power, parallel and auto dialers work, how to set up a calling campaign, fixes for dropped calls, and what a dialer costs.',
+        'intro': ("Dialing by hand means waiting: for the next number to ring, for a voicemail greeting to end, for a lead "
+                  "who never picks up. A dialer gives that time back. A power dialer rings one contact after another and "
+                  "dials the next the moment you hang up. A parallel dialer rings several contacts at once and puts you "
+                  "through to the first person who answers. Which one suits you depends on your list, your team and how "
+                  "many conversations you need in a day. Start with how each dialer works. Then set up campaigns, retries "
+                  "and call recording in CallForges, fix dropped calls and burned numbers, see how law firms, "
+                  "insurance agents and nonprofits use a dialer, and find out what one really costs before you buy.")},
+    'Call routing': {
+        'h1': 'Call routing, phone menus and missed calls',
+        'desc': 'Guides to call routing: ring the right people, build a phone menu, text back missed calls, write voicemail greetings, and route calls by industry.',
+        'intro': ("A call that rings the wrong phone, or nobody's, can cost you the customer. Call routing decides who "
+                  "answers. In CallForges every number has its own workflow: ring users or teams in the order you choose, "
+                  "follow your business hours, holidays and special dates, offer a phone menu, hold callers in a queue "
+                  "with music, forward to a mobile, take a voicemail, or text the caller back when a call is missed. After "
+                  "hours it can hand the call to the AI agent. These guides explain call routing, phone menus and missed "
+                  "call text back, show how to set each one up, give you voicemail greetings to record today, and fix the "
+                  "phone menu callers hate. Repair shops, dealerships, funeral homes and accounting firms each get a "
+                  "setup of their own.")},
+    'AI voice agents': {
+        'h1': 'AI voice agents and AI receptionists',
+        'desc': 'Guides to AI voice agents and AI receptionists: how they answer your calls, how to set one up, how to fix wrong answers, and what they cost.',
+        'intro': ("Calls that come in at night, at the weekend or while the whole team is on the phone often go "
+                  "unanswered, and the caller rings the next business on the list. An AI voice agent picks up those calls "
+                  "in a natural voice, at any hour, in more than 30 languages. It answers only from the documents you give "
+                  "it, tells callers it is an automated assistant, and hands the call to your team or books a callback "
+                  "when it can't help. These guides explain what an AI receptionist is and when it should answer, walk "
+                  "through setting one up in CallForges, and fix two common problems: wrong answers and "
+                  "callers who hang up. Then they show how law firms, property managers and HVAC companies use one, and "
+                  "what it costs.")},
+    'Numbers and caller ID': {
+        'h1': 'Phone numbers, caller ID and spam labels',
+        'desc': 'Guides to caller ID and number trust: STIR/SHAKEN, call attestation, CNAM, spam labels, registering with the carriers, and keeping your number.',
+        'intro': ("If your calls show up as spam, it doesn't matter how good your pitch is. Whether people pick up is "
+                  "decided before the phone rings: the network checks who placed the call and signs it with an "
+                  "attestation level, and the other person's carrier looks up the name to show and decides whether to warn "
+                  "them. These guides explain STIR/SHAKEN, call attestation, CNAM and number reputation in plain words. "
+                  "Then they show how to register your business and your caller ID name with the carriers in the "
+                  "CallForges Compliance center, which is free, how to check whether a number is flagged, and what to do "
+                  "when a new number gets labeled spam. Insurance agents, roofers and marketing agencies each get a guide "
+                  "of their own.")},
+    'Texting': {
+        'h1': 'Business texting and SMS',
+        'desc': 'Guides to business texting: two-way SMS, A2P 10DLC registration and its fees, fixes for blocked texts, texting abroad, and texting by industry.',
+        'intro': ("A text from your business number is often the fastest way to reach a customer, and the easiest for them "
+                  "to answer. Getting it delivered takes more setup than people expect. In the US, carriers block "
+                  "business texts sent from numbers that are not registered for A2P 10DLC, so the first job is registering "
+                  "your brand and campaign. Then comes the daily work: a shared inbox where the team sees who replied, "
+                  "saved replies, signatures, out-of-hours replies, and STOP and START handled for you. These guides "
+                  "explain two-way texting and 10DLC, walk through the registration form field by field, cover what "
+                  "registration costs and how long it takes, fix the error that blocks unregistered numbers, and show how "
+                  "to text customers abroad. Recruiters, property managers and law firms get guides of their own.")},
+    'Alternatives': {
+        'h1': 'Business phone system alternatives',
+        'desc': 'Side-by-side looks at the phone systems and answering services teams switch from, with prices from each company\'s own pages, and our pick.',
+        'intro': ("If you are reading this, your phone system has probably stopped fitting. The bill grew faster than the "
+                  "team, the dialer you need costs extra, or you pay for an answering service on top of the phones. Each "
+                  "guide here takes one product teams often move away from and puts it next to CallForges and the other "
+                  "options worth a look. Prices, plans and limits come from each company's own public pages, linked so "
+                  "you can check them yourself on the day you read. We make CallForges, so it comes first in every table, "
+                  "and each guide says why we believe it is the better pick for a small team. Read the one for the system "
+                  "you use today, then try CallForges free for 14 days on your own calls before you move a number.")},
+    "Buyer's guide": {
+        'h1': "Buyer's guides: the best dialers, phone systems and AI agents",
+        'desc': 'Our picks for the best power dialer, business phone system, AI receptionist and AI voice agent for small teams, with every rival\'s prices linked.',
+        'intro': ("Buying a phone system is easy to get wrong, because the price on the plan page leaves out what you add "
+                  "later: a dialer, more numbers, more minutes, AI answering. Each buyer's guide here compares the options "
+                  "for one job: a power dialer for cold calling, a dialer for insurance agents, a phone system for a small "
+                  "business, an AI receptionist and an AI voice agent. Every fact about another product comes from that "
+                  "company's own public page and is linked, so you can check it before you decide. We make CallForges, "
+                  "so it is first on every list, and each guide explains why we believe it is the best choice for a small "
+                  "team. Pick the guide for the job you need done, then try CallForges free for 14 days.")},
+}
+INDUSTRY_HUB = {
+    'name': 'By industry', 'slug': 'industries',
+    'h1': 'Calling and texting by industry',
+    'desc': 'How law firms, insurance agents, contractors, property managers, dealerships and more call, text and answer the phone, one guide per market.',
+    'intro': ("Every trade loses calls in its own way. A law firm misses the potential client who calls at nine at night. "
+              "A roofer is on a ladder when the phone rings. A property manager answers the same tenant questions over "
+              "and over, and an insurance agent's number gets labeled spam halfway through a lead list. These guides "
+              "take one market at a time: how its people call and text, what goes wrong, the rules it works under, and "
+              "how to set up CallForges for it with call routing, the dialer, texting and the AI voice agent. Find your "
+              "industry below. If yours isn't listed yet, start with the guide closest to how your team works.")}
+HUB_BANNED = re.compile(r'[\u2013\u2014]|\b(seamless|unlock|leverag|game-changer|revolutioni[sz]|robust|cutting-edge)', re.I)
 
-def plan_areas():
+
+def plan_tables():
+    """From _blog/plan.md: each slug's Area and Kind (A to E) and, for a D post, its market. The Topics table
+    gives all three; the Queue and Priority tables add the Kind of slugs it lacks (a Comparison is E)."""
     path = os.path.join(REPO, '_blog', 'plan.md')
     text = open(path).read() if os.path.exists(path) else ''
-    table = text.split('## Topics')[-1].split('## Queue')[0] if '## Topics' in text else ''
-    areas = {}
-    for line in table.splitlines():
-        cols = line.split('|')
-        if len(cols) > 4:
-            areas.update((slug, cols[3].strip()) for slug in re.findall(r'`([a-z0-9-]+)`', line))
-    return areas
+    tables = {name.strip(): body for name, _, body in (s.partition('\n') for s in re.split(r'^## ', text, flags=re.M)[1:])}
+    areas, kinds, markets = {}, {}, {}
+    for line in tables.get('Topics', '').splitlines():
+        cols = [c.strip() for c in line.split('|')]
+        if len(cols) < 10 or not cols[1].isdigit():
+            continue
+        for kind, cell in zip('ABCDE', cols[4:9]):
+            market = re.search(r'\(([^)]+)\)', cell)
+            for slug in re.findall(r'`([a-z0-9-]+)`', cell):
+                areas[slug], kinds[slug] = cols[3], kind
+                if kind == 'D' and market:
+                    markets[slug] = market.group(1)
+    for name in ('Queue', 'Priority'):
+        head_cols = []
+        for line in tables.get(name, '').splitlines():
+            cols = [c.strip() for c in line.split('|')]
+            if 'Kind' in cols and 'Slug' in cols:
+                head_cols = cols
+            elif head_cols and len(cols) == len(head_cols):
+                kind = {'Comparison': 'E'}.get(cols[head_cols.index('Kind')], cols[head_cols.index('Kind')])
+                for slug in re.findall(r'`([a-z0-9-]+)`', cols[head_cols.index('Slug')]):
+                    if kind in HUB_KINDS:
+                        kinds.setdefault(slug, kind)
+    return areas, kinds, markets
 
 
-AREAS = plan_areas()
+def post_kind(p, meta):
+    """The plan's Kind, else the post's own `kind:` line, else what the slug says: a comparison ("<X> alternatives",
+    "best <X>", "<X> vs <Y>", README section 5) is E and a "what is" post is A. None when it can't be told."""
+    kind = KINDS.get(p['slug']) or meta.get('kind', '').upper()
+    if kind in HUB_KINDS:
+        return kind
+    if re.search(r'-alternatives$|^best-|-vs-', p['slug']):
+        return 'E'
+    return 'A' if p['slug'].startswith('what-is-') else None
+
+
+HUB_KINDS = {'A': 'Start here', 'B': 'Set it up', 'C': 'Fix a problem', 'D': 'For your industry', 'E': 'Costs, rules and buying'}
+AREAS, KINDS, MARKETS = plan_tables()
 for p in POSTS:
     src = open(os.path.join(BLOG_SRC, p['slug'] + '.html')).read()
     meta = dict((k.strip(), v.strip()) for k, v in (ln.split(':', 1) for ln in src[:src.index('-->')].splitlines() if ':' in ln))
     key = meta.get('category') or AREAS.get(p['slug']) or meta.get('kicker') or ''
     p['topic'] = BLOG_TOPICS.get(key.lower(), key or 'Guides')
-    p['topic_id'] = re.sub(r'[^a-z0-9]+', '-', p['topic'].lower()).strip('-')
+    p['topic_id'] = re.sub(r'[^a-z0-9]+', '-', p['topic'].lower().replace("'", '')).strip('-')
+    p['kind'] = post_kind(p, meta)
+    p['market'] = meta.get('market') or MARKETS.get(p['slug']) if p['kind'] == 'D' else None
     p['minutes'] = max(1, round(len(re.sub(r'<[^>]+>', ' ', p['body']).split()) / 220))
     p['cover'] = p['image'].replace(SITE, '')
+
+
+def checked_hub(hub):
+    for k in ('h1', 'desc', 'intro'):
+        if not hub.get(k):
+            raise SystemExit(f'blog topic "{hub["name"]}" has no hub {k}: add it to BLOG_HUBS in _help/build.py')
+    words = len(hub['intro'].split())
+    if not 80 <= words <= 150:
+        raise SystemExit(f'blog hub "{hub["name"]}": the intro has {words} words, it needs 80 to 150')
+    if len(hub['desc']) > 160:
+        raise SystemExit(f'blog hub "{hub["name"]}": desc is longer than 160 characters')
+    bad = HUB_BANNED.search(' '.join((hub['h1'], hub['desc'], hub['intro'])))
+    if bad:
+        raise SystemExit(f'blog hub "{hub["name"]}": "{bad.group(0)}" is not allowed (README section 6)')
+    return hub
+
+
+HUBS = []
+TOPICS = {p['topic'] for p in POSTS}
+for topic in [t for t in BLOG_HUBS if t in TOPICS] + sorted(TOPICS - set(BLOG_HUBS)):
+    in_topic = [p for p in POSTS if p['topic'] == topic]
+    groups = [(HUB_KINDS[k], [p for p in in_topic if p['kind'] == k]) for k in HUB_KINDS]
+    HUBS.append(checked_hub({**BLOG_HUBS.get(topic, {}), 'name': topic, 'slug': in_topic[0]['topic_id'], 'posts': in_topic,
+                             'groups': groups + [('More guides', [p for p in in_topic if not p['kind']])]}))
+MARKET_POSTS = [p for p in POSTS if p['market']]
+if MARKET_POSTS:
+    HUBS.append(checked_hub({**INDUSTRY_HUB, 'posts': MARKET_POSTS,
+                             'groups': [(m, [p for p in MARKET_POSTS if p['market'] == m]) for m in sorted({p['market'] for p in MARKET_POSTS})]}))
+IN_HUB = {p['slug'] for h in HUBS for p in h['posts']}
+no_hub = [p['slug'] for p in POSTS if p['slug'] not in IN_HUB]
+no_market = [p['slug'] for p in POSTS if p['kind'] == 'D' and not p['market']]
+if no_hub:
+    print('WARNING: posts in no blog hub:', ', '.join(no_hub))
+if no_market:
+    print('WARNING: market posts (kind D) with no market, left off /blog/topics/industries:', ', '.join(no_market),
+          '(give the post a `market:` line, or its plan row a market)')
+print('blog hubs:', ', '.join(f'{h["slug"]} {len(h["posts"])}' for h in HUBS),
+      '| kind unknown:', ', '.join(p['slug'] for p in POSTS if not p['kind']) or 'none')
+
+
+def hub_list(posts):
+    return '<ul class="article-list">' + ''.join(
+        f'<li><a href="/blog/{p["slug"]}"><div><strong>{html.escape(p["title"])}</strong><span>{html.escape(p["desc"])}</span></div>{ARROW}</a></li>'
+        for p in posts) + '</ul>'
 
 
 def blog_meta(p):
@@ -514,6 +682,9 @@ if POSTS:
                  f'<ul class="bg" id="blogGrid">{"".join(blog_card(p, p is top) for p in POSTS)}</ul>\n'
                  '<p class="bl-status" id="blogStatus" role="status"></p>\n'
                  '<div class="bl-more"><button class="btn btn-ghost" type="button" id="blogMore" hidden>Show more posts</button></div>\n</section>\n')
+HUB_NAV = ('<nav class="wrap hub-nav" aria-labelledby="blog-hubs-h"><h2 id="blog-hubs-h">Read by topic</h2><ul>'
+           + ''.join(f'<li><a href="/blog/topics/{h["slug"]}">{html.escape(h["name"])} <span>{len(h["posts"])} posts</span></a></li>' for h in HUBS)
+           + '</ul></nav>\n')
 BLOG_CTA = '''<section class="wrap bcta-wrap"><div class="bcta"><div><h2>Try CallForges free for 14 days</h2><p>A free local number, 50 inbound and 50 outbound minutes. No card required to start.</p></div><a class="btn btn-primary" href="https://app.callforges.com/signup">Start Free Trial</a></div></section>
 '''
 write('blog.html', head('CallForges Blog', BLOG_DESC, '/blog',
@@ -521,7 +692,7 @@ write('blog.html', head('CallForges Blog', BLOG_DESC, '/blog',
                             {'@type': 'Blog', 'name': 'CallForges Blog', 'url': SITE + '/blog', 'publisher': PUBLISHER,
                              'blogPost': [{'@type': 'BlogPosting', 'headline': p['title'], 'url': f'{SITE}/blog/{p["slug"]}', 'datePublished': p['iso']} for p in POSTS]},
                             breadcrumb_ld([('Home', '/'), ('Blog', '/blog')])]}).replace('</head>', '<link rel="stylesheet" href="/blog.css?v=3">\n</head>')
-      + site_top + '<main id="main" class="blog-home">\n' + BLOG_HERO + blog_list + BLOG_CTA + '</main>'
+      + site_top + '<main id="main" class="blog-home">\n' + BLOG_HERO + HUB_NAV + blog_list + BLOG_CTA + '</main>'
       + body_end.replace('</body>', '<script src="/blog.js?v=1" defer></script>\n</body>'))
 
 for p in POSTS:
@@ -545,6 +716,7 @@ for p in POSTS:
           head(f'{p["title"]} | CallForges', p['desc'], path, ld, p['image'])
           + site_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs([('Blog', '/blog'), (p['title'], None)])
           + '<article class="article">\n'
+          + f'<p class="post-topic"><a href="/blog/topics/{p["topic_id"]}">{html.escape(p["topic"])}</a></p>\n'
           + f'<h1>{html.escape(p["title"])}</h1>\n<p class="lead">{p["lead"]}</p>\n'
           + f'<p class="byline"><img src="/callforge-mark.png" alt="" width="28" height="28">CallForges team · {p["shown"]}{" · Updated " + p["shown_mod"] if p["shown_mod"] else ""}</p>\n'
           + (p['takeaways'] + '\n' if p['takeaways'] else '')
@@ -553,18 +725,35 @@ for p in POSTS:
           + '</article>\n' + related
           + TRY + '</div>\n</main>' + body_end)
 
+HUB_DIR = os.path.join(REPO, 'blog', 'topics')
+for name in os.listdir(HUB_DIR) if os.path.isdir(HUB_DIR) else []:
+    if name.endswith('.html') and name[:-5] not in {h['slug'] for h in HUBS}:
+        os.remove(os.path.join(HUB_DIR, name))
+for h in HUBS:
+    path = f'/blog/topics/{h["slug"]}'
+    groups = ''.join(f'<section class="hub-group" aria-labelledby="{gid}"><h2 id="{gid}">{html.escape(name)}</h2>{hub_list(posts)}</section>\n'
+                     for name, posts, gid in ((n, ps, re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')) for n, ps in h['groups']) if posts)
+    write(f'blog/topics/{h["slug"]}.html',
+          head(f'{h["h1"]} | CallForges Blog', h['desc'], path,
+               {'@context': 'https://schema.org', '@graph': [breadcrumb_ld([('Blog', '/blog'), (h['name'], path)])]})
+          + site_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs([('Blog', '/blog'), (h['name'], None)])
+          + f'<div class="collection-head hub-head"><h1>{html.escape(h["h1"])}</h1><p>{html.escape(h["intro"])}</p></div>\n'
+          + groups + TRY + '</div>\n</main>' + body_end)
+
 sm_path = os.path.join(REPO, 'sitemap.xml')
 sm = [ln for ln in open(sm_path).read().splitlines() if 'callforges.com/help' not in ln and 'callforges.com/blog' not in ln]
 urls = [f'  <url><loc>{SITE}/help</loc><lastmod>2026-10-31</lastmod><priority>0.6</priority></url>']
 urls += [f'  <url><loc>{SITE}/help/collections/{c["slug"]}</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>' for c in LISTED]
 urls += [f'  <url><loc>{SITE}/help/articles/{a["slug"]}</loc><lastmod>{a["iso"]}</lastmod><priority>0.5</priority></url>' for a in ARTICLES]
 urls += [f'  <url><loc>{SITE}/blog</loc><lastmod>{POSTS[0]["iso"]}</lastmod><priority>0.6</priority></url>'] if POSTS else []
+urls += [f'  <url><loc>{SITE}/blog/topics/{h["slug"]}</loc><lastmod>{max(p["mod"] for p in h["posts"])}</lastmod><priority>0.6</priority></url>' for h in HUBS]
 urls += [f'  <url><loc>{SITE}/blog/{p["slug"]}</loc><lastmod>{p["mod"]}</lastmod><priority>0.6</priority></url>' for p in POSTS]
 end = sm.index('</urlset>')
 open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 
 LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer.html'),
              ('Product', 'ai-agent.html', '/ai-agent.html'), ('Product', 'pricing.html', '/pricing.html'),
+             ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator.html'),
              ('Product', 'compare.html', '/compare.html'), ('For AI agents', 'for-agents.html', '/for-agents.html'),
              ('Optional', 'contact.html', '/contact.html'), ('Optional', 'security.html', '/security.html'),
              ('Optional', 'reliability.html', '/reliability.html'),

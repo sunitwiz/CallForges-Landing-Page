@@ -1,0 +1,95 @@
+/* Auto dialer cost calculator (auto-dialer-cost-calculator.html). Builds on site.css tokens. */
+.cc-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.cc-hero{padding-block:clamp(40px,6vw,80px) 32px;display:grid;gap:18px;max-width:800px}
+.cc-hero h1{font-size:clamp(2.4rem,5.6vw,4.6rem)}
+
+.cc-tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+@media (max-width:960px){.cc-tool{grid-template-columns:minmax(0,1fr)}}
+
+.cc-form{margin:0;padding:clamp(20px,3vw,32px);border:0;min-width:0;border-right:1px solid var(--line)}
+@media (max-width:960px){.cc-form{border-right:0;border-bottom:1px solid var(--line)}}
+.cc-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.cc-form legend{padding:0;margin-bottom:8px}
+.cc-stack{display:grid;gap:22px}
+.cc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.cc-h{font:600 1.2rem/1.2 var(--display);letter-spacing:-.01em}
+.cc-group{font:500 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+.cc-field{display:grid;gap:8px;align-content:start;min-width:0}
+.cc-label{display:block;padding:0;font:600 .92rem/1.3 var(--body);color:var(--fg)}
+.cc-input{width:100%;min-height:44px;padding:0 12px;background:var(--ink-2);color:var(--fg);border:1px solid var(--line-2);border-radius:10px;font:500 1rem/1 var(--mono);font-variant-numeric:tabular-nums}
+.cc-input:hover{border-color:rgba(11,13,18,.3)}
+.cc-input:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-color:var(--amber);border-radius:10px}
+.cc-hint{font-size:.84rem;line-height:1.45;color:var(--dim)}
+.cc-hint a{color:var(--fg);text-underline-offset:2px}
+
+.cc-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border:1px solid var(--line-2);border-radius:999px;background:var(--panel-2)}
+.cc-seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cc-opt{position:relative;display:block;min-width:0}
+.cc-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.cc-opt span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 8px;border-radius:999px;font:600 .92rem/1.1 var(--body);color:var(--muted);text-align:center}
+.cc-opt input:checked+span{background:var(--fg);color:#fff}
+.cc-opt input:focus-visible+span{outline:2px solid var(--amber);outline-offset:2px}
+.cc-opt:hover input:not(:checked)+span{color:var(--fg)}
+
+.cc-helper{display:grid;gap:14px;padding:16px;border-radius:var(--r-md);background:var(--panel-2)}
+.cc-helper .cc-input{background:#fff}
+.cc-helper .cc-grid{align-items:end}
+.cc-result{font-size:.86rem;line-height:1.45;color:var(--muted);min-height:2.9em;font-variant-numeric:tabular-nums}
+
+.cc-form:disabled .cc-input,.cc-form:disabled .cc-opt span{opacity:.7;cursor:not-allowed}
+.cc-noscript{margin:0 0 18px;padding:12px 14px;border-radius:12px;background:rgba(196,81,10,.08);color:var(--amber);font-size:.9rem;line-height:1.45}
+
+.cc-out{padding:clamp(20px,3vw,32px);display:grid;gap:16px;min-width:0;position:sticky;top:76px}
+@media (max-width:960px){.cc-out{position:static}}
+.cc-summary{font:500 1.05rem/1.5 var(--body);color:var(--fg);min-height:4.5em}
+.cc-save{font-size:.9rem;color:var(--muted);min-height:1.5em;margin-top:-8px}
+
+.cc-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-md);background:#fff}
+.cc-table{min-width:0;width:100%;table-layout:fixed;font-size:.9rem}
+.cc-table col.cc-col-label{width:31%}
+.cc-table th,.cc-table td{padding:11px 12px;vertical-align:top}
+.cc-table thead th{position:static;font:600 1.02rem/1.2 var(--display);text-align:right;background:#fff}
+.cc-table tbody th{width:auto;font:500 .9rem/1.35 var(--body);color:var(--muted)}
+.cc-table td{text-align:right}
+.cc-table tbody tr:last-child th,.cc-table tbody tr:last-child td{border-bottom:0}
+.cc-table .is-chosen,.cc-table thead th.is-chosen{background:rgba(255,138,61,.08)}
+.cc-table thead th.is-chosen{box-shadow:inset 0 3px 0 var(--amber-fill)}
+.cc-table tr.cc-strong th{color:var(--fg);font-weight:600}
+.cc-table tr.cc-strong .cc-v{font-weight:600;font-size:1.08rem}
+.cc-table tr.cc-first th,.cc-table tr.cc-first td{border-top:1px solid var(--line-2)}
+.cc-plan{display:block}
+.cc-v{display:block;font:500 1rem/1.25 var(--mono);font-variant-numeric:tabular-nums;color:var(--fg);overflow-wrap:anywhere}
+.cc-s{display:block;margin-top:3px;font:400 .78rem/1.35 var(--body);color:var(--dim);font-variant-numeric:tabular-nums}
+.cc-tags{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;margin-top:6px;min-height:20px}
+.cc-tag{display:inline-block;padding:4px 7px;border-radius:6px;font:600 .72rem/1.15 var(--body);background:var(--fg);color:#fff;text-align:center}
+.cc-tag.fit{background:rgba(8,122,104,.1);color:var(--teal)}
+
+.cc-notes{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:.84rem;line-height:1.5;color:var(--dim)}
+.cc-notes a{color:var(--muted);text-underline-offset:2px}
+
+@media (max-width:600px){
+  .cc-grid{grid-template-columns:minmax(0,1fr)}
+  .cc-helper .cc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cc-table{font-size:.84rem}
+  .cc-table col.cc-col-label{width:30%}
+  .cc-table th,.cc-table td{padding:10px 5px}
+  .cc-table th:first-child{padding-left:10px}
+  .cc-table th:last-child,.cc-table td:last-child{padding-right:8px}
+  .cc-table thead th{font-size:.92rem}
+  .cc-table tbody th{font-size:.8rem}
+  .cc-v{font-size:.86rem}
+  .cc-table tr.cc-strong .cc-v{font-size:.92rem}
+  .cc-s{font-size:.72rem}
+  .cc-tag{font-size:.68rem;padding:3px 5px}
+  .cc-summary{min-height:6em}
+}
+
+.cc-article{max-width:760px;padding-block:clamp(56px,8vw,104px) 0}
+.cc-article h2{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.015em;margin:44px 0 14px}
+.cc-article h2:first-child{margin-top:0}
+.cc-article h3{font-size:1.12rem;margin:26px 0 8px;line-height:1.3}
+.cc-article p{color:var(--muted);line-height:1.7;margin:0 0 14px}
+.cc-article a{color:var(--fg);text-underline-offset:3px}
+.cc-final{padding-block:clamp(56px,8vw,104px) clamp(64px,9vw,120px)}
