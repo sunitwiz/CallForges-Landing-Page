@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=block">
+<style>
+  /* Site colours. Keep the white ground: the post puts a border and a shadow around the image. */
+  :root{--fg:#0b0d12;--muted:#565d6b;--line:#e3e5ea;--panel:#f0f2f5;--amber:#ad4708;--amber-fill:#ff8a3d;--teal:#066b5b;--rose:#c23a52}
+  *{box-sizing:border-box;margin:0}
+  body{width:1000px;background:#fff;color:var(--fg);font:400 22px/1.3 "Geist","Helvetica Neue",Arial,sans-serif;padding:40px 48px 44px}
+  h3{font-weight:600;font-size:36px;letter-spacing:-.03em;line-height:1.1;margin-bottom:8px}
+  .sub{color:var(--muted);font-size:22px;margin-bottom:26px}
+  .label{display:block;font:500 16px/1 "Geist Mono",Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+  .flow{display:flex;align-items:stretch;gap:10px}
+  .card{flex:1 1 0;min-width:0;border:2px solid var(--line);border-radius:18px;padding:22px 22px 24px;background:#fff}
+  .card b{display:block;font-weight:600;font-size:28px;letter-spacing:-.02em;line-height:1.15;margin:12px 0 8px}
+  .card p{color:var(--muted);font-size:21px}
+  .card.ring{border-color:var(--teal)}
+  .card.ring .label{color:var(--teal)}
+  .card.end .label{color:var(--muted)}
+  .arrow{width:62px;align-self:center;text-align:center;color:var(--amber-fill);font-size:34px;line-height:1}
+  .arrow span{display:block;margin-top:6px;font:500 13px/1.2 "Geist Mono",Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  .note{margin-top:22px;border-radius:14px;background:var(--panel);padding:14px 20px;font-size:21px}
+</style>
+</head>
+<body>
+<h3>One business number, three tries before voicemail</h3>
+<p class="sub">What happens when a customer calls your number</p>
+<div class="flow">
+  <div class="card ring">
+    <span class="label">1 · All at once</span>
+    <b>Every free teammate rings</b>
+    <p>On desktop, browser or phone app, for about 20 seconds</p>
+  </div>
+  <div class="arrow">→<span>No<br>answer</span></div>
+  <div class="card">
+    <span class="label">2 · Forward</span>
+    <b>The owner's cell rings</b>
+    <p>For less time than the cell's own voicemail waits</p>
+  </div>
+  <div class="arrow">→<span>No<br>answer</span></div>
+  <div class="card end">
+    <span class="label">3 · Last stop</span>
+    <b>Voicemail</b>
+    <p>With your business greeting, not a personal one</p>
+  </div>
+</div>
+<p class="note">Nobody free to ring, say at 9pm? The call skips step 1 and the cell rings at once.</p>
+</body>
+</html>

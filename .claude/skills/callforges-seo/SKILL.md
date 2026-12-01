@@ -126,6 +126,7 @@ Console.
 |---|---|---|---|---|---|---|
 | 2026-11-27 | 28 days | 518 | 11 | 42.7 | 70 (23 Nov) | before the Priority rows |
 | 2026-11-29 | 28 days | 875 | 9 | 39.4 | 70 (23 Nov); all 10 posts of 11-28 "on Google" by inspection | P1 to P15 live; ranks not moved yet |
+| 2026-12-01 | 28 days | 1,240 | 7 | 40.3 | 100 indexed, 25 not; 17 "Crawled, currently not indexed", among them 10 posts of 11-26 and 11-28 (inspection of `new-number-flagged-as-spam`: not on Google, last crawl 26 Nov) | impressions up 42% in 2 days; Google is slow to keep fresh posts: write distinct posts, link them from older ones |
 
 The searches to watch, with their 2026-11-29 positions:
 

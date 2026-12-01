@@ -1,0 +1,71 @@
+<!--
+title: Parallel ringing: make one number ring multiple phones
+desc: Parallel ringing makes every phone on a list ring at once when someone calls your business number. Four ways to set it up, and how to add a cell phone.
+date: 2026-12-01
+kicker: Workflows
+-->
+<p class="lead">Parallel ringing, also called simultaneous ring, makes several phones ring at once when someone calls your business number, and the first person to pick up gets the call. To make one number ring multiple phones, put everyone who can answer on one ring step, with a forward to a cell phone behind it. Picture a four-person plumbing office at 4:50pm: the owner's on a roof, a tech is under a sink, and only the front desk phone rings. Nobody's at the desk, so the customer with water on the kitchen floor calls the next plumber.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Parallel ringing rings everyone at once. Sequential ringing tries one phone after another, so callers wait longer to reach the last person.</li>
+  <li>A cell phone outside your phone system rings through a forward. Put it after the office ring, as a backstop.</li>
+  <li>A forwarded call uses minutes for both legs, and the cell's own voicemail can grab the call if the forward rings too long.</li>
+</ul></div>
+
+<h2 id="what-is-parallel-ringing">What is parallel ringing?</h2>
+<p>Parallel ringing sends one incoming call to several phones at the same moment. Whoever answers first gets the caller, and the other phones stop. Business phone systems call it ring all, simultaneous ring or a ring group, and some phone companies offer it on a single line under the same names.</p>
+<p>The alternative is sequential ringing, sometimes called a hunt group. The call rings one phone, waits, then moves to the next. It suits one main person with backups, but the caller sits through every phone's rings on the way down. With three people at 20 seconds each, the third phone starts ringing 40 seconds after the call came in.</p>
+<p>For a small team where anyone can help, we'd ring everyone at once. The cost is noise: every call interrupts everyone, including the person halfway through a quote. Once you have a rep who spends the day on outbound calls, take them off the ring step or share calls out one at a time instead.</p>
+
+<h2 id="four-ways">Four ways to ring several phones from one number</h2>
+<p>Most small businesses need one of these four, or the first two together.</p>
+<table>
+  <thead><tr><th>Setup</th><th>What the caller gets</th><th>Good for</th></tr></thead>
+  <tbody>
+    <tr><td>Everyone at once</td><td>Every free teammate's phone rings together, and the first to answer takes the call</td><td>Teams of two to ten where anyone can help</td></tr>
+    <tr><td>Office first, then a cell</td><td>The team rings for about 20 seconds; if nobody answers, the owner's cell rings</td><td>Owners who want to catch what the office misses</td></tr>
+    <tr><td>One after another</td><td>Phones ring in a set order, top to bottom</td><td>One main person with a backup or two</td></tr>
+    <tr><td>Cell only after hours</td><td>Open hours ring the office; nights and weekends go straight to the on-call cell</td><td>Trades, property managers, emergency lines</td></tr>
+  </tbody>
+</table>
+<p>Our default for the plumbing office is the second row: ring all four people for 20 seconds, then the owner's cell, then voicemail. The cell only rings for calls the office couldn't take, so the owner isn't answering billing questions on a roof. If nights need cover too, <a href="/blog/after-hours-answering">After-hours answering for small businesses</a> covers who should take them.</p>
+
+<h2 id="callforges">How to make one number ring multiple phones in CallForges</h2>
+<p>In CallForges, who rings is set in the number's call workflow. A teammate rings wherever they have CallForges open: the desktop app, the browser, or the iOS or Android app. A phone that isn't on CallForges, such as the owner's own cell, rings through a forward. You need the <strong>Owner</strong> or <strong>Admin</strong> role to build workflows, and you can build one during the free trial.</p>
+<ol>
+  <li>Open <strong>Workflows</strong>, click <strong>New workflow</strong>, pick <strong>Direct line</strong> and click <strong>Use template</strong>. It rings the number's owner, then takes a voicemail.</li>
+  <li>Click the <strong>Ring users or teams</strong> step. Under <strong>Ring to</strong>, choose <strong>Users</strong> or <strong>Teams</strong> and add everyone who should ring.</li>
+  <li>Set <strong>Ringing order</strong> to <strong>Ring all</strong>. A team you add has its own order too; pick <strong>Ring all users</strong>. For one phone after another, pick <strong>Ring in order</strong> instead.</li>
+  <li>Set <strong>Ring for</strong>. We'd start at 20 seconds.</li>
+  <li>On the ring step's <strong>Unanswered</strong> path, click <strong>+</strong> and add a <strong>Forward call</strong> step ahead of the <strong>Voicemail</strong>. Enter the cell number with its country code, such as +1 for the US.</li>
+  <li>Check that the <strong>Voicemail</strong> sits on the forward's <strong>Unanswered</strong> path, so a call the cell doesn't pick up still leaves a message.</li>
+  <li>Click <strong>Save draft</strong>, then <strong>Publish</strong>. Then click <strong>Numbers</strong>, pick your business number and click <strong>Save numbers</strong>.</li>
+</ol>
+<figure data-img="one-number-ring-multiple-phones-flow.png">One business number, three tries: every free teammate rings at once, then the owner's cell, then voicemail. A step with nobody free to ring passes the call straight to the next one.</figure>
+<p>For the cell-only-after-hours setup, add a <strong>Time rule</strong> at the top with your open hours and put the <strong>Forward call</strong> on its <strong>At any other time</strong> path. To try two cells in turn, put a second <strong>Forward call</strong> on the first one's <strong>Unanswered</strong> path.</p>
+<p>A ring step skips anyone who can't take the call right now: someone on another call, outside their working hours or not set to <strong>Available</strong>. It also skips anyone who doesn't have CallForges open. If nobody can take it, the call goes straight to the <strong>Unanswered</strong> path, so at 9pm the cell rings at once instead of after 20 seconds of ringing nobody hears. A teammate who wants calls even mid-conversation can turn on <strong>Ring me during a live call</strong> in <strong>Settings → User settings</strong>; answering ends the call they're on. Every step and setting is in <a href="/help/articles/build-a-call-workflow">Build a call workflow</a>.</p>
+
+<h2 id="cell-phone">Forwarding to a cell phone: two things to check</h2>
+<p>The first is the cell's own voicemail. Most mobile phones send an unanswered call to their own voicemail after a set time. If that happens before the forward stops ringing, the call counts as answered, the caller lands in your personal mailbox, and the workflow's voicemail never plays. Set the forward's ring time a little shorter than your phone's voicemail delay. Then test it: call the business number from another phone, let the office ring out, and leave the cell alone. You should hear the business greeting, not your personal one.</p>
+<p>The second is minutes. Forwarded calls use minutes for each leg of the call: the caller's side and the leg out to the cell (<a href="/fair-usage.html">fair usage policy</a>). As an example, take three users on the Business plan. They get 500 free minutes each a month, 1,500 in all, pooled across the account (<a href="/pricing.html">see pricing</a>). Say 250 calls come in a month, averaging four minutes:</p>
+<table>
+  <thead><tr><th>Who answers</th><th>Minutes used</th><th>Against a 1,500-minute pool</th></tr></thead>
+  <tbody>
+    <tr><td>Teammates, in CallForges</td><td>About 1,000</td><td>500 left over</td></tr>
+    <tr><td>The owner's cell, every call forwarded</td><td>About 2,000</td><td>About 500 over, billed per minute from credits</td></tr>
+  </tbody>
+</table>
+<p>That's one more reason to ring the team first and keep the cell as the backstop. The forwards that do happen are the calls you'd otherwise have missed, and those are worth the extra leg.</p>
+
+<h2 id="faq">Questions about ringing several phones</h2>
+<h3>Is parallel ringing the same as a parallel dialer?</h3>
+<p>No. Parallel ringing is for calls coming in: one caller, several of your phones. A parallel dialer is for sales calls going out: one rep's dialer rings several leads at once and connects whoever answers first (<a href="/blog/what-is-a-parallel-dialer">What is a parallel dialer?</a>).</p>
+<h3>What does routing a call mean?</h3>
+<p>Routing a call means deciding where it goes: which people ring, in what order, and what happens when nobody answers. Ringing several phones is one routing rule, and <a href="/blog/what-is-call-routing">What is call routing?</a> covers the rest, from business hours to phone menus.</p>
+<h3>Can the office and a cell phone ring at the same time?</h3>
+<p>Yes, when the person with the cell runs the CallForges app on it and is on the ring step. A forward to a number outside CallForges rings after the ring step, not alongside it.</p>
+<h3>What happens if nobody picks up?</h3>
+<p>The call moves to whatever comes after the last phone. In CallForges a path with nothing after it ends the call, so finish every chain with a voicemail whose greeting says when you'll call back.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Set the ring step to ring everyone, add your cell behind it, and call your number from a friend's phone to hear what a customer hears.</p>
+<p>Read next: <a href="/blog/what-is-call-routing">What is call routing and how do you set it up?</a>, <a href="/blog/after-hours-answering">After-hours answering for small businesses</a>, <a href="/blog/what-is-a-parallel-dialer">What is a parallel dialer?</a> and <a href="/blog/fix-your-phone-menu">Why customers hate IVR (and how to fix your phone menu)</a>.</p>
