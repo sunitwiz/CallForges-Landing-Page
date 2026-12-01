@@ -170,9 +170,9 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | # | Item | Status |
 |---|---|---|
 | B1 | Link the product pages to their posts. `index.html`, `auto-dialer.html`, `pricing.html`, `compare.html` and `ai-agent.html` link only to `/blog` today, never to a post. Add a "Learn more" block on each (parallel dialer, power dialer, auto dialer pricing, AI receptionist, CNAM and STIR/SHAKEN) | done 2026-11-29: a "From the blog" guides block on each of the five pages (`.guides` in `site.css`) |
-| B2 | Topic hubs: one page per cluster (parallel dialing, missed call text back, caller ID and spam, 10DLC, AI receptionist) linking every post in it, plus topic filters on `/blog` | todo |
+| B2 | Topic hubs: one page per cluster (parallel dialing, missed call text back, caller ID and spam, 10DLC, AI receptionist) linking every post in it, plus topic filters on `/blog` | done 2026-12-02 (ccbbca7): 8 hubs at /blog/topics/, built by build.py |
 | B3 | Titles and descriptions for searches at positions 8 to 30, to win the click (auto dialer cost 14, pricing 17, CNAM 25). The click rate is 1% | todo |
-| B4 | Free tools that others link to and AI assistants quote: auto dialer cost calculator, voicemail greeting generator, US calling-hours checker by state, 10DLC registration checklist, caller ID setup checker | todo |
+| B4 | Free tools that others link to and AI assistants quote: auto dialer cost calculator, voicemail greeting generator, US calling-hours checker by state, 10DLC registration checklist, caller ID setup checker | calculator done 2026-12-02 (ccbbca7): /auto-dialer-cost-calculator.html; the other tools still ideas |
 | B5 | Glossary page: one-paragraph definitions (CNAM, attestation, 10DLC, AMD, abandonment rate, parallel and power dialing), each linking its post. AI assistants quote definitions | todo |
 | B6 | "CallForges vs X" pages for buyers comparing two tools (Orum, Nooks, Kixie, CloudTalk, Aircall, Dialpad, Quo), under the comparison rules | todo |
 | B7 | Industry pages (insurance, real estate, solar, law firms with Clio, home services): top-level pages, not posts | todo |
