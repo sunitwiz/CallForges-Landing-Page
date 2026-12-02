@@ -1,11 +1,11 @@
 <!--
-title: What is CNAM? How caller ID names work in the US
-desc: CNAM is the caller ID name shown with your number. It isn't sent with the call: the called person's carrier looks it up in a CNAM database.
+title: What is CNAM? Caller ID names, databases and providers
+desc: CNAM is the caller ID name shown with your number. The called person's carrier looks it up in a CNAM database, kept by a carrier or a CNAM provider.
 date: 2026-11-18
-updated: 2026-11-27
+updated: 2026-12-02
 kicker: Reliability
 -->
-<p class="lead">A lead who filled in your form an hour ago sees your callback come in as a bare number from a city they don't know. CNAM, short for caller name, is the business name that shows next to that number, such as ACME INC, and your call doesn't carry it: the called person's carrier looks your number up in a CNAM database and shows the name it finds. To show yours, you register it so it's in those databases.</p>
+<p class="lead">CNAM, short for caller name, is the business name that shows next to your number when you call, such as ACME INC. Your call doesn't carry it: the called person's carrier looks your number up in a CNAM database and shows the name it finds. Without a registered name, a lead who filled in your form an hour ago sees your callback come in as a bare number from a city they don't know. To show your name, you register it so it's in those databases.</p>
 
 <div class="takeaways"><strong>Key takeaways</strong><ul>
   <li>Caller ID is your number and CNAM is your name. Only the number travels with the call; the called person's carrier looks the name up.</li>
@@ -14,7 +14,7 @@ kicker: Reliability
 </ul></div>
 
 <h2 id="caller-id">Is CNAM the same as caller ID?</h2>
-<p>No. Caller ID is your number, and it travels with every call; CNAM is the name, which the called side adds by looking your number up. In the FCC's words, the phone network's signaling does "not transmit the name of the calling party along with the number", so caller ID services find the name "by sending a query to a centralized calling name (CNAM) database" (<a href="https://docs.fcc.gov/public/attachments/FCC-11-100A1.pdf" target="_blank" rel="noopener">FCC Truth in Caller ID order, 2011</a>).</p>
+<p>No. Caller ID is the number that travels with your call, and CNAM caller ID is the name shown beside it, which the called person's carrier adds by looking your number up. In the FCC's words, the phone network's signaling does "not transmit the name of the calling party along with the number", so caller ID services find the name "by sending a query to a centralized calling name (CNAM) database" (<a href="https://docs.fcc.gov/public/attachments/FCC-11-100A1.pdf" target="_blank" rel="noopener">FCC Truth in Caller ID order, 2011</a>).</p>
 <table>
   <thead>
     <tr><th></th><th>Caller ID number</th><th>CNAM (caller ID name)</th></tr>
@@ -28,7 +28,7 @@ kicker: Reliability
 </table>
 
 <h2 id="calling-party-name">What is the calling party name in CNAM?</h2>
-<p>It's the name a CNAM database holds for the number that's calling: for a business line, your business name, cut down to fit. The FCC describes CNAM databases as linking numbers "to the individuals and entities to whom the numbers have been assigned" (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC report to Congress on caller ID, 2011</a>).</p>
+<p>The calling party name in CNAM is the name a CNAM database holds for the number that's calling: for a business line, your business name, cut down to fit. The FCC describes CNAM databases as linking numbers "to the individuals and entities to whom the numbers have been assigned" (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC report to Congress on caller ID, 2011</a>).</p>
 <p>Plan for 15 characters, spaces included. Verizon caps the names of its own customers at "up to 15 characters with at least 1 letter" (<a href="https://www.verizon.com/support/share-name-id-faqs/" target="_blank" rel="noopener">Verizon Share Name ID FAQs, checked 2026</a>), and each provider sets its own allowed characters on top of that. In CallForges you get letters, numbers, spaces, periods and commas:</p>
 <table>
   <thead>
@@ -42,11 +42,21 @@ kicker: Reliability
 </table>
 <p>We'd use the name your leads know you by, the one on your website, over a legal name full of suffixes. It still has to match your business, because carriers check it against US business records.</p>
 
-<h2 id="how-it-works">Who keeps the name? CNAM databases and providers</h2>
-<p>No single CNAM registry holds every name. Several CNAM databases do, and on each call the called person's carrier runs a lookup, which the trade calls a dip: it sends your number to a database and gets back a name, or nothing.</p>
-<p>The FCC counted "multiple CNAM databases used by providers of caller ID services" back in 2011 (<a href="https://docs.fcc.gov/public/attachments/FCC-11-100A1.pdf" target="_blank" rel="noopener">FCC, 2011</a>). Some carriers keep their own, and others buy the lookup from companies that gather listings "from a variety of sources", which can involve "a chain of feeds through several layers of providers and resellers" (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC report to Congress, 2011</a>). That gives two kinds of CNAM provider: a carrier with a database of its own, and a company that answers lookups for carriers without one.</p>
+<h2 id="how-it-works">Who are the CNAM database providers?</h2>
+<p>CNAM database providers come in two kinds: phone carriers that keep a database of their own, and companies that gather name listings and answer lookups for carriers without one. No single registry holds every name. On each call the called person's carrier runs a lookup, which the trade calls a dip: it sends your number to one of these databases and gets back a name, or nothing.</p>
+<p>The FCC counted "multiple CNAM databases used by providers of caller ID services" back in 2011 (<a href="https://docs.fcc.gov/public/attachments/FCC-11-100A1.pdf" target="_blank" rel="noopener">FCC, 2011</a>). Some carriers keep their own, and others buy the lookup from companies that gather listings "from a variety of sources", which can involve "a chain of feeds through several layers of providers and resellers" (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC report to Congress, 2011</a>).</p>
+<table>
+  <thead>
+    <tr><th>Kind of provider</th><th>What it does</th><th>Who deals with it</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A carrier with its own CNAM database</td><td>Answers name lookups for calls to its own customers</td><td>The called person's network</td></tr>
+    <tr><td>A lookup company</td><td>Gathers listings from many sources and answers lookups for carriers without a database</td><td>Carriers that buy the lookup</td></tr>
+    <tr><td>The company behind your number</td><td>Files your business name so the databases get it</td><td>You, the caller</td></tr>
+  </tbody>
+</table>
 <figure data-img="what-is-cnam-lookup-path.png">The lookup path: your call carries only your number, the called person's carrier looks it up, and their phone shows your name, your number or a spam label.</figure>
-<p>As the caller, you don't pick either kind: the carrier behind your number files your name, and the feeds pass it along. The called person's carrier still chooses whether to show a name at all.</p>
+<p>As the caller, you don't pick a database provider: the carrier behind your number files your name, and the feeds pass it along. The called person's carrier still chooses whether to show a name at all. <a href="/blog/cnam-registration">CNAM registration</a> walks through filing yours.</p>
 
 <h2 id="where-it-shows">Why isn't my caller ID name showing?</h2>
 <p>Usually the phone you called doesn't show names, or something on it outranks yours. Caller name lookups began on landline phones (<a href="https://docs.fcc.gov/public/attachments/FCC-25-76A1.pdf" target="_blank" rel="noopener">FCC, 2025</a>), and on many mobile networks an unknown caller's name is a feature the person turns on or pays for, a carrier policy each network sets for itself.</p>
@@ -84,6 +94,8 @@ kicker: Reliability
 <h2 id="faq">Questions about CNAM</h2>
 <h3>What does CNAM stand for?</h3>
 <p>Caller name, also called calling name: the FCC's 2011 report notes it "is also referred to as 'Calling' Name" (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC, 2011</a>). Its 2025 proposal writes "Caller ID Name (CNAM)".</p>
+<h3>What is a CNAM provider?</h3>
+<p>A CNAM provider is a company that keeps a CNAM database and answers caller name lookups for phone networks. You don't hire one to show your name: the company behind your numbers files it for you (<a href="/blog/cnam-registration#providers">do you need a CNAM provider?</a>).</p>
 <h3>What is CNAM delivery?</h3>
 <p>It's the called side's half of CNAM, a service on the called person's line: their carrier looks the name up "from a Caller Name (CNAM) database" and sends it to their phone (<a href="https://docs.fcc.gov/public/attachments/DA-11-1089A1_Rcd.pdf" target="_blank" rel="noopener">FCC, 2011</a>). Their carrier runs it, so you can register a name but can't make a network show it.</p>
 <h3>How long does it take for CNAM to show?</h3>

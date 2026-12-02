@@ -1,0 +1,62 @@
+<!--
+title: Calls ringing the wrong person? How to fix your call routing
+desc: Calls ring the wrong person when a number runs another call flow, edits aren't published or the right person was skipped. Find the cause and fix it.
+date: 2026-12-02
+kicker: Workflows
+-->
+<p class="lead">When calls ring the wrong person, your phone system is following its routing rules exactly, and those rules differ from the plan your team agreed on. The usual causes are a number still on its old call flow, changes saved but never published, or the right person skipped because the system saw them as busy or away. Picture a four-person insurance agency on a Tuesday: the owner rebuilt the routing over the weekend so quote calls ring the two producers, and every call still rings her desk.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Look at one wrong call before you change anything. Its record shows who it rang and how it ended.</li>
+  <li>Rule out the quick causes first: which call flow the number really runs, and whether your edits are live.</li>
+  <li>A teammate at their desk can still be skipped, for example while they wrap up their last call.</li>
+</ul></div>
+
+<h2 id="why">Why are calls ringing the wrong person?</h2>
+<p>A routing flow doesn't guess: it checks the hour and rings whoever the matching path names, so a wrong ring means one link in that chain doesn't match your plan. Usually the number runs a different flow from the one you edited, your changes sit in a draft that takes no calls, or the system skipped the right person as busy or away.</p>
+<p>We'd rule out the first two before anything else, since each takes a minute to check. Then pull up one call that went wrong. Its record names who it rang and why it stopped where it did, so you fix the cause instead of moving settings around. If you're still planning a flow from scratch, <a href="/blog/what-is-call-routing">What is call routing?</a> covers the building blocks.</p>
+
+<h2 id="fixes">How to fix calls ringing the wrong person in CallForges</h2>
+<p>In CallForges, each number runs exactly one call workflow, and each call's record shows what the workflow did with it. Open <strong>Call Logs</strong>: the <strong>User</strong> column reads <strong>Answered by</strong>, <strong>Missed by</strong>, <strong>Voicemail for</strong> or <strong>Forwarded from</strong>. Click the call, and its <strong>Insights</strong> tab says in one sentence how it ended, such as "Nobody who could take the call was online." Then match what you see to a row below. Users with the <strong>Owner</strong> or <strong>Admin</strong> role can edit workflows; members can view them.</p>
+<table>
+  <thead><tr><th>What you see</th><th>Likely cause</th><th>The fix</th></tr></thead>
+  <tbody>
+    <tr><td>Your new routing never runs; calls ring the number's owner, then voicemail</td><td>The number is still on <strong>Direct line · System default</strong>, or on another workflow. Deleting a workflow moves its numbers there too.</td><td>Open <strong>Phone Numbers</strong>, click the number, open <strong>Call routing</strong>, click <strong>Change workflow</strong>, pick your published workflow and click <strong>Use workflow</strong>.</td></tr>
+    <tr><td>Your edits don't reach live calls</td><td>The status reads <strong>Draft</strong> or <strong>Published · unpublished changes</strong>. A draft never takes calls.</td><td>Click <strong>Publish</strong>. If <strong>Can't publish yet</strong> appears, fix each problem it lists, then publish again.</td></tr>
+    <tr><td>The owner's phone rings for every call</td><td><strong>Ring to</strong> is set to <strong>Number owner</strong>.</td><td>Under <strong>Ring to</strong>, choose <strong>Users</strong> or <strong>Teams</strong> and add the people who should answer.</td></tr>
+    <tr><td>One person gets nearly every call</td><td><strong>Ringing order</strong> is <strong>Ring in order</strong>, which starts at the top each time, or <strong>Ring all</strong>, where the quickest hand wins.</td><td>Pick <strong>Ring in round robin</strong> to share calls in turn, or <strong>Ring idle</strong> to start with whoever answered the fewest calls recently. A team on the step has its own order too.</td></tr>
+    <tr><td>Calls hit voicemail before anyone can reach the phone</td><td><strong>Ring for</strong> is too short.</td><td>Raise <strong>Ring for</strong>. We'd start at about 20 seconds a person.</td></tr>
+    <tr><td>Early or late calls, or a normal workday, get the closed greeting</td><td>The <strong>Time rule</strong> has the wrong time zone or no slot for that hour, so the call takes <strong>At any other time</strong>. Or a <strong>Date rule</strong> still holds that day.</td><td>Check the time zone and slots in the <strong>Time rule</strong>, and the dates on the <strong>Date rule</strong>.</td></tr>
+    <tr><td>A cell phone rings during office hours</td><td>The <strong>Forward call</strong> step sits on the main path instead of the ring step's <strong>Unanswered</strong> path.</td><td>Move it under <strong>Unanswered</strong>, or onto <strong>At any other time</strong> for nights.</td></tr>
+    <tr><td>The forward never rings</td><td>It points back at the business number itself, so the system stops it. The call reads "The forward was stopped: it would have come back to this number."</td><td>Forward to a different number, entered with its country code, such as +1 for the US.</td></tr>
+    <tr><td>Someone free was passed over</td><td>They weren't set to <strong>Available</strong>, were outside their working hours, on a call or wrapping up, or didn't have CallForges open.</td><td>Set them to <strong>Available</strong> with CallForges open. To ring them mid-call, they turn on <strong>Ring me during a live call</strong> in <strong>Settings → User settings</strong>; answering ends their current call.</td></tr>
+    <tr><td>Every call goes straight to voicemail</td><td>The <strong>Pause incoming calls</strong> switch under the workflow on <strong>Call routing</strong> is on. The call reads "Incoming calls were paused on this number."</td><td>Turn the switch off.</td></tr>
+  </tbody>
+</table>
+<p>After each fix, test with a fresh call, since a call already in progress keeps the version it started on. If callers press the right key in your phone menu and still reach the wrong team, that key leads to the wrong ring step; <a href="/blog/fix-your-phone-menu">Why customers hate IVR</a> covers menu fixes. Every step and setting is in <a href="/help/articles/build-a-call-workflow">Build a call workflow</a>.</p>
+
+<h2 id="skipped">Why does the call skip someone who's free?</h2>
+<p>A ring step only rings people who can take a call right now, so it passes over anyone it sees as away, outside their working hours, on or wrapping up a call, or without the app open. That spares callers rings nobody will answer: when nobody on the step is free, the call goes straight to whatever comes after it.</p>
+<p>So "she was right there" and "it never rang her" can both be true. Say Dan finishes a 40-minute quote call and spends three minutes typing notes. While he's wrapping up, the next caller goes past him to the producer at the next desk, or to voicemail if he's the only one on the step. The same thing happens to someone who set themselves away at lunch and forgot to switch back, or whose working hours end at 5 when the office closes at 6.</p>
+<p>Most of the fix is a team habit: keep the app open and your status honest during your hours, and match everyone's working hours to the hours your routing treats as open. For a line that must always reach someone, put a fallback such as the on-call cell behind the people (<a href="/blog/one-number-ring-multiple-phones">making one number ring multiple phones</a> shows how).</p>
+
+<h2 id="test">Test your call routing in ten minutes</h2>
+<p>To test call routing, call your own number from a mobile in each situation your flow handles, then read each call's record. Do it after every change and before a holiday.</p>
+<ol>
+  <li>Call during open hours. The person you expect should ring first.</li>
+  <li>Ask that person to set themselves away, then call again. The next person, or your fallback, should take it.</li>
+  <li>Call and let it ring with nobody answering. You should land where your plan says, such as voicemail with your own greeting.</li>
+  <li>Call once after closing time. You should hear your after-hours path, not the day team's phones.</li>
+  <li>Open each test call in your call history. Check who it rang and the sentence that says how it ended.</li>
+</ol>
+
+<h2 id="faq">Questions about calls going to the wrong person</h2>
+<h3>Why is my business phone going straight to voicemail?</h3>
+<p>Your business phone goes straight to voicemail when the routing finds nobody free to ring, or when incoming calls are paused on that number. Check that the people on the ring step are online and available, and that the number's pause switch is off.</p>
+<h3>Why is call forwarding not working on my business line?</h3>
+<p>A forward fails when it points back at your own business number, which the system stops so the call can't loop, or when the number itself is wrong. Enter it with its country code. If the cell's own voicemail grabs the call, <a href="/blog/one-number-ring-multiple-phones">making one number ring multiple phones</a> explains the timing fix.</p>
+<h3>Why does one person get all the calls?</h3>
+<p>One person gets all the calls when the ring order starts with them every time, or when everyone rings at once and they answer fastest. Sharing calls in turn fixes it; <a href="/blog/real-estate-team-round-robin">Round robin calls for a real estate team</a> shows which order suits which line.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Build your workflow, publish it and call your number from a mobile to hear whose phone rings.</p>
+<p>Read next: <a href="/blog/what-is-call-routing">What is call routing? How routing phone calls works</a>, <a href="/blog/one-number-ring-multiple-phones">Parallel ringing: make one number ring multiple phones</a>, <a href="/blog/real-estate-team-round-robin">Round robin calls for a real estate team</a> and <a href="/blog/fix-your-phone-menu">Why customers hate IVR (and how to fix your phone menu)</a>.</p>

@@ -127,7 +127,8 @@ Console.
 | 2026-11-27 | 28 days | 518 | 11 | 42.7 | 70 (23 Nov) | before the Priority rows |
 | 2026-11-29 | 28 days | 875 | 9 | 39.4 | 70 (23 Nov); all 10 posts of 11-28 "on Google" by inspection | P1 to P15 live; ranks not moved yet |
 | 2026-12-01 | 28 days | 1,240 | 7 | 40.3 | 100 indexed, 25 not; 17 "Crawled, currently not indexed", among them 10 posts of 11-26 and 11-28 (inspection of `new-number-flagged-as-spam`: not on Google, last crawl 26 Nov) | impressions up 42% in 2 days; Google is slow to keep fresh posts: write distinct posts, link them from older ones |
-| 2026-12-02 | (no new numbers) | | | | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
+| 2026-12-02 | 28 days | 1,680 | 7 | 38 | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
+| 2026-12-02 (late) | 28 days | 1,680 | 7 | 38 | | impressions +35% since 12-01; P24 to P30 refreshes (searches at 8 to 35) and 3 queue posts (connect rate, number rotation, wrong person ringing) live |
 
 The searches to watch, with their 2026-11-29 positions:
 
