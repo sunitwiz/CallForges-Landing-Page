@@ -930,6 +930,238 @@ Two weeks. Your lists, your reps, your numbers.
 
 ---
 
+URL: https://callforges.com/glossary.html
+
+# Calling and texting glossary
+
+Last updated: 3 December 2026
+
+Plain-English definitions of the terms sales and support teams run into on the phone, from dialers and connect rates to caller ID, texting rules and call routing. Where we've written a longer guide on a term, it's linked under the definition.
+
+Where a term involves a law, we link the rule itself. This is general information, not legal advice.
+
+## Dialers
+
+### Auto dialer
+
+An auto dialer is software that calls the numbers on a list for you and puts a rep on the line when someone answers. Power, parallel and predictive dialers are all auto dialers. They differ in how many lines ring for each rep, which also sets most of the price.
+
+Read more: What is an auto dialer? How it works, step by step
+
+### Power dialer
+
+A power dialer is an auto dialer that calls one lead at a time for each rep and rings the next lead as soon as the last call is done. The rep is already on the line, so everyone who answers reaches a person. It suits warm leads and small teams.
+
+Read more: What is a power dialer?
+
+### Parallel dialer
+
+A parallel dialer is an auto dialer that rings several leads at once for one rep and connects the rep to the first person who answers. It hangs up the other lines the moment someone picks up, so on a list where most calls ring out, more of the hour goes to talking. If two people answer together, the second has nobody to talk to.
+
+Read more: Parallel dialer: what it is and how parallel dialing works
+
+### Predictive dialer
+
+A predictive dialer is an auto dialer that rings more numbers than there are free agents, guessing from answer rates and call lengths when an agent will be ready. It keeps a big call floor busy, but when the guess is wrong, a person who answers gets silence or a recording. We'd keep a small team on a power or parallel dialer.
+
+Read more: Power dialer vs predictive dialer: what's the difference?
+
+Dialer | Lines ringing for each rep | When someone answers
+
+Power | One | The rep is already on the line
+
+Parallel | Several, as many as you set | The first answer goes to the rep, and the other lines hang up
+
+Predictive | More than the free agents, paced by software | A free agent takes it; with none free, the call is abandoned
+
+### Voicemail drop
+
+Voicemail drop is a dialer feature that leaves a prerecorded voicemail with one click when a call reaches a voicemail greeting. The rep moves on to the next call while the message plays, instead of reading the same script out every time.
+
+Read more: Calls per hour: 5 ways to make more, and how to measure it
+
+### Answering machine detection (AMD)
+
+Answering machine detection (AMD) is the dialer's check, in the first moments of an answered call, of whether a person or a voicemail greeting picked up. The dialer uses it to put people through to a rep and to play a voicemail drop on machines. It can guess wrong, for example when a person answers with a long hello.
+
+Read more: How to set up a parallel dialer: lines, lists and pausing
+
+### Local presence
+
+Local presence is calling each lead from a number that looks local to them, such as one with a nearby area code or from their own country. It changes only the number they see: a local number that calls too fast still collects spam labels. On CallForges Business and Scale, local caller ID calls each lead from a number in their own country (pricing).
+
+### Retry rules
+
+Retry rules are a dialer campaign's settings for calling a lead again after no answer, a busy line or a voicemail: how many tries, how far apart and when to stop. Spread over different days and hours, retries reach people a single pass misses.
+
+Read more: Campaign retry rules: when to call a lead back
+
+## Call metrics
+
+### Connect rate
+
+Connect rate is the share of your dials that a live person answers: connects divided by dials. Teams count it differently, and some include voicemail greetings, so agree on what counts as a connect before you compare numbers.
+
+Read more: What is connect rate? Connect rate vs answer rate
+
+### Answer rate
+
+Answer rate is the share of calls that get answered, and on an outbound dialer that can mean answered by a person or by anything, voicemail included. Ask which one a dashboard means before you compare two of them.
+
+Read more: What is connect rate? Connect rate vs answer rate
+
+### Contact rate
+
+Contact rate is the share of dials that reach the person you meant to reach, not a colleague, a gatekeeper or a wrong number. It's stricter than connect rate, which counts anyone who answers.
+
+Read more: What is connect rate? Connect rate vs answer rate
+
+### Abandonment rate
+
+Abandonment rate is the share of answered calls where nobody from your team came on the line in time, so the dialer hung up or played a message. Under the FCC's rule for US telemarketing calls, a call is abandoned when it isn't connected to a live sales rep within two seconds of the person's greeting, and a campaign may abandon at most 3% of the calls a person answers, measured over 30 days (47 CFR 64.1200(a)(7)). In an inbound call center, the same term means callers who hang up before anyone answers.
+
+Read more: Dialer dropping calls? The 5 causes and the fix for each
+
+## Caller ID and spam labels
+
+### STIR/SHAKEN
+
+STIR/SHAKEN is the system US phone companies use to sign each call digitally, so the network at the other end can check that the caller ID wasn't faked. The signature carries a trust level, A, B or C, called the attestation. It checks the number, not whether people want the call, so a signed call can still be labeled spam.
+
+Read more: What is STIR/SHAKEN? Verified caller ID for business calls
+
+### Call attestation (A, B and C)
+
+Call attestation is the trust level that the phone company starting a call signs on its caller ID under STIR/SHAKEN. Level A means the company knows the caller and has verified their right to use the number. B means it knows the caller but hasn't verified the number, and C means it's passing on a call it can't vouch for, such as one arriving from another network.
+
+Read more: Call attestation levels A, B and C: how to get level A
+
+### CNAM
+
+CNAM, short for caller name, is the business name that shows next to your number when you call, such as ACME INC. The call doesn't carry it: the called person's carrier looks your number up in a CNAM database, so the name has to be registered there to show.
+
+Read more: What is CNAM? Caller ID names, databases and providers
+
+### Caller ID reputation
+
+Caller ID reputation is the score that the called person's network, or a call-blocking app on their phone, gives your number from the way it calls. Bursts of calls, short unanswered calls and spam reports pull it down, and a low score puts a warning on your calls. It's also called phone number reputation.
+
+Read more: Phone number reputation: how to check it and fix spam labels
+
+### Spam label
+
+A spam label is the warning a phone network or call-blocking app shows with your caller ID, such as "Spam Likely" or "Scam Likely". Each network sets its own from its own data, so a number can be labeled on one network and clean on another. You dispute a label with the network that shows it.
+
+Read more: How to check if your number is flagged as spam
+
+### Number rotation
+
+Number rotation is swapping the numbers your team calls from, on a schedule or whenever one gets flagged, to stay ahead of spam labels. We don't recommend it: a new number that calls the same list the same way gets scored the same way. Fix what caused the first label instead.
+
+Read more: Should you rotate phone numbers to avoid spam labels?
+
+## Texting
+
+### Business texting
+
+Business texting is sending and receiving texts with customers from a business phone number, through software the team shares, instead of from someone's own cell. Customers reply to the same number, and whoever is working answers.
+
+Read more: What is business texting? How two-way business SMS works
+
+### A2P 10DLC
+
+A2P 10DLC is the US carriers' registration system for business texts sent from ordinary local numbers; the name stands for application-to-person texting over 10-digit long codes. A business registers its brand and a campaign that describes what it will send, and the carriers block texts from local numbers that aren't registered.
+
+Read more: What is A2P 10DLC registration?
+
+### Error 30034
+
+Error 30034 is the delivery error a US text gets when the number sending it isn't in an approved A2P 10DLC campaign, so the carriers blocked it. The fix is to register the number, or to finish a registration that's still in review, before sending again.
+
+Read more: Error 30034: why your texts are blocked and how to fix it
+
+### Toll-free verification
+
+Toll-free verification is the check a business completes before it texts from a toll-free number in the US: it tells the carriers who it is, what it will send and how people agreed to get the texts. It does for toll-free numbers what A2P 10DLC registration does for local ones.
+
+### Opt-out (STOP)
+
+An opt-out is a person's request to stop getting your texts or calls, most often a reply of STOP to a text. Under the FCC's rule, a request to revoke consent must be honored within a reasonable time of no more than 10 business days (47 CFR 64.1200(a)(10)).
+
+Read more: Is missed call text back legal? Usually, if it sells nothing
+
+### Missed call text back
+
+Missed call text back is a phone system feature that texts a caller automatically when nobody answers, a few seconds after the call, from the number they called. The caller hears from you before they ring the next business on their list.
+
+Read more: What is missed call text back and how does it work?
+
+## Incoming calls and routing
+
+### Call routing
+
+Call routing is the set of rules that decides where an incoming call goes: which person or team rings, in what order, and what happens when nobody picks up. The rules can depend on the time of day or on the key a caller presses in a phone menu.
+
+Read more: What is call routing? How routing phone calls works
+
+### IVR (phone menu)
+
+An IVR, short for interactive voice response, is the phone menu that answers a call and sorts it by the key the caller presses: "For sales, press 1. For support, press 2." Each key sends the call on to the right person, team or message.
+
+Read more: What is an IVR? A plain-English guide
+
+### Ring group
+
+A ring group is a set of phones that ring together for one incoming call, and the first person to pick up takes it. It's also called ring all, simultaneous ring or parallel ringing.
+
+Read more: Parallel ringing: make one number ring multiple phones
+
+### Round robin
+
+Round robin is a ring order that starts each new call with the person after whoever answered last, so calls spread evenly across a team. Sales teams use it to share new leads fairly.
+
+Read more: Round robin calls for a real estate team
+
+### Call queue
+
+A call queue is a line that holds incoming callers, usually with music or a message, until someone on the team is free, then connects them in the order they called. Some systems let a caller leave the queue and get a callback instead.
+
+## AI phone agents
+
+### AI voice agent
+
+An AI voice agent is software that holds a phone conversation in a natural voice: it listens, answers from the information you give it, and hands the call to a person or books a callback when it can't help. Depending on the product, it answers calls, makes them, or both.
+
+Read more: What is an AI voice agent?
+
+### AI receptionist
+
+An AI receptionist is an AI voice agent that answers a business's incoming calls, day or night. It greets callers, answers common questions from what you've told it, and passes anything else to a person, with a transfer now or a callback later.
+
+Read more: What is an AI receptionist?
+
+## Numbers and calling rules
+
+### Number porting
+
+Number porting is moving a phone number you already use to a new provider, so the number on your trucks, cards and website stays the same. The new provider files the request, the old service keeps working until the move completes, and the details on the request have to match the old provider's bill.
+
+Read more: Roofers: keep the number on your trucks when you switch
+
+### Call recording consent
+
+Call recording consent is the permission the law requires before a call is recorded. US federal law lets a person record a call they're a party to (18 U.S.C. 2511(2)(d)), but some states, such as Washington, need everyone on the call to agree, so many teams announce the recording at the start.
+
+Read more: Sales call recording: how to set it up for your team
+
+### Do Not Call Registry
+
+The National Do Not Call Registry is the US government's list of residential numbers whose owners don't want telephone solicitations. Under the FCC's rule, a seller may not make telephone solicitations to a registered residential number unless an exception applies, such as the person's prior permission or an existing business relationship (47 CFR 64.1200(c)(2)).
+
+Want to see these on real calls? CallForges has both dialers and two-way texting on every plan, from $15 per user a month billed annually (pricing). Start your free trial.
+
+---
+
 URL: https://callforges.com/for-agents
 
 # CallForges for AI agents

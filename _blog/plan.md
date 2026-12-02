@@ -103,6 +103,7 @@ place (keep its slug and `date:`, and add `updated: <today>` to its header: the 
 | P28 | Refresh | What is call routing? | `what-is-call-routing` | help:build-a-call-workflow, live post | "what is call routing" 7 at 24; "routing phone calls" 9 at 29; "phone call routing" 4 at 30; "call routing" 15 at 52 | live: 2026-12-02 |
 | P29 | Refresh | Christmas out of office phone message | `christmas-voicemail-greeting` | live post | "christmas out of office phone message" 4 at 27.5; "christmas voicemail greeting" 3 at 35 | live: 2026-12-02 |
 | P30 | Refresh | Holiday voicemail greetings (December pass) | `holiday-voicemail-greeting` | live post | "holiday voicemail greeting" 4 at 34; "business holiday voicemail message" 3 at 35; "holiday voicemail greetings" 17 at 62 | live: 2026-12-02 |
+| P31 | Refresh | Auto dialer pricing (third pass) | `auto-dialer-cost` | pricing, each vendor's own pricing page | 28 days to 2026-11-30: "auto dialer pricing" 27 at 23.3; "auto dialer price" 16 at 22.7; "auto dialer cost" 11 at 14.4; "auto dialer" 8 at 21.4; "dialer cost" 3 at 27; "automatic dialer pricing" 28 at 37; "dialer pricing" 7. Split with `power-dialer-pricing` (live 12-01), which keeps "power dialer pricing" 5 and "power dialer cost" 5; one link each way | live: 2026-12-03 |
 
 ## Queue
 
