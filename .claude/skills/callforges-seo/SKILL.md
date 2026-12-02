@@ -73,6 +73,7 @@ Console.
 
 **Technical**
 - **Titles and descriptions:** "CallForges" is in every page title, and the descriptions on the key pages are short.
+  On 2026-12-03 (2112c81, B3) 10 posts at positions 8 to 30 got titles that start with the searcher's words.
 - **Tags:**
   - every page has canonical, Open Graph and Twitter tags;
   - each blog post has its own cover (`blog/img/<slug>.png`).
@@ -89,6 +90,9 @@ Console.
 - **`llms.txt` and `llms-full.txt`,** rebuilt by `_help/build.py`:
   - `llms.txt` lists the key pages, every help article and every post;
   - `llms-full.txt` holds the full text of the pages and help articles.
+- **`/glossary.html`** (2026-12-03, 2112c81, B5): 34 calling and texting terms, each opening "<Term> is …" and linking
+  its post, with `DefinedTermSet` JSON-LD; in `llms.txt`, the sitemap and every footer. A clean `/glossary` needs
+  the app's Caddyfile lists.
 - **`/for-agents`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
   column in every footer links it.
 - **ChatGPT, checked 2026-11-28:**
@@ -173,9 +177,9 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 |---|---|---|
 | B1 | Link the product pages to their posts. `index.html`, `auto-dialer.html`, `pricing.html`, `compare.html` and `ai-agent.html` link only to `/blog` today, never to a post. Add a "Learn more" block on each (parallel dialer, power dialer, auto dialer pricing, AI receptionist, CNAM and STIR/SHAKEN) | done 2026-11-29: a "From the blog" guides block on each of the five pages (`.guides` in `site.css`) |
 | B2 | Topic hubs: one page per cluster (parallel dialing, missed call text back, caller ID and spam, 10DLC, AI receptionist) linking every post in it, plus topic filters on `/blog` | done 2026-12-02 (ccbbca7): 8 hubs at /blog/topics/, built by build.py |
-| B3 | Titles and descriptions for searches at positions 8 to 30, to win the click (auto dialer cost 14, pricing 17, CNAM 25). The click rate is 1% | todo |
+| B3 | Titles and descriptions for searches at positions 8 to 30, to win the click (auto dialer cost 14, pricing 17, CNAM 25). The click rate is 1% | done 2026-12-03 (2112c81): 10 posts retitled with the searcher's words first, and `auto-dialer-cost` leads with "Auto dialer pricing" |
 | B4 | Free tools that others link to and AI assistants quote: auto dialer cost calculator, voicemail greeting generator, US calling-hours checker by state, 10DLC registration checklist, caller ID setup checker | calculator done 2026-12-02 (ccbbca7): /auto-dialer-cost-calculator.html; the other tools still ideas |
-| B5 | Glossary page: one-paragraph definitions (CNAM, attestation, 10DLC, AMD, abandonment rate, parallel and power dialing), each linking its post. AI assistants quote definitions | todo |
+| B5 | Glossary page: one-paragraph definitions (CNAM, attestation, 10DLC, AMD, abandonment rate, parallel and power dialing), each linking its post. AI assistants quote definitions | done 2026-12-03 (2112c81): `/glossary.html`, 34 terms with `DefinedTermSet` JSON-LD |
 | B6 | "CallForges vs X" pages for buyers comparing two tools (Orum, Nooks, Kixie, CloudTalk, Aircall, Dialpad, Quo), under the comparison rules | todo |
 | B7 | Industry pages (insurance, real estate, solar, law firms with Clio, home services): top-level pages, not posts | todo |
 | B8 | Check the 5 "not indexed" pages in Search Console, and Core Web Vitals (the homepage globe script's weight) | todo |
