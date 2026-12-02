@@ -2,7 +2,7 @@
 
 > CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
 
-The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing.html. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.html.
+The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.
 
 This file holds the text of the website and the help center. The blog posts are listed, with links, in https://callforges.com/llms.txt.
 
@@ -124,7 +124,7 @@ No card required · Cancel anytime
 
 ---
 
-URL: https://callforges.com/auto-dialer.html
+URL: https://callforges.com/auto-dialer
 
 # Dial less. Talk more.
 
@@ -226,7 +226,7 @@ Load a list, pick power or parallel, and start talking. Free for 14 days, no car
 
 ---
 
-URL: https://callforges.com/ai-agent.html
+URL: https://callforges.com/ai-agent
 
 # Every call answered. Even at 3am.
 
@@ -302,7 +302,7 @@ Add your help docs, pick your number, and let the agent take the night shift. Fr
 
 ---
 
-URL: https://callforges.com/pricing.html
+URL: https://callforges.com/pricing
 
 # Simple pricing.
 
@@ -696,7 +696,7 @@ No card required to start.
 
 ---
 
-URL: https://callforges.com/auto-dialer-cost-calculator.html
+URL: https://callforges.com/auto-dialer-cost-calculator
 
 # Auto dialer cost calculator.
 
@@ -790,7 +790,7 @@ No card required to start.
 
 ---
 
-URL: https://callforges.com/compare.html
+URL: https://callforges.com/compare
 
 # How we compare.
 
@@ -930,7 +930,7 @@ Two weeks. Your lists, your reps, your numbers.
 
 ---
 
-URL: https://callforges.com/for-agents.html
+URL: https://callforges.com/for-agents
 
 # CallForges for AI agents
 
@@ -1037,7 +1037,7 @@ Questions? Ask in the help center or write to hello@callforges.com.
 
 ---
 
-URL: https://callforges.com/contact.html
+URL: https://callforges.com/contact
 
 # Talk to CallForges.
 
@@ -1061,7 +1061,7 @@ Contracts, data requests and abuse reports.
 
 ---
 
-URL: https://callforges.com/security.html
+URL: https://callforges.com/security
 
 # Security
 
@@ -1133,7 +1133,7 @@ If you find a security issue, write to support@callforges.com. Please give us a 
 
 ---
 
-URL: https://callforges.com/reliability.html
+URL: https://callforges.com/reliability
 
 # Reliability you can check.
 
@@ -1167,7 +1167,7 @@ Open status.callforges.com
 
 ---
 
-URL: https://callforges.com/fair-usage.html
+URL: https://callforges.com/fair-usage
 
 # Fair Usage Policy
 
@@ -1261,7 +1261,7 @@ Questions about this policy: support@callforges.com
 
 ---
 
-URL: https://callforges.com/terms.html
+URL: https://callforges.com/terms
 
 # Terms and Conditions
 
@@ -1461,7 +1461,7 @@ CallForges legal@callforges.com
 
 ---
 
-URL: https://callforges.com/privacy.html
+URL: https://callforges.com/privacy
 
 # Privacy Policy
 

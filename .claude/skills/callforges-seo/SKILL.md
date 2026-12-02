@@ -89,7 +89,7 @@ Console.
 - **`llms.txt` and `llms-full.txt`,** rebuilt by `_help/build.py`:
   - `llms.txt` lists the key pages, every help article and every post;
   - `llms-full.txt` holds the full text of the pages and help articles.
-- **`/for-agents.html`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
+- **`/for-agents`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
   column in every footer links it.
 - **ChatGPT, checked 2026-11-28:**
   - signed in, it reads our pages live (200);

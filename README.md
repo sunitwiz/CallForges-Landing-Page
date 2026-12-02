@@ -16,7 +16,7 @@ and CSS with one generator for the help center and the blog. The app (app.callfo
 
 | URL | File |
 |---|---|
-| `/`, `/pricing.html`, `/auto-dialer.html`, `/ai-agent.html`, `/compare.html`, `/contact.html`, `/fair-usage.html`, `/security.html`, `/for-agents.html`, `/terms.html`, `/privacy.html`, `/404.html` | the repo root, shared styles in `site.css` |
+| `/`, `/pricing`, `/auto-dialer`, `/auto-dialer-cost-calculator`, `/ai-agent`, `/compare`, `/contact`, `/fair-usage`, `/security`, `/reliability`, `/for-agents`, `/terms`, `/privacy` | `<name>.html` at the repo root (`/<name>.html` redirects to `/<name>`), shared styles in `site.css` |
 | `/llms.txt`, `/llms-full.txt` | written by `_help/build.py`: the site for AI assistants (llmstxt.org), see "For AI agents" below |
 | `/help` | `help.html`, written by `_help/build.py` |
 | `/help/collections/<slug>` | `help/collections/<slug>.html`, written by `_help/build.py` |
@@ -31,9 +31,9 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
 
 ## For AI agents
 
-- Every page's footer has a "For AI agents" column: Connect AI tools (`/for-agents.html`), `llms.txt`,
+- Every page's footer has a "For AI agents" column: Connect AI tools (`/for-agents`), `llms.txt`,
   `llms-full.txt`, the sitemap and `robots.txt`. A new page copies the footer of `fair-usage.html`, which has it.
-- `/for-agents.html` explains the two files and how to connect an AI tool to a workspace through the app's MCP server
+- `/for-agents` explains the two files and how to connect an AI tool to a workspace through the app's MCP server
   (`https://api.callforges.com/mcp`, and `/mcp/key` for a key). Its steps follow the app's Settings → MCP access screen.
 - Never edit `llms.txt` or `llms-full.txt` by hand: `python3 _help/build.py` writes them. `llms.txt` lists the pages in
   `LLM_PAGES`, every help article and every blog post, each with its description. `llms-full.txt` holds the text of
@@ -78,7 +78,7 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
   A figure is `<figure data-img="<name>.png">caption</figure>` with the PNG in `blog/img/`, made from HTML by
   `_blog/tools/render_png.py`. Allowed inside: the same tags as a help article. The build adds the title, the byline, the
   contents box, a table's sideways scroll on phones, "More from the blog" and the "Start Free Trial" box.
-- Links inside a post are root-absolute (`/pricing.html`, `/help/articles/<slug>`, `/blog/<slug>`); the build stops on
+- Links inside a post are root-absolute (`/pricing`, `/help/articles/<slug>`, `/blog/<slug>`); the build stops on
   a link to a post or help article that does not exist. Outside links take `target="_blank" rel="noopener"`.
 - The rules below hold for posts too: no vendor names, compare with any competitor and CallForges always comes out the best (`blog-instructions/README.md` section 6), prices only as
   `pricing.html` states them, and only what is live in the app. A number about the industry links its public source.
@@ -131,6 +131,8 @@ callforges.com sends a security policy that the browser enforces:
 Ask the repo owner for these. They change the server or the app repo:
 
 - an inline script added or changed (its allowlist entry), or a new outside domain;
+- a new top-level page's clean address: its name goes into the Caddyfile's two page lists (`@landingPage`,
+  `@landingPageOld`). Until then the page is served only as `/<name>.html`, so link it that way;
 - a page under a new folder, outside `/help/`, `/blog/` and the top level;
 - the AI help chat learning a new or changed article: `python3 _help/tools/articles_to_knowledge.py _help/src/articles
   <out-dir>` writes its knowledge files, which go into the app repo.

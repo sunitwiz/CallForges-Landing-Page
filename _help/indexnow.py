@@ -20,7 +20,6 @@ ENDPOINT = "https://api.indexnow.org/indexnow"
 LIVE_WAIT_SECONDS = 900
 LIVE_POLL_SECONDS = 20
 NOT_PAGES = {"404.html"}
-SECTION_INDEXES = {"help.html", "blog.html"}
 SECTIONS = {"help", "blog"}
 LLM_FILES = {"llms.txt", "llms-full.txt"}
 ZERO_SHA = "0" * 40
@@ -37,9 +36,7 @@ def page_url(path):
             return None
         if p.name == "index.html":
             return f"{SITE}/"
-        if p.name in SECTION_INDEXES:
-            return f"{SITE}/{p.stem}"
-        return f"{SITE}/{p.name}"
+        return f"{SITE}/{p.stem}"
     if p.parts[0] in SECTIONS:
         return f"{SITE}/{p.with_suffix('').as_posix()}"
     return None

@@ -751,20 +751,20 @@ urls += [f'  <url><loc>{SITE}/blog/{p["slug"]}</loc><lastmod>{p["mod"]}</lastmod
 end = sm.index('</urlset>')
 open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 
-LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer.html'),
-             ('Product', 'ai-agent.html', '/ai-agent.html'), ('Product', 'pricing.html', '/pricing.html'),
-             ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator.html'),
-             ('Product', 'compare.html', '/compare.html'), ('For AI agents', 'for-agents.html', '/for-agents.html'),
-             ('Optional', 'contact.html', '/contact.html'), ('Optional', 'security.html', '/security.html'),
-             ('Optional', 'reliability.html', '/reliability.html'),
-             ('Optional', 'fair-usage.html', '/fair-usage.html'), ('Optional', 'terms.html', '/terms.html'),
-             ('Optional', 'privacy.html', '/privacy.html')]
+LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer'),
+             ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
+             ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
+             ('Product', 'compare.html', '/compare'), ('For AI agents', 'for-agents.html', '/for-agents'),
+             ('Optional', 'contact.html', '/contact'), ('Optional', 'security.html', '/security'),
+             ('Optional', 'reliability.html', '/reliability'),
+             ('Optional', 'fair-usage.html', '/fair-usage'), ('Optional', 'terms.html', '/terms'),
+             ('Optional', 'privacy.html', '/privacy')]
 LLM_SUMMARY = ('CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and '
                'Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and '
                'CRM call logging. Every plan starts with a 14-day free trial.')
 LLM_ABOUT = ('The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: '
-             f'{SITE}/pricing.html. Help center: {SITE}/help. The full text of this site: {SITE}/llms-full.txt. AI tools '
-             f'can connect to a CallForges workspace through its MCP server: {SITE}/for-agents.html.')
+             f'{SITE}/pricing. Help center: {SITE}/help. The full text of this site: {SITE}/llms-full.txt. AI tools '
+             f'can connect to a CallForges workspace through its MCP server: {SITE}/for-agents.')
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 
 

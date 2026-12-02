@@ -2,20 +2,20 @@
 
 > CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
 
-The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing.html. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.html.
+The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.
 
 ## Product
 
 - [Cloud Dialer, Auto Dialer & AI Voice Agent](https://callforges.com/): CallForges is AI-first calling for small and medium-sized businesses, with an auto dialer, SMS and AI voice agents for sales and support reps.
-- [Auto Dialer](https://callforges.com/auto-dialer.html): The CallForges auto dialer calls your list from a local number in each contact's hours. Power and parallel dialing, voicemail drop and CRM sync from $15 per user.
-- [AI Voice Agent](https://callforges.com/ai-agent.html): The CallForges AI voice agent answers your line 24/7 in 30+ languages, from your own help docs, and books callbacks. 100 agent minutes per user on Business.
-- [Pricing](https://callforges.com/pricing.html): CallForges plans start at $15 per user with no seat minimum. 100 to 1,000 free minutes a month for calls to and from the US, UK, Australia and Canada.
-- [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator.html): Free auto dialer cost calculator. Enter your reps, dials and talk time to see seats, minutes, numbers and the total a month and a year on each plan.
-- [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare.html): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
+- [Auto Dialer](https://callforges.com/auto-dialer): The CallForges auto dialer calls your list from a local number in each contact's hours. Power and parallel dialing, voicemail drop and CRM sync from $15 per user.
+- [AI Voice Agent](https://callforges.com/ai-agent): The CallForges AI voice agent answers your line 24/7 in 30+ languages, from your own help docs, and books callbacks. 100 agent minutes per user on Business.
+- [Pricing](https://callforges.com/pricing): CallForges plans start at $15 per user with no seat minimum. 100 to 1,000 free minutes a month for calls to and from the US, UK, Australia and Canada.
+- [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Free auto dialer cost calculator. Enter your reps, dials and talk time to see seats, minutes, numbers and the total a month and a year on each plan.
+- [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 
 ## For AI agents
 
-- [For AI agents](https://callforges.com/for-agents.html): Read about CallForges as plain text, or connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your workspace through the CallForges MCP server.
+- [For AI agents](https://callforges.com/for-agents): Read about CallForges as plain text, or connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your workspace through the CallForges MCP server.
 - [MCP server](https://api.callforges.com/mcp): the MCP endpoint for AI tools; setup is on the For AI agents page.
 
 ## Help center
@@ -51,9 +51,9 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
-- [What is connect rate? Connect rate vs answer rate](https://callforges.com/blog/what-is-connect-rate): Connect rate is the share of your dials that a live person answers. How to calculate it, how it differs from answer and contact rate, and what's normal.
-- [Should you rotate phone numbers to avoid spam labels?](https://callforges.com/blog/number-rotation-spam-labels): Rotating numbers hides your calling pattern until the new number earns the same label. What the FCC and Verizon say, what it costs, and what works instead.
 - [Calls ringing the wrong person? How to fix your call routing](https://callforges.com/blog/fix-wrong-person-ringing): Calls ring the wrong person when a number runs another call flow, edits aren't published or the right person was skipped. Find the cause and fix it.
+- [Should you rotate phone numbers to avoid spam labels?](https://callforges.com/blog/number-rotation-spam-labels): Rotating numbers hides your calling pattern until the new number earns the same label. What the FCC and Verizon say, what it costs, and what works instead.
+- [What is connect rate? Connect rate vs answer rate](https://callforges.com/blog/what-is-connect-rate): Connect rate is the share of your dials that a live person answers. How to calculate it, how it differs from answer and contact rate, and what's normal.
 - [A phone number and call flow for each agency client](https://callforges.com/blog/agency-number-per-client): Give each client its own number and call workflow: who answers, nights, what ten clients cost on three seats, and the caller ID rules when you dial for one.
 - [After-hours answering service for law firms](https://callforges.com/blog/after-hours-answering-law-firms): A law firm's after-hours line should take a new caller's details, give no legal advice and set up a lawyer's callback for the morning. How to run it.
 - [Auto repair shop missed calls: a setup for a small shop](https://callforges.com/blog/auto-repair-shop-missed-calls): A small auto repair shop misses calls when everyone's under a car or at the counter. The phone setup that catches them, the approval-call rules and the cost.
@@ -140,9 +140,9 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Optional
 
-- [Contact](https://callforges.com/contact.html): Contact the CallForges team for sales, support, billing, legal or privacy questions about our cloud dialer and AI voice agent.
-- [Security](https://callforges.com/security.html): How CallForges protects your data: where it is stored, encryption, access control, connected CRMs such as Clio, recordings, backups and how to report a problem.
-- [Reliability](https://callforges.com/reliability.html): Call setup, recordings, transcripts and CRM logs measured in production, a 99.9% uptime target and a public status page for the website, app and calling.
-- [Fair Usage Policy](https://callforges.com/fair-usage.html): How free minutes, per-minute billing and fair usage work on CallForges plans, including trial minutes, AI agent minutes and auto dialer use.
-- [Terms & Conditions](https://callforges.com/terms.html): Terms and Conditions for CallForges cloud calling, auto dialer, call recording, AI transcription and AI voice agent services.
-- [Privacy Policy](https://callforges.com/privacy.html): How CallForges collects, uses, shares and protects personal information, including call recordings, transcripts and AI processing.
+- [Contact](https://callforges.com/contact): Contact the CallForges team for sales, support, billing, legal or privacy questions about our cloud dialer and AI voice agent.
+- [Security](https://callforges.com/security): How CallForges protects your data: where it is stored, encryption, access control, connected CRMs such as Clio, recordings, backups and how to report a problem.
+- [Reliability](https://callforges.com/reliability): Call setup, recordings, transcripts and CRM logs measured in production, a 99.9% uptime target and a public status page for the website, app and calling.
+- [Fair Usage Policy](https://callforges.com/fair-usage): How free minutes, per-minute billing and fair usage work on CallForges plans, including trial minutes, AI agent minutes and auto dialer use.
+- [Terms & Conditions](https://callforges.com/terms): Terms and Conditions for CallForges cloud calling, auto dialer, call recording, AI transcription and AI voice agent services.
+- [Privacy Policy](https://callforges.com/privacy): How CallForges collects, uses, shares and protects personal information, including call recordings, transcripts and AI processing.

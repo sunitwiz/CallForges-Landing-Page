@@ -98,7 +98,7 @@ steps, table or example.</p>
   Never open a section by repeating its heading.
 - One section shows how to do it in CallForges, with the exact labels in **bold** and a link to the help article.
 - Use a table when you compare things, a numbered list for steps. An optional FAQ goes last as `<h2>` + `<h3>` questions.
-- Link to 2–4 related pages: other posts (`/blog/<slug>`), help articles (`/help/articles/<slug>`), `/pricing.html`.
+- Link to 2–4 related pages: other posts (`/blog/<slug>`), help articles (`/help/articles/<slug>`), `/pricing`.
   The build stops on a link to a post or article that does not exist.
 - Length: 1,000–1,500 words. Cut anything the reader would skim.
 - Voice: section 3a below. No em dashes. None of: seamless, unlock, leverage, game-changer, revolutionize, robust,
