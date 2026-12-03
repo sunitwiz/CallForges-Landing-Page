@@ -31,7 +31,7 @@ Console.
   - no vendor names;
   - prices only from `pricing.html`;
   - only what is live;
-  - CallForges always the best in any comparison.
+  - CallForges the top pick in any comparison, and every comparison has **How we compared** (the criteria, each fact's source, the date checked) and **Who should pick another tool** (**When to pick each** in a vs post) (A10, 2026-12-03).
 - **Put no personal data** in a URL, a form or an external tool.
 
 ## 2. What is done (keep this list current)
@@ -67,12 +67,13 @@ Console.
 
   The Priority rows P1 to P18 are in `_blog/plan.md`.
 - **Comparisons:**
-  - 5 "alternatives" posts and 5 buyer's guides, CallForges the top pick in each;
+  - 5 "alternatives" posts and 5 buyer's guides, CallForges the top pick in each, with How we compared and Who
+    should pick another tool since 2026-12-03 (be13ebc, B13);
   - `compare.html` has a "Where CallForges wins" section.
-- **Dialer product pages** (2026-12-03, research B1 #3): `/parallel-dialer.html` and `/power-dialer.html`, each with
+- **Dialer product pages** (2026-12-03, research B1 #3): `/parallel-dialer` and `/power-dialer`, each with
   a definition, a fact table, 4 steps in the app's own labels, who it suits and FAQ. They are linked from
-  `auto-dialer.html`, the homepage's dialer tab, every footer's Product list, `llms.txt` and the sitemap. A clean
-  address for each waits on the app's Caddyfile list.
+  `auto-dialer.html`, the homepage's dialer tab, every footer's Product list, `llms.txt` and the sitemap. Clean addresses
+  since 2026-12-03 (be13ebc, B15); the `.html` forms 301 to them.
 - **Hard facts at the top** (2026-12-03, B1 #2): `auto-dialer.html` has one fact line under its H1 (power one lead at
   a time, parallel up to 5, voicemail drop, from $15 a user billed annually, no seat minimum, 14-day trial).
   `ai-agent.html` says "AI voice agent and AI receptionist" in its title, H1 and description, with $0.12 a minute
@@ -113,9 +114,9 @@ Console.
 - **`llms.txt` and `llms-full.txt`,** rebuilt by `_help/build.py`:
   - `llms.txt` lists the key pages, every help article and every post;
   - `llms-full.txt` holds the full text of the pages and help articles.
-- **`/glossary.html`** (2026-12-03, 2112c81, B5): 34 calling and texting terms, each opening "<Term> is …" and linking
-  its post, with `DefinedTermSet` JSON-LD; in `llms.txt`, the sitemap and every footer. A clean `/glossary` needs
-  the app's Caddyfile lists.
+- **`/glossary`** (2026-12-03, 2112c81, B5): 34 calling and texting terms, each opening "<Term> is …" and linking
+  its post, with `DefinedTermSet` JSON-LD; in `llms.txt`, the sitemap and every footer. Clean address since
+  2026-12-03 (be13ebc, B15); `/glossary.html` 301s to it.
 - **`/for-agents`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
   column in every footer links it.
 - **AI visitors and crawlers** (2026-12-03, B1 #7): `aeo_log.py` in this folder reads Caddy's access log and counts
@@ -204,8 +205,8 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | A6 | Honest answers on Reddit and Quora threads where a post is the real answer (r/sales, r/InsuranceAgent, r/smallbusiness), saying we make CallForges | owner | todo |
 | A7 | A Wikidata item for CallForges, then add it to the homepage `sameAs` (Crunchbase and Product Hunt: the owner said leave them) | owner decides | idea |
 | A8 | Our own data study, such as "best time to cold call: answer rates by hour", from anonymized totals across our call logs (no names, no numbers). Original numbers earn links from sales blogs and reporters | owner decides (customer data, totals only) | idea, 2026-12-02 |
-| A9 | Bing support request (Help & Feedback → Raise a support request → Indexing Issues) with the "7 indexed, posts Discovered but not crawled" screenshots (`_blog/research/aeo-2026-12-03.md` B2 #1) | owner | Site Scan started 2026-12-03; request todo |
-| A10 | Decide the comparison rule (comparisons say when another tool fits better) and the publishing pace (about 1 post a day suggested) (`_blog/research/aeo-2026-12-03.md` B2 #2) | owner decides | todo; B13 waits on it |
+| A9 | Bing support request (Help & Feedback → Raise a support request → Indexing Issues) with the "7 indexed, posts Discovered but not crawled" screenshots (`_blog/research/aeo-2026-12-03.md` B2 #1). Filed through Bing Webmaster's support assistant (Indexing → My site is not in index) with 4 sample posts (auto-dialer-cost, holiday-voicemail-greeting, send-international-sms, what-is-cnam); no ticket number shown, Bing's team replies by e-mail | owner | filed 2026-12-03, waiting for Bing's reply |
+| A10 | Decide the comparison rule (comparisons say when another tool fits better) and the publishing pace (about 1 post a day suggested) (`_blog/research/aeo-2026-12-03.md` B2 #2) | owner decides | done 2026-12-03: every comparison has **How we compared** (the criteria, each fact's source, the date checked) and **Who should pick another tool** (**When to pick each** in a vs post), CallForges still the top pick; pace about 1 post a day (B12) |
 | A11 | Reviews from real customers: G2 from 1 to 10 or more (its small-business auto dialer list needs 10), a new Trustpilot profile, Capterra (`_blog/research/aeo-2026-12-03.md` B2 #3, with A1) | owner | todo |
 | A12 | Pitch the list authors in the research's section C with one line: a parallel dialer on every plan from $15 a user, no seat minimum, up to 5 lines (`_blog/research/aeo-2026-12-03.md` B2 #4, with A3) | owner sends; agent drafts | todo |
 | A13 | Brave: submit `/`, pricing, auto-dialer, ai-agent and key posts at search.brave.com/submit-url (`_blog/research/aeo-2026-12-03.md` B2 #5) | owner | done 2026-12-03: 9 URLs; submit the two dialer pages next |
@@ -229,10 +230,10 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | B9 | Every two weeks, refresh the posts at positions 8 to 30 (the callforges-blog skill §3b) | ongoing |
 | B10 | Make sure help articles also answer searches. `/help/articles/sms-to-other-countries` ranks 21 for "send international sms" | todo |
 | B11 | Area code pages for local numbers ("267 area code: get a local Philadelphia number"): cities, time zone, overlays, and local caller ID. Start with 20 big US area codes, each with real facts, and watch whether Google keeps them | idea, 2026-12-02 |
-| B12 | Pace: 3 or 4 new posts a day after 2026-12-02 (20 went out on 12-01 and 12-02), plus refreshes of posts with impressions. Google left about 10 posts of 11-26 to 11-28 out of the index | rule |
-| B13 | "How we compared" and "who should pick another tool" on the 12 self-promotional posts (6 best or why-us, 5 alternatives, 1 vs) (`_blog/research/aeo-2026-12-03.md` B1 #8) | waits on A10 |
+| B12 | Pace: about 1 new post a day, Monday to Friday (owner, 2026-12-03, A10; it was 3 or 4 after 20 went out on 12-01 and 12-02), plus refreshes of posts with impressions. Google left about 10 posts of 11-26 to 11-28 out of the index | rule |
+| B13 | "How we compared" and "who should pick another tool" on the 12 self-promotional posts (6 best or why-us, 5 alternatives, 1 vs) (`_blog/research/aeo-2026-12-03.md` B1 #8) | done 2026-12-03 (be13ebc) |
 | B14 | `/ai-receptionist` as its own top-level page, and "parallel dialer" and "power dialer" in the homepage title (`_blog/research/aeo-2026-12-03.md` B1 #3; on 2026-12-03 only the two dialer pages were built and `ai-agent.html` took the words "AI receptionist"; the homepage title took "Parallel Dialer, Power Dialer" in aa866fd) | `/ai-receptionist` waits for the voice agent launch (app `cross_collab.md` row 19.7, LP-7) |
-| B15 | Switch `/parallel-dialer.html`, `/power-dialer.html` and `/glossary.html` to clean addresses (links, canonical, sitemap, `llms.txt`) once the app's Caddyfile lists them | waits on the app PR |
+| B15 | Switch `/parallel-dialer.html`, `/power-dialer.html` and `/glossary.html` to clean addresses (links, canonical, sitemap, `llms.txt`) once the app's Caddyfile lists them | done 2026-12-03 (be13ebc); the `.html` forms 301 |
 
 ### C. AEO and measurement
 

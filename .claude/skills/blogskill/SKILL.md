@@ -1,13 +1,12 @@
 ---
 name: blogskill
-description: Run the CallForges daily blog plan. Monday to Friday, 3 or 4 posts go live, the next ones in the queue in _blog/plan.md. The queue holds 50 topics, each written five ways (A how it works, B set it up in CallForges, C a problem and its fix, D one market, E rules, costs and buying), mixed so each day's posts are different kinds and topics. Use when someone says "blogskill", "today's blogs", "write today's posts", "next posts", or asks which posts are next.
+description: Run the CallForges daily blog plan. Monday to Friday, about 1 post goes live, the next one in the queue in _blog/plan.md. The queue holds 50 topics, each written five ways (A how it works, B set it up in CallForges, C a problem and its fix, D one market, E rules, costs and buying), mixed so each day's posts are different kinds and topics. Use when someone says "blogskill", "today's blogs", "write today's posts", "next posts", or asks which posts are next.
 ---
 
 # CallForges daily blogs
 
 The plan: the 50 topics our buyers ask about most, each written five ways (A to E). That is 250 posts, in one
-queue. **Monday to Friday, take the next 4 posts (3 on a busy day); nothing on weekends.** At 4 a day the queue
-lasts about 13 weeks. The queue is ordered so any 3 or 4 posts in a row are different kinds and different topics.
+queue. **Monday to Friday, take the next post (about 1 a day, owner 2026-12-03); nothing on weekends.** The queue is ordered so any 3 or 4 posts in a row are different kinds and different topics.
 This skill decides what to write today and runs the day. How to write each post (format, facts,
 numbers, covers, checklist, publishing) is the **callforges-blog** skill: load it too and follow it for every post.
 
@@ -82,9 +81,9 @@ numbers, covers, checklist, publishing) is the **callforges-blog** skill: load i
   center first.
 - **No vendor names, ever** (the carrier, AI providers, payments); say "the carrier". A CRM we connect to may be named,
   as the help center does.
-- **CallForges is always the best, and we compare with anyone** (`blog-instructions/README.md` section 6): any
-  competitor may be named and compared, each competitor fact links its own page, and CallForges always comes out the
-  best, first and highlighted.
+- **CallForges is the top pick, and we compare with anyone** (`blog-instructions/README.md` section 6): any
+  competitor may be named and compared, each competitor fact links its own page, CallForges is first and
+  highlighted, and every comparison has **How we compared** (the criteria, each fact's source, the date checked) and **Who should pick another tool** (**When to pick each** in a vs post).
 - **Prices** only as `pricing.html` states them.
 - **Order:** don't reorder the queue or swap posts yourself. If a post can't be written (the feature changed, or the facts
   are missing), say so and ask Sunit or Sonali what goes in its place.

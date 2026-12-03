@@ -1,7 +1,7 @@
 # Blog plan: the queue
 
 250 posts: 50 topics, each written in five kinds. Work the Queue below from the top.
-- Monday to Friday, take the next 4 `todo` rows (3 on a busy day).
+- Monday to Friday, take the next `todo` row: about 1 post a day (owner, 2026-12-03).
 - Claim them with `writing (<name>)`.
 - When a post is live, its Status becomes `live: <date>`.
 - Kinds: A what it is and how it works; B how to set it up in CallForges; C a problem and its fix; D one market; E rules, costs and buying.

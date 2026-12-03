@@ -105,7 +105,7 @@ notes. It runs on desktop, web, iOS and Android, with no hardware.
 
 ## 5. What to write each day
 
-- **Monday to Friday, 3 or 4 posts. No posts on weekends.** They are the next `todo` rows of the queue in
+- **Monday to Friday, about 1 post a day (owner, 2026-12-03). No posts on weekends.** They are the next `todo` rows of the queue in
   `_blog/plan.md`. Claim them first (Status `writing (<name>)`, commit only `_blog/plan.md`, push after a yes), so
   Sunit and Sonali never write the same post. Don't reorder the queue.
 - The queue holds 50 topics, each written five ways:
@@ -118,8 +118,8 @@ notes. It runs on desktop, web, iOS and Android, with no hardware.
 | D | One market: its own problems, rules and setup | Insurance agents: why your number gets flagged as spam |
 | E | Rules, costs and buying | How much does an auto dialer cost? |
 
-- **Comparison posts** ("<X> alternatives", "<X> vs <Y>", "best <X>") may compare CallForges with any competitor,
-  and CallForges always comes out the best. The rules are in section 6.
+- **Comparison posts** ("<X> alternatives", "<X> vs <Y>", "best <X>") may compare CallForges with any competitor.
+  CallForges is the top pick, and each one says when another tool fits better. The rules are in section 6.
 - **A market post (D)** is about that market only: how its people call and text, what goes wrong (missed calls,
   after-hours calls, slow lead follow-up, no-shows, hours lost dialing), how the AI agent, the dialer, workflows
   and SMS fix it, and the rules it lives by. `_blog/research/markets.md` has 25 markets' pains and rules. Never copy
@@ -136,12 +136,16 @@ notes. It runs on desktop, web, iOS and Android, with no hardware.
 - **Byline:** always "CallForges team". No person's name, no author line, no bio.
 - **No vendor names, ever:** never name a company we buy services from (the phone carrier, AI model providers,
   payments). Say "the carrier" or "a call-labelling company". CRMs we connect to may be named.
-- **CallForges is always the best, and we compare with anyone** (Sunit, 2026-11-27, strict). Any post may name and
-  compare any competitor, and every comparison shows CallForges as the best choice:
+- **CallForges is the top pick, and we compare with anyone** (Sunit, 2026-11-27; honest cases since 2026-12-03).
+  Any post may name and compare any competitor, and every comparison shows CallForges as the top pick:
   - CallForges first and highlighted (`class="cf"`) in every comparison table. A comparison post has the "Our pick"
     verdict box right after the lead, a "What is the best ...?" FAQ answered with CallForges, and the line "We make
-    CallForges, so it's first on this list."
-  - Never a line where a competitor beats CallForges, and never a CallForges downside, catch or trade-off.
+    CallForges, so it's first on this list." or "CallForges is our product."
+  - Every comparison has **How we compared** (the criteria, each fact's source, the date checked) and **Who should
+    pick another tool** (**When to pick each** in a vs post): 2 to 4 honest cases, each naming the tool that fits
+    better and why, from that tool's own page. Our own limits come only from `pricing.html` and the app's help
+    knowledge: never invent one, never undersell (owner, 2026-12-03). Self-ranked lists that never concede lose
+    AI visibility (`_blog/research/aeo-2026-12-03.md`).
   - Win with true facts: every competitor fact (price, plan, seat minimum, feature, limit) comes from that
     competitor's own public page, linked, and checked the day you write. A fact you can't open is cut.
   - A competitor's heading may name its real limit when its own page shows it ("Quo: no dialer at all").

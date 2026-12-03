@@ -70,8 +70,8 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
   `blog/` or the `/blog` lines of `sitemap.xml` by hand: `python3 _help/build.py` writes them, newest post first.
 - Blog agents start at `blog-instructions/README.md`: the context, the rules and the daily routine.
 - How to write one, step by step: the `callforges-blog` skill (`.claude/skills/callforges-blog/SKILL.md`).
-- What to write each weekday: the `blogskill` skill (`.claude/skills/blogskill/SKILL.md`). It takes the next 3 or 4
-  posts from the queue in `_blog/plan.md`, which was built from the research in `_blog/research/`.
+- What to write each weekday: the `blogskill` skill (`.claude/skills/blogskill/SKILL.md`). It takes the next post
+  (about 1 a day) from the queue in `_blog/plan.md`, which was built from the research in `_blog/research/`.
 - A post starts with a comment holding `title:` (the words people search for), `desc:` (160 characters at most),
   and `date:` (`YYYY-MM-DD`), then a `<p class="lead">` that answers the title in one or two sentences, a `<div class="takeaways">` box, then 4 to 7 `<h2 id="…">` sections.
 - Each post has a cover, `blog/img/<slug>.png` (`python3 _blog/tools/make_cover.py <slug>`): the picture LinkedIn shows.
@@ -80,7 +80,7 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
   contents box, a table's sideways scroll on phones, "More from the blog" and the "Start Free Trial" box.
 - Links inside a post are root-absolute (`/pricing`, `/help/articles/<slug>`, `/blog/<slug>`); the build stops on
   a link to a post or help article that does not exist. Outside links take `target="_blank" rel="noopener"`.
-- The rules below hold for posts too: no vendor names, compare with any competitor and CallForges always comes out the best (`blog-instructions/README.md` section 6), prices only as
+- The rules below hold for posts too: no vendor names, compare with any competitor, CallForges the top pick, with How we compared and Who should pick another tool (`blog-instructions/README.md` section 6), prices only as
   `pricing.html` states them, and only what is live in the app. A number about the industry links its public source.
 - After pushing a post, share it on LinkedIn from a founder's profile with the link.
 
@@ -92,7 +92,7 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    `site.webmanifest`. If an icon file ever does change, bump its `?v=` on every page and in `_help/build.py`, or
    returning visitors keep the old one.
 2. **No vendor names.** Page copy never names the companies we buy services from (the phone carrier, payments, AI).
-   It says "the carrier". CRMs we integrate with are named on purpose; any competitor may be compared, and CallForges always comes out the best.
+   It says "the carrier". CRMs we integrate with are named on purpose; any competitor may be compared, and CallForges is the top pick, with honest cases for another tool.
 3. **Prices, limits and numbers** are stated only as `pricing.html`, `fair-usage.html` and `terms.html` state them.
 4. **Links into the app** are `https://app.callforges.com/login` and `https://app.callforges.com/signup`.
 5. **A design from elsewhere is applied as edits, never as a replacement.** A zip, a Lovable project or a mock is built

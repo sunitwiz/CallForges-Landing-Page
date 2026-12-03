@@ -7,7 +7,7 @@ description: Write, update, check or audit a post on the CallForges blog (callfo
 
 The blog exists to bring sales teams to callforges.com who then start a free trial. A post earns that by being
 the most useful, most correct answer to one question people type into Google or ask ChatGPT. Everything below
-serves that. The site rules in `README.md` (no vendor names, CallForges always the best in any comparison, with any competitor, prices only from
+serves that. The site rules in `README.md` (no vendor names, CallForges the top pick in any comparison, with any competitor, prices only from
 `pricing.html`, only what is live) hold for every post; this skill adds how to write one.
 
 ## 0. Before anything
@@ -19,7 +19,7 @@ serves that. The site rules in `README.md` (no vendor names, CallForges always t
 
 ## 1. Topic and facts
 
-- The daily posts come from the **blogskill** skill and its plan, `_blog/plan.md`: five a day, kinds A to E. Use
+- The daily posts come from the **blogskill** skill and its plan, `_blog/plan.md`: about 1 a day, kinds A to E. Use
   `_blog/topics.md` only when you are asked for a post outside the plan.
 - One post answers one topic. Asked for several (say STIR/SHAKEN, CNAM and number reputation), write one post for
   each, never one post that covers everything. Given a theme (say reliability), also write one "why CallForges" post
@@ -62,9 +62,12 @@ why CallForges is the way to do it, and end with a reason to start the free tria
 - Measurable claims need proof: never "most reliable", "#1", "highest answer rates" or a number we can't show.
 - Sell with what is true: every feature, price and limit you name must be live, as the site and help center state it.
   An invented feature or result is the one thing that loses a customer we already won.
-- Compare with any competitor, in any post, and CallForges always comes out the best: first and highlighted in every
-  table, never a line where a competitor beats it, every competitor fact linked to that competitor's own page. A
-  comparison post ("<X> alternatives", "<X> vs <Y>", "best <X>") also has the "Our pick" box (`blog-instructions/README.md` section 6, model `_blog/src/aircall-alternatives.html`).
+- Compare with any competitor, in any post, and CallForges is the top pick: first and highlighted in every table,
+  every competitor fact linked to that competitor's own page. A comparison post ("<X> alternatives", "<X> vs <Y>",
+  "best <X>") says "CallForges is our product." near the top, has the "Our pick" box, and every comparison has **How we compared** (the criteria, each fact's source, the date checked) and **Who should pick another tool** (**When to pick each** in a vs post): 2 to 4
+  honest cases, each naming the tool that fits better from its own page. Our own limits only from `pricing.html`
+  and the `kb:` files, never invented or undersold (owner, 2026-12-03; `blog-instructions/README.md` section 6,
+  model `_blog/src/aircall-alternatives.html`).
 
 ## 3. Write the post: `_blog/src/<slug>.html`
 
@@ -165,7 +168,8 @@ can (at most 5 at a time), then read every result yourself.
 1. **Accuracy.** Check every product fact against `blog-instructions/README.md` section 3, the site's pages and the
    help articles, and every number and rule against its source (section 2): a dead link, a changed price, a feature
    that isn't live or a best practice called a law is fixed or cut. Competitor names stay: re-check each competitor
-   fact against its own linked page, and make sure CallForges comes out the best.
+   fact against its own linked page, and make sure CallForges is the top pick and a comparison post keeps How we
+   compared and Who should pick another tool (section 2a).
 2. **Search.** The title is the phrase people search (Google autocomplete, section 1); the lead answers it; the desc
    is at most 160 characters; the headings say what each section answers; it links the topic's other posts (the A
    post first) and a help article.
@@ -222,7 +226,7 @@ Sunit reads Search Console and updates the list; ask him for fresh numbers.
    - [ ] The takeaways are true and add up to the post.
    - [ ] Every number has its source, year and a working link; nothing is invented.
    - [ ] Every product fact matches the **Facts from** files, with the app's exact labels; nothing that isn't live.
-   - [ ] No vendor names ("the carrier"); any competitor named has every fact linked to its own page, and CallForges comes out the best; a CRM we connect to may be named, as the help center does.
+   - [ ] No vendor names ("the carrier"); any competitor named has every fact linked to its own page, and CallForges is the top pick; a comparison post has How we compared and Who should pick another tool; a CRM we connect to may be named, as the help center does.
    - [ ] Prices only as `pricing.html` states them.
    - [ ] Title is the search phrase; `desc` answers it in 160 characters or fewer.
    - [ ] Cover made and looked at; every figure has a caption and is easy to read on a phone.
