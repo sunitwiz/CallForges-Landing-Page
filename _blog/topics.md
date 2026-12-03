@@ -27,7 +27,7 @@ no verdict on CallForges' own calls.
 | 7 | Auto dialer software: what to look for before you buy | auto-dialer-software-buyers-guide | auto-dialer, pricing | in plan.md |
 | 8 | How much does an auto dialer cost? | auto-dialer-cost | pricing, fair-usage | in plan.md |
 | 9 | Auto dialer for real estate agents: how to set one up | auto-dialer-for-real-estate-agents | auto-dialer, help:create-a-campaign | todo |
-| 10 | Auto dialer for insurance agents: how to set one up | auto-dialer-for-insurance-agents | auto-dialer, help:create-a-campaign | todo |
+| 10 | Auto dialer for insurance agents: how to set one up | auto-dialer-for-insurance-agents | auto-dialer, help:create-a-campaign | 2026-12-03 (as best-dialer-for-insurance-agents) |
 | 11 | Power dialer for cold calling: a setup guide for SDR teams | power-dialer-for-cold-calling | help:create-a-campaign, help:start-pause-resume-stop | in plan.md |
 | 12 | Parallel dialer for outreach: when it pays off | parallel-dialer-for-outreach | help:how-the-parallel-dialer-works | in plan.md |
 | 13 | Power dialer for HubSpot: dial and log calls without copy-paste | power-dialer-for-hubspot | crm:hubspot, auto-dialer | todo |
