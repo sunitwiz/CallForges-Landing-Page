@@ -258,7 +258,7 @@ Calling hours | Each lead is called only on the days and between the hours you s
 
 Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
 
-CRM call logging | HubSpot, Pipedrive, Attio, HighLevel and Clio, on Business and Scale.
+CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel and Clio, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
 
 Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
 
@@ -356,7 +356,7 @@ Calling hours | Each lead is called only on the days and between the hours you s
 
 Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
 
-CRM call logging | HubSpot, Pipedrive, Attio, HighLevel and Clio, on Business and Scale.
+CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel and Clio, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
 
 Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
 
@@ -554,7 +554,7 @@ Billed annually. $39 billed monthly.
 
 - IVR and routing by country or language
 
-- CRM call logging: HubSpot, Pipedrive, Attio, HighLevel, Clio
+- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio
 
 - 100 AI voice agent minutes per user, pooled, then $0.12 a minute
 
@@ -648,7 +648,9 @@ Integrations
 
 AI tools through the MCP server (Claude, ChatGPT, Cursor and others) | Included | Included | Included
 
-CRM call logging: HubSpot, Pipedrive, Attio, HighLevel, Clio | – | Included | Included
+Slack, Zapier, Google Workspace | Included | Included | Included
+
+HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio | – | Included | Included
 
 Admin & security
 

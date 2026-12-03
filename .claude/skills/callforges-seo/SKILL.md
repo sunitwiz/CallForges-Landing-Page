@@ -78,8 +78,9 @@ Console.
   `ai-agent.html` says "AI voice agent and AI receptionist" in its title, H1 and description, with $0.12 a minute
   and 100 minutes per user on Business.
 - **Integrations named on the site** (2026-12-03, B1 #1) are exactly HubSpot, Pipedrive, Attio, HighLevel and Clio.
-  Salesforce, Zoho, Slack, Zapier and Google Workspace came off `pricing.html` and `auto-dialer.html`; pricing now
-  lists "AI tools through the MCP server" linking `/for-agents`. Ask AI's own knowledge was fixed in app PR #443.
+  Salesforce, Zoho, Slack, Zapier and Google Workspace came off `pricing.html` and `auto-dialer.html` and were put back
+  the same day at the owner's word: they launch the week of 2026-12-03, so never remove them as unbuilt. Pricing also
+  lists "AI tools through the MCP server" linking `/for-agents`. App PR #443 (Ask AI) was closed for the same reason.
 - **Help center:** 23 articles plus the 3 CRM guides, on clean URLs (`/help/articles/<slug>`).
 - **Trust:**
   - `reliability.html`;
