@@ -2221,7 +2221,7 @@ Written by CallForges Support · Updated 31 October 2026
 
 - On callforges.com, click Start Free Trial. If you're on the sign-in page, click Create an account.
 
-- Fill in First name, Last name, Work email, Username, Password and Workspace name. The workspace is where your team, numbers and calls live, so most people use their company name.
+- Fill in First name, Last name, Work email and Password. There is no username to choose: you sign in later with your email and password. Your workspace, where your team, numbers and calls live, is named after you, for example "Jane's Workspace". Rename it any time in Settings → Company.
 
 - Click Create account.
 
@@ -3813,7 +3813,7 @@ On a paid plan, the invite dialog reminds you that each new user is a seat on yo
 
 - They open the link in the invite e-mail. The page reads Join and your workspace name.
 
-- New to CallForges: they enter their First name, Last name, Username and Password, and click Create account and join.
+- New to CallForges: they enter their First name, Last name and Password, and click Create account and join. They sign in later with the invited e-mail and that password.
 
 - Already have an account with that address: they click Sign in. If they are signed in with a different account, they click Sign out and continue first.
 

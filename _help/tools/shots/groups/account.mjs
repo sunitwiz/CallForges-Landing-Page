@@ -35,7 +35,7 @@ export const sessions = [{ opts: {}, shots: [
     await a.shot(a.out('start-your-free-trial-sign-up'), {
       crop: { t: 'Create your account', sel: 'h1,h2' }, extra: [{ t: 'Create account', sel: 'button' }], scrollTo: false,
       marks: [
-        { n: 2, spec: [{ label: 'First name' }, { label: 'Workspace name' }] },
+        { n: 2, spec: [{ label: 'First name' }, { label: 'Password' }] },
         { n: 3, spec: { t: 'Create account', sel: 'button' } },
       ],
     })
