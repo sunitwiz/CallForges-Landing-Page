@@ -782,7 +782,7 @@ LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/a
              ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
              ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
              ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary'),
-             ('For AI agents', 'for-agents.html', '/for-agents'),
+             ('For AI agents', 'mcp.html', '/mcp'), ('For AI agents', 'for-agents.html', '/for-agents'),
              ('Optional', 'contact.html', '/contact'), ('Optional', 'security.html', '/security'),
              ('Optional', 'reliability.html', '/reliability'),
              ('Optional', 'fair-usage.html', '/fair-usage'), ('Optional', 'terms.html', '/terms'),

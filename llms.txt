@@ -18,6 +18,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## For AI agents
 
+- [CallForges MCP: Your Phone System in Claude and ChatGPT](https://callforges.com/mcp): With the CallForges MCP server, make calls, run power and parallel dialer campaigns, set up your AI voice agent and send texts from Claude and ChatGPT.
 - [For AI agents](https://callforges.com/for-agents): Read about CallForges as plain text, or connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your workspace through the CallForges MCP server.
 - [MCP server](https://api.callforges.com/mcp): the MCP endpoint for AI tools; setup is on the For AI agents page.
 

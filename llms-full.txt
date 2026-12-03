@@ -36,6 +36,8 @@ The power dialer calls one lead at a time; the parallel dialer rings up to 5 at 
 
 An AI summary of the call, synced to your CRM.
 
+Ask Claude or ChatGPT about any call, or have it run your calls and campaigns: what you can do with CallForges MCP.
+
 ### Never miss a call.
 
 Picks up at midnight. Answers from your docs and books the callback for morning.
@@ -1368,6 +1370,178 @@ Want to see these on real calls? CallForges has both dialers and two-way texting
 
 ---
 
+URL: https://callforges.com/mcp
+
+# Run your phone system from Claude and ChatGPT.
+
+With the CallForges MCP server you make calls, run power and parallel dialer campaigns, set up your AI voice agent, send texts, manage numbers and read every call from Claude, ChatGPT and other AI tools. MCP (Model Context Protocol) is the open standard AI tools use to connect to other software.
+
+Included on Starter, Business and Scale · from $15 per user a month, billed annually 14-day free trial, no card to start · AI tools start with your plan
+
+## All of CallForges, from the chat.
+
+Ask in plain words. The assistant does the work, or opens CallForges at the right screen in a new window, where you finish after signing in.
+
+### Calls
+
+Yes, make calls from the chat. Ask for a call and the CallForges dialer opens in a new window: sign in once and dial from your business number. Then ask about any call: find calls by person, number or outcome, read the transcripts of recorded calls, get daily totals such as connected calls and talk time, and catch up on every missed call and voicemail.
+
+### Power and parallel dialer campaigns
+
+Yes, build and run dialer campaigns. Paste a list or use your CRM contacts, and the assistant builds a power dialer or parallel dialer campaign with your number, calling hours and leads. It adds leads, opens the campaign in CallForges for you to click Start Campaign, and reports its status, results by rep and the leads still waiting. The parallel dialer rings up to 5 leads at once.
+
+### AI voice agent
+
+Yes, set up your AI voice agent. Tell the assistant what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call: the outcome, a summary and the caller's answers.
+
+### Texts
+
+Yes, send texts from the chat. The assistant shows you a preview first: the number it goes from, who gets it, the exact text and how many texts it counts as. After your yes it sends the text or schedules it. It also works your shared Inbox with you: read conversations, assign them, close them and reopen them.
+
+### Phone numbers
+
+Yes, find and buy numbers. Ask for a number by country, type or area code: the assistant finds the options and their prices, and CallForges opens on the purchase in a new window for you to buy the one you pick. It also shows each number's call stats, follows the port of your own numbers, and checks each number's registration with the carriers.
+
+### Call routing
+
+Yes, change your call routing. Business hours, IVR menus, holidays and ring order: describe the change, and the assistant edits the number's call workflow as a draft, tells you what will change, and publishes it after your yes.
+
+### Contacts and lists
+
+Yes, keep your contacts in order. Search, add and edit contacts, see each contact's history with your team, build lists, and add people to a list or take them off it, ready for your next campaign.
+
+### CRM
+
+Yes, work with your CRM. Log calls to HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel or Clio, past calls included, retry any call that failed to log, and import your CRM contacts into a list. CRMs come with Business and Scale; Slack, Zapier and Google Workspace with every plan.
+
+### Analytics
+
+Yes, get your numbers in seconds. Ask for today's calls, answer rates and talk time, your team's results, a campaign's analysis by rep and outcome, or how each phone number and your texting are doing. The assistant reads the same dashboards you see in the app.
+
+### Billing and team
+
+Yes, check billing and your team. See your credits, usage and invoices, and your users, teams and roles. To top up, change your plan, invite someone or change a role, the assistant opens that screen in CallForges in a new window, and you finish there after signing in.
+
+For developers: the server is `https://api.callforges.com/mcp`, with tools such as `search_calls`, `get_call_transcript`, `create_campaign`, `preview_text`, `send_text`, `publish_workflow` and `log_past_calls_to_crm`. Keys and code samples are on For AI agents.
+
+## Your AI tools, connected.
+
+- Claude Claude.ai and the desktop app, as a custom connector that signs in.
+
+- ChatGPT A custom MCP server that signs in with your CallForges account.
+
+- Claude Code One command with your key.
+
+- Cursor Your key in mcp.json.
+
+- VS Code Your key in.vscode/mcp.json.
+
+- n8n Your automations work in CallForges through MCP.
+
+- Any MCP client The Server URL with sign-in, or the Key URL with a key.
+
+- Setup for each tool URLs, keys and code samples.
+
+## Connect in three steps.
+
+### Copy the Server URL
+
+In CallForges, open Settings → MCP access and copy the Server URL: `https://api.callforges.com/mcp`
+
+### Add a custom connector
+
+In Claude, add a custom connector; in ChatGPT, add a custom MCP server. Paste the Server URL.
+
+### Sign in and pick your workspace
+
+Sign in with CallForges, pick your workspace and click Approve. Then ask your first question.
+
+You need the Connect AI tools (MCP) permission, which owners and admins have by default, and a paid plan: AI tools come with Starter, Business and Scale (pricing). For Cursor, VS Code or Claude Code, create a key instead: keys and code editors. How to connect Claude or ChatGPT to your business phone system has every click.
+
+## Safe by design.
+
+You stay in charge of every change the assistant makes.
+
+- It works as you, within your role, and a change to your role applies to it at once.
+
+- It shows you a preview of every text and sends it after your yes.
+
+- It asks you before it publishes a change to your call routing.
+
+- Every action shows in Settings → Activity with an MCP badge and the tool's name.
+
+- Disconnect an app or revoke a key in Settings → MCP access at any time.
+
+## Ten prompts to start with.
+
+Type them as they are, with your own names and numbers.
+
+- Calls “Call Dana Lee at Northside Roofing.” The CallForges dialer opens in a new window, and you dial from your business number.
+
+- Calls “Who called us yesterday that we missed, and what did they want?” It finds the missed calls and voicemails and reads their transcripts.
+
+- Campaign “Make a power dialer campaign from these 40 people, from our Chicago number, weekdays 9 to 5.” It adds the contacts, makes the list and builds the campaign, ready to start.
+
+- Campaign “How is Q4 renewals going, and who's left to call?” It reads the campaign's status, the results by rep and the leads still waiting.
+
+- AI agent “Put our AI agent on the main line after 6pm.” It edits the call routing, shows you the change and publishes it after your yes.
+
+- AI agent “What did the AI agent find out on today's calls?” It reads each call's outcome, summary and the caller's answers.
+
+- Texts “Reply to everyone who texted today: Thanks, we'll call you back by 3pm.” It previews each text and sends it after your yes.
+
+- Numbers “Get us a local number with a 512 area code.” It finds the options and prices, and CallForges opens for you to buy the one you pick.
+
+- Routing “We're closed on December 24 and 25: send calls to voicemail.” It adds the holidays to your call routing and publishes after your yes.
+
+- Reports “How many calls did each rep connect this week, and what did calls cost this month?” It reads your call stats and your credit usage.
+
+## MCP questions.
+
+### Can Claude make phone calls?
+
+Yes. Connected to CallForges, Claude opens the CallForges dialer in a new window when you ask for a call, and you dial from your business number after signing in once. Each call lands in your call history with its recording and transcript, and Claude reads it back to you afterwards.
+
+### Can ChatGPT run my dialer?
+
+Yes. Connected to CallForges, ChatGPT builds power and parallel dialer campaigns from a pasted list or your CRM contacts, adds leads, opens the campaign in CallForges for you to start, and reports its status and results while you call. Changes from ChatGPT need a ChatGPT plan with full MCP access, which the ChatGPT help center lists as Business and Enterprise/Edu (checked 3 December 2026).
+
+### Can AI set up my AI voice agent?
+
+Yes. Tell Claude or ChatGPT what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It then puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call. The agent costs $0.12 a minute, with 100 minutes per user included on Business and 250 on Scale.
+
+### Can Claude buy a phone number?
+
+Yes. Tell Claude the country, type or area code you want: it finds the options and their monthly prices, then opens CallForges on the purchase in a new window, where you buy the number you pick after signing in. Numbers come in 56 countries and territories from $5 a month, and every user gets one free local US, UK, Canada or Australia number.
+
+### Which AI tools work with CallForges?
+
+Claude, ChatGPT, Claude Code, Cursor, VS Code, n8n and any other MCP client work with CallForges. Claude and ChatGPT sign in with your CallForges account through the Server URL, and code editors use a key with the Key URL, as For AI agents shows.
+
+### Is it safe?
+
+Yes. The assistant works as you and does what your role in CallForges allows. It shows you every text before it goes out and asks before it publishes call routing, every change it makes appears in Settings → Activity with an MCP badge, and you can disconnect it or revoke its key in Settings → MCP access at any time.
+
+### What does it cost?
+
+AI tools cost nothing extra: they're included on every CallForges plan, Starter $15, Business $29 and Scale $45 per user a month billed annually ($19, $39 and $59 billed monthly), with no seat minimum. What the assistant does is billed as in the app, so texts and calls beyond your free minutes come from your credits. The 14-day free trial needs no card, and AI tools start with your plan. See pricing.
+
+## MCP guides.
+
+- Can Claude or ChatGPT make phone calls for you?
+
+- How to connect Claude or ChatGPT to your phone system
+
+- Build a power dialer campaign with Claude
+
+- For AI agents: URLs, keys and code samples
+
+## Your phone system, one message away.
+
+Start a 14-day free trial with no card. AI tools come with your plan, from $15 per user a month, billed annually.
+
+---
+
 URL: https://callforges.com/for-agents
 
 # CallForges for AI agents
@@ -1375,6 +1549,8 @@ URL: https://callforges.com/for-agents
 Last updated: 3 December 2026
 
 Two things live here. AI assistants can read about CallForges as plain text. And you can connect your own AI tool to your CallForges workspace, so it can look things up and do work for you.
+
+Everything you can do from Claude, ChatGPT and other AI tools, area by area with example prompts, is on CallForges MCP: what you can do.
 
 ## 1. Read about CallForges
 
@@ -1459,7 +1635,7 @@ Click Revoke next to a key to stop it at any time.
 
 - Read & write can also create and edit contacts, lists and campaigns, draft and publish call workflows, send texts and work your Inbox, log past calls to your CRM and import contacts from it.
 
-- Only in the app: starting, pausing and stopping a campaign, placing calls, buying or releasing numbers, billing changes, and inviting users or changing roles.
+- Everything else, from the chat too: ask to place a call, start, pause or stop a campaign, buy or release a number, top up or change your plan, or invite a user or change a role, and the AI tool opens CallForges at that screen in a new window, where you finish after signing in.
 
 ## 6. You stay in control
 
