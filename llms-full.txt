@@ -232,7 +232,7 @@ Load a list, pick power or parallel, and start talking. Free for 14 days, no car
 
 ---
 
-URL: https://callforges.com/parallel-dialer.html
+URL: https://callforges.com/parallel-dialer
 
 # Parallel dialer: ring up to 5 leads at once
 
@@ -330,7 +330,7 @@ Start a 14-day free trial with no card. The parallel dialer starts with your pla
 
 ---
 
-URL: https://callforges.com/power-dialer.html
+URL: https://callforges.com/power-dialer
 
 # Power dialer with voicemail drop
 
@@ -1136,7 +1136,7 @@ Two weeks. Your lists, your reps, your numbers.
 
 ---
 
-URL: https://callforges.com/glossary.html
+URL: https://callforges.com/glossary
 
 # Calling and texting glossary
 

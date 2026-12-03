@@ -777,11 +777,11 @@ end = sm.index('</urlset>')
 open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 
 LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer'),
-             ('Product', 'parallel-dialer.html', '/parallel-dialer.html'),
-             ('Product', 'power-dialer.html', '/power-dialer.html'),
+             ('Product', 'parallel-dialer.html', '/parallel-dialer'),
+             ('Product', 'power-dialer.html', '/power-dialer'),
              ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
              ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
-             ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary.html'),
+             ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary'),
              ('For AI agents', 'for-agents.html', '/for-agents'),
              ('Optional', 'contact.html', '/contact'), ('Optional', 'security.html', '/security'),
              ('Optional', 'reliability.html', '/reliability'),
