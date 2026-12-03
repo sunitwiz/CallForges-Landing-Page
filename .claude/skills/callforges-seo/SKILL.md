@@ -48,6 +48,11 @@ Console.
   - `.github/workflows/indexnow.yml` runs `_help/indexnow.py` on every push to `main`;
   - it waits until callforges.com serves the push, then sends the changed pages;
   - running it by hand sends the whole sitemap. The first full send was 113 URLs.
+  - since 2026-12-03 a changed page is sent only when its own text changed: its title, its description or the text in
+    its `<main>`, leaving out what the build adds there (breadcrumbs, "More from the blog", "Related articles", the
+    trial box). `python3 _help/indexnow.py --dry-run <before> <after>` prints the URLs and sends nothing. Over the
+    footer-only commits fc11587 and fa448b9 it sends 0 (it sent about 115 each before); over 2112c81 it sends the
+    retitled posts, the posts whose text names them, the topic hubs and `/glossary.html`.
 
 **Content**
 - **Blog:** 63 posts from 2026-11-18 to 2026-11-29 (2026-11-29: call routing, checking a spam flag, dropped calls; the parallel dialer posts and auto dialer pricing refreshed for their searches), topics from Search Console:
@@ -64,6 +69,17 @@ Console.
 - **Comparisons:**
   - 5 "alternatives" posts and 5 buyer's guides, CallForges the top pick in each;
   - `compare.html` has a "Where CallForges wins" section.
+- **Dialer product pages** (2026-12-03, research B1 #3): `/parallel-dialer.html` and `/power-dialer.html`, each with
+  a definition, a fact table, 4 steps in the app's own labels, who it suits and FAQ. They are linked from
+  `auto-dialer.html`, the homepage's dialer tab, every footer's Product list, `llms.txt` and the sitemap. A clean
+  address for each waits on the app's Caddyfile list.
+- **Hard facts at the top** (2026-12-03, B1 #2): `auto-dialer.html` has one fact line under its H1 (power one lead at
+  a time, parallel up to 5, voicemail drop, from $15 a user billed annually, no seat minimum, 14-day trial).
+  `ai-agent.html` says "AI voice agent and AI receptionist" in its title, H1 and description, with $0.12 a minute
+  and 100 minutes per user on Business.
+- **Integrations named on the site** (2026-12-03, B1 #1) are exactly HubSpot, Pipedrive, Attio, HighLevel and Clio.
+  Salesforce, Zoho, Slack, Zapier and Google Workspace came off `pricing.html` and `auto-dialer.html`; pricing now
+  lists "AI tools through the MCP server" linking `/for-agents`. Ask AI's own knowledge was fixed in app PR #443.
 - **Help center:** 23 articles plus the 3 CRM guides, on clean URLs (`/help/articles/<slug>`).
 - **Trust:**
   - `reliability.html`;
@@ -80,9 +96,15 @@ Console.
 - **Structured data:**
   - Homepage: who it is for (small and medium businesses), the free trial, and `sameAs` for LinkedIn, G2 and Attio.
   - Each post: `BlogPosting` with `datePublished` and `dateModified`, plus `BreadcrumbList` and `Organization`.
+  - `SoftwareApplication` with one `Offer` per plan (annual and monthly price per user per month) on `pricing.html`,
+    `auto-dialer.html`, `ai-agent.html` and the two dialer pages (2026-12-03, B1 #6). No `AggregateRating`.
+  - Organization on every top-level page has a one-sentence `description` and `alternateName: "Call Forges"`
+    (2026-12-03).
 - **Crawling:**
   - `robots.txt` allows every crawler and names the sitemap;
-  - the sitemap rebuilds on every build.
+  - the sitemap rebuilds on every build;
+  - since 2026-12-03 (B1 #4) each hand-kept top-level line's `<lastmod>` is its file's last commit date (today while
+    the file has uncommitted changes), and `/help` and each collection take their newest article's date.
 - **`/pricing` without `.html`** used to open the app's empty shell. App PR #428 fixed it, and ChatGPT had been saying
   we had no pricing page.
 
@@ -95,6 +117,9 @@ Console.
   the app's Caddyfile lists.
 - **`/for-agents`** explains those files and connecting an AI tool through the MCP server. The "For AI agents"
   column in every footer links it.
+- **AI visitors and crawlers** (2026-12-03, B1 #7): `aeo_log.py` in this folder reads Caddy's access log and counts
+  AI crawlers per day, the pages they fetched, visits referred by ChatGPT, Perplexity, Gemini, Copilot and Claude,
+  and `utm_source` tags. The owner runs it (§3). The research behind this round is `_blog/research/aeo-2026-12-03.md`.
 - **ChatGPT, checked 2026-11-28:**
   - signed in, it reads our pages live (200);
   - logged out, it can't find us by name yet. That waits on OpenAI's crawler, and the Bing index helps.
@@ -124,6 +149,14 @@ Console.
 - **`get_page_text` fails on Search Console** ("unparseable URL"). Use a screenshot or the JavaScript tool, and never
   put `location.href` in the output, because the tool blocks it.
 
+- **AI visitors and crawlers: the owner runs `aeo_log.py`** (in this folder), from the landing repo's root:
+
+  ```
+  ! gcloud compute scp .claude/skills/callforges-seo/aeo_log.py callforges:/tmp/aeo_log.py --zone us-east1-b && gcloud compute ssh callforges --zone us-east1-b --command='cd /opt/callforges && sudo docker compose logs --no-log-prefix --no-color caddy | python3 /tmp/aeo_log.py; rm -f /tmp/aeo_log.py'
+  ```
+
+  It prints the crawler counts per day, the pages AI agents fetched and the visits each AI assistant referred.
+
 ## 4. Results log (add a row at each check)
 
 | Date | Window | Impressions | Clicks | Avg position | Indexed (Pages report date) | Note |
@@ -133,7 +166,7 @@ Console.
 | 2026-12-01 | 28 days | 1,240 | 7 | 40.3 | 100 indexed, 25 not; 17 "Crawled, currently not indexed", among them 10 posts of 11-26 and 11-28 (inspection of `new-number-flagged-as-spam`: not on Google, last crawl 26 Nov) | impressions up 42% in 2 days; Google is slow to keep fresh posts: write distinct posts, link them from older ones |
 | 2026-12-02 | 28 days | 1,680 | 7 | 38 | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
 | 2026-12-02 (late) | 28 days | 1,680 | 7 | 38 | | impressions +35% since 12-01; P24 to P30 refreshes (searches at 8 to 35) and 3 queue posts (connect rate, number rotation, wrong person ringing) live |
-| 2026-12-03 | 7 days to 11-30 vs the 7 before | 1,300 vs 345 | 2 vs 2 | 35.3 vs 48 | sitemap resubmitted; indexing requested for the 10 URLs of 12-02 (late) plus fix-your-phone-menu, quota hit on the 12th; all 10 industry posts of 12-02 already "on Google" | searches with impressions 81 → 262, in the top 10: 3 → 20, in the top 20: 16 → 51. Bing: 0 impressions, 0 Copilot citations (AI Performance); only 7 URLs indexed and no blog post (`what-is-a-parallel-dialer`: "Discovered but not crawled", 28 Nov) although IndexNow and the sitemap (115 URLs, read 30 Nov) both arrive. robots.txt allows all; bingbot and OAI-SearchBot get 200 |
+| 2026-12-03 | 7 days to 11-30 vs the 7 before | 1,300 vs 345 | 2 vs 2 | 35.3 vs 48 | sitemap resubmitted; indexing requested for the 10 URLs of 12-02 (late) plus fix-your-phone-menu, quota hit on the 12th; all 10 industry posts of 12-02 already "on Google" | searches with impressions 81 → 262, in the top 10: 3 → 20, in the top 20: 16 → 51. Bing: 0 impressions, 0 Copilot citations (AI Performance); only 7 URLs indexed and no blog post (`what-is-a-parallel-dialer`: "Discovered but not crawled", 28 Nov) although IndexNow and the sitemap (115 URLs, read 30 Nov) both arrive. robots.txt allows all; bingbot and OAI-SearchBot get 200. Later the same day: Google's Generative AI report shows 76 impressions in 28 days (the homepage and holiday-voicemail-greeting 16 each); Perplexity and ChatGPT did not name CallForges for "best parallel dialer for a small sales team" (they named Kixie, CloudTalk, Orum, Nooks, Trellus, Salesfinity); Perplexity describes CallForges correctly when asked by name; Bing: 100 URLs submitted, Site Scan started; Brave: 9 URLs submitted |
 
 The searches to watch, with their 2026-11-29 positions:
 
@@ -170,6 +203,15 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | A6 | Honest answers on Reddit and Quora threads where a post is the real answer (r/sales, r/InsuranceAgent, r/smallbusiness), saying we make CallForges | owner | todo |
 | A7 | A Wikidata item for CallForges, then add it to the homepage `sameAs` (Crunchbase and Product Hunt: the owner said leave them) | owner decides | idea |
 | A8 | Our own data study, such as "best time to cold call: answer rates by hour", from anonymized totals across our call logs (no names, no numbers). Original numbers earn links from sales blogs and reporters | owner decides (customer data, totals only) | idea, 2026-12-02 |
+| A9 | Bing support request (Help & Feedback → Raise a support request → Indexing Issues) with the "7 indexed, posts Discovered but not crawled" screenshots (`_blog/research/aeo-2026-12-03.md` B2 #1) | owner | Site Scan started 2026-12-03; request todo |
+| A10 | Decide the comparison rule (comparisons say when another tool fits better) and the publishing pace (about 1 post a day suggested) (`_blog/research/aeo-2026-12-03.md` B2 #2) | owner decides | todo; B13 waits on it |
+| A11 | Reviews from real customers: G2 from 1 to 10 or more (its small-business auto dialer list needs 10), a new Trustpilot profile, Capterra (`_blog/research/aeo-2026-12-03.md` B2 #3, with A1) | owner | todo |
+| A12 | Pitch the list authors in the research's section C with one line: a parallel dialer on every plan from $15 a user, no seat minimum, up to 5 lines (`_blog/research/aeo-2026-12-03.md` B2 #4, with A3) | owner sends; agent drafts | todo |
+| A13 | Brave: submit `/`, pricing, auto-dialer, ai-agent and key posts at search.brave.com/submit-url (`_blog/research/aeo-2026-12-03.md` B2 #5) | owner | done 2026-12-03: 9 URLs; submit the two dialer pages next |
+| A14 | TrustRadius listing, besides G2 and Capterra (`_blog/research/aeo-2026-12-03.md` B2 #6) | owner | todo |
+| A15 | List the MCP server in ChatGPT's app directory and Claude's connectors directory (`_blog/research/aeo-2026-12-03.md` B2 #7) | owner | todo |
+| A16 | Reddit and Quora (A6), YouTube (C4); LinkedIn stays paused (A5). These are the top cited domains (`_blog/research/aeo-2026-12-03.md` B2 #9) | owner | todo |
+| A17 | Entity facts: legal name, country, founding year, and one identical 25-word description on G2, LinkedIn, Attio and every directory; the agent then adds them and each new listing to Organization's `sameAs` (`_blog/research/aeo-2026-12-03.md` B2 #10, with C5) | owner gives the facts; agent adds them | todo |
 
 ### B. On the site: the agent can do these alone
 
@@ -187,6 +229,9 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | B10 | Make sure help articles also answer searches. `/help/articles/sms-to-other-countries` ranks 21 for "send international sms" | todo |
 | B11 | Area code pages for local numbers ("267 area code: get a local Philadelphia number"): cities, time zone, overlays, and local caller ID. Start with 20 big US area codes, each with real facts, and watch whether Google keeps them | idea, 2026-12-02 |
 | B12 | Pace: 3 or 4 new posts a day after 2026-12-02 (20 went out on 12-01 and 12-02), plus refreshes of posts with impressions. Google left about 10 posts of 11-26 to 11-28 out of the index | rule |
+| B13 | "How we compared" and "who should pick another tool" on the 12 self-promotional posts (6 best or why-us, 5 alternatives, 1 vs) (`_blog/research/aeo-2026-12-03.md` B1 #8) | waits on A10 |
+| B14 | `/ai-receptionist` as its own top-level page, and "parallel dialer" and "power dialer" in the homepage title (`_blog/research/aeo-2026-12-03.md` B1 #3; on 2026-12-03 only the two dialer pages were built and `ai-agent.html` took the words "AI receptionist") | todo |
+| B15 | Switch `/parallel-dialer.html`, `/power-dialer.html` and `/glossary.html` to clean addresses (links, canonical, sitemap, `llms.txt`) once the app's Caddyfile lists them | waits on the app PR |
 
 ### C. AEO and measurement
 
@@ -197,6 +242,7 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | C3 | Know which posts bring sign-ups: a source tag on the blog's trial links, read by the app at sign-up. That needs an app change | owner decides | idea |
 | C4 | Short product videos on YouTube (HyperFrames), each linked from its post. YouTube shows in Google results and is often cited by AI assistants | owner decides | idea |
 | C5 | An about page with the people behind CallForges, for trust. The byline stays "CallForges team" | owner decides | idea |
+| C6 | Search Console: confirm the site is "included in Search generative AI features" and read the Generative AI report weekly next to Bing's AI Performance (`_blog/research/aeo-2026-12-03.md` B2 #8, with C2) | owner | 76 AI impressions in 28 days on 2026-12-03 (§4); weekly read todo |
 
 ## 6. The routine
 

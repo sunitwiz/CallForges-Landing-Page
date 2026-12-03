@@ -7,6 +7,7 @@ footer; the help pages add an "Ask AI" link to that nav, to /help#ask. The assis
 (help/assistant.js): the question box, the conversation and the "Talk to a person" form, all in the page.
 It also builds the blog (blog.html, blog/<slug>.html) from _blog/src/<slug>.html, with the plain site nav, and a
 hub page per blog topic plus one by industry (blog/topics/<topic>.html)."""
+import datetime
 import html
 import json
 import os
@@ -740,10 +741,34 @@ for h in HUBS:
           + f'<div class="collection-head hub-head"><h1>{html.escape(h["h1"])}</h1><p>{html.escape(h["intro"])}</p></div>\n'
           + groups + TRY + '</div>\n</main>' + body_end)
 
+TODAY = datetime.date.today().isoformat()
+
+
+def git_lastmod(rel):
+    """The day a top-level page last changed: today while it has uncommitted changes, else its last commit's date."""
+    def git(*args):
+        return subprocess.run(['git', *args, '--', rel], cwd=REPO, capture_output=True, text=True).stdout.strip()
+    try:
+        dirty, last = git('status', '--porcelain'), git('log', '-1', '--format=%cs')
+    except OSError:
+        return None
+    return TODAY if dirty or not last else last
+
+
+def true_lastmod(line):
+    m = re.search(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', line)
+    if not m:
+        return line
+    path = m.group(1)[len(SITE):].strip('/') or 'index'
+    rel = path if path.endswith('.html') else path + '.html'
+    day = git_lastmod(rel) if os.path.isfile(os.path.join(REPO, rel)) else None
+    return line.replace(f'<lastmod>{m.group(2)}</lastmod>', f'<lastmod>{day}</lastmod>') if day else line
+
+
 sm_path = os.path.join(REPO, 'sitemap.xml')
-sm = [ln for ln in open(sm_path).read().splitlines() if 'callforges.com/help' not in ln and 'callforges.com/blog' not in ln]
-urls = [f'  <url><loc>{SITE}/help</loc><lastmod>2026-10-31</lastmod><priority>0.6</priority></url>']
-urls += [f'  <url><loc>{SITE}/help/collections/{c["slug"]}</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>' for c in LISTED]
+sm = [true_lastmod(ln) for ln in open(sm_path).read().splitlines() if 'callforges.com/help' not in ln and 'callforges.com/blog' not in ln]
+urls = [f'  <url><loc>{SITE}/help</loc><lastmod>{max(a["iso"] for a in ARTICLES)}</lastmod><priority>0.6</priority></url>']
+urls += [f'  <url><loc>{SITE}/help/collections/{c["slug"]}</loc><lastmod>{max(a["iso"] for a in IN_COLL[c["slug"]])}</lastmod><priority>0.5</priority></url>' for c in LISTED]
 urls += [f'  <url><loc>{SITE}/help/articles/{a["slug"]}</loc><lastmod>{a["iso"]}</lastmod><priority>0.5</priority></url>' for a in ARTICLES]
 urls += [f'  <url><loc>{SITE}/blog</loc><lastmod>{POSTS[0]["iso"]}</lastmod><priority>0.6</priority></url>'] if POSTS else []
 urls += [f'  <url><loc>{SITE}/blog/topics/{h["slug"]}</loc><lastmod>{max(p["mod"] for p in h["posts"])}</lastmod><priority>0.6</priority></url>' for h in HUBS]
@@ -752,6 +777,8 @@ end = sm.index('</urlset>')
 open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 
 LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer'),
+             ('Product', 'parallel-dialer.html', '/parallel-dialer.html'),
+             ('Product', 'power-dialer.html', '/power-dialer.html'),
              ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
              ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
              ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary.html'),

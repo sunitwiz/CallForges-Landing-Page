@@ -30,6 +30,8 @@ Register your business once in the Compliance center. Your US calls go out verif
 
 One contact after another. Voicemails dropped for you.
 
+The power dialer calls one lead at a time; the parallel dialer rings up to 5 at once.
+
 ### Calls, written down.
 
 An AI summary of the call, synced to your CRM.
@@ -128,6 +130,8 @@ URL: https://callforges.com/auto-dialer
 
 # Dial less. Talk more.
 
+Power dialer: one lead at a time. Parallel dialer: up to 5 leads at once. Voicemail drop on both. On every plan from $15 per user a month, billed annually, with no seat minimum. 14-day free trial, no card to start; campaigns start with your plan.
+
 CallForges rings your list from a local number, inside each contact's working hours. Call one contact after another, or several at once, and the next call is already ringing when you hang up.
 
 14-day free trial · No card to start Campaigns start with your plan, from $15 per user a month, billed annually
@@ -142,7 +146,7 @@ Best for outreach blocks, event follow-ups and big lists.
 
 ### Ring several. Talk to one.
 
-The dialer rings several contacts at the same time and connects you to the first person who answers.
+The dialer rings up to 5 contacts at the same time and connects you to the first person who answers.
 
 Best for large lists where most calls go unanswered.
 
@@ -176,6 +180,8 @@ Every call recorded. Scorecards and wallboards on Scale.
 
 Calls, outcomes and AI summaries land on the right contact, so reps never copy notes between tabs.
 
+CRM call logging comes with Business and Scale. AI tools such as Claude and ChatGPT connect to your workspace through our MCP server.
+
 Coming from another dialer? Import your lists from CSV or your CRM. We port your numbers for you, including during the trial; a US number costs $10 to port.
 
 ## Dialer questions.
@@ -186,7 +192,7 @@ An auto dialer calls the numbers on your list for you. In CallForges, a rep star
 
 ### What's the difference between power and parallel dialing?
 
-Power dialing rings one contact at a time and calls the next as soon as the last call ends. Parallel dialing rings several contacts at once and connects you to the first person who answers.
+Power dialing rings one contact at a time and calls the next as soon as the last call ends. Parallel dialing rings up to 5 contacts at once and connects you to the first person who answers. See the power dialer and the parallel dialer.
 
 ### Which plans include the auto dialer?
 
@@ -226,13 +232,211 @@ Load a list, pick power or parallel, and start talking. Free for 14 days, no car
 
 ---
 
+URL: https://callforges.com/parallel-dialer.html
+
+# Parallel dialer: ring up to 5 leads at once
+
+A parallel dialer rings several phone numbers at the same time for one rep and connects the rep to the first person who answers. The CallForges parallel dialer rings up to 5 leads from your campaign at once, puts you through to whoever picks up first and hangs up the other lines.
+
+## At a glance
+
+Leads ringing at once | Up to 5. You choose the number for each campaign.
+
+Who gets through | The first person who answers. The other lines hang up at once.
+
+Plans and price | Every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+Seat minimum | None. Start with one seat.
+
+Free trial | 14 days, no card to start. The trial covers calls and numbers; campaigns, the parallel dialer included, start with your plan.
+
+Voicemail drop | Yes. Pick a recorded message, and it plays when an answering machine picks up while the dialer moves on.
+
+Call recording | Included on every plan. Turn it on for every call in the campaign.
+
+Calling hours | Each lead is called only on the days and between the hours you set, in the lead's own time zone.
+
+Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
+
+CRM call logging | HubSpot, Pipedrive, Attio, HighLevel and Clio, on Business and Scale.
+
+Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
+
+Where it runs | In the CallForges web app, through your browser's microphone. One user runs a parallel campaign at a time.
+
+## How it works
+
+- In Campaigns, click Create campaign, choose Parallel Dialer under Dialer Type, and set Number of parallel calls, Re-dial cancelled leads and, if you like, a Voicemail drop.
+
+- Pick the number your leads see under Call Via, add leads with Select a list or Upload leads (a CSV file), and click Create Campaign.
+
+- Click Start Campaign. Your own line connects first, then the next leads ring. The session bar shows how many lines are live, such as 3/3 lines, and a line that ends unanswered is replaced by the next lead.
+
+- The first person who answers is put through to you and their contact page opens. After the call, log the outcome in the post-call form; the next round starts when Next call in N secs runs out. Pause offers Pause now or Pause after this round.
+
+Every setting is explained in the help article How the parallel dialer works.
+
+## Who it suits
+
+Sales reps and small teams working big cold or aged lists, where most calls ring out or reach voicemail and the goal is more conversations an hour. One user dials a parallel campaign at a time, so each rep works their own campaign.
+
+Pick the power dialer instead for warm leads, booked callbacks and short lists. A parallel dialer hangs up on anyone who answers after the first person, and on a lead you paid for, that costs more than the waiting it saves. See the CallForges power dialer.
+
+## Questions
+
+### How many lines does the CallForges parallel dialer ring at once?
+
+The CallForges parallel dialer rings up to 5 leads at once for one rep. You choose the number for each campaign; we'd start at two lines and add one when the rep is used to calls arriving back to back.
+
+### Which CallForges plans include the parallel dialer?
+
+Every CallForges plan includes the parallel dialer, from Starter at $15 per user a month billed annually ($19 billed monthly), with no seat minimum. Business ($29) and Scale ($45) add more free minutes and call logging in your CRM. See pricing.
+
+### Can I use the parallel dialer in the free trial?
+
+The CallForges free trial lasts 14 days and needs no card, but it covers calls and numbers only: campaigns, the parallel dialer included, start when you choose a plan. You can get your number and start porting your own numbers during the trial.
+
+### What happens to the leads the parallel dialer hangs up on?
+
+When another lead answers first, the CallForges parallel dialer hangs up the other ringing lines and marks those leads Cancelled. If Re-dial cancelled leads is set above Never, the default, a cancelled lead goes back to the bottom of the list and is called again.
+
+### Does the parallel dialer leave voicemails?
+
+Yes. The CallForges parallel dialer plays your recorded voicemail drop when an answering machine picks up, then moves on, as long as Auto machine detection is on in Settings. With it off, an answering machine counts as an answer and is put through to you.
+
+### Is a parallel dialer the same as a predictive dialer?
+
+No. A parallel dialer rings a set number of leads for one rep who is already on the line, while a predictive dialer rings more numbers than there are free agents and guesses when one will be ready. Both terms are in our glossary.
+
+## Learn more
+
+- Parallel dialer: what it is and how parallel dialing works
+
+- How to set up a parallel dialer: lines, lists and pausing
+
+- Power dialer vs parallel dialer: which should you use?
+
+- Parallel dialing burning your numbers and your list
+
+- Help center: How the parallel dialer works
+
+- Help center: Create a campaign
+
+- Help center: Start, pause, resume or stop a campaign
+
+## Talk to the ones who answer.
+
+Start a 14-day free trial with no card. The parallel dialer starts with your plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/power-dialer.html
+
+# Power dialer with voicemail drop
+
+A power dialer calls the leads on a list one at a time and rings the next lead as soon as the last call is done, so the rep never dials by hand. The CallForges power dialer works down your campaign from the top, waits a short countdown you control between calls, and drops a recorded voicemail in one click.
+
+## At a glance
+
+Leads ringing at once | One. The next lead rings when you finish the call and a short countdown.
+
+Time between calls | You set a wrap-up time and a cooldown for each campaign. Skip the countdown, add 10 seconds, or turn off auto-advance and place each call yourself.
+
+Plans and price | Every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+Seat minimum | None. Start with one seat.
+
+Free trial | 14 days, no card to start. The trial covers calls and numbers; campaigns, the power dialer included, start with your plan.
+
+Voicemail drop | Yes. At a voicemail box, pick one of your recorded messages and drop it in one click. It plays into the voicemail box and the dialer moves on.
+
+Call recording | Included on every plan. Record every call in the campaign, and pause or resume a recording during a call.
+
+Calling hours | Each lead is called only on the days and between the hours you set, in the lead's own time zone.
+
+Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
+
+CRM call logging | HubSpot, Pipedrive, Attio, HighLevel and Clio, on Business and Scale.
+
+Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
+
+Where it runs | In the CallForges web app, through your browser's microphone. Keep the tab open while you dial.
+
+## How it works
+
+- In Campaigns, click Create campaign and choose Power Dialer under Dialer Type. Pick the number your leads see under Call Via and set the Cooldown duration between two calls.
+
+- Add leads with Select a list or Upload leads (a CSV file), choose the Active Days, Start Time and End Time in the lead's local time, and click Create Campaign.
+
+- Click Start Campaign. The strip shows Power Dialing… while the lead at the top of the list rings, then Connected when they answer, and their contact page opens. At a voicemail box, Drop voicemail leaves your recorded message.
+
+- When the call ends, the strip shows Wrapping up… and Next call in … secs. Click Skip Cooldown to dial now, +10s for more time, or Log outcome to fill in the post-call form. The next lead rings when the countdown ends.
+
+The help articles Create a campaign and Start, pause, resume or stop a campaign cover every setting.
+
+## Who it suits
+
+Reps who call warm leads, follow-ups and callbacks, and any list where everyone who answers should reach a rep who's ready. One lead rings at a time, so nobody who picks up gets hung up on.
+
+Pick the parallel dialer instead for big cold lists where most calls ring out. It rings up to 5 leads at once and puts you through to the first who answers. See the CallForges parallel dialer.
+
+## Questions
+
+### What does the CallForges power dialer do?
+
+The CallForges power dialer calls the leads in a campaign one at a time, from the top of the list, and rings the next lead as soon as you finish a call and its countdown. Nobody dials by hand unless you turn auto-advance off.
+
+### Which CallForges plans include the power dialer?
+
+Every CallForges plan includes the power dialer with voicemail drop, from Starter at $15 per user a month billed annually ($19 billed monthly), with no seat minimum. Business ($29) and Scale ($45) add more free minutes and call logging in your CRM. See pricing.
+
+### Can I use the power dialer in the free trial?
+
+The CallForges free trial lasts 14 days and needs no card, but it covers calls and numbers only: campaigns, the power dialer included, start when you choose a plan. You can get your number and start porting your own numbers during the trial.
+
+### How does voicemail drop work with the power dialer?
+
+When a power dialer call reaches a voicemail box, you pick one of your recorded messages and click Drop voicemail; the message plays into the voicemail box and your side of the call ends. You record the messages once, in Settings under My voicemail.
+
+### Can I change the time between power dialer calls?
+
+Yes. Each power campaign has a wrap-up time and a cooldown between calls, and during the countdown you can skip it or add 10 seconds. Turn off auto-advance in the campaign's settings to place each call yourself.
+
+### Power dialer or parallel dialer: which should I use?
+
+Use the power dialer when every lead should reach a ready rep, such as warm leads and callbacks, and the parallel dialer when most calls on a big list go unanswered. Our guide power dialer vs parallel dialer compares them in detail.
+
+## Learn more
+
+- What is a power dialer?
+
+- Power dialer pricing: what a power dialer costs
+
+- Power dialer vs parallel dialer: which should you use?
+
+- Power dialer vs predictive dialer: what's the difference?
+
+- Campaign retry rules: when to call a lead back
+
+- Help center: Create a campaign
+
+- Help center: Start, pause, resume or stop a campaign
+
+- Help center: Place a call from the dialer
+
+## Hang up. It's ringing.
+
+Start a 14-day free trial with no card. The power dialer starts with your plan, from $15 per user a month, billed annually.
+
+---
+
 URL: https://callforges.com/ai-agent
 
-# Every call answered. Even at 3am.
+# AI voice agent and AI receptionist. Every call answered.
 
 When your team logs off, the CallForges agent picks up. It answers from your own help docs, in the caller's language, and books the callback for the morning.
 
-14-day free trial · No card to start 100 agent minutes per user on Business, then $0.12 a minute
+$0.12 a minute on Starter · 100 minutes per user on Business · 250 on Scale AI agents start with your plan · 14-day free trial, no card to start
 
 ## Live in three steps.
 
@@ -298,7 +502,7 @@ Per minute the agent spends on the call, at $0.12. Business includes 100 agent m
 
 ## Tonight's calls, answered.
 
-Add your help docs, pick your number, and let the agent take the night shift. Free for 14 days, no card to start.
+Add your help docs, pick your number, and let the agent take the night shift. Start a 14-day free trial with no card; AI agents start with your plan.
 
 ---
 
@@ -350,7 +554,7 @@ Billed annually. $39 billed monthly.
 
 - IVR and routing by country or language
 
-- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio
+- CRM call logging: HubSpot, Pipedrive, Attio, HighLevel, Clio
 
 - 100 AI voice agent minutes per user, pooled, then $0.12 a minute
 
@@ -442,9 +646,9 @@ Queue callbacks | – | Included | Included
 
 Integrations
 
-Slack, Zapier, Google Workspace | Included | Included | Included
+AI tools through the MCP server (Claude, ChatGPT, Cursor and others) | Included | Included | Included
 
-HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio | – | Included | Included
+CRM call logging: HubSpot, Pipedrive, Attio, HighLevel, Clio | – | Included | Included
 
 Admin & security
 

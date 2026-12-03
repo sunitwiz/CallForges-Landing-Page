@@ -7,8 +7,10 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 ## Product
 
 - [Cloud Dialer, Auto Dialer & AI Voice Agent](https://callforges.com/): CallForges is AI-first calling for small and medium-sized businesses, with an auto dialer, SMS and AI voice agents for sales and support reps.
-- [Auto Dialer](https://callforges.com/auto-dialer): The CallForges auto dialer calls your list from a local number in each contact's hours. Power and parallel dialing, voicemail drop and CRM sync from $15 per user.
-- [AI Voice Agent](https://callforges.com/ai-agent): The CallForges AI voice agent answers your line 24/7 in 30+ languages, from your own help docs, and books callbacks. 100 agent minutes per user on Business.
+- [Auto Dialer](https://callforges.com/auto-dialer): The CallForges auto dialer calls your list in each contact's hours: one lead at a time, or up to 5 at once, with voicemail drop. From $15 per user.
+- [Parallel Dialer: Ring Up to 5 Leads at Once](https://callforges.com/parallel-dialer.html): The CallForges parallel dialer rings up to 5 leads at once and connects you to the first who answers. Every plan from $15 per user, with no seat minimum.
+- [Power Dialer with Voicemail Drop](https://callforges.com/power-dialer.html): The CallForges power dialer calls your list one lead at a time, rings the next when you finish, and drops voicemails in one click. Every plan from $15 per user.
+- [AI Voice Agent and AI Receptionist](https://callforges.com/ai-agent): The CallForges AI voice agent is an AI receptionist that answers your line 24/7 in 30+ languages. $0.12 a minute, or 100 minutes per user on Business.
 - [Pricing](https://callforges.com/pricing): CallForges plans start at $15 per user with no seat minimum. 100 to 1,000 free minutes a month for calls to and from the US, UK, Australia and Canada.
 - [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Free auto dialer cost calculator. Enter your reps, dials and talk time to see seats, minutes, numbers and the total a month and a year on each plan.
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
