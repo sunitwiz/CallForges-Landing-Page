@@ -55,7 +55,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 ## Blog
 
 - [Build a power dialer campaign from a contact list with Claude](https://callforges.com/blog/power-dialer-campaign-with-claude): Paste a contact list into Claude and get a power dialer campaign ready in CallForges: contacts, list, caller number and calling hours. Then you press Start.
-- [Can Claude or ChatGPT make phone calls for you?](https://callforges.com/blog/can-claude-make-phone-calls): No. Connected to CallForges, Claude or ChatGPT builds your list and campaign and reads every call and transcript. A person presses Start and takes the calls.
+- [Can Claude or ChatGPT make phone calls for you? Yes](https://callforges.com/blog/can-claude-make-phone-calls): Yes. Connect CallForges to Claude or ChatGPT to make calls, run power and parallel dialer campaigns, send texts and read every transcript from the chat.
 - [How to connect Claude or ChatGPT to your business phone system](https://callforges.com/blog/connect-claude-chatgpt-to-phone-system): Copy the Server URL from CallForges settings, add it as a custom connector in Claude or ChatGPT, sign in and pick your workspace. Who can, and what to ask it.
 - [Calls ringing the wrong person? How to fix your call routing](https://callforges.com/blog/fix-wrong-person-ringing): Calls ring the wrong person when a number runs another call flow, edits aren't published or the right person was skipped. Find the cause and fix it.
 - [Should you rotate phone numbers to avoid spam labels?](https://callforges.com/blog/number-rotation-spam-labels): Rotating numbers hides your calling pattern until the new number earns the same label. What the FCC and Verizon say, what it costs, and what works instead.

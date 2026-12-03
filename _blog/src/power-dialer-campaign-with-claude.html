@@ -4,12 +4,12 @@ desc: Paste a contact list into Claude and get a power dialer campaign ready in 
 date: 2026-12-03
 kicker: Calling
 -->
-<p class="lead">Connect Claude to CallForges, paste your contacts and ask for a power dialer campaign. Claude adds the contacts and puts them on a list. Then it picks your caller number, checks whether the number is registered and creates the campaign as a draft. You open CallForges and press Start, and the calls ring your app. Say a rep is back from a trade show with 40 names and numbers in a spreadsheet: below is the whole path from that sheet to the first call, with what you type at each step and what Claude says back.</p>
+<p class="lead">Connect Claude to CallForges, paste your contacts and ask for a power dialer campaign. Claude adds the contacts and puts them on a list. Then it picks your caller number, checks whether the number is registered and creates the campaign as a draft. Then you start the campaign and the calls ring your app. Say a rep is back from a trade show with 40 names and numbers in a spreadsheet: below is the whole path from that sheet to the first call, with what you type at each step and what Claude says back.</p>
 
 <div class="takeaways"><strong>Key takeaways</strong><ul>
   <li>Claude does the setup, from the contacts to the campaign and its calling hours. A person presses Start in CallForges.</li>
   <li>Build the list before the campaign, because a campaign copies its list at the moment it's created.</li>
-  <li>Claude can't change a campaign while it runs. Pause it in the app, ask for the change, then resume.</li>
+  <li>To change a running campaign, pause it, ask Claude for the change, then resume.</li>
 </ul></div>
 
 <h2 id="before">What you need before you start</h2>
@@ -53,7 +53,7 @@ kicker: Calling
 
 <h2 id="results">Check the results and call the no-answers again</h2>
 <p>Ask Claude how the campaign is going at any point, and it reads the status, the leads left and the totals for each rep. Try "How's Chicago follow-ups going, and who didn't pick up?" It answers with totals such as connected calls and talk time, and lists the leads by how their call ended.</p>
-<p>A campaign doesn't call a lead again after a no-answer or a voicemail. For a second round, ask "Make a new campaign with the no-answers and the voicemails", then start it at a different hour; <a href="/blog/campaign-retry-rules">Campaign retry rules</a> has the schedule we'd use. While a campaign runs, Claude can't change it. Click <strong>Pause</strong> in the app, ask Claude for the new settings, the new number or the extra leads, then click <strong>Resume</strong>.</p>
+<p>A campaign doesn't call a lead again after a no-answer or a voicemail. For a second round, ask "Make a new campaign with the no-answers and the voicemails", then start it at a different hour; <a href="/blog/campaign-retry-rules">Campaign retry rules</a> has the schedule we'd use. To change a running campaign, click <strong>Pause</strong>, ask Claude for the new settings, the new number or the extra leads, then click <strong>Resume</strong>.</p>
 
 <h2 id="behind">What happens behind the scenes</h2>
 <p>Each step is one to three tools on the CallForges MCP server, and each runs as you. CallForges gives Claude a short guide, run-a-campaign, that lays out this order. These are the tools it calls:</p>
@@ -75,7 +75,7 @@ kicker: Calling
 
 <h2 id="faq">Questions about building campaigns with Claude</h2>
 <h3>Can Claude start the campaign for me?</h3>
-<p>No. A person clicks Start Campaign in CallForges, and the calls ring that person's app, so they need to be there. <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> explains why.</p>
+<p>Yes. When Claude says the campaign is ready, ask it to start, and CallForges opens on the campaign for you to click <strong>Start Campaign</strong>; the calls ring your app. You can also place single calls from Claude: <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> shows how.</p>
 <h3>Can I build a dialer campaign with ChatGPT instead?</h3>
 <p>Yes, with the same prompts, if your ChatGPT plan allows changes through a custom connection. The <a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">ChatGPT help center</a> lists full access on Business and Enterprise/Edu and read only on Pro (checked 3 December 2026).</p>
 <h3>Can Claude use the contacts in my CRM?</h3>
