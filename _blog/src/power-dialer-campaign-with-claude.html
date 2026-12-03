@@ -1,0 +1,87 @@
+<!--
+title: Build a power dialer campaign from a contact list with Claude
+desc: Paste a contact list into Claude and get a power dialer campaign ready in CallForges: contacts, list, caller number and calling hours. Then you press Start.
+date: 2026-12-03
+kicker: Calling
+-->
+<p class="lead">Connect Claude to CallForges, paste your contacts and ask for a power dialer campaign. Claude adds the contacts and puts them on a list. Then it picks your caller number, checks whether the number is registered and creates the campaign as a draft. You open CallForges and press Start, and the calls ring your app. Say a rep is back from a trade show with 40 names and numbers in a spreadsheet: below is the whole path from that sheet to the first call, with what you type at each step and what Claude says back.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Claude does the setup, from the contacts to the campaign and its calling hours. A person presses Start in CallForges.</li>
+  <li>Build the list before the campaign, because a campaign copies its list at the moment it's created.</li>
+  <li>Claude can't change a campaign while it runs. Pause it in the app, ask for the change, then resume.</li>
+</ul></div>
+
+<h2 id="before">What you need before you start</h2>
+<p>You need a paid CallForges plan, a number to call from, and Claude connected with Read &amp; write access by someone whose role can build campaigns. Claude reaches CallForges through its MCP server. MCP (Model Context Protocol) is the open standard Claude, ChatGPT and other AI tools use to connect to other software. In detail:</p>
+<ul>
+  <li>Claude connected to your workspace with <strong>Read &amp; write</strong> access, as <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a> shows.</li>
+  <li>A role that can create and edit contacts, lists and campaigns and has <strong>Connect AI tools (MCP)</strong>. Owners and admins have all of these by default.</li>
+  <li>A paid plan. Campaigns and AI tools aren't part of the free trial (<a href="/pricing">pricing</a>).</li>
+  <li>A number in your leads' country. You buy numbers in the app: see <a href="/help/articles/buy-a-phone-number">Buy a phone number</a>.</li>
+</ul>
+
+<h2 id="steps">Build the campaign with Claude, step by step</h2>
+<p>You ask for each piece in plain words, and Claude answers with what it did. The example is a 40-person list from a Chicago trade show, and the answers are examples, not a real account.</p>
+
+<h3>1. Find or create the contacts</h3>
+<p>You type: "Here are 40 people from the Chicago trade show. Add anyone who isn't in CallForges yet, in Central time." Then paste the rows.</p>
+<p>Claude looks up each person by phone number or email and creates the missing ones with a name, the number in international format (+13125550147) and a time zone, so calling hours follow each lead's local time. It answers with a count, for example: "12 were already in CallForges and I created 28. Two rows had no phone number, so I skipped them." Forty new contacts take about two minutes, because CallForges accepts up to 30 changes a minute from one connection.</p>
+
+<h3>2. Make the list and add the contacts</h3>
+<p>You type: "Put all of them on a new list called Chicago follow-ups."</p>
+<p>Claude creates the list, checks who's already on it and adds the rest, up to 100 contacts at a time. It answers: "Chicago follow-ups has 38 contacts." Finish the list before step 5. The campaign copies the list when it's created, so anyone you add to the list afterwards has to be added to the campaign as well.</p>
+
+<h3>3. Pick the caller number</h3>
+<p>You type: "Call them from our Chicago number."</p>
+<p>Claude lists the numbers you're allowed to call from and picks the one in your leads' country, here the Chicago number you named. If the workspace has no number that fits, it tells you to buy one in the app first.</p>
+
+<h3>4. Check the number's registration</h3>
+<p>You type: "Is that number registered so our calls don't show up as spam?"</p>
+<p>Claude checks the Compliance center's list of US numbers not yet registered for number reputation. If yours is on it, we'd register it before calling a big list. You do that for free in the app's Compliance center, and <a href="/blog/register-business-with-carriers">How to register your business with the carriers</a> covers each step.</p>
+
+<h3>5. Create the campaign</h3>
+<p>You type: "Create a power dialer campaign from that list: weekdays 9 to 5 in each lead's time zone, and record the calls."</p>
+<p>Claude creates the campaign as a draft with your list, your number and those calling hours. It can read the default settings first and tell you what it kept: a lead rings for 25 seconds before it counts as no answer, the dialer waits 30 seconds between calls, and contacts marked do-not-call are skipped. Change any of them in the same message. For a list that rarely picks up, ask for a <a href="/parallel-dialer">parallel dialer</a> campaign instead and say how many lines should ring at once, from 1 to 5.</p>
+
+<h3>6. Check it before you start</h3>
+<p>You type: "Is it ready?"</p>
+<p>Claude reads the campaign's status and its queue, and answers along the lines of "Chicago follow-ups is a draft with 38 leads waiting." If the count is short, someone was missing from the list when the campaign was made, and Claude can add those leads now.</p>
+
+<h3>7. You press Start</h3>
+<p>Claude's last message tells you where to go: open <strong>Campaigns</strong> in CallForges, open the campaign and click <strong>Start Campaign</strong>. Allow your browser to use the microphone and keep the tab open, because closing or reloading it pauses the campaign. If no lead is inside its calling hours, the campaign pauses, so start it during those hours. The <a href="/power-dialer">power dialer</a> then rings one lead at a time and puts you through when they answer.</p>
+
+<h2 id="results">Check the results and call the no-answers again</h2>
+<p>Ask Claude how the campaign is going at any point, and it reads the status, the leads left and the totals for each rep. Try "How's Chicago follow-ups going, and who didn't pick up?" It answers with totals such as connected calls and talk time, and lists the leads by how their call ended.</p>
+<p>A campaign doesn't call a lead again after a no-answer or a voicemail. For a second round, ask "Make a new campaign with the no-answers and the voicemails", then start it at a different hour; <a href="/blog/campaign-retry-rules">Campaign retry rules</a> has the schedule we'd use. While a campaign runs, Claude can't change it. Click <strong>Pause</strong> in the app, ask Claude for the new settings, the new number or the extra leads, then click <strong>Resume</strong>.</p>
+
+<h2 id="behind">What happens behind the scenes</h2>
+<p>Each step is one to three tools on the CallForges MCP server, and each runs as you. CallForges gives Claude a short guide, run-a-campaign, that lays out this order. These are the tools it calls:</p>
+<table>
+  <thead>
+    <tr><th>Step</th><th>Tools</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. Contacts</td><td><code>search_contacts</code>, <code>create_contact</code></td></tr>
+    <tr><td>2. List</td><td><code>create_list</code>, <code>list_list_contacts</code>, <code>add_contacts_to_list</code></td></tr>
+    <tr><td>3. Number</td><td><code>list_numbers</code></td></tr>
+    <tr><td>4. Registration</td><td><code>get_compliance</code></td></tr>
+    <tr><td>5. Campaign</td><td><code>get_campaign_settings</code>, <code>create_campaign</code></td></tr>
+    <tr><td>6. Check</td><td><code>get_campaign_status</code>, <code>list_campaign_queue</code></td></tr>
+    <tr><td>Results</td><td><code>get_campaign_analysis</code>, <code>search_calls</code></td></tr>
+  </tbody>
+</table>
+<p>None of them places a call. Every change appears in <strong>Settings → Activity</strong> under the <strong>MCP</strong> tab, with the tool's name.</p>
+
+<h2 id="faq">Questions about building campaigns with Claude</h2>
+<h3>Can Claude start the campaign for me?</h3>
+<p>No. A person clicks Start Campaign in CallForges, and the calls ring that person's app, so they need to be there. <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> explains why.</p>
+<h3>Can I build a dialer campaign with ChatGPT instead?</h3>
+<p>Yes, with the same prompts, if your ChatGPT plan allows changes through a custom connection. The <a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">ChatGPT help center</a> lists full access on Business and Enterprise/Edu and read only on Pro (checked 3 December 2026).</p>
+<h3>Can Claude use the contacts in my CRM?</h3>
+<p>Yes, if you've connected HubSpot, Pipedrive, Attio or HighLevel in CallForges, which takes a Business or Scale plan. Ask "Import our Pipedrive contacts into a list called Pipedrive leads", then build the campaign from that list.</p>
+<h3>How many contacts can Claude add at once?</h3>
+<p>As many as you give it, at up to 30 changes a minute, so 300 new contacts take about ten minutes. A campaign can also take up to 100 contacts directly when Claude creates it, without a list.</p>
+
+<p>Try CallForges free for 14 days with no card: you get a local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Campaigns and AI tools start with your plan, from $15 per user a month billed annually. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a>, <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a> and <a href="/blog/campaign-retry-rules">Campaign retry rules: when to call a lead back</a>.</p>

@@ -1372,7 +1372,7 @@ URL: https://callforges.com/for-agents
 
 # CallForges for AI agents
 
-Last updated: 28 November 2026
+Last updated: 3 December 2026
 
 Two things live here. AI assistants can read about CallForges as plain text. And you can connect your own AI tool to your CallForges workspace, so it can look things up and do work for you.
 
@@ -1396,7 +1396,7 @@ CallForges has an MCP server. MCP (Model Context Protocol) is the open standard 
 
 - Key URL `https://api.callforges.com/mcp/key` For a key, in Cursor, VS Code or Claude Code.
 
-You'll find both in the app under Settings → MCP access. You need the "Connect AI tools (MCP)" permission, which an owner or admin gives in Settings → Roles & permissions.
+You'll find both in the app under Settings → MCP access. You need the "Connect AI tools (MCP)" permission. Owners and admins have it by default, and the owner can add it to other roles in Settings → Roles & permissions.
 
 ## 3. Apps that sign in
 

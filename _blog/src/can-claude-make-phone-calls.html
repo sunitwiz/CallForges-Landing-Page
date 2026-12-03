@@ -1,0 +1,65 @@
+<!--
+title: Can Claude or ChatGPT make phone calls for you?
+desc: No. Connected to CallForges, Claude or ChatGPT builds your list and campaign and reads every call and transcript. A person presses Start and takes the calls.
+date: 2026-12-03
+kicker: Calling
+-->
+<p class="lead">No, Claude and ChatGPT don't dial phone calls for you, and in CallForges that's on purpose. Connected to your CallForges workspace, the assistant prepares the calls: it builds the list and sets up the campaign with its leads. Afterwards it reads every result, from outcomes and transcripts to campaign stats, and it can write a text and send it once you've approved a preview. Then a person presses Start in CallForges and takes the calls. Say you're a sales manager with 60 trade-show names in a spreadsheet: you paste them into Claude, ask for a power dialer campaign, and open CallForges when it's ready.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>An AI assistant connected to CallForges never places a call. A person starts the campaign, and the calls ring that person's app.</li>
+  <li>The assistant can build contacts, lists and campaigns, read your calls and transcripts, and send a text after you approve its preview.</li>
+  <li>Anything that rings a phone or buys a number happens in the CallForges app, and so do billing and team changes.</li>
+</ul></div>
+
+<h2 id="why">Why doesn't the assistant dial the calls itself?</h2>
+<p>A person has to be on the line when the lead picks up, so a person should decide when the phones start ringing. In CallForges the dialer rings the rep's own app, and someone on your team checks that the people on a list agreed to be called before the dialing starts.</p>
+<p>We built the connection with no tool that places a call or starts a campaign. If an assistant misreads a request, the worst it can do is build a campaign nobody starts. We think the trade is worth it for a sales team. It costs one click and a person at the desk: someone opens CallForges, presses Start and stays there while the dialer runs.</p>
+
+<h2 id="what-it-can-do">What can Claude or ChatGPT do in CallForges?</h2>
+<p>It can do most of the desk work around your calls, and the table below shows where that stops. Claude and ChatGPT reach CallForges through its MCP server. MCP (Model Context Protocol) is the open standard Claude, ChatGPT and other AI tools use to connect to other software. Once connected, the assistant works as you and does only what your role in CallForges allows.</p>
+<table>
+  <thead>
+    <tr><th>Area</th><th>What the assistant can do</th><th>What stays in the CallForges app</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Calls</td><td>Find calls, read their details and outcomes, read transcripts if your role can listen to recordings, and give daily totals such as connected calls and talk time</td><td>Placing, answering, transferring or ending a call; logging an outcome, a note or a rating</td></tr>
+    <tr><td>Campaigns</td><td>Create a power or parallel campaign as a draft with its leads and settings, add leads while it isn't running, and read its status, results and queue</td><td>Starting, pausing, resuming and stopping a campaign</td></tr>
+    <tr><td>Contacts and lists</td><td>Search, create and edit contacts; create lists; add contacts, and remove them after asking you</td><td>Deleting anything; the do-not-call flag</td></tr>
+    <tr><td>Texts</td><td>Read conversations; preview a text, then send or schedule it once you say yes; assign, close and reopen conversations</td><td>Texting settings</td></tr>
+    <tr><td>Phone numbers</td><td>Read your numbers, their call stats, porting and registration status, and the prices of new numbers</td><td>Buying, releasing or porting a number</td></tr>
+    <tr><td>Call routing</td><td>Read call workflows, save a draft, and publish it after asking you</td><td>Putting a number on a workflow</td></tr>
+    <tr><td>CRM</td><td>Log past calls to a connected CRM after showing you a preview, retry failed logging, import contacts</td><td>Connecting a CRM</td></tr>
+    <tr><td>Billing and team</td><td>Read credits, usage and invoices; list users, teams and roles</td><td>Any billing change; inviting, removing or re-roling users</td></tr>
+  </tbody>
+</table>
+<p>A connection with Read only access gets the reading jobs in the middle column and none of the changes.</p>
+
+<h2 id="example">What you can ask it, from first list to follow-up</h2>
+<p>You ask in plain words and the assistant does the setup and the reading; you open CallForges only to make the calls. A day with a connected assistant might run like this:</p>
+<ol>
+  <li>"Who called us yesterday that we missed, and what did they want?" It finds the missed calls and reads the transcripts of the ones that were recorded.</li>
+  <li>"Make a list called Chicago follow-ups from these 40 people and set up a <a href="/power-dialer">power dialer</a> campaign from our Chicago number, weekdays 9 to 5." It creates the contacts, the list and the campaign, then tells you it's ready.</li>
+  <li>You open the campaign in CallForges and press Start. The calls ring your app.</li>
+  <li>"How is Chicago follow-ups going, and who's left to call?" It reads the campaign's status, the results by rep and the leads still waiting.</li>
+  <li>"Text the owner of Northside Roofing: Sorry I missed you, I'll call again at 3." It shows you the text, the number it goes from and how many texts it counts as, and sends it after your yes.</li>
+</ol>
+<p>We'd start with the reading jobs. A question like the first one pays off on day one and changes nothing. For a list that rarely picks up, ask for a <a href="/parallel-dialer">parallel dialer</a> campaign instead, which rings several leads at once. <a href="/blog/power-dialer-campaign-with-claude">Build a power dialer campaign from a contact list with Claude</a> walks through each step and what the assistant answers.</p>
+
+<h2 id="connect">How do you connect Claude or ChatGPT to CallForges?</h2>
+<p>Copy the <strong>Server URL</strong> from <strong>Settings → MCP access</strong>, add it as a custom connector in Claude or ChatGPT, then sign in with CallForges and pick your workspace. You need the <strong>Connect AI tools (MCP)</strong> permission, which owners and admins have by default, and a paid plan: AI tools come with Starter, Business and Scale (<a href="/pricing">pricing</a>) and aren't part of the free trial. <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a> has every step, and <a href="/for-agents">our page for AI agents</a> lists the URLs and the setup for code editors.</p>
+
+<h2 id="faq">Questions about AI assistants and phone calls</h2>
+<h3>Can ChatGPT make phone calls for me?</h3>
+<p>No. Connected to CallForges, ChatGPT does what Claude does: it prepares lists and campaigns and reads your calls, and a person starts the calling. For the changes, ChatGPT itself needs a plan with full MCP access, which the <a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">ChatGPT help center</a> lists as Business and Enterprise/Edu; on Pro it can only read (checked 3 December 2026).</p>
+<h3>Can Claude send text messages for my business?</h3>
+<p>Yes, from your CallForges numbers, one text at a time and only after you approve its preview. The preview shows the number it goes from, who gets it, the exact text and how many texts it counts as. Each text is paid from your credits, and US numbers must be <a href="/blog/what-is-a2p-10dlc">registered for business texting</a> first.</p>
+<h3>Can an AI answer my business phone?</h3>
+<p>Yes, with the <a href="/ai-agent">CallForges AI voice agent</a>, a separate product that answers calls on your number.</p>
+<h3>Will the assistant change things without asking me?</h3>
+<p>CallForges tells the assistant to show you every text and get your yes before sending, and to ask before it publishes a call workflow or removes contacts from a list. Every change it makes lands in Settings → Activity with an MCP badge and the tool's name, so the team can see what it did.</p>
+<h3>Does the assistant see every call in my workspace?</h3>
+<p>It sees the calls you can see in the app, no more. If your role can't view everyone's call logs, it gets only the calls you took part in.</p>
+
+<p>Try CallForges free for 14 days with no card: you get a local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. AI tools and campaigns start with your plan, from $15 per user a month billed annually. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a>, <a href="/blog/power-dialer-campaign-with-claude">Build a power dialer campaign from a contact list with Claude</a> and <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a></p>

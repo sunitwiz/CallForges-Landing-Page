@@ -1,0 +1,105 @@
+<!--
+title: How to connect Claude or ChatGPT to your business phone system
+desc: Copy the Server URL from CallForges settings, add it as a custom connector in Claude or ChatGPT, sign in and pick your workspace. Who can, and what to ask it.
+date: 2026-12-03
+kicker: Calling
+-->
+<p class="lead">To connect Claude or ChatGPT to your business phone system, copy the Server URL from MCP access in your CallForges settings, add it to the assistant as a custom connector, then sign in with CallForges and pick your workspace. You need a paid CallForges plan and the permission to connect AI tools. After that the assistant can read your calls, contacts, campaigns and texts, and make the changes your role allows. Say you run a five-person sales team and every Monday someone asks who called over the weekend: once this is set up, you ask Claude.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Claude and ChatGPT sign in with your CallForges account, so they need no key. Code editors use a key instead.</li>
+  <li>The assistant works as you: it sees and changes only what your role allows, and its changes show in your activity log.</li>
+  <li>AI tools come with every paid CallForges plan, and owners and admins have the permission to connect one by default.</li>
+</ul></div>
+
+<h2 id="what">What does connecting an AI assistant to your phone system do?</h2>
+<p>It lets the assistant look things up and do work in your CallForges workspace while you chat with it. The connection runs through the CallForges MCP server. MCP (Model Context Protocol) is the open standard Claude, ChatGPT and other AI tools use to connect to other software.</p>
+<p>The assistant can then answer "who called us yesterday?" from your real call log, and it can build a list or a campaign for you. Calls ring only when a person starts them in CallForges, as <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> explains. CallForges gives you two addresses, and the one you use depends on the app:</p>
+<table>
+  <thead>
+    <tr><th>Address</th><th>URL</th><th>Use it for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Server URL</strong></td><td><code>https://api.callforges.com/mcp</code></td><td>Claude, ChatGPT and other apps that sign in</td></tr>
+    <tr><td><strong>Key URL</strong></td><td><code>https://api.callforges.com/mcp/key</code></td><td>A key, in Cursor, VS Code or Claude Code</td></tr>
+  </tbody>
+</table>
+
+<h2 id="who">Who can connect Claude or ChatGPT to CallForges?</h2>
+<p>Anyone whose role has <strong>Connect AI tools (MCP)</strong>, in a workspace on a paid plan. Owners and admins have it by default. The default member role doesn't, and the owner can add it to a custom role in <strong>Settings → Roles &amp; permissions</strong>, under <strong>AI tools (MCP)</strong>.</p>
+<p>AI tools come with Starter, Business and Scale (<a href="/pricing">pricing</a>) and aren't part of the 14-day free trial. On a trial, <strong>MCP access</strong> stays locked with "Not included in the trial. Upgrade to use it." The assistant's own plan matters too. This is what each app's help center said on 3 December 2026:</p>
+<table>
+  <thead>
+    <tr><th>App</th><th>Custom connections</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Claude</td><td>On Free (one custom connector), Pro, Max, Ultra, Team and Enterprise. On Team and Enterprise an Owner adds it for the organization (<a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" target="_blank" rel="noopener">Claude help center</a>).</td></tr>
+    <tr><td>ChatGPT</td><td>Read only on Pro. Full access, changes included, on Business and Enterprise/Edu (<a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">ChatGPT help center</a>).</td></tr>
+  </tbody>
+</table>
+
+<h2 id="claude">How to connect Claude to CallForges</h2>
+<p>Add CallForges in Claude as a custom connector with the Server URL, then approve it on the CallForges page that opens.</p>
+<ol>
+  <li>In CallForges, open <strong>Settings → MCP access</strong> and copy the <strong>Server URL</strong>, <code>https://api.callforges.com/mcp</code>. Use it, not the <strong>Key URL</strong> under it.</li>
+  <li>In Claude, open <strong>Customize → Connectors</strong>, click <strong>+ Add</strong>, then <strong>Add custom connector</strong>. On Team and Enterprise plans an Owner adds it under <strong>Organization settings → Connectors</strong>, and each person then clicks <strong>Connect</strong>.</li>
+  <li>Name it CallForges, paste the Server URL and click <strong>Continue</strong>. Under <strong>Authentication</strong>, pick <strong>Sign in now</strong>, then click <strong>Add</strong>.</li>
+  <li>On the CallForges page, sign in, check the access Claude asks for, pick your workspace and click <strong>Approve</strong>.</li>
+  <li>Back in CallForges, Claude now shows under <strong>Connected apps</strong> in Settings → MCP access.</li>
+</ol>
+<p>The Claude labels are from its help center on 3 December 2026 and can change; the CallForges steps stay the same. The connector works in the Claude desktop app too.</p>
+
+<h2 id="chatgpt">How to connect ChatGPT to CallForges</h2>
+<p>In ChatGPT, add CallForges as a custom MCP server with the same Server URL and OAuth sign-in, then approve it in CallForges.</p>
+<ol>
+  <li>Copy the <strong>Server URL</strong> from Settings → MCP access, as above.</li>
+  <li>In ChatGPT, open <strong>Plugins</strong>, click the plus button and choose <strong>Add custom MCP server</strong>. If you don't see it, ask whoever runs your ChatGPT workspace.</li>
+  <li>Name it CallForges and paste the Server URL under <strong>Connection</strong>. Choose <strong>OAuth</strong>, accept the warning with <strong>I understand and want to continue</strong>, click <strong>Create as a plugin</strong> and install it.</li>
+  <li>Sign in with CallForges, pick your workspace and click <strong>Approve</strong>.</li>
+</ol>
+<p>By default ChatGPT asks you to confirm each change before it runs it (<a href="https://developers.openai.com/api/docs/guides/developer-mode" target="_blank" rel="noopener">ChatGPT developer docs</a>, checked 3 December 2026). Leave that on while you learn what the assistant does with your data.</p>
+
+<h2 id="access">Read only or Read &amp; write: which access to give?</h2>
+<p><strong>Read only</strong> lets the assistant look, and <strong>Read &amp; write</strong> also lets it make changes. This is how CallForges describes each:</p>
+<table>
+  <thead>
+    <tr><th>Access</th><th>What it allows</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Read only</strong></td><td>"See your workspace's calls, contacts, campaigns and more."</td></tr>
+    <tr><td><strong>Read &amp; write</strong></td><td>"Also create and edit contacts, lists, campaigns and workflow drafts, publish workflows, and send texts."</td></tr>
+  </tbody>
+</table>
+<p>When Claude or ChatGPT signs in, the CallForges page shows the access it asked for before you click <strong>Approve</strong>. With a key you choose it yourself. Either way your role sets the ceiling: if you see only your own calls in the app, the assistant sees only those too. We'd give Read &amp; write to people who already build campaigns and answer texts in the app, and Read only to anyone who mostly wants reports.</p>
+
+<h2 id="control">How to see what the assistant did, and how to cut it off</h2>
+<p>Every change an AI tool makes is recorded in <strong>Settings → Activity</strong>, and you can cut the tool off in <strong>Settings → MCP access</strong> at any time.</p>
+<ul>
+  <li>The <strong>MCP</strong> tab in Activity lists only AI changes, each with an <strong>MCP</strong> badge and the tool's name.</li>
+  <li>A text the assistant sends shows <strong>Sent through</strong> and the tool's name in the Inbox.</li>
+  <li><strong>Disconnect</strong> next to an app under <strong>Connected apps</strong>, or <strong>Revoke</strong> next to a key, cuts it off at once.</li>
+  <li>Removing someone from the workspace, or changing their role, applies to their connections at once.</li>
+</ul>
+
+<h2 id="prompts">Four prompts to try first</h2>
+<p>Start with questions about your own calls, because they change nothing and show you what the assistant can see.</p>
+<ol>
+  <li>"Who called us yesterday that we missed, and what did they want?" It finds yesterday's missed calls, opens each one and reads the transcript where the call was recorded.</li>
+  <li>"How is the Q4 renewals campaign doing, and who is left to call?" It reads the campaign's status and results by rep, and lists the leads still waiting.</li>
+  <li>"Reply to the last text from Northside Roofing: Thanks, we'll call you back by 3pm." It shows you the reply, the number it goes from and the count of texts, and sends after your yes. This one needs Read &amp; write.</li>
+  <li>"Which of our US numbers aren't registered for spam protection, and what did calls cost this month?" It checks which numbers aren't yet registered in the Compliance center, and reads your credit usage if your role can see billing.</li>
+</ol>
+<p>When those work, try the bigger job: <a href="/blog/power-dialer-campaign-with-claude">Build a power dialer campaign from a contact list with Claude</a> takes a pasted list all the way to a campaign ready for the <a href="/power-dialer">power dialer</a>.</p>
+
+<h2 id="faq">Questions about connecting AI tools</h2>
+<h3>Can I connect Cursor, VS Code or Claude Code instead?</h3>
+<p>Yes, with a key. Click <strong>Create key</strong> in Settings → MCP access, name it, pick the access and when it expires (30 days, 90 days, 1 year or Never), and copy it at once, because you won't see it again. Use it with the Key URL: the app shows a ready-to-paste setup for each tool, and so does <a href="/for-agents#key">our page for AI agents</a>.</p>
+<h3>Why don't I see MCP access in my settings?</h3>
+<p>Your role doesn't have Connect AI tools (MCP). Ask an owner or admin to give it to you, or to move you to a role that has it.</p>
+<h3>Can the assistant make calls once it's connected?</h3>
+<p>No. It builds the list and the campaign, and a person clicks <strong>Start Campaign</strong> in CallForges and takes the calls.</p>
+<h3>Does connecting Claude to CallForges cost extra?</h3>
+<p>CallForges charges nothing for the connection: AI tools are included on Starter, Business and Scale. What the assistant does is billed as it would be in the app, so a text it sends is paid from your credits like any other.</p>
+
+<p>Try CallForges free for 14 days with no card: you get a local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. AI tools start with your plan, from $15 per user a month billed annually. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> and <a href="/blog/power-dialer-campaign-with-claude">Build a power dialer campaign from a contact list with Claude</a>.</p>
