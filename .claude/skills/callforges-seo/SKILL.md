@@ -230,7 +230,7 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | B11 | Area code pages for local numbers ("267 area code: get a local Philadelphia number"): cities, time zone, overlays, and local caller ID. Start with 20 big US area codes, each with real facts, and watch whether Google keeps them | idea, 2026-12-02 |
 | B12 | Pace: 3 or 4 new posts a day after 2026-12-02 (20 went out on 12-01 and 12-02), plus refreshes of posts with impressions. Google left about 10 posts of 11-26 to 11-28 out of the index | rule |
 | B13 | "How we compared" and "who should pick another tool" on the 12 self-promotional posts (6 best or why-us, 5 alternatives, 1 vs) (`_blog/research/aeo-2026-12-03.md` B1 #8) | waits on A10 |
-| B14 | `/ai-receptionist` as its own top-level page, and "parallel dialer" and "power dialer" in the homepage title (`_blog/research/aeo-2026-12-03.md` B1 #3; on 2026-12-03 only the two dialer pages were built and `ai-agent.html` took the words "AI receptionist") | todo |
+| B14 | `/ai-receptionist` as its own top-level page, and "parallel dialer" and "power dialer" in the homepage title (`_blog/research/aeo-2026-12-03.md` B1 #3; on 2026-12-03 only the two dialer pages were built and `ai-agent.html` took the words "AI receptionist"; the homepage title took "Parallel Dialer, Power Dialer" in aa866fd) | `/ai-receptionist` waits for the voice agent launch (app `cross_collab.md` row 19.7, LP-7) |
 | B15 | Switch `/parallel-dialer.html`, `/power-dialer.html` and `/glossary.html` to clean addresses (links, canonical, sitemap, `llms.txt`) once the app's Caddyfile lists them | waits on the app PR |
 
 ### C. AEO and measurement
