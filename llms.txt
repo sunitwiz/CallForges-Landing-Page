@@ -15,6 +15,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Free auto dialer cost calculator. Enter your reps, dials and talk time to see seats, minutes, numbers and the total a month and a year on each plan.
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 - [Calling and texting glossary](https://callforges.com/glossary): Plain-English definitions of 34 calling and texting terms: power and parallel dialers, connect rate, STIR/SHAKEN, CNAM, A2P 10DLC, IVR and more.
+- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations.html): CallForges logs your calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and imports contacts to dial.
 
 ## For AI agents
 
@@ -59,6 +60,9 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Pipedrive auto dialer: call Pipedrive people, log every call](https://callforges.com/blog/pipedrive-auto-dialer): A Pipedrive auto dialer calls the people in a saved Pipedrive filter and logs each call as a completed Call activity on the person. How to connect and dial.
+- [HubSpot power dialer: call HubSpot lists, log every call](https://callforges.com/blog/hubspot-power-dialer): Yes, you can use a power dialer with HubSpot. Import a HubSpot list into CallForges, dial it one contact at a time, and each call logs back in HubSpot.
+- [GoHighLevel power dialer: call and log HighLevel contacts](https://callforges.com/blog/gohighlevel-power-dialer): A GoHighLevel power dialer calls your HighLevel contacts one by one and logs each call in their conversation, with tags. Install it, dial, and fix it.
 - [10DLC for agencies: how to register each client](https://callforges.com/blog/10dlc-for-agencies): Agencies register 10DLC once per client: the client's own brand and campaign, under its legal details. Setup from one login, cost per client, offboarding.
 - [How to test an AI voice agent before it takes real calls](https://callforges.com/blog/how-to-test-an-ai-voice-agent): Test an AI voice agent in two rounds: a browser test call on the draft, then one real call after you publish. A script of what to say and listen for.
 - [Build a power dialer campaign from a contact list with Claude](https://callforges.com/blog/power-dialer-campaign-with-claude): Paste a contact list into Claude and get a power dialer campaign ready in CallForges: contacts, list, caller number and calling hours. Then you press Start.

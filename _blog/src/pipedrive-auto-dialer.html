@@ -1,0 +1,57 @@
+<!--
+title: Pipedrive auto dialer: call Pipedrive people, log every call
+desc: A Pipedrive auto dialer calls the people in a saved Pipedrive filter and logs each call as a completed Call activity on the person. How to connect and dial.
+date: 2026-12-05
+kicker: Calling
+-->
+<p class="lead">Yes, you can use an auto dialer with Pipedrive: connect CallForges, import the people in one of your saved Pipedrive filters, and its power or parallel dialer calls them. Each call is logged in Pipedrive as a completed Call activity on the person, with the outcome, the rep's notes and its owner. Picture a sales manager with a Pipedrive filter called "No activity in 30 days" holding 120 people, and a team that copies each number into a phone, dials, then clicks back into Pipedrive to mark the activity done. The dialer handles the dialing and the logging.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A Pipedrive auto dialer works through the people in a Pipedrive filter and writes each call back to Pipedrive by itself.</li>
+  <li>CallForges logs each call as a completed Call activity, so it counts in Pipedrive's activity reports, owned by the rep's Pipedrive user.</li>
+  <li>Use the power dialer for warm filters and the parallel dialer for cold ones where most calls ring out.</li>
+</ul></div>
+
+<h2 id="what-it-does">What a Pipedrive auto dialer does</h2>
+<p>A Pipedrive auto dialer calls your Pipedrive people for you, one list at a time, and logs every call back on the person. Pipedrive stays your record, and the reps stop copying numbers and ticking off activities by hand. An <a href="/blog/what-is-an-auto-dialer">auto dialer</a> is the umbrella term; the two kinds that matter here are the power dialer, which rings one person at a time, and the parallel dialer, which rings several at once and puts the rep through to the first who answers.</p>
+<p>Take one afternoon as an example. Say a rep calls that filter of 120 people and one in eight picks up. Dialing by hand, most of the afternoon goes on numbers that ring out. A power dialer removes the dialing and the record hunting between calls. A parallel dialer also removes most of the ringing, because three or four calls ring at once and only the one that's answered reaches the rep.</p>
+
+<h2 id="set-up">How to set up the Pipedrive dialer integration</h2>
+<p>An owner or admin in CallForges connects once, as a Pipedrive admin, so calls can be logged for every user in the company. One CallForges workspace connects to one Pipedrive company (<a href="/help/articles/pipedrive-integration">Pipedrive integration</a>).</p>
+<h3>Connect Pipedrive</h3>
+<ol>
+  <li>In CallForges, open <strong>Integrations</strong>, choose <strong>Pipedrive</strong> and click <strong>Connect</strong>. Pipedrive opens: pick the company, review the permissions and click <strong>Allow and install</strong>.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, choose a Pipedrive user for anyone left and click <strong>Save</strong>. That user owns the Call activities for that rep's calls.</li>
+  <li>On <strong>Settings</strong>, choose <strong>Call activity</strong>, <strong>Note</strong> or <strong>Don't log</strong> for outbound answered, outbound unanswered, inbound answered, missed and voicemail calls. Tick <strong>Link to the recording</strong>, <strong>Link to the transcript</strong> and <strong>AI summary</strong> if you want them, and click <strong>Save changes</strong>.</li>
+</ol>
+<h3>Dial a saved Pipedrive filter</h3>
+<ol>
+  <li>Open the integration's <strong>Contacts</strong> tab. It lists your Pipedrive people with a phone number, read live, with each person's organization. Under <strong>All lists</strong>, pick one of your saved people filters.</li>
+  <li>Select people, or take everyone in the filter, click <strong>Import</strong> and name a new CallForges list.</li>
+  <li>In <strong>Campaigns</strong>, click <strong>Create campaign</strong> and choose <strong>Power Dialer</strong> or <strong>Parallel Dialer</strong> under <strong>Dialer Type</strong>. For a parallel campaign, set <strong>Number of parallel calls</strong>.</li>
+  <li>Pick your number under <strong>Call Via</strong>, then under <strong>Audience</strong> click <strong>Select a list</strong> and choose the list you imported. Click <strong>Create Campaign</strong>, then <strong>Start Campaign</strong> (<a href="/help/articles/create-a-campaign">Create a campaign</a>).</li>
+</ol>
+<p>Imported people stay linked to their Pipedrive records, so their calls log on the same person, and <strong>Sync now</strong> brings in changes made in Pipedrive since.</p>
+
+<h2 id="logged">What is logged in Pipedrive after each call</h2>
+<p>Each call becomes a completed activity of type Call on the matching person, within a few minutes of hanging up. It holds the duration, the owner, the outcome, the disposition and the rep's notes, and it counts in Pipedrive's activity reports like any activity your team ticks off. The short wait lets the rep finish the notes first. If the rep changes the disposition later, the same activity is updated rather than a second one added.</p>
+<p>You can choose a plain note on the person instead, or not log a kind of call at all. We'd keep Call activity for answered calls at least, because that's what your activity goals and reports count. Recordings and transcripts stay in CallForges: the activity links to them, and only signed-in users of your workspace can open those links. The call's AI summary goes in too when it has one.</p>
+<p>Incoming calls work the other way round. When someone who isn't in your CallForges contacts calls, CallForges looks the number up in Pipedrive while the phone rings and shows their name on the ring card. Pipedrive people are matched by phone number, with or without the country code, and a number nobody has in Pipedrive can create a new person so the call is still logged, if you turn that on.</p>
+
+<h2 id="cold-calling">Pipedrive cold calling: power or parallel?</h2>
+<p>For cold calling from Pipedrive, we'd use the parallel dialer; for everyone who already knows you, the power dialer. A cold filter is mostly voicemail and no answer, and ringing several people at once is how a rep spends the afternoon talking instead of listening to rings. The trade-off: when two people answer at nearly the same moment, the first reaches the rep and the second is hung up on, which hurts more with a customer who asked you to call than on a cold list (<a href="/blog/parallel-dialer-for-outreach">parallel dialer for outreach</a>).</p>
+<p>Warm filters are different: demos that didn't show, trials ending this week, deals gone quiet. Those people should reach a rep with the record open, one at a time, so use a power campaign and leave a recorded voicemail for anyone who doesn't pick up. Either way, turn on the campaign's Do Not Call setting and its calling hours in each person's own time zone, and plan your follow-ups with our <a href="/blog/campaign-retry-rules">campaign retry rules</a>.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>Who owns the Call activity in Pipedrive?</h3>
+<p>The Pipedrive user you matched to the rep on Map users. Calls by a user who isn't matched are skipped, and the integration's Activity tab shows each skip with the reason, so you can send them once the user is matched.</p>
+<h3>How much does a Pipedrive dialer cost with CallForges?</h3>
+<p>Pipedrive logging comes with the Business plan at $29 per user a month billed annually ($39 monthly), with 500 free minutes per user a month, or Scale at $45 ($59 monthly), per our <a href="/pricing">pricing page</a>. The power and parallel dialers come with every plan, and there's no separate integration fee.</p>
+<h3>Can I log calls my team made before connecting Pipedrive?</h3>
+<p>Yes. Log past calls sends up to a year of earlier calls. It counts them first and shows which users' calls would be skipped because they aren't matched.</p>
+<h3>What happens if Pipedrive's API limit runs out?</h3>
+<p>CallForges pauses and shows how many calls are waiting, then sends them once Pipedrive accepts requests again. Nothing is lost.</p>
+
+<p>The free trial runs 14 days with no card, with a free local number and 50 inbound and 50 outbound minutes; campaigns start with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every CRM we connect to on our <a href="/integrations.html">integrations page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-an-auto-dialer">What is an auto dialer? How it works, step by step</a> and <a href="/blog/power-dialer-vs-parallel-dialer">Power dialer vs parallel dialer: which should you use?</a></p>

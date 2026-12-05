@@ -1370,6 +1370,162 @@ Want to see these on real calls? CallForges has both dialers and two-way texting
 
 ---
 
+URL: https://callforges.com/integrations.html
+
+# CallForges integrations
+
+CallForges works with nine CRMs and sales tools: HubSpot, Pipedrive, HighLevel (GoHighLevel), Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly. Each one logs the calls your team makes and takes on the matching record, and every one but Clio lets you import contacts into a list your power or parallel dialer can call.
+
+## The CRMs you can connect
+
+Six connect when you sign in to the CRM. ActiveCampaign, Freshsales and Instantly connect with an API key you paste once, which CallForges stores encrypted. CRM integrations come with the Business and Scale plans (pricing).
+
+### HubSpot
+
+Logs each call on the contact's timeline as a HubSpot call, which counts in HubSpot's own call reports, or as a note. Import contacts from a HubSpot list to dial.
+
+Connect: Sign in to HubSpot and approve the app.
+
+Setup guide · Read: HubSpot power dialer
+
+### Pipedrive
+
+Logs each call as a completed Call activity on the person, or as a note. Import people from a saved Pipedrive filter to dial.
+
+Connect: Sign in to Pipedrive as an admin and allow the app.
+
+Setup guide · Read: Pipedrive auto dialer
+
+### HighLevel (GoHighLevel)
+
+Adds each call to the contact's conversation with a note, and tags the contact with the disposition and the outcome. Import contacts by tag to dial.
+
+Connect: Sign in and pick a sub-account, or install from the HighLevel Marketplace.
+
+Setup guide · Read: GoHighLevel power dialer
+
+### Attio
+
+Logs each call as a note on the person, or as a record in a Calls object. Import people from an Attio list to dial.
+
+Connect: Sign in to Attio and allow the app, or install it from Attio's app marketplace.
+
+Setup guide
+
+### Clio
+
+Logs each call as a phone call in Clio Manage, on the contact and on their matter when they have one open matter, with an optional time entry. Clio contacts stay in Clio.
+
+Connect: Sign in to your Clio account in the United States and allow access.
+
+Setup guide · Read: Clio auto dialer integration
+
+### ActiveCampaign
+
+Logs each call as a note on the contact. Import contacts from an ActiveCampaign list to dial.
+
+Connect: Paste your API URL and API key.
+
+Setup guide
+
+### Freshsales
+
+Logs each call as a note on the contact's timeline. Import contacts from a Freshsales view to dial.
+
+Connect: Paste your Freshsales address and API key.
+
+Setup guide
+
+### Capsule
+
+Logs each call in the person's History as a Call activity, or as a note. Import people to dial.
+
+Connect: Sign in to Capsule and allow access.
+
+Setup guide
+
+### Instantly
+
+Saves each call on the lead as its last call. Import the leads who replied, are interested or booked a meeting, and call them.
+
+Connect: Paste an API key from a paid Instantly plan.
+
+Setup guide
+
+Coming soon: Salesforce, Zoho, Slack, Zapier and Google Workspace.
+
+## What every integration does
+
+- Logs each call by itself. A call is written to the CRM within a few minutes of ending, so the disposition and notes added after the call go with it. You pick what outbound answered, outbound unanswered, inbound answered, missed and voicemail calls become, or leave any of them out.
+
+- Logs it as the right person. Calls are logged for users matched to a user in the CRM. Auto-map by e-mail matches everyone whose e-mail address is the same in both.
+
+- Names the caller. When someone who isn't in your CallForges contacts calls, CallForges looks the number up in the CRM while the phone rings and shows the name on the ring card.
+
+- Imports contacts to call. The Contacts tab reads the CRM live. Import a list, a filter, a view or a tag into a CallForges list, then call it from a campaign or the dialer.
+
+- Sends past calls. Log past calls sends up to a year of calls made before you connected.
+
+- Shows what happened. Activity lists each call as logged, queued, failed or skipped, with the reason, and lets you retry.
+
+## How to connect a CRM
+
+- In CallForges, open Integrations, choose the CRM and click Connect.
+
+- Sign in to the CRM and allow access, or paste its API key and click Connect with key.
+
+- On Map users, click Auto-map by e-mail, match anyone left and save.
+
+- On Settings, choose what each kind of call becomes and click Save changes.
+
+Each CRM's setup guide in the help center covers every setting, from unknown numbers to disconnecting.
+
+## Questions
+
+### Does CallForges integrate with HubSpot?
+
+Yes. An owner or admin connects HubSpot from Integrations by signing in to HubSpot. Each call is then logged on the contact's timeline as a HubSpot call or a note, within a few minutes of ending, and you can import HubSpot contacts, filtered by a HubSpot list, to call.
+
+### Can I call my HubSpot lists with a power dialer?
+
+Yes. On the HubSpot integration's Contacts tab, filter by a HubSpot list and import it into a CallForges list. Then create a campaign with the Power Dialer and pick that list as its audience. Each call is logged back on the HubSpot contact. Campaigns start with a paid plan.
+
+### Do calls log to my CRM automatically?
+
+Yes. Once a user is matched to a user in your CRM, each call they make or take is written to the CRM within a few minutes of ending, with the disposition and the notes added after the call. You choose what outbound answered, outbound unanswered, inbound answered, missed and voicemail calls become, or not to log them. Calls made before you connected can be sent too, up to a year back.
+
+### Is there an extra charge for integrations?
+
+No. The CallForges pricing page lists the CRM integrations as included in the Business plan, $29 per user a month billed annually ($39 monthly), and the Scale plan, $45 ($59 monthly). Starter, at $15, does not include them.
+
+### Where do the recordings and transcripts go?
+
+They stay in CallForges. The call logged in your CRM carries links to its recording and transcript, which only signed-in users of your CallForges workspace can open, and its AI summary when it has one. HighLevel and Clio can also save the recording in the CRM, behind a setting that starts off.
+
+### Who can connect a CRM?
+
+An owner or admin of your CallForges workspace connects, sets up and disconnects each integration. Other users don't see the settings, but their calls are logged once they are matched to a CRM user. One workspace connects to one account of each CRM.
+
+## Learn more
+
+- HubSpot power dialer: call HubSpot lists, log every call
+
+- GoHighLevel power dialer: call and log HighLevel contacts
+
+- Pipedrive auto dialer: call Pipedrive people, log every call
+
+- Clio auto dialer integration: a dialer for law firms
+
+- What is a power dialer?
+
+- The CallForges power dialer and parallel dialer
+
+## Every call, on the record.
+
+Start a 14-day free trial with no card. CRM logging comes with Business, from $29 per user a month, billed annually.
+
+---
+
 URL: https://callforges.com/mcp
 
 # Run your phone system from Claude and ChatGPT.
