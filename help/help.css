@@ -103,6 +103,8 @@
 .article-list a:hover strong{text-decoration:underline}
 .article-list strong{font-weight:600;display:block}
 .article-list span{color:var(--muted);font-size:.93rem;display:block;margin-top:2px}
+.article-list .art-icon{flex:none;width:32px;height:32px;border-radius:8px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.article-list .art-icon+div{flex:1;min-width:0}
 
 .article h1{font-size:clamp(2rem,4.6vw,2.9rem);letter-spacing:-.02em;line-height:1.08;margin:0 0 12px}
 .article .lead{font-size:1.08rem;color:var(--muted);line-height:1.6;margin:0 0 14px;max-width:68ch}

@@ -321,10 +321,16 @@ write('help.html', head('CallForges Help Center', 'Guides for CallForges: calls,
       + STILL_HOME + '</div>\n</main>' + home_end)
 
 # /help/collections/<slug>
+def crm_icon(slug):
+    crm = slug[:-len('-integration')] if slug.endswith('-integration') else ''
+    if not crm or not os.path.exists(os.path.join(REPO, 'help', 'img', 'crm', f'{crm}.png')):
+        return ''
+    return f'<img class="art-icon" src="/help/img/crm/{crm}.png" alt="" width="32" height="32" loading="lazy" decoding="async">'
+
 for c in LISTED:
     arts = IN_COLL[c['slug']]
     c_items = [('All collections', '/help'), (c['title'], None)]
-    lis = ''.join(f'<li><a href="/help/articles/{a["slug"]}"><div><strong>{html.escape(a["title"])}</strong><span>{html.escape(a["desc"])}</span></div><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>' for a in arts)
+    lis = ''.join(f'<li><a href="/help/articles/{a["slug"]}">{crm_icon(a["slug"])}<div><strong>{html.escape(a["title"])}</strong><span>{html.escape(a["desc"])}</span></div><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>' for a in arts)
     write(f'help/collections/{c["slug"]}.html',
           head(f'{c["title"]} | CallForges Help Center', c['desc'], f'/help/collections/{c["slug"]}',
                {'@context': 'https://schema.org', '@graph': [breadcrumb_ld([('Help Center', '/help'), (c['title'], f'/help/collections/{c["slug"]}')])]})
