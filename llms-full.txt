@@ -5259,11 +5259,13 @@ The ring never waits for the answer. If Freshsales is slow or busy, or several c
 
 CallForges finds the Freshsales contact by phone number, on the contact's Mobile or Work number. Numbers saved with the country code, such as +1 415 555 0123, match best. In Settings → General:
 
-- Create a Freshsales contact if the number isn't found: when no contact in Freshsales has the number, CallForges creates one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
+- Create a Freshsales contact if the number isn't found: when no contact in Freshsales has the number, CallForges tries to create one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
 
 - Use the phone number as the new contact's name: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.
 
 - Add Freshsales contacts to CallForges Contacts: when a call reaches someone who is in Freshsales but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Freshsales needs an e-mail address for every new contact, even when the Email field isn't marked required in your Freshsales settings. A caller CallForges knows only by number can't be added, so that call shows as failed in Activity. Add the number to a contact in Freshsales, then press Retry on the call in Activity.
 
 Freshsales allows only one contact per e-mail address. If the contact CallForges would create has an e-mail address another Freshsales contact already holds, the call is logged on that contact instead.
 
@@ -5489,7 +5491,7 @@ CallForges finds the lead by phone number. It tries the number with and without 
 
 In Settings → General:
 
-- Create an Instantly lead if the number isn't found: when no lead has the number, CallForges creates one so the call is still logged. This is off by default, because each new lead counts toward your Instantly plan's lead allowance. The key needs the `leads:create` scope.
+- Create an Instantly lead if the number isn't found: when no lead has the number, CallForges creates one so the call is still logged. This is off by default, because each new lead counts toward your Instantly plan's lead allowance. The key needs the `leads:create` scope. Instantly needs an e-mail address for every new lead, so a caller CallForges knows only by number can't be added and that call shows as failed in Activity. Add the number to a lead in Instantly, then press Retry on the call.
 
 - Use the phone number as the new lead's name: used when CallForges has no name for the caller. When this is off, the new lead is named "Unknown caller". This applies only while creating leads is on.
 

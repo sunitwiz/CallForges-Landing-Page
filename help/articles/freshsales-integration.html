@@ -129,10 +129,11 @@
 <h2 id="unknown">Unknown numbers</h2>
 <p>CallForges finds the Freshsales contact by phone number, on the contact's <strong>Mobile</strong> or <strong>Work</strong> number. Numbers saved with the country code, such as +1 415 555 0123, match best. In <strong>Settings → General</strong>:</p>
 <ul>
-  <li><strong>Create a Freshsales contact if the number isn't found</strong>: when no contact in Freshsales has the number, CallForges creates one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.</li>
+  <li><strong>Create a Freshsales contact if the number isn't found</strong>: when no contact in Freshsales has the number, CallForges tries to create one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.</li>
   <li><strong>Use the phone number as the new contact's name</strong>: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.</li>
   <li><strong>Add Freshsales contacts to CallForges Contacts</strong>: when a call reaches someone who is in Freshsales but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.</li>
 </ul>
+<p>Freshsales needs an e-mail address for every new contact, even when the Email field isn't marked required in your Freshsales settings. A caller CallForges knows only by number can't be added, so that call shows as failed in Activity. Add the number to a contact in Freshsales, then press <strong>Retry</strong> on the call in Activity.</p>
 <p>Freshsales allows only one contact per e-mail address. If the contact CallForges would create has an e-mail address another Freshsales contact already holds, the call is logged on that contact instead.</p>
 <figure><img src="/help/img/freshsales-settings-general.png" alt="Settings → General: unknown numbers, Contacts and what each entry includes." width="1600" height="1105" loading="lazy" decoding="async"><figcaption>Settings → General: unknown numbers, Contacts and what each entry includes.</figcaption></figure>
 <h2 id="contacts">Import contacts</h2>
