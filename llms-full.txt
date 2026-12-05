@@ -4217,7 +4217,7 @@ Calls are logged only for CallForges users who are matched to an Attio workspace
 
 - For anyone left, choose their Attio member from the list, or leave them on Not mapped.
 
-- Click Save.
+- Click Save mappings.
 
 Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
 
@@ -4287,7 +4287,7 @@ The Contacts tab lists the people in your Attio workspace who have a phone numbe
 
 - Select people, or import everyone in the chosen list.
 
-- Click Import and choose an existing CallForges list or name a new one.
+- Click Import selected, or Import all for the whole list, and choose an existing CallForges list or name a new one.
 
 Imported people become CallForges contacts linked to their Attio records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes. CallForges doesn't copy your Attio data on a schedule; it reads Attio only when you open the tab, import or sync.
 
@@ -4387,7 +4387,7 @@ Calls are logged only for CallForges users who are matched to a HubSpot owner. T
 
 - For anyone left, choose their HubSpot owner from the list, or leave them on Not mapped.
 
-- Click Save.
+- Click Save mappings.
 
 Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
 
@@ -4457,7 +4457,7 @@ The Contacts tab lists the contacts in your HubSpot account who have a phone num
 
 - Select contacts, or import everyone in the chosen list.
 
-- Click Import and choose an existing CallForges list or name a new one.
+- Click Import selected, or Import all for the whole list, and choose an existing CallForges list or name a new one.
 
 Imported contacts become CallForges contacts linked to their HubSpot records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes. CallForges doesn't copy your HubSpot data on a schedule; it reads HubSpot only when you open the tab, import or sync.
 
@@ -4561,7 +4561,7 @@ Calls are logged only for CallForges users who are matched to a Pipedrive user. 
 
 - For anyone left, choose their Pipedrive user from the list, or leave them on Not mapped.
 
-- Click Save.
+- Click Save mappings.
 
 Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
 
@@ -4629,7 +4629,7 @@ The Contacts tab lists the people in your Pipedrive company who have a phone num
 
 - Select people, or import everyone in the chosen filter.
 
-- Click Import and choose an existing CallForges list or name a new one.
+- Click Import selected, or Import all for the whole list, and choose an existing CallForges list or name a new one.
 
 Imported people become CallForges contacts linked to their Pipedrive records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes. CallForges doesn't copy your Pipedrive data on a schedule; it reads Pipedrive only when you open the tab, import or sync.
 
