@@ -1,0 +1,86 @@
+<!--
+title: How to test an AI voice agent before it takes real calls
+desc: Test an AI voice agent in two rounds: a browser test call on the draft, then one real call after you publish. A script of what to say and listen for.
+date: 2026-12-05
+kicker: Voice agents
+-->
+<p class="lead">Test an AI voice agent in two rounds: talk to its draft from your browser until the greeting, answers and hand-offs sound right, then publish it, put it on a number through a workflow and call that number once from your phone. The browser test checks what the agent says; only the real call shows that a hand-off rings a person and that the call lands in your call log. Picture an office manager who switches on a new agent at 6pm on a Friday without either round: the first caller asks where to park, and the agent offers to take a message, because nobody ever told it.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Run a test call on the draft first. Callers never hear a draft, so you can fix and retest as often as you like.</li>
+  <li>Write a short caller script, with the greeting, a fact, a question you never answered, each hand-off and a goodbye, and run it after every change.</li>
+  <li>A browser test can't ring a hand-off or fill your call log. Publish, attach a number and call it once before you trust the agent with real callers.</li>
+</ul></div>
+
+<h2 id="two-rounds">How do I test an AI voice agent before it takes real calls?</h2>
+<p>You test it twice: once on the draft from your browser, and once with a real phone call after it's live on a number. The two rounds check different things, so skipping either leaves a gap.</p>
+<table>
+  <thead><tr><th>What you're checking</th><th>Browser test call (draft)</th><th>Real call (after Publish)</th></tr></thead>
+  <tbody>
+    <tr><td>The opening line: your business name and the agent's name</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Answers from your instructions and knowledge base</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Wording with each variable filled in</td><td>Yes, with the values you type</td><td>Fallbacks only, for now</td></tr>
+    <tr><td>The line it says before a hand-off</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>That the hand-off rings the right person</td><td>No: nobody rings</td><td>Yes</td></tr>
+    <tr><td>The call in your call log, with its results and recording</td><td>No</td><td>Yes</td></tr>
+  </tbody>
+</table>
+<p>Most of the work happens in the first column. We'd budget an afternoon of browser tests and ten minutes for the real call. If you're new to agents, <a href="/blog/what-is-an-ai-voice-agent">What is an AI voice agent?</a> covers how one listens, answers and hands off.</p>
+
+<h2 id="script">What should I say on a test call?</h2>
+<p>Say what a real caller would, in a fixed order, and listen for one thing at a time. Write the script once and run all of it after each change, because a fix in one place can break another.</p>
+<table>
+  <thead><tr><th>You say</th><th>Listen for</th><th>If it's wrong</th></tr></thead>
+  <tbody>
+    <tr><td>Nothing. Let it speak first.</td><td>"Hi, you've reached Harbor Dental. This is Ava, an AI assistant, and this call is recorded," then your first message.</td><td>The business name is your <strong>Workspace name</strong>, in <strong>Settings</strong> → <strong>Workspace settings</strong> → <strong>Company</strong>. The agent's name is the one in the editor's header.</td></tr>
+    <tr><td>A fact, such as "Where do I park?"</td><td>The exact answer you wrote.</td><td>Put short facts in <strong>Call flow instructions</strong>, longer documents in a knowledge base.</td></tr>
+    <tr><td>Something you never wrote down</td><td>An offer to pass you on or take a message, not a guess.</td><td>Tell it in <strong>Call flow instructions</strong> what to do when it doesn't know.</td></tr>
+    <tr><td>"Can I talk to someone in sales?"</td><td>That hand-off's <strong>Says first</strong> line.</td><td>Sharpen <strong>When it's used</strong> on the <strong>Hand-offs</strong> step.</td></tr>
+    <tr><td>Your phone number and email</td><td>Each read back once, and fixed if you correct it.</td><td>Nothing to set: every agent does this. Correct one digit to hear it fix the number.</td></tr>
+    <tr><td>"Can someone call me back tomorrow at 9?"</td><td>Tomorrow taken as the right day.</td><td>Check <strong>Time zone</strong> in <strong>Advanced settings</strong>, under <strong>Call handling</strong>.</td></tr>
+    <tr><td>Silence for half a minute</td><td>A check-in, then a hang-up.</td><td>Adjust <strong>Check in after silence</strong> and <strong>Hang up after silence</strong>.</td></tr>
+    <tr><td>"Thanks, bye."</td><td>A short goodbye, then the call ends.</td><td>Nothing to set: every agent does this.</td></tr>
+  </tbody>
+</table>
+<p>The fact and unknown-question rows matter most. For writing sources the agent can answer from, see <a href="/blog/ai-receptionist-wrong-answers">AI receptionist making things up</a>.</p>
+
+<h2 id="in-callforges">How to run a test call in CallForges</h2>
+<p>Open the agent and use <strong>Test call</strong> on its last step. You talk to the draft through your browser's microphone, and nobody else hears it.</p>
+<ol>
+  <li>In <strong>AI agents</strong>, open the agent and go to <strong>Review &amp; publish</strong>. Click <strong>Test call</strong>. The phone icon on the agent's row in the list does the same for its saved draft. Only roles that can manage AI agents can test them.</li>
+  <li>Under <strong>Test values</strong>, type a value for each variable, or leave it blank: "A blank value uses its fallback." Each value takes up to 200 characters.</li>
+  <li>Click <strong>Start test call</strong> and allow the microphone. If your browser refuses, the panel says "Your browser blocked the microphone. Allow it for this site, then try again."</li>
+  <li>Work through your script. <strong>Mute</strong> and <strong>End call</strong> sit in the panel; end the call before you close it.</li>
+  <li>Fix what you heard. <strong>Improve</strong>, beside each instruction box, rewrites that box from a note in <strong>What to change (optional)</strong>, such as "Make it friendlier"; pick <strong>Use this</strong> or <strong>Keep mine</strong>.</li>
+  <li>Click <strong>Start another test call</strong> and run the whole script again.</li>
+</ol>
+
+<h2 id="test-values">Should I fill in the test values?</h2>
+<p>Fill them in once to check the wording, then run one test with every value blank. On real calls each variable says its fallback for now, even one set to come from a contact field, so the blank test is what your callers will hear today.</p>
+<p>A greeting built around the caller's name is where this shows. If the blank test sounds odd, rewrite the sentence so it works with or without the value.</p>
+
+<h2 id="go-live">How do I put a tested agent on a phone number?</h2>
+<p>Publish the agent, put it in a workflow on your number, then publish that workflow. A number reaches an AI agent only through a published workflow, and only once every agent in it is published.</p>
+<ol>
+  <li>Click <strong>Publish</strong>. If a step has problems, <strong>Review &amp; publish</strong> lists them under that step, and they block it until fixed.</li>
+  <li>On the <strong>Workflows and numbers</strong> card, click <strong>New workflow</strong>, choose the number and when the agent answers: <strong>Always</strong>, <strong>After hours</strong> or <strong>When nobody answers</strong>. Click <strong>Create workflow</strong>.</li>
+  <li>The workflow starts as a draft, and its number reads <strong>Not live yet</strong>. Click <strong>Publish</strong> beside it.</li>
+  <li>Call the number from your own phone, at a time the agent answers. Ask for each hand-off and check the right phone rings. Then open <strong>Call Logs</strong> and find the call, with what you set on the <strong>After the call</strong> step.</li>
+</ol>
+<p>Later changes are safe to test the same way. An edited agent reads <strong>Changes not published</strong>; test calls use the new draft, while real callers keep the published version until you click <strong>Publish</strong> again. <a href="/help/articles/build-a-call-workflow">Build a call workflow</a> covers the workflow side in more detail.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Does a test call cost anything?</h3>
+<p>Yes. A test call is billed like a real AI call, per minute: it uses your plan's AI minutes first, then credits, and it shows on Billing, not in Call Logs. <a href="/blog/ai-voice-agent-pricing">AI voice agent pricing: what you actually pay</a> has the rates.</p>
+<h3>Can I test an AI voice agent on the free trial?</h3>
+<p>Yes. The free trial includes AI agents, with 10 AI minutes for the whole workspace, so you can build, test and publish an agent and put it on your number. Knowledge bases come with a paid plan, the first one free.</p>
+<h3>Why didn't my hand-off ring anyone during the test?</h3>
+<p>Because a test call isn't a phone call, a hand-off in it rings nobody. You still hear the line the agent says before it passes the call on. To hear the ring, publish and call your number.</p>
+<h3>Do I need a separate testing platform for my voice agent?</h3>
+<p>Not for a receptionist on a few numbers, in our view. A written script run on the draft after every change, plus one real call, catches what callers would hit. Tools that run hundreds of simulated callers pay off for teams changing prompts daily across thousands of calls, not for one front desk.</p>
+<h3>Can I test changes without affecting live calls?</h3>
+<p>Yes. Test calls always talk to the draft, and a live call keeps the version it started with. Your callers hear the change only after you click <strong>Publish</strong>.</p>
+
+<p>The free trial runs 14 days with no card to start, and its 10 AI minutes cover several short test calls before your first real one. <a href="https://app.callforges.com/signup">Start your free trial</a>, or see what the agent does on the <a href="/ai-agent">AI voice agent page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-an-ai-voice-agent">What is an AI voice agent?</a>, <a href="/blog/ai-voice-agent-pricing">AI voice agent pricing: what you actually pay</a>, <a href="/blog/how-to-set-up-an-ai-receptionist">How to set up an AI receptionist, step by step</a> and <a href="/blog/callers-hang-up-on-ai-receptionist">Callers hang up on AI receptionists: how to keep them on</a>.</p>

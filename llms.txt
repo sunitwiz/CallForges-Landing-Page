@@ -55,6 +55,8 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [10DLC for agencies: how to register each client](https://callforges.com/blog/10dlc-for-agencies): Agencies register 10DLC once per client: the client's own brand and campaign, under its legal details. Setup from one login, cost per client, offboarding.
+- [How to test an AI voice agent before it takes real calls](https://callforges.com/blog/how-to-test-an-ai-voice-agent): Test an AI voice agent in two rounds: a browser test call on the draft, then one real call after you publish. A script of what to say and listen for.
 - [Build a power dialer campaign from a contact list with Claude](https://callforges.com/blog/power-dialer-campaign-with-claude): Paste a contact list into Claude and get a power dialer campaign ready in CallForges: contacts, list, caller number and calling hours. Then you press Start.
 - [Can Claude or ChatGPT make phone calls for you? Yes](https://callforges.com/blog/can-claude-make-phone-calls): Yes. Connect CallForges to Claude or ChatGPT to make calls, run power and parallel dialer campaigns, send texts and read every transcript from the chat.
 - [How to connect Claude or ChatGPT to your business phone system](https://callforges.com/blog/connect-claude-chatgpt-to-phone-system): Copy the Server URL from CallForges settings, add it as a custom connector in Claude or ChatGPT, sign in and pick your workspace. Who can, and what to ask it.
