@@ -37,7 +37,7 @@
     { id: 'business', name: 'Business', annual: 29, monthly: 39, pool: 500, agent: 30 },
     { id: 'scale', name: 'Scale', annual: 45, monthly: 59, pool: 1000, agent: 60 }
   ];
-  var AGENT_CENTS = 12;        /* AI voice agent, $0.12 a minute past the pool */
+  var AGENT_CENTS = 10;        /* AI voice agent, about $0.10 a minute past the pool, more with the Most human voices */
   var NUMBER_CENTS = 500;      /* extra local US, UK, Canada or Australia number, $5 a month */
   var VOLUME_SEATS = 50;       /* "50+ seats? Talk to us about volume rates" */
   var LIMITS = {
@@ -128,7 +128,7 @@
       put(cell(id, 'agentin', 'v'), whole(r.agentPool));
       put(cell(id, 'agentin', 's'), r.p.agent ? r.p.agent + ' per user' : 'pay per minute');
       put(cell(id, 'agentcost', 'v'), dollars(r.agentOver * AGENT_CENTS));
-      put(cell(id, 'agentcost', 's'), whole(r.agentOver) + ' min × $0.12');
+      put(cell(id, 'agentcost', 's'), whole(r.agentOver) + ' min × about $0.10');
       put(cell(id, 'numbers', 'v'), dollars(extra * NUMBER_CENTS));
       put(cell(id, 'numbers', 's'), extra + ' × $5');
       put(cell(id, 'month', 'v'), dollars(r.month));

@@ -55,9 +55,9 @@ notes. It runs on desktop, web, iOS and Android, with no hardware.
 
 | Plan | Billed annually | Billed monthly | Free minutes per user a month | AI agent minutes |
 |---|---|---|---|---|
-| Starter | $15 per user a month | $19 | 100 | $0.12 a minute |
-| Business | $29 | $39 | 500 | 100 per user, pooled, then $0.12 |
-| Scale | $45 | $59 | 1,000 | 250 per user, pooled, then $0.12 |
+| Starter | $15 per user a month | $19 | 100 | About $0.10 a minute |
+| Business | $29 | $39 | 500 | 30 per user, pooled, then about $0.10, more with the Most human voices |
+| Scale | $45 | $59 | 1,000 | 60 per user, pooled, then about $0.10, more with the Most human voices |
 
 - Every plan has the power and parallel dialers and voicemail drop.
 - One free local US, UK, Canada or Australia number per user. Extra numbers from $5 a month; toll-free from $5 ($25 in Australia).

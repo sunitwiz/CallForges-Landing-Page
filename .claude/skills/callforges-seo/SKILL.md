@@ -76,8 +76,8 @@ Console.
   since 2026-12-03 (be13ebc, B15); the `.html` forms 301 to them.
 - **Hard facts at the top** (2026-12-03, B1 #2): `auto-dialer.html` has one fact line under its H1 (power one lead at
   a time, parallel up to 5, voicemail drop, from $15 a user billed annually, no seat minimum, 14-day trial).
-  `ai-agent.html` says "AI voice agent and AI receptionist" in its title, H1 and description, with $0.12 a minute
-  and 100 minutes per user on Business.
+  `ai-agent.html` says "AI voice agent and AI receptionist" in its title, H1 and description, with about $0.10 a minute
+  and 30 minutes per user on Business.
 - **Integrations named on the site** (2026-12-03, B1 #1) are exactly HubSpot, Pipedrive, Attio, HighLevel and Clio.
   Salesforce, Zoho, Slack, Zapier and Google Workspace came off `pricing.html` and `auto-dialer.html` and were put back
   the same day at the owner's word: they launch the week of 2026-12-03, so never remove them as unbuilt. Pricing also

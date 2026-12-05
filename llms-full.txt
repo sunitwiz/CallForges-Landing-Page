@@ -438,7 +438,7 @@ URL: https://callforges.com/ai-agent
 
 When your team logs off, the CallForges agent picks up. It answers from your own help docs, in the caller's language, and books the callback for the morning.
 
-$0.12 a minute on Starter · 30 minutes per user on Business · 60 on Scale 14-day free trial with 10 AI minutes, no card to start
+About $0.10 a minute on Starter · 30 minutes per user on Business · 60 on Scale 14-day free trial with 10 AI minutes, no card to start
 
 ## Live in three steps.
 
@@ -466,7 +466,7 @@ Pick the number. Calls start getting answered tonight.
 
 Agent minutes are separate from calling minutes and pooled across your account.
 
-The free trial includes 10 AI minutes for the whole workspace. After a transfer to your team, the rest of the call uses normal calling minutes. Extra agent minutes are $0.12 each.
+The free trial includes 10 AI minutes for the whole workspace. After a transfer to your team, the rest of the call uses normal calling minutes. Extra agent minutes are about $0.10 each, more with the Most human voices.
 
 ## Agent questions.
 
@@ -488,7 +488,7 @@ Yes. The agent tells callers they're speaking with an automated assistant, and t
 
 ### How is it billed?
 
-Per minute the agent spends on the call, at $0.12. Business includes 30 agent minutes per user each month and Scale includes 60, pooled across your account. The free trial includes 10 for the whole workspace. Once a call is transferred to a person, the rest uses normal calling minutes.
+Per minute the agent spends on the call, at about $0.10, more with the Most human voices. Business includes 30 agent minutes per user each month and Scale includes 60, pooled across your account. The free trial includes 10 for the whole workspace. Once a call is transferred to a person, the rest uses normal calling minutes.
 
 ## Agent guides.
 
@@ -536,7 +536,7 @@ Billed annually. $19 billed monthly.
 
 - Two-way SMS, billed per message
 
-- AI voice agent, $0.12 per minute
+- AI voice agent, about $0.10 per minute
 
 - Desktop, web and mobile apps
 
@@ -558,7 +558,7 @@ Billed annually. $39 billed monthly.
 
 - HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio
 
-- 30 AI voice agent minutes per user, pooled, then $0.12 a minute
+- 30 AI voice agent minutes per user, pooled, then about $0.10 a minute, more with the Most human voices
 
 ## Scale
 
@@ -578,7 +578,7 @@ Billed annually. $59 billed monthly.
 
 - SSO and audit logs
 
-- 60 AI voice agent minutes per user, pooled, then $0.12 a minute
+- 60 AI voice agent minutes per user, pooled, then about $0.10 a minute, more with the Most human voices
 
 - Priority support
 
@@ -634,7 +634,7 @@ Transcription billing | Per minute | Per minute | Per minute
 
 AI summaries | – | Included | Included
 
-AI voice agent (inbound, 24/7) | $0.12 / min | 30 min / user, pooled | 60 min / user, pooled
+AI voice agent (inbound, 24/7) | About $0.10 / min | 30 min / user, pooled | 60 min / user, pooled
 
 Coaching, scorecards, sentiment | – | – | Included
 
@@ -698,7 +698,7 @@ A free-to-call line for support desks. $5 in the US, Canada and UK, $25 in Austr
 
 ### AI voice agent minutes
 
-Minutes the AI agent spends on calls beyond your plan's pool. Transfers to your team aren't counted.
+Minutes the AI agent spends on calls beyond your plan's pool. The Most human voices cost more. Transfers to your team aren't counted.
 
 ### Minutes beyond your pool
 
@@ -862,7 +862,7 @@ No. Your free minutes reset at the start of each billing month.
 
 ### How is the AI voice agent billed?
 
-Per minute the agent spends talking, at $0.12. Business includes 30 AI minutes per user a month and Scale 60, in one pool for the workspace; the free trial includes 10 for the whole workspace. Starter includes none, so its AI calls are paid from credits. Time after a transfer to a person counts as a normal call.
+Per minute the agent spends talking, at about $0.10, more with the Most human voices. Business includes 30 AI minutes per user a month and Scale 60, in one pool for the workspace; the free trial includes 10 for the whole workspace. Starter includes none, so its AI calls are paid from credits. Time after a transfer to a person counts as a normal call.
 
 ### How do credits work?
 
@@ -946,7 +946,7 @@ Minutes past the pool | 1,900 from credits | 0 | 0
 
 AI agent minutes included | 0 pay per minute | 150 30 per user | 300 60 per user
 
-AI agent minutes billed | $0 0 min × $0.12 | $0 0 min × $0.12 | $0 0 min × $0.12
+AI agent minutes billed | $0 0 min × about $0.10 | $0 0 min × about $0.10 | $0 0 min × about $0.10
 
 Extra numbers | $15 3 × $5 | $15 3 × $5 | $15 3 × $5
 
@@ -968,7 +968,7 @@ Start from an ordinary day, not your best one. Count the dials one rep makes, th
 
 ## What drives dialer cost
 
-Seats, minutes and numbers make up most of the bill. Seats are the easy part: the plan’s price times your reps, with no seat minimum. Minutes are where a bill surprises people, since a busy rep can talk through a small pool by the middle of the month. On CallForges the pool is shared, the plan’s minutes times your paid seats, so a quiet rep’s minutes cover a busy one’s. Every user gets one free local US, UK, Canada or Australia number, and extra numbers start at $5 a month. An AI voice agent’s minutes are counted apart from calling minutes and cost $0.12 a minute once the plan’s agent minutes run out: 30 per user on Business, 60 on Scale. Starter includes none.
+Seats, minutes and numbers make up most of the bill. Seats are the easy part: the plan’s price times your reps, with no seat minimum. Minutes are where a bill surprises people, since a busy rep can talk through a small pool by the middle of the month. On CallForges the pool is shared, the plan’s minutes times your paid seats, so a quiet rep’s minutes cover a busy one’s. Every user gets one free local US, UK, Canada or Australia number, and extra numbers start at $5 a month. An AI voice agent’s minutes are counted apart from calling minutes and cost about $0.10 a minute, more with the Most human voices, once the plan’s agent minutes run out: 30 per user on Business, 60 on Scale. Starter includes none.
 
 ## A worked example
 
@@ -1014,7 +1014,7 @@ Power / auto dialer | From Starter, $15 Power and parallel dialing | From Profes
 
 AI transcripts & summaries | Transcripts on all plans, billed per minute Summaries from Business | Summaries included on Professional Add-on on Essentials | $9 / user add-on AI coaching on Pro Plus, $89 | Business plan and up | Included on all plans
 
-AI Voice Agent | $0.12 / min 30 min / user included on Business | $0.29 / min 50 min / month included | $0.99 / min Lower volume rates through sales | Sona agent 10 calls / month free, paid tiers after | AI Agents Pricing on request
+AI Voice Agent | About $0.10 / min 30 min / user included on Business. More with the Most human voices | $0.29 / min 50 min / month included | $0.99 / min Lower volume rates through sales | Sona agent 10 calls / month free, paid tiers after | AI Agents Pricing on request
 
 International calling | 100–1,000 free min / user / month By plan, for US, UK, AU & Canada. Per minute after. | Bundles, except Custom plan | US & Canada included by default | Pay per call outside US & Canada | Add-on with 1,500-minute monthly cap
 
@@ -1064,9 +1064,9 @@ CallForges Starter · per month, billed annually
 
 - Aircall No parallel dialer Not on any plan. source
 
-$120
+About $100
 
-CallForges · $0.12 / min · list pay-as-you-go rates
+CallForges · about $0.10 / min · list pay-as-you-go rates
 
 - Aircall $290 $0.29 / min. source
 
@@ -1092,7 +1092,7 @@ Prices from each vendor's public pricing page, checked 28 November 2026. They ch
 
 ### Keep the power dialer. Drop the add-ons.
 
-No three-seat minimum, the power dialer from $15 instead of $50, and AI agent minutes at $0.12 instead of $0.29. Port your Aircall numbers and keep them live until the move completes.
+No three-seat minimum, the power dialer from $15 instead of $50, and AI agent minutes at about $0.10 instead of $0.29. Port your Aircall numbers and keep them live until the move completes.
 
 ### The same dialer workflow, with AI on the plan.
 
@@ -1508,7 +1508,7 @@ Yes. Connected to CallForges, ChatGPT builds power and parallel dialer campaigns
 
 ### Can AI set up my AI voice agent?
 
-Yes. Tell Claude or ChatGPT what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It then puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call. The agent costs $0.12 a minute, with 30 minutes per user included on Business and 60 on Scale.
+Yes. Tell Claude or ChatGPT what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It then puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call. The agent costs about $0.10 a minute (more with the Most human voices), with 30 minutes per user included on Business and 60 on Scale.
 
 ### Can Claude buy a phone number?
 
