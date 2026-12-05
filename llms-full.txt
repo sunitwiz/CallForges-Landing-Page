@@ -5011,7 +5011,7 @@ Written by CallForges Support · Updated 5 December 2026
 
 First, copy two things from Freshsales:
 
-- Your Freshsales address: the web address in your browser's address bar while you are signed in to Freshsales, for example `yourcompany.myfreshworks.com`. Pasting the whole address, with `https://` or the page you were on, is fine.
+- Your Freshsales address: the web address in your browser's address bar while you are signed in to Freshsales; it starts with your account's name. Pasting the whole address, with `https://` or the page you were on, is fine.
 
 - Your API key: in Freshsales, click your profile picture, open Profile settings, then API settings, and copy your Freshsales API key. The same page may also show a Freshchat key and chat address; those are not the ones.
 
@@ -5417,7 +5417,7 @@ Written by CallForges Support · Updated 5 December 2026
 
 ## Connect ActiveCampaign
 
-First, in ActiveCampaign, open Settings, then Developer. That page holds the two things you need: your API URL (like `https://youraccount.api-us1.com`) and your API key.
+First, in ActiveCampaign, open Settings, then Developer. That page holds the two things you need: your API URL (an https address that starts with your account's name) and your API key.
 
 Then, in CallForges:
 
