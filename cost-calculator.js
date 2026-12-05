@@ -34,8 +34,8 @@
   /* pricing.html: seat prices, free minutes per user, AI agent minutes per user. */
   var PLANS = [
     { id: 'starter', name: 'Starter', annual: 15, monthly: 19, pool: 100, agent: 0 },
-    { id: 'business', name: 'Business', annual: 29, monthly: 39, pool: 500, agent: 100 },
-    { id: 'scale', name: 'Scale', annual: 45, monthly: 59, pool: 1000, agent: 250 }
+    { id: 'business', name: 'Business', annual: 29, monthly: 39, pool: 500, agent: 30 },
+    { id: 'scale', name: 'Scale', annual: 45, monthly: 59, pool: 1000, agent: 60 }
   ];
   var AGENT_CENTS = 12;        /* AI voice agent, $0.12 a minute past the pool */
   var NUMBER_CENTS = 500;      /* extra local US, UK, Canada or Australia number, $5 a month */

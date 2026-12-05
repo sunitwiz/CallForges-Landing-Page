@@ -2,6 +2,7 @@
 title: Funeral home on call: forwarding first calls at night
 desc: How a small funeral home forwards first calls to the on-call director's cell at night, with a backup director if it's missed, and where an AI agent fits.
 date: 2026-12-02
+updated: 2026-12-05
 kicker: Workflows
 -->
 <p class="lead">On-call forwarding sends a funeral home's main number to the director on call after hours, so a family calling about a death reaches a person instead of a recording. A small home sets it up as a chain: the office in open hours, the on-call director's cell at night, a second director if the first misses it, and voicemail last. It's 2:14 on a Sunday morning, and a woman whose father died at home an hour ago is dialing the number the hospice nurse wrote down for her.</p>
@@ -11,7 +12,7 @@ kicker: Workflows
 <ul>
   <li>After hours, calls forward to any phone number, such as the on-call director's cell, and a second forward catches what the first one misses.</li>
   <li>A Date rule gives special dates their own route, such as holidays or the hours of a service.</li>
-  <li>Business is $29 per user a month billed annually, with 100 AI voice agent minutes per user, pooled.</li>
+  <li>Business is $29 per user a month billed annually, with 30 AI voice agent minutes per user, pooled.</li>
 </ul>
 <div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
 
@@ -55,7 +56,7 @@ kicker: Workflows
 <p>That part is law, an FTC trade regulation rule. At night, we'd treat every phone that answers your number as covered: keep the current General Price List where the on-call director can read from it, and if the AI agent answers, swap the price list in its sources the day your prices change. Both of those are our practice; the rule doesn't spell them out. This is general information, not legal advice.</p>
 
 <h2 id="callforges">How to set up on-call forwarding in CallForges</h2>
-<p>In CallForges, the chain is one call workflow on your main number, built by someone with the Owner or Admin role. You can build and test it during the free trial; the AI voice agent starts with a paid plan.</p>
+<p>In CallForges, the chain is one call workflow on your main number, built by someone with the Owner or Admin role. You can build and test it during the free trial, AI voice agent included, with 10 AI minutes for the whole workspace.</p>
 <ol>
   <li>Open <strong>Workflows</strong>, click <strong>New workflow</strong>, choose <strong>Start from scratch</strong> and click <strong>Use template</strong>.</li>
   <li>Under <strong>Incoming call</strong>, click <strong>+</strong> and add a <strong>Date rule</strong>. Under <strong>Special date</strong>, click <strong>New special date</strong>, name it "Holidays and services" and pick your <strong>Time zone</strong>. With <strong>Add dates</strong>, add each holiday as a whole day and each service with <strong>All day</strong> off and its hours. Click <strong>Save date</strong>.</li>
@@ -68,7 +69,7 @@ kicker: Workflows
 <p>On handover day, change <strong>Forward to</strong> in both on-call forwards and click <strong>Publish</strong>. Every step is in <a href="/help/articles/build-a-call-workflow">Build a call workflow</a>.</p>
 
 <h3>What it costs: a worked example</h3>
-<p>Take three directors on the Business plan, billed annually: 3 seats at $29 is $87 a month, or $117 billed monthly (<a href="/pricing">pricing</a>). The home gets one pool of 1,500 free calling minutes a month and 300 AI agent minutes. A forwarded call uses minutes for both legs, the caller's and the one out to the cell (<a href="/fair-usage">fair usage policy</a>). Say a month brings these calls:</p>
+<p>Take three directors on the Business plan, billed annually: 3 seats at $29 is $87 a month, or $117 billed monthly (<a href="/pricing">pricing</a>). The home gets one pool of 1,500 free calling minutes a month and 90 AI agent minutes. A forwarded call uses minutes for both legs, the caller's and the one out to the cell (<a href="/fair-usage">fair usage policy</a>). Say a month brings these calls:</p>
 <table>
   <thead><tr><th>In a month</th><th>Minutes used</th><th>Pool</th></tr></thead>
   <tbody>
@@ -77,7 +78,7 @@ kicker: Workflows
     <tr><td>10 calls both cells missed, taken by the AI agent, 3 minutes each</td><td>30</td><td>Agent minutes</td></tr>
   </tbody>
 </table>
-<p>That's 1,300 of the 1,500 calling minutes and 30 of the 300 agent minutes, so the month costs the plan price, $87, with no extra charges.</p>
+<p>That's 1,300 of the 1,500 calling minutes and 30 of the 90 agent minutes, so the month costs the plan price, $87, with no extra charges.</p>
 
 <h2 id="faq">Questions funeral homes ask about after-hours calls</h2>
 <h3>Are funeral directors on call 24/7?</h3>
