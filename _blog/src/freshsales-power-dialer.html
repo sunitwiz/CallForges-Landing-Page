@@ -1,0 +1,67 @@
+<!--
+title: Freshsales power dialer: call your contacts, log every call
+desc: Yes, you can run a power dialer on Freshsales: import a contact view into CallForges, dial it, and each call is logged as a note on the Freshsales contact.
+date: 2026-12-05
+kicker: Calling
+-->
+<p class="lead">Yes, you can use a power dialer with Freshsales: connect CallForges with your Freshsales address and an API key, import one of your contact views, and the dialer calls it one contact after another. Each call is logged in Freshsales as a note on the contact's timeline a few minutes after it ends, with the outcome, the disposition and the rep's notes. Picture a rep with a Freshsales view of 200 people who downloaded a guide last month, copying each number into a phone and then typing the note by hand. The dialer takes over the dialing and the note.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A Freshsales power dialer works through the contacts in one of your Freshsales views and writes each call back as a note on the contact.</li>
+  <li>Freshsales connects with an API key you paste once, and every note is written as the Freshsales user whose key it is.</li>
+  <li>Freshsales has its own phone, but Freshworks offers its Power Dialer on Freshsales Suite only to customers who signed up after 12 July 2023.</li>
+</ul></div>
+
+<h2 id="set-up">How to connect Freshsales to a dialer</h2>
+<p>You connect Freshsales with two things copied from Freshsales: its web address and a user's API key. There's no sign-in page and no marketplace app to install, so an owner or admin in CallForges can do it in a couple of minutes (<a href="/help/articles/freshsales-integration">Freshsales integration</a>).</p>
+<ol>
+  <li>In Freshsales, copy the address from your browser's address bar while you're signed in. Then click your profile picture, open <strong>Profile settings</strong>, then <strong>API settings</strong>, and copy the Freshsales API key. The same page may show a Freshchat key; that's not the one.</li>
+  <li>In CallForges, open <strong>Integrations</strong>, choose <strong>Freshsales</strong> and click <strong>Connect</strong>. Paste the address under <strong>Freshsales address</strong>, the key under <strong>API key</strong>, and click <strong>Connect with key</strong>.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, pick a Freshsales user for anyone left and click <strong>Save mappings</strong>. Calls by a user who isn't matched are skipped.</li>
+  <li>On <strong>Settings</strong>, choose <strong>Note</strong> or <strong>Don't log</strong> for outbound answered, outbound unanswered, inbound answered, missed and voicemail calls. Tick <strong>Link to the recording</strong>, <strong>Link to the transcript</strong> and <strong>AI summary</strong> if you want them, then click <strong>Save changes</strong>.</li>
+</ol>
+<p>Choose whose key you paste with care. Freshsales has no author field on a note, so every call note shows as written by that one user, while the mapping decides whose calls get logged at all. We'd use the key of the person who runs your Freshsales account rather than a rep who may leave. If that key is reset later, the Connection tab shows Reconnect and calls wait until you paste a new one.</p>
+
+<h2 id="dial">How to dial a Freshsales view</h2>
+<p>You dial Freshsales contacts by importing a view into a CallForges list and running a campaign on it. The import reads Freshsales live and keeps each contact linked to its Freshsales record, so the calls log on the same contact.</p>
+<ol>
+  <li>Open the Freshsales integration's <strong>Contacts</strong> tab. It lists your Freshsales contacts who have a phone number, with their company. Under <strong>All lists</strong>, pick one of your contact views.</li>
+  <li>Select contacts and click <strong>Import selected</strong>, or click <strong>Import all</strong> for the whole view. Choose an existing CallForges list or name a new one.</li>
+  <li>In <strong>Campaigns</strong>, click <strong>Create campaign</strong>, choose <strong>Power Dialer</strong> under <strong>Dialer Type</strong> and pick your number under <strong>Call Via</strong>. Under <strong>Audience</strong>, click <strong>Select a list</strong> and choose the list you imported.</li>
+  <li>Turn on <strong>Respect Do-Not-Call (DNC) lists</strong> and <strong>Use the lead/contact's local time zone to call during their active hours</strong>, click <strong>Create Campaign</strong>, then <strong>Start Campaign</strong> (<a href="/help/articles/create-a-campaign">Create a campaign</a>).</li>
+</ol>
+<p>When a call reaches a voicemail box, click <strong>Voicemail</strong>, pick a recorded message and click <strong>Drop voicemail</strong>, and the dialer moves on. <strong>Sync now</strong> on the Contacts tab brings in changes your team made in Freshsales since the import. For a cold view where most calls ring out, choose <strong>Parallel Dialer</strong> instead, which rings several contacts at once and puts the rep through to the first who answers (<a href="/blog/power-dialer-vs-parallel-dialer">power dialer vs parallel dialer</a>).</p>
+
+<h2 id="logged">What is logged in Freshsales after each call</h2>
+<p>Each call becomes a note on the Freshsales contact, where it shows on the contact's timeline. The note holds the call's direction, time and duration, how it ended, the disposition and the rep's notes. It goes in a few minutes after the call ends, so the notes the rep types during wrap-up make it in.</p>
+<p>If the call changes later, say the rep fixes the disposition or the AI summary arrives, CallForges replaces the note, so each contact keeps one note per call. Recordings and transcripts stay in CallForges: the note links to the call's page, and only signed-in users of your workspace can open it.</p>
+<p>A call is always a note, never a sales activity, because Freshsales doesn't let an outside app log a call as one. If your managers count calls in Freshsales reports built on sales activities, these calls won't be in them. We'd count calls on the CallForges Dashboard, which sees every one, and keep Freshsales for the contact's history.</p>
+<p>Calls your team takes work too. When someone who isn't in your CallForges contacts calls, CallForges looks the number up on the Freshsales contact's Mobile and Work numbers while it rings and shows the name on the ring card. Numbers saved with the country code, such as +1 415 555 0123, match best. A number nobody has in Freshsales gets a new contact, so the call is still logged; you can switch that off.</p>
+<p>Freshsales allows each account a set number of API requests an hour, and CallForges stays under it. After a burst of calls, a few notes may land a little late, and none is lost.</p>
+
+<h2 id="freshsales-phone">Freshsales' built-in phone vs a dialer</h2>
+<p>Freshsales has its own phone, and Freshworks also offers a Power Dialer, but only on Freshsales Suite for customers who signed up after 12 July 2023, and it takes up to 1,000 contacts at a time (<a href="https://crmsupport.freshworks.com/support/solutions/articles/50000005947" target="_blank" rel="noopener">Freshworks support, checked December 2026</a>). So an account opened before that date may not see it. The table compares the two, from <a href="https://www.freshworks.com/crm/pricing/" target="_blank" rel="noopener">Freshsales' pricing page</a> and our <a href="/pricing">pricing page</a>, checked December 2026:</p>
+<table>
+  <thead>
+    <tr><th></th><th class="cf"><a href="/pricing">CallForges Business</a><span class="pick">Our pick</span></th><th>Freshsales' own phone</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Price per user a month</td><td class="cf">$29 billed annually, $39 monthly, on top of your CRM</td><td>Comes with the CRM: Growth $9, Pro $39, Enterprise $59, billed annually</td></tr>
+    <tr><td>Calling minutes and numbers</td><td class="cf">500 free minutes per user a month for calls to and from the US, UK, Canada and Australia; 1 free local number per user</td><td>Not priced on the pricing page</td></tr>
+    <tr><td>Dialer</td><td class="cf">Power and parallel dialers with voicemail drop, on every plan</td><td>Power Dialer on Freshsales Suite, for accounts that signed up after 12 July 2023</td></tr>
+  </tbody>
+</table>
+<p><strong>How we compared:</strong> Freshsales figures are the ones its pricing page and help article show, in US dollars. Its plans list "Chat, Email, and phone" without a calling price. CallForges figures come from our pricing page.</p>
+<p><strong>When Freshsales' own phone is enough:</strong> if your account has its Power Dialer and your reps call a few dozen people a day inside Freshsales, try it first. Add CallForges when you want a parallel dialer for cold views, voicemail drop, free minutes in the plan, or one phone system that also runs your inbound numbers and texting.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How much does a Freshsales dialer cost with CallForges?</h3>
+<p>The Freshsales integration comes with the Business plan, $29 per user a month billed annually ($39 monthly) with 500 free minutes per user a month, and with Scale at $45 ($59 monthly). The power and parallel dialers come with every plan, and there's no separate fee for the integration (<a href="/pricing">pricing</a>).</p>
+<h3>Can I log calls made before I connected Freshsales?</h3>
+<p>Yes. Log past calls sends finished calls from up to a year back. It counts them first and shows which users' calls would be skipped because they aren't mapped, and a call already in Freshsales is never written twice.</p>
+<h3>What happens to the API key when I disconnect?</h3>
+<p>CallForges stops using it, but Freshsales gives apps no way to cancel a key, so it stays valid. To cut it off, reset it in Freshsales under Profile settings, then API settings. Notes already written stay on your contacts.</p>
+
+<p>The free trial runs 14 days with no card, with a free local number and 50 inbound and 50 outbound minutes; campaigns start with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every CRM we connect to on our <a href="/integrations.html">integrations page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a> and <a href="/blog/campaign-retry-rules">Campaign retry rules: when to call a lead back</a>.</p>

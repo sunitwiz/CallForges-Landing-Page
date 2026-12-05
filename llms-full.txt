@@ -556,7 +556,7 @@ Billed annually. $39 billed monthly.
 
 - IVR and routing by country or language
 
-- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio
+- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly
 
 - 30 AI voice agent minutes per user, pooled, then about $0.10 a minute, more with the Most human voices
 
@@ -652,7 +652,7 @@ AI tools through the MCP server (Claude, ChatGPT, Cursor and others) | Included 
 
 Slack, Zapier, Google Workspace | Included | Included | Included
 
-HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio | – | Included | Included
+HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly | – | Included | Included
 
 Admin & security
 
@@ -1410,7 +1410,7 @@ Logs each call as a note on the person, or as a record in a Calls object. Import
 
 Connect: Sign in to Attio and allow the app, or install it from Attio's app marketplace.
 
-Setup guide
+Setup guide · Read: Attio calling
 
 ### Clio
 
@@ -1434,7 +1434,7 @@ Logs each call as a note on the contact's timeline. Import contacts from a Fresh
 
 Connect: Paste your Freshsales address and API key.
 
-Setup guide
+Setup guide · Read: Freshsales power dialer
 
 ### Capsule
 
@@ -1450,7 +1450,7 @@ Saves each call on the lead as its last call. Import the leads who replied, are 
 
 Connect: Paste an API key from a paid Instantly plan.
 
-Setup guide
+Setup guide · Read: Instantly cold calling
 
 Coming soon: Salesforce, Zoho, Slack, Zapier and Google Workspace.
 
@@ -1515,6 +1515,12 @@ An owner or admin of your CallForges workspace connects, sets up and disconnects
 - Pipedrive auto dialer: call Pipedrive people, log every call
 
 - Clio auto dialer integration: a dialer for law firms
+
+- Attio calling: call and log from your Attio lists
+
+- Freshsales power dialer: call your contacts, log every call
+
+- Instantly cold calling: call the leads your emails warmed up
 
 - What is a power dialer?
 
