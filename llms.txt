@@ -15,7 +15,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Free auto dialer cost calculator. Enter your reps, dials and talk time to see seats, minutes, numbers and the total a month and a year on each plan.
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 - [Calling and texting glossary](https://callforges.com/glossary): Plain-English definitions of 34 calling and texting terms: power and parallel dialers, connect rate, STIR/SHAKEN, CNAM, A2P 10DLC, IVR and more.
-- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations.html): CallForges logs your calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and imports contacts to dial.
+- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs your calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and imports contacts to dial.
 
 ## For AI agents
 
