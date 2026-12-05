@@ -4988,3 +4988,781 @@ Users (read) | List Clio users for Map users and Auto-map by e-mail, and read ea
 CallForges doesn't ask for your Clio notes or calendars. Connections made before recordings could be saved need to reconnect to use that switch; calls are logged either way.
 
 Your Clio access is stored encrypted and used only for the features above. See our Security page and Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/freshsales-integration
+
+# Freshsales integration
+
+The Freshsales integration logs every call you make or take in CallForges as a note on the matching Freshsales contact, where it shows on the contact's timeline. It also lets you browse your Freshsales contacts inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 5 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect Freshsales. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- Freshsales connects with an API key, not a sign-in page. You need your Freshsales address and the API key of a Freshsales user. Every note is written as the user whose key you paste.
+
+- One CallForges workspace connects to one Freshsales account.
+
+## Connect Freshsales
+
+First, copy two things from Freshsales:
+
+- Your Freshsales address: the web address in your browser's address bar while you are signed in to Freshsales, for example `yourcompany.myfreshworks.com`. Pasting the whole address, with `https://` or the page you were on, is fine.
+
+- Your API key: in Freshsales, click your profile picture, open Profile settings, then API settings, and copy your Freshsales API key. The same page may also show a Freshchat key and chat address; those are not the ones.
+
+Then, in CallForges:
+
+- Open Integrations and choose Freshsales.
+
+- Click Connect.
+
+- Paste your address under Freshsales address and your key under API key.
+
+- Click Connect with key. You come back to the Connection tab, which shows the Freshsales account, who connected it and when.
+
+Freshsales before it is connected: click Connect.
+
+Paste your Freshsales address and API key, then click Connect with key.
+
+CallForges checks the key by reading your Freshsales users. If the address isn't a Freshsales address, CallForges says so and never sends the key. If Freshsales refuses the key, check that you copied all of it. The key is stored encrypted and never shown again.
+
+If Freshsales later stops accepting the key, for example because it was reset or its user was removed, the Connection tab shows Reconnect. Calls made in the meantime wait and are sent once you connect again.
+
+The Connection tab after connecting Freshsales.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to a Freshsales user. The list shows the active users of your Freshsales account. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their Freshsales user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+The mapping decides whose calls are logged. Freshsales has no author field for a note, so every note is written as the user whose API key connected Freshsales.
+
+Map users: match each CallForges user to their Freshsales user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in Freshsales
+
+Note (the default) | A note on the contact with the call's direction, time, duration, how it ended, the disposition and the call notes. It shows on the contact's timeline.
+
+Don't log | Nothing. The call is not written to Freshsales.
+
+Freshsales doesn't let an app log a call as a sales activity, so every call is a note.
+
+### What each note includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to Freshsales within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call is changed later, for example a new disposition, notes or the AI summary, CallForges replaces its note, so the contact keeps one note per call.
+
+Settings → Workflow: choose what each kind of call becomes in Freshsales.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Freshsales while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If Freshsales is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the Freshsales contact by phone number, on the contact's Mobile or Work number. Numbers saved with the country code, such as +1 415 555 0123, match best. In Settings → General:
+
+- Create a Freshsales contact if the number isn't found: when no contact in Freshsales has the number, CallForges creates one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
+
+- Use the phone number as the new contact's name: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.
+
+- Add Freshsales contacts to CallForges Contacts: when a call reaches someone who is in Freshsales but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Freshsales allows only one contact per e-mail address. If the contact CallForges would create has an e-mail address another Freshsales contact already holds, the call is logged on that contact instead.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import contacts
+
+The Contacts tab lists the contacts in your Freshsales account who have a phone number, read live from Freshsales. Each row shows the contact's company, whether they are already in CallForges, and a link to open them in Freshsales.
+
+- Search, or pick one of your Freshsales contact views under All lists.
+
+- Select contacts, or import everyone in the chosen view.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported contacts become CallForges contacts linked to their Freshsales records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes. CallForges reads Freshsales only when you open the tab, import or sync.
+
+The Contacts tab: your Freshsales contacts with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Only finished calls are sent, and a call already in Freshsales is never written again. Past calls are sent in the background and never delay the logging of new calls. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in Freshsales: logged, queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to Freshsales.
+
+Freshsales allows each account a limited number of requests an hour. After a burst of calls, some may appear in Freshsales a little late, and a caller's name may reach the ring card late too. If the limit is reached or Freshsales can't be reached, CallForges waits and sends the waiting calls once Freshsales accepts requests again. Nothing is lost.
+
+Activity: what happened to each call in Freshsales.
+
+## Disconnect
+
+- Open Integrations → Freshsales.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to Freshsales and the user mapping is cleared. Notes already written stay in Freshsales, and your logging settings are kept in case you reconnect.
+
+Freshsales has no way for CallForges to cancel an API key, so the key stays valid until you reset it in Freshsales. After you disconnect, CallForges shows Disconnected here, but Freshsales did not confirm it as a reminder. To cut off the key itself, reset it in Freshsales under Profile settings → API settings.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+An API key carries the same access as the Freshsales user it belongs to. CallForges uses it only to:
+
+- read your Freshsales users, for Map users and Auto-map by e-mail;
+
+- find contacts by phone number, read contacts, their companies and your contact views for the Contacts tab;
+
+- create a contact for an unknown number, when that setting is on;
+
+- write each call as a note on the contact, and replace that note when the call changes.
+
+The key is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/instantly-integration
+
+# Instantly integration
+
+The Instantly integration saves every call you make or take in CallForges on the matching Instantly lead, as that lead's last call. It also lets you browse your Instantly leads inside CallForges, for example the ones who replied, are interested or booked a meeting, and import them to call.
+
+Written by CallForges Support · Updated 5 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect Instantly. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- Instantly connects with an API key, not a sign-in page. Instantly gives API access only on a paid plan, so a free trial workspace can't connect.
+
+- One CallForges workspace connects to one Instantly workspace.
+
+## Connect Instantly
+
+First, create an API key in Instantly:
+
+- In Instantly, open Settings, then Integrations, then API Keys, and click Create API Key.
+
+- Name it CallForges and give it the scopes below.
+
+- Copy the key. Instantly shows it only once.
+
+Scope | Why
+
+`workspaces:read` | Read your Instantly workspace's name.
+
+`workspace_members:read` | List your Instantly members for Map users.
+
+`leads:read` | Find the lead by phone number and show your leads in the Contacts tab. Required: without it, CallForges refuses the key.
+
+`leads:update` | Save each call on the lead.
+
+`lead_lists:read`, `campaigns:read` | Filter the Contacts tab by lead list or campaign.
+
+`leads:create` | Only if you want CallForges to add leads for unknown numbers (see Unknown numbers).
+
+Then, in CallForges:
+
+- Open Integrations and choose Instantly.
+
+- Click Connect.
+
+- Paste the key under API key.
+
+- Click Connect with key. You come back to the Connection tab, which shows the Instantly workspace, who connected it and when.
+
+Instantly before it is connected: click Connect.
+
+Paste your Instantly API key, then click Connect with key.
+
+If the key is wrong, or can't read leads, CallForges says so and connects nothing. The key is stored encrypted and never shown again. If the Instantly workspace is already connected to another CallForges workspace, CallForges asks before moving it.
+
+If you delete the key in Instantly later, the Connection tab shows Reconnect. Calls made in the meantime wait and are sent once you connect with a new key.
+
+The Connection tab after connecting Instantly.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to an Instantly workspace member. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their Instantly member from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Only members who accepted their invitation to the Instantly workspace are listed, shown by e-mail address. Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+Map users: match each CallForges user to their Instantly member.
+
+## Where calls show on the lead
+
+CallForges saves each call on the lead as custom variables whose names start with `callforges_last_call`:
+
+Variable | What it holds
+
+`callforges_last_call_at` | When the call started.
+
+`callforges_last_call_direction` | Outbound or inbound.
+
+`callforges_last_call_outcome` | How the call ended.
+
+`callforges_last_call_disposition` | The disposition the user chose.
+
+`callforges_last_call_duration_sec` | The call's length in seconds.
+
+`callforges_last_call_by` | Who made or took the call.
+
+`callforges_last_call_notes` | The start of the call notes.
+
+`callforges_last_call_summary` | The start of the AI summary, when AI summary is on.
+
+`callforges_last_call_recording`, `callforges_last_call_transcript` | Links to the call's page in CallForges, when those switches are on.
+
+`callforges_last_call_id` | The call's id in CallForges.
+
+The lead keeps one last call. Each new call replaces the one before, and an older call sent late, for example by Log past calls, never overwrites a newer one. CallForges keeps every call; Instantly keeps the latest.
+
+Your own custom variables on the lead are kept, and these sit beside them. The `callforges_` prefix keeps them apart from the variables you use in your campaigns. CallForges doesn't change the lead's interest status or its campaign, and never sends e-mails.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in Instantly
+
+Call activity (the default) | The call is saved on the lead as its last call (see Where calls show on the lead).
+
+Don't log | Nothing. The call is not written to Instantly.
+
+Note isn't available for Instantly, because a lead has no notes CallForges can write.
+
+### What each lead update includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to Instantly within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call is changed later, the same lead is updated again.
+
+Settings → Workflow: choose what each kind of call becomes in Instantly.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Instantly while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If Instantly is slow or busy, or several leads share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the lead by phone number. It tries the number with and without its plus sign and without its country code, and keeps only a lead whose phone really is that number. A lead you imported into CallForges is found by its link, whatever its phone looks like.
+
+- When several leads have the number, for example the same person in several campaigns, the one with the latest reply is used, and Activity says several matched.
+
+- A call to a number that is on no lead is skipped and shown in Activity with the reason.
+
+In Settings → General:
+
+- Create an Instantly lead if the number isn't found: when no lead has the number, CallForges creates one so the call is still logged. This is off by default, because each new lead counts toward your Instantly plan's lead allowance. The key needs the `leads:create` scope.
+
+- Use the phone number as the new lead's name: used when CallForges has no name for the caller. When this is off, the new lead is named "Unknown caller". This applies only while creating leads is on.
+
+- Add Instantly leads to CallForges Contacts: when a call reaches someone who is in Instantly but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import leads
+
+The Contacts tab lists your Instantly leads who have a phone number, read live from Instantly. Leads with no phone aren't shown. Each row shows the lead's company and whether they are already in CallForges.
+
+- Search, or narrow the list under All lists to Replied, Interested or Meeting booked, to one of your lead lists, or to one campaign.
+
+- Select leads, or import everyone in the chosen list.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported leads become CallForges contacts linked to their Instantly leads, ready to call from a campaign or the dialer. Their calls are then saved on the same Instantly lead. Click Sync now to bring in later changes.
+
+If the key has no read access to lead lists or campaigns, those are left out of the filter and the rest works as before. Instantly offers no link to a single lead, so rows don't open in Instantly.
+
+The Contacts tab: your Instantly leads with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Each lead ends up with its newest call as its last call. Past calls are sent in the background and never delay the logging of new calls. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in Instantly: logged, queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to Instantly.
+
+- If Instantly is busy, calls wait a few seconds and go out on their own.
+
+- If Instantly says the workspace has no active paid plan, CallForges pauses sending, keeps the calls queued and tries again later. Nothing is lost.
+
+- If a lead was deleted in Instantly after the call was matched, the call fails and Activity says the lead wasn't found.
+
+- If the key was deleted, the Connection tab shows Reconnect.
+
+Activity: what happened to each call in Instantly.
+
+## Disconnect
+
+- Open Integrations → Instantly.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to Instantly, the user mapping is cleared and CallForges no longer uses the key. The last call fields already written stay on your leads, and your logging settings are kept in case you reconnect.
+
+Instantly has no way for CallForges to delete the key, so the key stays valid until you delete it in Instantly. After you disconnect, CallForges shows Disconnected here, but Instantly did not confirm it as a reminder. Delete the key in Instantly under Settings → Integrations → API Keys.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+Only what the API key's scopes allow (see Connect Instantly): your workspace's name, its members, your leads and the lead update for each call, your lead lists and campaigns for the filter, and adding leads only when you turn that on. CallForges never sends e-mails, changes campaigns or reads your inboxes.
+
+The key is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/activecampaign-integration
+
+# ActiveCampaign integration
+
+The ActiveCampaign integration logs every call you make or take in CallForges as a note on the matching ActiveCampaign contact. It also lets you browse your ActiveCampaign contacts inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 5 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect ActiveCampaign. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- ActiveCampaign connects with an API key, not a sign-in page. Each ActiveCampaign user has their own key, and every note is written as the user whose key you paste. Use the key of a user who can see and edit the people you call.
+
+- One CallForges workspace connects to one ActiveCampaign account.
+
+## Connect ActiveCampaign
+
+First, in ActiveCampaign, open Settings, then Developer. That page holds the two things you need: your API URL (like `https://youraccount.api-us1.com`) and your API key.
+
+Then, in CallForges:
+
+- Open Integrations and choose ActiveCampaign.
+
+- Click Connect.
+
+- Paste the API URL under API URL and the key under API key.
+
+- Click Connect with key. You come back to the Connection tab, which shows the ActiveCampaign account, who connected it and when.
+
+ActiveCampaign before it is connected: click Connect.
+
+Paste the API URL and the API key from Settings, Developer, then click Connect with key.
+
+The key is stored encrypted and never shown again.
+
+- If CallForges says the address is not ActiveCampaign's, copy the API URL again from the same Developer page. The address of any ActiveCampaign page you are signed in to works too, but an account name alone is not enough. CallForges never sends the key to an address that isn't ActiveCampaign's.
+
+- If CallForges says ActiveCampaign refused the key, copy the key again, or check that its user is still active.
+
+If ActiveCampaign later stops accepting the key, for example because it was reset or its user was removed, the Connection tab asks you to connect again. Calls made in the meantime wait and are sent once you reconnect.
+
+The Connection tab after connecting ActiveCampaign.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to an ActiveCampaign user. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their ActiveCampaign user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+The mapping decides whose calls are logged. The note itself is always written as the user whose API key connected ActiveCampaign.
+
+Map users: match each CallForges user to their ActiveCampaign user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in ActiveCampaign
+
+Note (the default) | A note on the contact with the call's direction, time, duration, how it ended, the disposition and the call notes. ActiveCampaign shows notes as plain text, so the note has no formatting.
+
+Don't log | Nothing. The call is not written to ActiveCampaign.
+
+ActiveCampaign offers other apps no call record of its own, so every call is a note on the contact. Deals are never changed.
+
+### What each note includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to ActiveCampaign within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call is changed later, its old note is removed and a new one is written.
+
+Settings → Workflow: choose what each kind of call becomes in ActiveCampaign.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in ActiveCampaign while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If ActiveCampaign is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the ActiveCampaign contact by phone number. Numbers saved with the country code, such as +1 415 555 0123, are found most reliably; CallForges also looks for the number saved without its country code or with a leading 0. In Settings → General:
+
+- Create an ActiveCampaign contact if the number isn't found: when no contact in ActiveCampaign has the number, CallForges creates one so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
+
+- Use the phone number as the new contact's name: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.
+
+- Add ActiveCampaign contacts to CallForges Contacts: when a call reaches someone who is in ActiveCampaign but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+### A contact without an e-mail address
+
+ActiveCampaign accepts a contact without an e-mail address only when phone-only contacts are turned on in your ActiveCampaign account. While they are off, a call from a caller CallForges has no e-mail address for is not logged, and Activity says ActiveCampaign wants an e-mail address. Turn on phone-only contacts in ActiveCampaign, or add the person there first and retry the call from Activity.
+
+If the contact CallForges would create has an e-mail address another ActiveCampaign contact already holds, the call is logged on that contact instead. A call on a contact deleted in ActiveCampaign isn't logged, and Activity says why.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import contacts
+
+The Contacts tab lists the contacts in your ActiveCampaign account who have a phone number, read live from ActiveCampaign. Anyone without a phone isn't listed, because there is nothing to call.
+
+- Search by name or e-mail, or pick one of your ActiveCampaign lists under All lists.
+
+- Select contacts, or import everyone in the chosen list.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported contacts become CallForges contacts linked to their ActiveCampaign records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes.
+
+The Contacts tab: your ActiveCampaign contacts with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Only finished calls are sent, and a call already in ActiveCampaign is never written again. Past calls are sent in the background and never delay the logging of new calls. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in ActiveCampaign: logged, queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to ActiveCampaign.
+
+The most common reasons a call isn't logged: the caller is in no ActiveCampaign contact and one couldn't be created without an e-mail address (see Unknown numbers), the user who made the call isn't mapped, or that kind of call is set to Don't log.
+
+- If ActiveCampaign's limits are reached or ActiveCampaign can't be reached, CallForges waits and sends the waiting calls once ActiveCampaign accepts requests again. Nothing is lost.
+
+- If ActiveCampaign refuses calls over a payment issue, CallForges pauses the connection and the calls wait until the account is paid.
+
+Activity: what happened to each call in ActiveCampaign.
+
+## Disconnect
+
+- Open Integrations → ActiveCampaign.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to ActiveCampaign, the user mapping is cleared and CallForges deletes its copy of the key. Notes already written stay in ActiveCampaign, and your logging settings are kept in case you reconnect.
+
+ActiveCampaign gives other apps no way to cancel a key, so the key stays valid until you reset it in ActiveCampaign. After you disconnect, CallForges shows Disconnected here, but ActiveCampaign did not confirm it as a reminder. To stop the key working anywhere, reset it in ActiveCampaign under Settings → Developer.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+An API key carries the same access as the ActiveCampaign user it belongs to. CallForges uses it only to:
+
+- read your ActiveCampaign users, for Map users and Auto-map by e-mail;
+
+- find contacts by phone number, and read contacts and your lists for the Contacts tab;
+
+- create a contact for an unknown number, when that setting is on;
+
+- write each call as a note on the contact, and replace that note when the call changes.
+
+CallForges never changes deals. The key is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/capsule-integration
+
+# Capsule integration
+
+The Capsule integration logs every call you make or take in CallForges in the History of the matching person in Capsule CRM, as an entry with Capsule's Call activity type or as a note. It also lets you browse your Capsule people inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 5 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect Capsule. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- Connect with a Capsule user who can see every contact. CallForges can't find people who are hidden from the user who connected.
+
+- Capsule shows every entry as written by the Capsule user who connected, so each entry also names the CallForges user who took the call.
+
+- One CallForges workspace connects to one Capsule account.
+
+## Connect Capsule
+
+- In CallForges, open Integrations and choose Capsule.
+
+- Click Connect.
+
+- Click Continue to Capsule. Capsule opens.
+
+- Sign in to Capsule if asked and allow access.
+
+- You come back to the Connection tab, which shows the Capsule account, who connected it and when.
+
+Capsule before it is connected: click Connect.
+
+Click Continue to Capsule, then sign in and allow access.
+
+If the Capsule account is already connected to another CallForges workspace, CallForges asks before moving it. That other workspace then stops logging calls to Capsule.
+
+If Capsule later asks CallForges to sign in again, for example after CallForges was revoked in Capsule, the Connection tab shows Reconnect. Calls made in the meantime wait and are sent once you reconnect.
+
+The Connection tab after connecting Capsule.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to a Capsule user. The list shows the active users of your Capsule account. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their Capsule user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+Capsule doesn't let an app choose who wrote an entry, so the entry's author in Capsule is the user who connected, and the entry text names the CallForges user who took the call.
+
+Map users: match each CallForges user to their Capsule user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in Capsule
+
+Call activity (the default) | An entry in the person's History with Capsule's Call activity type, holding the call's direction, duration, outcome, the disposition and the call notes. It sits at the time the call happened, counts in Capsule's activity reports and updates the person's Last contacted date.
+
+Note | A plain note in the person's History with the same details.
+
+Don't log | Nothing. The call is not written to Capsule.
+
+Calls are logged on the person, never on an opportunity or a project. If your Call activity type was renamed in Capsule, CallForges still finds it by its phone icon. If it was deleted, calls use Capsule's own Call type. CallForges never creates an activity type.
+
+### What each call entry includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to Capsule within a few minutes of ending, so the disposition and notes the user adds after the call are included. A later change, such as a disposition added after the call, updates the same Call activity entry. If the call now belongs to another person, the entry moves to that person. A note is replaced with a new one.
+
+Settings → Workflow: choose what each kind of call becomes in Capsule.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Capsule while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If Capsule is slow or busy, or several people share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges looks the number up in Capsule with and without the country code, and accepts a match however the number was typed in Capsule: with or without the country code, with a leading 0, with spaces, dashes or brackets, or as +44 (0). A number kept only in a custom field isn't searched, so keep phone numbers in Capsule's own phone fields.
+
+- When a person and an organisation share the number, the call goes to the person. When only an organisation has it, the call goes to the organisation.
+
+- When several people share the number, the first one is used and the entry says so.
+
+In Settings → General:
+
+- Create a Capsule person if the number isn't found: when no one in Capsule has the number, CallForges creates a person so the call is still logged. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
+
+- Use the phone number as the new person's name: used when CallForges has no name for the caller. When this is off, the new person is named "Unknown caller". This applies only while creating people is on.
+
+- Add Capsule people to CallForges Contacts: when a call reaches someone who is in Capsule but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import people
+
+The Contacts tab lists the people in your Capsule account who have a phone number, read live from Capsule. Each row shows the person's organisation, whether they are already in CallForges, and a link to open them in Capsule. Organisations aren't listed.
+
+A number saved in Capsule without its country code can't be dialled, so a person whose only number is like that isn't listed. Add the country code to the number in Capsule.
+
+- Search by name or number. Capsule has no contact lists for CallForges to filter by, so All lists is the only choice.
+
+- Select people, or import everyone.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported people become CallForges contacts linked to their Capsule records, ready to call from a campaign or the dialer. Click Sync now to bring in later changes.
+
+The Contacts tab: your Capsule people with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Past calls are sent in the background and never delay the logging of new calls. Capsule allows a limited number of requests an hour, so a long range takes a while. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in Capsule: logged (as a Call activity or a note), queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to Capsule.
+
+Capsule allows each Capsule user a limited number of requests an hour, shared by every app that user has connected. CallForges uses at most about half, so you can keep working in Capsule. If Capsule can't be reached or the hour's allowance is used up, CallForges pauses and sends the waiting calls automatically when Capsule's hour resets. Nothing is lost.
+
+Activity: what happened to each call in Capsule.
+
+## Disconnect
+
+- Open Integrations → Capsule.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to Capsule, the user mapping is cleared and CallForges gives up its access, so it leaves your Capsule Authorized Applications. Entries already written stay in Capsule, and your logging settings are kept in case you reconnect.
+
+You can also revoke CallForges in Capsule at any time, under My Preferences → Authorized Applications → Revoke. CallForges then shows Reconnect.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+When you connect, CallForges asks Capsule for read and write access, the standard access Capsule gives an app:
+
+Permission | Why
+
+`read` | Read your account name and users for Map users, find people and organisations by phone number, and read people for the Contacts tab.
+
+`write` | Write each call as an entry in History, and create a person for an unknown number when that setting is on.
+
+CallForges never asks to change your Capsule preferences. Your Capsule access is stored encrypted and used only for the features above. See our Privacy Policy.

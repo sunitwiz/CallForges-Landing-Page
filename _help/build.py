@@ -83,7 +83,7 @@ COLLECTIONS = [
     {'slug': 'compliance', 'title': 'Compliance center', 'icon': ico('M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'),
      'desc': 'Verify numbers where the regulator asks, and register your business with US carriers.'},
     {'slug': 'crm-integrations', 'title': 'CRM integrations', 'icon': ICON_CRM,
-     'desc': 'Connect Attio, HubSpot, Pipedrive, HighLevel or Clio to log every call on the right record.'},
+     'desc': 'Connect Attio, HubSpot, Pipedrive, HighLevel, Clio, Freshsales, Instantly, ActiveCampaign or Capsule to log every call on the right record.'},
     {'slug': 'ai-tools', 'title': 'AI tools (MCP)', 'icon': ico('M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9zM19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z'),
      'desc': 'Let Claude, ChatGPT or Cursor read and work with your CallForges data, as you.'},
     {'slug': 'account-settings', 'title': 'Account and settings', 'icon': ico('M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4.6 9a8 8 0 0 1 1.8-3.1M9 4.4a8 8 0 0 1 6 0M17.6 5.9A8 8 0 0 1 19.4 9M20 12v0M19.4 15a8 8 0 0 1-1.8 3.1M15 19.6a8 8 0 0 1-6 0M6.4 18.1A8 8 0 0 1 4.6 15M4 12v0'),
@@ -105,6 +105,18 @@ ARTICLES = [
     {'p': 'clio', 'name': 'Clio', 'slug': 'clio-integration', 'collection': 'crm-integrations',
      'updated': '7 November 2026', 'iso': '2026-11-07',
      'desc': 'Connect Clio Manage, map users, log calls as phone calls on contacts and matters, add time entries, log past calls and disconnect.'},
+    {'p': 'freshsales', 'name': 'Freshsales', 'slug': 'freshsales-integration', 'collection': 'crm-integrations',
+     'updated': '5 December 2026', 'iso': '2026-12-05',
+     'desc': 'Connect Freshsales with its address and API key, map users, log calls as notes on contacts, import contacts, log past calls and disconnect.'},
+    {'p': 'instantly', 'name': 'Instantly', 'slug': 'instantly-integration', 'collection': 'crm-integrations',
+     'updated': '5 December 2026', 'iso': '2026-12-05',
+     'desc': "Connect Instantly with an API key, map users, save each call as the lead's last call, import leads who replied, log past calls and disconnect."},
+    {'p': 'activecampaign', 'name': 'ActiveCampaign', 'slug': 'activecampaign-integration', 'collection': 'crm-integrations',
+     'updated': '5 December 2026', 'iso': '2026-12-05',
+     'desc': 'Connect ActiveCampaign with its API URL and key, map users, log calls as contact notes, import contacts, log past calls and disconnect.'},
+    {'p': 'capsule', 'name': 'Capsule', 'slug': 'capsule-integration', 'collection': 'crm-integrations',
+     'updated': '5 December 2026', 'iso': '2026-12-05',
+     'desc': 'Connect Capsule, map users, log calls in History as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.'},
 ]
 for i, a in enumerate(ARTICLES):
     a.update(kind='crm', title=f'{a["name"]} integration', order=i + 1)
@@ -151,8 +163,10 @@ SHOT_FOR_SECTION = {
     'activity': [('activity', 'Activity: what happened to each call in {n}.')],
     'disconnect': [('disconnect', 'The Disconnect confirmation.')],
 }
-MEMBER = {'attio': 'member', 'hubspot': 'owner', 'pipedrive': 'user', 'highlevel': 'user', 'clio': 'user'}
-RECORDS = {'attio': 'people', 'hubspot': 'contacts', 'pipedrive': 'people', 'highlevel': 'contacts', 'clio': 'contacts'}
+MEMBER = {'attio': 'member', 'hubspot': 'owner', 'pipedrive': 'user', 'highlevel': 'user', 'clio': 'user',
+          'freshsales': 'user', 'instantly': 'member', 'activecampaign': 'user', 'capsule': 'user'}
+RECORDS = {'attio': 'people', 'hubspot': 'contacts', 'pipedrive': 'people', 'highlevel': 'contacts', 'clio': 'contacts',
+           'freshsales': 'contacts', 'instantly': 'leads', 'activecampaign': 'contacts', 'capsule': 'people'}
 
 
 def png_size(path):

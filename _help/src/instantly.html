@@ -1,0 +1,163 @@
+<main id="main">
+<article class="wrap legal">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Instantly Integration</li></ol></nav>
+<span class="eyebrow">Integrations</span>
+<h1>Instantly Integration</h1>
+<p class="legal-meta">Last updated: 5 December 2026</p>
+<p>The Instantly integration saves every call you make or take in CallForges on the matching Instantly lead, as that lead's last call. It also lets you browse your Instantly leads inside CallForges, for example the ones who replied, are interested or booked a meeting, and import them to call.</p>
+
+<nav class="toc" aria-label="On this page">
+  <a href="#before">1. Before you start</a><a href="#connect">2. Connect Instantly</a><a href="#map-users">3. Map users</a><a href="#last-call">4. Where calls show on the lead</a><a href="#logging">5. Call logging settings</a><a href="#caller-name">6. The caller's name when a call rings</a><a href="#unknown">7. Unknown numbers</a><a href="#contacts">8. Import leads</a><a href="#past-calls">9. Log past calls</a><a href="#activity">10. Activity</a><a href="#disconnect">11. Disconnect</a><a href="#access">12. What CallForges can access</a><a href="#help">13. Help</a>
+</nav>
+
+<h2 id="before">1. Before you start</h2>
+<ul>
+  <li>You need a CallForges <strong>owner</strong> or <strong>admin</strong> role to connect, configure or disconnect Instantly. Other users don't see the integration settings, but their calls are logged once they are mapped.</li>
+  <li>Instantly connects with an API key, not a sign-in page. Instantly gives API access only on a paid plan, so a free trial workspace can't connect.</li>
+  <li>One CallForges workspace connects to one Instantly workspace.</li>
+</ul>
+
+<h2 id="connect">2. Connect Instantly</h2>
+<p>First, create an API key in Instantly:</p>
+<ol>
+  <li>In Instantly, open <strong>Settings</strong>, then <strong>Integrations</strong>, then <strong>API Keys</strong>, and click <strong>Create API Key</strong>.</li>
+  <li>Name it CallForges and give it the scopes below.</li>
+  <li>Copy the key. Instantly shows it only once.</li>
+</ol>
+<div class="tbl"><table>
+  <thead><tr><th>Scope</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td><code>workspaces:read</code></td><td>Read your Instantly workspace's name.</td></tr>
+    <tr><td><code>workspace_members:read</code></td><td>List your Instantly members for Map users.</td></tr>
+    <tr><td><code>leads:read</code></td><td>Find the lead by phone number and show your leads in the Contacts tab. Required: without it, CallForges refuses the key.</td></tr>
+    <tr><td><code>leads:update</code></td><td>Save each call on the lead.</td></tr>
+    <tr><td><code>lead_lists:read</code>, <code>campaigns:read</code></td><td>Filter the Contacts tab by lead list or campaign.</td></tr>
+    <tr><td><code>leads:create</code></td><td>Only if you want CallForges to add leads for unknown numbers (see <a href="#unknown">Unknown numbers</a>).</td></tr>
+  </tbody>
+</table></div>
+<p>Then, in CallForges:</p>
+<ol>
+  <li>Open <a href="https://app.callforges.com/integrations/instantly">Integrations</a> and choose <strong>Instantly</strong>.</li>
+  <li>Click <strong>Connect</strong>.</li>
+  <li>Paste the key under <strong>API key</strong>.</li>
+  <li>Click <strong>Connect with key</strong>. You come back to the <strong>Connection</strong> tab, which shows the Instantly workspace, who connected it and when.</li>
+</ol>
+<figure data-shot="instantly-not-connected.png">Instantly before it is connected: click Connect.</figure>
+<figure data-shot="instantly-key.png">Paste your Instantly API key, then click Connect with key.</figure>
+<p>If the key is wrong, or can't read leads, CallForges says so and connects nothing. The key is stored encrypted and never shown again. If the Instantly workspace is already connected to another CallForges workspace, CallForges asks before moving it.</p>
+<p>If you delete the key in Instantly later, the Connection tab shows <strong>Reconnect</strong>. Calls made in the meantime wait and are sent once you connect with a new key.</p>
+
+<h2 id="map-users">3. Map users</h2>
+<p>Calls are logged only for CallForges users who are matched to an Instantly workspace member. Open the <strong>Map users</strong> tab:</p>
+<ol>
+  <li>Click <strong>Auto-map by e-mail</strong> to match every user whose e-mail address is the same in both products.</li>
+  <li>For anyone left, choose their Instantly member from the list, or leave them on <strong>Not mapped</strong>.</li>
+  <li>Click <strong>Save mappings</strong>.</li>
+</ol>
+<p>Only members who accepted their invitation to the Instantly workspace are listed, shown by e-mail address. Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use <strong>Show unmapped only</strong> to find the users who still need a match. After you map them, you can send their skipped calls from Activity.</p>
+
+<h2 id="last-call">4. Where calls show on the lead</h2>
+<p>CallForges saves each call on the lead as custom variables whose names start with <code>callforges_last_call</code>:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Variable</th><th>What it holds</th></tr></thead>
+  <tbody>
+    <tr><td><code>callforges_last_call_at</code></td><td>When the call started.</td></tr>
+    <tr><td><code>callforges_last_call_direction</code></td><td>Outbound or inbound.</td></tr>
+    <tr><td><code>callforges_last_call_outcome</code></td><td>How the call ended.</td></tr>
+    <tr><td><code>callforges_last_call_disposition</code></td><td>The disposition the user chose.</td></tr>
+    <tr><td><code>callforges_last_call_duration_sec</code></td><td>The call's length in seconds.</td></tr>
+    <tr><td><code>callforges_last_call_by</code></td><td>Who made or took the call.</td></tr>
+    <tr><td><code>callforges_last_call_notes</code></td><td>The start of the call notes.</td></tr>
+    <tr><td><code>callforges_last_call_summary</code></td><td>The start of the AI summary, when <strong>AI summary</strong> is on.</td></tr>
+    <tr><td><code>callforges_last_call_recording</code>, <code>callforges_last_call_transcript</code></td><td>Links to the call's page in CallForges, when those switches are on.</td></tr>
+    <tr><td><code>callforges_last_call_id</code></td><td>The call's id in CallForges.</td></tr>
+  </tbody>
+</table></div>
+<p>The lead keeps one last call. Each new call replaces the one before, and an older call sent late, for example by Log past calls, never overwrites a newer one. CallForges keeps every call; Instantly keeps the latest.</p>
+<p>Your own custom variables on the lead are kept, and these sit beside them. The <code>callforges_</code> prefix keeps them apart from the variables you use in your campaigns. CallForges doesn't change the lead's interest status or its campaign, and never sends e-mails.</p>
+
+<h2 id="logging">5. Call logging settings</h2>
+<p>Open the <strong>Settings</strong> tab, change what you need and click <strong>Save changes</strong>.</p>
+<h3>Workflow: what each call becomes</h3>
+<p>Choose separately for <strong>outbound answered</strong> calls, <strong>outbound unanswered</strong> calls, <strong>inbound answered</strong> calls, <strong>missed</strong> calls and <strong>voicemails</strong>:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Option</th><th>What is written in Instantly</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Call activity</strong> (the default)</td><td>The call is saved on the lead as its last call (see <a href="#last-call">Where calls show on the lead</a>).</td></tr>
+    <tr><td><strong>Don't log</strong></td><td>Nothing. The call is not written to Instantly.</td></tr>
+  </tbody>
+</table></div>
+<p><strong>Note</strong> isn't available for Instantly, because a lead has no notes CallForges can write.</p>
+<h3>What each lead update includes</h3>
+<ul>
+  <li><strong>Link to the recording</strong> adds a link to the call's page in CallForges, where the recording plays.</li>
+  <li><strong>Link to the transcript</strong> adds a link to the call's page in CallForges, where the transcript is read.</li>
+  <li><strong>AI summary</strong> adds the call's AI summary, when it has one.</li>
+</ul>
+<p>Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.</p>
+<h3>Connected numbers</h3>
+<p>Leave <strong>Log calls on all numbers</strong> on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.</p>
+<h3>When calls are logged</h3>
+<p>A call is written to Instantly within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call is changed later, the same lead is updated again.</p>
+
+<h2 id="caller-name">6. The caller's name when a call rings</h2>
+<p>When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Instantly while the call rings, and the name appears on the ring card a moment later.</p>
+<p>The ring never waits for the answer. If Instantly is slow or busy, or several leads share the number, the card shows the number alone. A contact saved in CallForges always comes first.</p>
+
+<h2 id="unknown">7. Unknown numbers</h2>
+<p>CallForges finds the lead by phone number. It tries the number with and without its plus sign and without its country code, and keeps only a lead whose phone really is that number. A lead you imported into CallForges is found by its link, whatever its phone looks like.</p>
+<ul>
+  <li>When several leads have the number, for example the same person in several campaigns, the one with the latest reply is used, and Activity says several matched.</li>
+  <li>A call to a number that is on no lead is skipped and shown in Activity with the reason.</li>
+</ul>
+<p>In <strong>Settings → General</strong>:</p>
+<ul>
+  <li><strong>Create an Instantly lead if the number isn't found</strong>: when no lead has the number, CallForges creates one so the call is still logged. This is off by default, because each new lead counts toward your Instantly plan's lead allowance. The key needs the <code>leads:create</code> scope.</li>
+  <li><strong>Use the phone number as the new lead's name</strong>: used when CallForges has no name for the caller. When this is off, the new lead is named "Unknown caller". This applies only while creating leads is on.</li>
+  <li><strong>Add Instantly leads to CallForges Contacts</strong>: when a call reaches someone who is in Instantly but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.</li>
+</ul>
+
+<h2 id="contacts">8. Import leads</h2>
+<p>The <strong>Contacts</strong> tab lists your Instantly leads who have a phone number, read live from Instantly. Leads with no phone aren't shown. Each row shows the lead's company and whether they are already in CallForges.</p>
+<ol>
+  <li>Search, or narrow the list under <strong>All lists</strong> to <strong>Replied</strong>, <strong>Interested</strong> or <strong>Meeting booked</strong>, to one of your lead lists, or to one campaign.</li>
+  <li>Select leads, or import everyone in the chosen list.</li>
+  <li>Click <strong>Import selected</strong> or <strong>Import all</strong>, and choose an existing CallForges list or name a new one.</li>
+</ol>
+<p>Imported leads become CallForges contacts linked to their Instantly leads, ready to call from a campaign or the dialer. Their calls are then saved on the same Instantly lead. Click <strong>Sync now</strong> to bring in later changes.</p>
+<p>If the key has no read access to lead lists or campaigns, those are left out of the filter and the rest works as before. Instantly offers no link to a single lead, so rows don't open in Instantly.</p>
+
+<h2 id="past-calls">9. Log past calls</h2>
+<p>Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use <strong>Settings → Log past calls</strong>:</p>
+<ol>
+  <li>Under <strong>How far back</strong>, pick a date range. It reaches back up to 1 year.</li>
+  <li>Click <strong>Log past calls</strong>. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.</li>
+  <li>Confirm. A progress bar shows the calls being sent.</li>
+</ol>
+<p>Each lead ends up with its newest call as its last call. Past calls are sent in the background and never delay the logging of new calls. To stop a run, open Activity, go to the <strong>Queued</strong> tab and click <strong>Stop queued</strong>.</p>
+
+<h2 id="activity">10. Activity</h2>
+<p>The <strong>Activity</strong> tab lists every call and what happened to it in Instantly: logged, queued, failed or skipped, with the reason. You can retry one call, or use <strong>Retry all</strong> for every failed or skipped call that matches your filters. <strong>Never logged</strong> lists calls that were never sent to Instantly.</p>
+<ul>
+  <li>If Instantly is busy, calls wait a few seconds and go out on their own.</li>
+  <li>If Instantly says the workspace has no active paid plan, CallForges pauses sending, keeps the calls queued and tries again later. Nothing is lost.</li>
+  <li>If a lead was deleted in Instantly after the call was matched, the call fails and Activity says the lead wasn't found.</li>
+  <li>If the key was deleted, the Connection tab shows <strong>Reconnect</strong>.</li>
+</ul>
+
+<h2 id="disconnect">11. Disconnect</h2>
+<ol>
+  <li>Open <strong>Integrations → Instantly</strong>.</li>
+  <li>Click <strong>Disconnect</strong> and confirm.</li>
+</ol>
+<p>Calls stop being logged to Instantly, the user mapping is cleared and CallForges no longer uses the key. The last call fields already written stay on your leads, and your logging settings are kept in case you reconnect.</p>
+<p>Instantly has no way for CallForges to delete the key, so the key stays valid until you delete it in Instantly. After you disconnect, CallForges shows <strong>Disconnected here, but Instantly did not confirm it</strong> as a reminder. Delete the key in Instantly under <strong>Settings → Integrations → API Keys</strong>.</p>
+
+<h2 id="access">12. What CallForges can access</h2>
+<p>Only what the API key's scopes allow (see <a href="#connect">Connect Instantly</a>): your workspace's name, its members, your leads and the lead update for each call, your lead lists and campaigns for the filter, and adding leads only when you turn that on. CallForges never sends e-mails, changes campaigns or reads your inboxes.</p>
+<p>The key is stored encrypted and used only for the features above. See our <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2 id="help">13. Help</h2>
+<p>Questions or problems with the Instantly integration: <a href="mailto:hello@callforges.com">hello@callforges.com</a></p>
+</article>
+</main>

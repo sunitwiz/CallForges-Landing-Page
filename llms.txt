@@ -52,6 +52,10 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Pipedrive integration](https://callforges.com/help/articles/pipedrive-integration): Connect Pipedrive, map users, log calls as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.
 - [HighLevel integration](https://callforges.com/help/articles/highlevel-integration): Connect a HighLevel sub-account, map users, log calls in conversations or as notes, tag dispositions, import contacts, log past calls and disconnect.
 - [Clio integration](https://callforges.com/help/articles/clio-integration): Connect Clio Manage, map users, log calls as phone calls on contacts and matters, add time entries, log past calls and disconnect.
+- [Freshsales integration](https://callforges.com/help/articles/freshsales-integration): Connect Freshsales with its address and API key, map users, log calls as notes on contacts, import contacts, log past calls and disconnect.
+- [Instantly integration](https://callforges.com/help/articles/instantly-integration): Connect Instantly with an API key, map users, save each call as the lead's last call, import leads who replied, log past calls and disconnect.
+- [ActiveCampaign integration](https://callforges.com/help/articles/activecampaign-integration): Connect ActiveCampaign with its API URL and key, map users, log calls as contact notes, import contacts, log past calls and disconnect.
+- [Capsule integration](https://callforges.com/help/articles/capsule-integration): Connect Capsule, map users, log calls in History as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.
 
 ## Blog
 
