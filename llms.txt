@@ -60,6 +60,12 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [What is number porting? Keep your number, switch providers](https://callforges.com/blog/what-is-number-porting): Number porting moves your phone number to a new provider, so callers keep dialing the same number. What you need, how long it takes and what can go wrong.
+- [Do Not Call list rules for businesses: what the FTC requires](https://callforges.com/blog/do-not-call-list-rules): Do Not Call rules for businesses: who they cover, scrubbing your list every 31 days, the exemptions, your own internal list and the fines, from the FTC.
+- [What is a call queue? How callers wait for the next person](https://callforges.com/blog/what-is-a-call-queue): A call queue holds callers on the line with music or a message while your team is busy, then connects each one to the next free person. How it works.
+- [Cold calling vs warm calling: what's the difference?](https://callforges.com/blog/cold-calling-vs-warm-calling): Cold calling reaches people who've never heard from you. Warm calling reaches people who already know you. The difference, examples and when each works.
+- [Call not recorded? Why a recording is missing and the fix](https://callforges.com/blog/call-not-recorded): A call goes unrecorded when recording was off for its number or campaign, it never connected, or the file is still on its way. Find the cause and fix it.
+- [Business call recording: how it works and what to keep](https://callforges.com/blog/business-call-recording): Business call recording saves the audio of your company's calls so you can play them later. How it works, the consent rules, and which recordings to keep.
 - [Attio calling: call and log from your Attio lists](https://callforges.com/blog/attio-calling): Attio doesn't place phone calls itself. Connect CallForges to dial an Attio list and log each call on the Attio person, as a note or a Calls record.
 - [Freshsales power dialer: call your contacts, log every call](https://callforges.com/blog/freshsales-power-dialer): Yes, you can run a power dialer on Freshsales: import a contact view into CallForges, dial it, and each call is logged as a note on the Freshsales contact.
 - [Instantly cold calling: call the leads your emails warmed up](https://callforges.com/blog/instantly-cold-calling): Connect CallForges to Instantly, import the leads who replied, are interested or booked a meeting, call them with a dialer, and save each call on the lead.

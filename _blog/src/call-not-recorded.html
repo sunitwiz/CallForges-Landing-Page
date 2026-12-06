@@ -1,0 +1,70 @@
+<!--
+title: Call not recorded? Why a recording is missing and the fix
+desc: A call goes unrecorded when recording was off for its number or campaign, it never connected, or the file is still on its way. Find the cause and fix it.
+date: 2026-12-06
+kicker: Calling
+-->
+<p class="lead">A call usually goes unrecorded because recording was off on the path that call took: the number it was made from, the dialer campaign that placed it, or the line the customer called. The other common causes are a call that never connected and a recording that hasn't arrived yet. Picture a manager opening yesterday's call with an upset customer to hear what the rep promised, and finding a blank where the player should be. The call page tells you which of these happened, and most of them take one switch to fix.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Most missing recordings come from a switch that was off for that number or that campaign when the call was placed.</li>
+  <li>A recording can't be made after the fact: fixing the switch only covers the next call.</li>
+  <li>In HubSpot and HighLevel, the logged call carries a link to the recording, and HighLevel can also hold the file itself.</li>
+</ul></div>
+
+<h2 id="why">Why wasn't my call recorded?</h2>
+<p>Your call wasn't recorded because the switch that owns that call was off, or because there was no conversation to record. A phone system records a call only when the setting for that kind of call says so, and the kinds are set in different places.</p>
+<p>The usual causes, most likely first:</p>
+<ol>
+  <li>Recording was off for the number. A rep dialed from a number nobody switched on, often a new one.</li>
+  <li>Recording was off for the dialer campaign. Dialer calls follow the campaign's own setting, whatever the number says.</li>
+  <li>The call never connected. Nobody answered, so there was no conversation to save.</li>
+  <li>The file is still on its way. A recording usually lands within a minute of the call ending.</li>
+  <li>The rep paused it for a card number and didn't press it again.</li>
+</ol>
+<p>One thing people expect and don't get: switching recording on today doesn't record yesterday's call. The decision is made when the call starts. We'd check every number your team calls from on the first day of the week, before anyone needs a recording.</p>
+
+<h2 id="callforges">Find the reason on the call page in CallForges</h2>
+<p>CallForges writes the reason under the call's recording, so you don't have to guess. Open <strong>Call Logs</strong>, click the call and read the line under <strong>Not recorded</strong>:</p>
+<table>
+  <thead><tr><th>What the call page says</th><th>Cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Recording is off for</strong> and the number</td><td>The number's <strong>Call recording</strong> was off when the call was placed</td><td><strong>Phone Numbers</strong>, the number, <strong>Recording &amp; transcripts</strong>, turn on <strong>Call recording</strong>, <strong>Save changes</strong></td></tr>
+    <tr><td><strong>Recording is off for this campaign.</strong></td><td>The campaign's recording was off</td><td>The campaign's <strong>Settings</strong>, turn on <strong>Record calls</strong> under <strong>Dialing behavior</strong></td></tr>
+    <tr><td><strong>The call never connected, so there was nothing to record.</strong></td><td>No answer, busy, failed or canceled</td><td>Nothing to fix</td></tr>
+    <tr><td><strong>Recording is on its way</strong></td><td>The call ended moments ago</td><td>Wait a minute; the page checks again by itself</td></tr>
+    <tr><td><strong>Recording was on, but no recording arrived for this call.</strong></td><td>The switch was on, but no file came back</td><td>Contact support with the call's link</td></tr>
+    <tr><td><strong>This recording was deleted.</strong></td><td>Rare: users can't delete recordings, only our team can, by hand</td><td>Contact support if you didn't ask for it</td></tr>
+  </tbody>
+</table>
+<p>The reason is stamped when the call is placed, so changing a switch later never rewrites it. The line tells you what the setting was at the time of the call.</p>
+<p>Two more cases look like a missing recording and aren't. A call an AI voice agent answered has the agent's part recorded for free, even when recording is off for your number, and it can take up to an hour to show. If a person took over, their part is a second recording, made only when recording is on for your number. And a voicemail is always recorded, whatever the number's switch says.</p>
+<p>A missing transcript has its own line too. <strong>No transcript. There is no recording to transcribe.</strong> means there was no audio. <strong>Transcription is off for</strong> a number means you can click <strong>Generate transcript</strong> to make one now. <strong>Not transcribed because your credits were at 0.</strong> means it was skipped for billing. For recording setup from scratch, see <a href="/blog/sales-call-recording">sales call recording</a> and <a href="/help/articles/create-a-campaign">Create a campaign</a>.</p>
+
+<h2 id="hubspot">HubSpot calls not recording</h2>
+<p>When you call through CallForges, HubSpot gets the call and a link to its recording, not the audio file. Each call lands on the contact's timeline as a HubSpot call or a note, and the Link to the recording setting adds a link to the call's page in CallForges, which only signed-in users of your workspace can open. So a HubSpot call with no player on it is working as designed; click the link.</p>
+<p>If the call isn't in HubSpot at all, the integration's Activity tab says why, call by call. The common reasons:</p>
+<ul>
+  <li>The user who made the call isn't matched to a HubSpot owner on Map users. Their calls are skipped until you map them, and then you can send them from Activity.</li>
+  <li>That kind of call is set to Don't log in the integration's settings.</li>
+  <li>Log calls on all numbers is off and the number wasn't picked.</li>
+  <li>No HubSpot contact has the number, and Create a HubSpot contact if the number isn't found is off.</li>
+  <li>HubSpot's daily API limit is used up. The calls wait and go through once HubSpot accepts requests again.</li>
+</ul>
+<p>The call is written within a few minutes of ending, and a later change, such as a new disposition, updates the same HubSpot call or note. The <a href="/help/articles/hubspot-integration">HubSpot integration guide</a> covers every setting.</p>
+
+<h2 id="gohighlevel">GoHighLevel call recording</h2>
+<p>GoHighLevel can hold the recording itself, if you turn that on. By default, CallForges adds each call to the contact's conversation with a note, and Link to the recording puts a link to the call's page in CallForges on it. Save the recording in HighLevel also attaches the recording to the call's entry in the conversation.</p>
+<p>That second setting starts off, and it works only while Secured recording links is off in Settings → Dialer settings. The attachment uses a share link that stops working after 30 days; the link to the call's page keeps working after that. Calls placed through CallForges may also not show in HighLevel's own call reports, because the call happens in CallForges. <a href="/blog/gohighlevel-power-dialer">Our GoHighLevel power dialer post</a> covers the setup.</p>
+<p>CRM integrations come with the Business and Scale plans (<a href="/pricing">pricing</a>).</p>
+
+<h2 id="faq">Questions about missing call recordings</h2>
+<h3>Can I get back a call that wasn't recorded?</h3>
+<p>No. If recording was off when the call started, there's no audio to recover. Turn the switch on for that number or campaign so the next call is recorded.</p>
+<h3>Why is only part of my call recorded?</h3>
+<p>Someone paused the recording during the call, usually to keep a card number off it, and the gap is the paused stretch. On a call an AI agent answered and a person took over, the two parts are separate recordings on the same call page.</p>
+<h3>Why does the dialer say Recording paused?</h3>
+<p>The rep pressed Record during the call to pause it. Pressing it again carries on recording on the same call.</p>
+
+<p><a href="https://app.callforges.com/signup">Start your free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Turn on recording, call your number from your mobile and open the call in Call History to check it.</p>
+<p>Read next: <a href="/blog/business-call-recording">Business call recording: how it works and what to keep</a>, <a href="/blog/sales-call-recording">Sales call recording: how to set it up for your team</a> and <a href="/blog/hubspot-power-dialer">HubSpot power dialer: call HubSpot lists, log every call</a>.</p>
