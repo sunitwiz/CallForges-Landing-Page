@@ -1,0 +1,78 @@
+<!--
+title: Personal injury intake questions: what to ask an injured caller
+desc: Personal injury intake questions for the first call: the accident, injuries and treatment, police report, the other side's insurer and any lawyer already hired.
+date: 2026-12-07
+kicker: Voice agents
+market: Law firms
+-->
+<p class="lead">On the first call with an injured person, ask when and where it happened, what kind of accident it was, how they were hurt and who has treated them, whether police came, who the other driver or owner is and who insures them, and whether they already have a lawyer on it. Those answers tell an attorney whether to call back tonight or tomorrow. It's Tuesday at 8:10pm, and a delivery driver whose van was hit at an intersection on Saturday is calling from his couch with a splint on his wrist, after two other firms' lines went to voicemail.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best AI receptionist for personal injury firms</p>
+<ul>
+  <li>It asks your injury questions on every call, day or night, in 30+ languages, and stays off legal advice with the safety setting on.</li>
+  <li>A call that can't wait rings your attorney's mobile; the rest leave their details for a callback.</li>
+  <li>Accident type, treatment and police report answers land in Clio with the call, on Business and Scale.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Ask about safety first, then the date, then the injury. The date is what an attorney checks against the filing deadline, which varies by state.</li>
+  <li>A caller who already has a lawyer can still ask your firm for a second opinion. Record it; let the attorney decide.</li>
+  <li>An injured caller may phone several firms. A Qualified flag and a filtered callback list help your firm call back first.</li>
+</ul></div>
+
+<h2 id="questions">The questions, in the order a caller can answer them</h2>
+<p>An injured caller is often in pain, on medication or shaken. Ask one thing at a time, easiest first:</p>
+<ol>
+  <li><strong>"Are you safe right now, and does anyone need medical help?"</strong> If someone is hurt and needs help now, the agent tells them to hang up and call 911. Nothing else on the list matters until that's settled.</li>
+  <li><strong>"When did it happen?"</strong> The date drives everything that follows.</li>
+  <li><strong>"Where did it happen?"</strong> The state and city, and whether it was a road, a store, a worksite or someone's home.</li>
+  <li><strong>"What kind of accident was it?"</strong> Car, truck, motorcycle, pedestrian or bike, a fall, a dog bite, at work, something else.</li>
+  <li><strong>"How were you hurt, and has anyone treated you?"</strong> The ER, urgent care, their own doctor, or nobody yet.</li>
+  <li><strong>"Did the police come, or was a report made?"</strong></li>
+  <li><strong>"Who was the other driver, or who owns the place? Do you know their insurance company?"</strong></li>
+  <li><strong>"Has an insurance company asked you for a statement?"</strong> The agent writes down the answer and says nothing about whether to give one.</li>
+  <li><strong>"Do you already have a lawyer for this?"</strong></li>
+</ol>
+<p>Then the callback number and the best time. That keeps the call short and leaves the story of the crash for the attorney.</p>
+
+<h2 id="legal">Deadlines and second opinions</h2>
+<p><strong>The deadline.</strong> Every state sets its own deadline for filing an injury claim, and the rules on when it starts and stops vary. We don't print a number here, and neither should your agent: it records the date, and the attorney checks it against your state's law on the callback. A call where the date is getting close is a reason to call back the same day.</p>
+<p><strong>A caller who already has a lawyer.</strong> Some callers aren't happy with the firm they hired and want another view. Massachusetts' Rule 4.2 bars a lawyer from talking about a matter with someone known to be represented in it, but Comment [4] says that doesn't stop a lawyer from talking with a represented person who is seeking advice from a lawyer not otherwise representing a client in the matter (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-42-communication-with-person-represented-by-counsel" target="_blank" rel="noopener">Mass. SJC Rule 4.2</a>). So the agent takes the call like any other and records "already has a lawyer: yes". Your attorney decides what happens next. Your state has its own versions of these rules.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="speed">Get the callback made first</h2>
+<p>The driver on the couch has called three firms. We'd bet on whichever one calls him back first, and an AI agent that takes his details at 8:10pm doesn't help if nobody looks at them until 10am.</p>
+<p>Two settings fix that. First, a hand-off for the calls that can't wait until morning. We'd use it when the caller's vehicle is about to be repaired or scrapped, or an insurer wants a recorded statement tomorrow, because by the morning callback the decision is made. Point it at the on-call attorney's mobile, ringing for 30 seconds, then voicemail. Second, the morning list: in Call History's AI agent calls view, pick the agent and filter <strong>Qualified</strong> calls, and your intake team calls those first. Each callback they make from CallForges is logged in Clio too (<a href="/blog/dialer-for-law-firms-clio">Clio auto dialer integration</a>).</p>
+<p>A caller who reaches nobody isn't lost: the agent takes a message, which shows in the bell as <strong>Taken by AI agent</strong>, in browser pop-ups and in the daily e-mail once you turn those on in Settings → Notifications.</p>
+
+<h2 id="setup">Set it up in CallForges</h2>
+<p>Put the nine questions under Rules in the agent's <strong>Call flow instructions</strong>, safety first. Tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong> ($0.006 a minute, Business and Scale), so "what's my case worth?" gets a callback, not a number. Then, on <strong>After the call</strong>, add these fields under <strong>Data extraction</strong>:</p>
+<table>
+  <thead><tr><th>Field</th><th>Type</th><th>Options</th></tr></thead>
+  <tbody>
+    <tr><td>Accident type</td><td>Choice</td><td>Car, Truck, Motorcycle, Pedestrian or bike, Fall, Dog bite, At work, Other</td></tr>
+    <tr><td>When it happened</td><td>Choice</td><td>This week, This month, 1 to 6 months ago, 6 to 12 months ago, Over a year ago</td></tr>
+    <tr><td>Saw a doctor</td><td>Yes/No</td><td></td></tr>
+    <tr><td>Police report</td><td>Yes/No</td><td></td></tr>
+    <tr><td>Already has a lawyer</td><td>Yes/No</td><td></td></tr>
+    <tr><td>Other side's insurer</td><td>Text</td><td></td></tr>
+  </tbody>
+</table>
+<p>"When it happened" as a Choice, not Text, is deliberate: Choice answers go into Clio's "AI agent results" line and can be filtered, so "Over a year ago" calls are easy to find and check first. Text answers stay on the call page in CallForges. Under <strong>When is a caller qualified?</strong>, write something like: "Hurt in an accident in a state where we practice, saw a doctor, and has no lawyer on this case." (<a href="/help/articles/clio-integration">Clio integration</a>)</p>
+<p>Some callers are more at ease in Spanish or another language. The agent speaks 30+ languages: on <strong>Behaviour</strong>, pick its first language and use <strong>Add a language</strong> for up to 5 it speaks and listens in.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>What questions are on a personal injury intake questionnaire?</h3>
+<p>When and where it happened, the type of accident, injuries and treatment, police report, the other party and their insurer, any statement given to an insurer, and whether the caller already has a lawyer. On a phone call, ask safety first.</p>
+<h3>What should a personal injury intake checklist include?</h3>
+<p>The nine questions above, plus the callback number and time. A CallForges agent works through them on every call and writes the answers into fields your team can filter.</p>
+<h3>Can an AI receptionist do personal injury intake?</h3>
+<p>The first call, yes: CallForges asks your questions, marks each caller Qualified or Not qualified and rings an attorney for urgent calls. The attorney still decides whether to take the case. <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a> walks through the setup.</p>
+<h3>How long do I have to file a personal injury claim?</h3>
+<p>It varies by state and by the kind of claim. Ask a lawyer licensed in your state, soon after the accident.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Paste in the nine questions and call the agent with <strong>Test</strong> (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a>, <a href="/blog/after-hours-answering-law-firms">After-hours answering service for lawyers</a> and <a href="/blog/best-ai-receptionist-for-law-firms">Best AI receptionist for law firms</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

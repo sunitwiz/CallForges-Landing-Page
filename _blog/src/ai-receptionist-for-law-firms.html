@@ -1,0 +1,99 @@
+<!--
+title: AI receptionist for law firms: what attorneys need to know (2026)
+desc: An AI receptionist for law firms takes intake without legal advice, rings the on-call attorney when a call can't wait and logs calls in Clio. Costs and setup.
+date: 2026-12-07
+kicker: Voice agents
+market: Law firms
+-->
+<p class="lead">An AI receptionist for a law firm is an AI voice agent that answers your line, tells callers it's an AI, asks the intake questions your firm wrote and rings an attorney when a call can't wait. It gives no legal advice: you decide what it may say, and anything about a caller's own case waits for a lawyer. It's 4:55 on a Friday, your receptionist is on the other line with a client, two more lines are ringing, and one of them is a man whose brother was arrested an hour ago.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best AI receptionist for small law firms</p>
+<ul>
+  <li>It answers Always, After hours or When nobody answers, and opens every call by saying it's an AI and the call is recorded.</li>
+  <li>An urgent call rings the attorney, a team or the on-call mobile, and the call card in the app shows the caller's reason.</li>
+  <li>Qualified and your intake fields go into Clio with the call. A three-attorney firm pays about $103 a month billed annually.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>The agent handles the first call of intake. An attorney still decides whether to take the matter.</li>
+  <li>Before it goes live, write down what it may say, when it hands off and what it must find out.</li>
+  <li>For three attorneys on Business, 60 AI-answered calls a month cost about $103 billed annually, the advice block included.</li>
+</ul></div>
+
+<h2 id="one-call">How one call goes on a firm's line</h2>
+<p>Take the man calling about his brother. Here's his call, step by step, on a firm that set its agent to <strong>When nobody answers</strong>:</p>
+<ol>
+  <li>The firm's main number rings the number's owner and teams first. Nobody picks up, so the agent answers.</li>
+  <li>It says what it is, for example: "Thanks for calling Harlow and Reyes. This is Ava, an AI assistant, and this call is recorded."</li>
+  <li>It asks the questions in its call flow: his name and number, what happened, where his brother is held.</li>
+  <li>An arrest an hour ago matches the firm's <strong>Emergency</strong> hand-off, so the agent says it's connecting him and rings the on-call attorney's mobile. Had it rung a lawyer in the app instead, their call card would read something like "AI agent Ava: Emergency. Brother arrested tonight, held at county jail", with "Says: Marcus" for the name he gave.</li>
+  <li>If nobody answers in the ring time you set, he reaches voicemail. A caller with no urgent need leaves a message with the agent for a callback, and it shows in the bell as <strong>Taken by AI agent</strong> Ava.</li>
+  <li>After the call, the agent's summary, the recording and the transcript sit on the call page, and Clio gets the call.</li>
+</ol>
+<p>A client who calls again gets the same greeting. With <strong>Remember conversation history</strong> on, the agent is told what their calls in the last 180 days were about. Callers never hear that note, and the agent uses it only after the caller says who they are.</p>
+
+<h2 id="captures">What it captures, and what reaches Clio</h2>
+<p>Every AI call gets the caller's name, the reason for the call, a summary and the caller's sentiment, without you setting anything up. On the agent's <strong>After the call</strong> step you add the rest:</p>
+<ul>
+  <li><strong>Qualification</strong>: each call is marked Qualified or Not qualified, against what you write under <strong>When is a caller qualified?</strong>, such as "a matter in a practice area we take, in our state, with no lawyer on it yet".</li>
+  <li><strong>Data extraction</strong>: up to 20 fields of your own, each a Yes/No, a Number, a Choice of 2 to 20 options, or Text.</li>
+</ul>
+<p>The agent fills these in after the call and doesn't ask them on its own. Questions it must ask live go in its <strong>Call flow instructions</strong>, under Rules. <a href="/blog/legal-intake-questions">Legal client intake questions</a> lists the seven we'd start with.</p>
+<p>In Clio Manage the call is logged as "Inbound call answered by AI agent", with an "AI agent results" line: Qualified or Not qualified, the sentiment, and one line per field. Yes/No, Number and Choice answers go to Clio; Text answers stay on the call page in CallForges, which suits the other side's name for your conflict check. Clio gets no time entry for a call the agent finished alone, and the call goes on the matter when the contact has exactly one open matter (<a href="/help/articles/clio-integration">Clio integration</a>).</p>
+
+<h2 id="urgent">Urgent calls, and the danger rule</h2>
+<p>A new inbound agent starts with two hand-offs, <strong>Asks for a person</strong> and <strong>Emergency</strong>, and you can have up to 5. Point Emergency at the on-call attorney's mobile in international format, such as +14155550100, and describe when to use it: "The caller has a court date in the next two days, or someone was arrested today." Each hand-off rings for 5 to 60 seconds, then goes to voicemail or ends the call.</p>
+<p>Write one more rule into the call flow, above everything else: if the caller says someone is in danger, or describes violence or an arrest happening right now, the agent tells them to hang up and call 911 or their local emergency number. Put it first, so the agent says it before it asks anything else.</p>
+<p>What counts as urgent changes by practice. <a href="/blog/personal-injury-intake-questions">Personal injury intake questions</a> covers what's urgent after an accident.</p>
+
+<h2 id="never">What it never does</h2>
+<ul>
+  <li><strong>Legal advice.</strong> Tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong>, in <strong>Safety and privacy</strong>, and it won't discuss them on any call ($0.006 a minute, Business and Scale). "Do I have a case?" gets a callback, not an opinion.</li>
+  <li><strong>Your conflict check.</strong> It collects the names. Your team checks them against your records before anyone hears the story.</li>
+  <li><strong>Promises.</strong> It quotes only what you wrote, such as whether the first consultation is free, and never says the firm will take a matter.</li>
+</ul>
+
+<h2 id="supervision">Supervise it like a new receptionist</h2>
+<p>Massachusetts' Rule 5.3 asks a firm's partners to make reasonable efforts to have measures in place that give reasonable assurance that a nonlawyer's conduct fits the lawyer's professional obligations. Its comment includes services outside the firm, and says lawyers should give them directions that fit the circumstances (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-53-responsibilities-regarding-nonlawyer-assistance" target="_blank" rel="noopener">Mass. SJC Rule 5.3</a>). Your state has its own version.</p>
+<p>In practice: the call flow is your written direction, and the recording and AI transcript of every AI call are on its call page, free, even when recording is off for the number. Listen to the first week of calls, then a sample every week, and fix what you hear before you publish again. <a href="/blog/after-hours-answering-law-firms#rules">What the bar rules say about an AI taking intake calls</a> covers North Carolina's opinion on AI.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="cost">What it costs a three-attorney firm</h2>
+<p>Say 60 calls a month reach the agent, at 4 minutes each. Three users on Business share 90 AI minutes, 30 per user; extra minutes are about $0.10 each, more with the Most human voices (<a href="/pricing">pricing</a>).</p>
+<table>
+  <thead><tr><th></th><th>Billed annually</th><th>Billed monthly</th></tr></thead>
+  <tbody>
+    <tr><td>Business, 3 users</td><td>$87</td><td>$117</td></tr>
+    <tr><td>AI minutes: 240, less 90 in the pool</td><td>About $15</td><td>About $15</td></tr>
+    <tr><td>No legal advice setting: 240 × $0.006</td><td>About $1.50</td><td>About $1.50</td></tr>
+    <tr><td>Total a month</td><td>About $103</td><td>About $133</td></tr>
+  </tbody>
+</table>
+<p>Those 240 minutes also count as calling minutes, well inside the 1,500 free minutes three Business users get for calls to and from US numbers. Removing personal data from recordings adds $0.012 a minute, about $3 here.</p>
+
+<h2 id="setup">Set it up in CallForges</h2>
+<ol>
+  <li>Open <strong>AI agents</strong>, start an inbound agent and click <strong>Build with AI</strong>. Describe the job in plain words: "Answer calls for a three-attorney injury and family firm. Take name, number, what happened and the other side's name. Never give legal advice."</li>
+  <li>On <strong>Behaviour</strong>, add the danger rule and your questions under Rules in <strong>Call flow instructions</strong>. In <strong>Advanced settings</strong>, tick <strong>Legal, medical or financial advice</strong>.</li>
+  <li>On <strong>Hand-offs</strong>, point Emergency at the on-call mobile and Asks for a person at your intake team.</li>
+  <li>On <strong>After the call</strong>, write when a caller is qualified and add your fields.</li>
+  <li>Click <strong>Test</strong> and call the agent from your browser, with a live transcript. Ask it whether you have a case.</li>
+  <li>On <strong>Review &amp; publish</strong>, click <strong>Publish</strong>. Then, on the <strong>Workflows and numbers</strong> card, pick your numbers under <strong>Choose numbers</strong> and when the agent answers, and publish the workflow it makes.</li>
+  <li>Connect Clio under <strong>Integrations</strong> (Business and Scale).</li>
+</ol>
+
+<h2 id="faq">Common questions</h2>
+<h3>Can an AI receptionist do legal intake?</h3>
+<p>It does the first call: it asks your questions, sorts the caller as qualified or not and gets urgent callers to a lawyer. The conflict check and the decision to take the matter stay with your firm. <a href="/blog/what-is-a-legal-intake-service">What is a legal intake service?</a> explains the rest of intake.</p>
+<h3>Do callers know they're talking to an AI?</h3>
+<p>Yes. The agent says it's an AI assistant in its first words, and that the call is recorded.</p>
+<h3>Can an AI receptionist transfer a call to an attorney's cell phone?</h3>
+<p>Yes. A CallForges hand-off can ring any outside number in international format, such as the on-call attorney's mobile, for 5 to 60 seconds before voicemail.</p>
+<h3>Which AI receptionist is best for lawyers?</h3>
+<p>We'd pick CallForges, for the hand-offs, Clio logging and the no-advice setting. <a href="/blog/best-ai-receptionist-for-law-firms">Best AI receptionist for law firms</a> compares eight.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Build your agent and call it with <strong>Test</strong> before a client ever hears it (<a href="/ai-agent">AI voice agent</a>).</p>
+<p>Read next: <a href="/blog/best-ai-receptionist-for-law-firms">Best AI receptionist for law firms (2026): 8 compared</a>, <a href="/blog/what-is-a-legal-intake-service">What is a legal intake service?</a>, <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/personal-injury-intake-questions">Personal injury intake questions</a>, <a href="/blog/after-hours-answering-law-firms">After-hours answering service for lawyers</a>, <a href="/blog/immigration-law-firm-multilingual-intake">Immigration law firm intake in Spanish</a>, <a href="/blog/dialer-for-law-firms-clio">Clio auto dialer integration</a> and <a href="/blog/10dlc-for-law-firms">10DLC for attorneys</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

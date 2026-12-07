@@ -1,0 +1,73 @@
+<!--
+title: Legal client intake questions: what to ask on the first call
+desc: Seven legal intake questions for a new caller's first call, what to leave for the lawyer, and how to set each one up so the answers reach Clio.
+date: 2026-12-07
+kicker: Voice agents
+-->
+<p class="lead">Ask a new caller seven things on the first call: their name and best number, whether they're already a client, what the matter is in a sentence, who's on the other side, whether a deadline or court date is coming, where it happened, and how they heard about you. That's enough to run the conflict check and decide who calls back, and it keeps the first call short. At 6:30pm a woman calls about her divorce and starts on the whole story in the first minute, including what her husband's business is really worth, before anyone at your firm knows his name.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Seven short questions cover routing, the conflict check and urgency. The rest of the story waits for a lawyer.</li>
+  <li>Get the other side's name before the details, so the firm can check conflicts first.</li>
+  <li>In CallForges, the questions go in the call flow, and the answers come back as fields: Choice and Yes/No answers reach Clio, Text answers stay in CallForges.</li>
+</ul></div>
+
+<h2 id="questions">The seven questions, and why each one</h2>
+<p>We'd ask them in this order. Each one decides something, and none asks for more than the next step needs.</p>
+<table>
+  <thead><tr><th>Ask</th><th>Why</th><th>Field in CallForges</th></tr></thead>
+  <tbody>
+    <tr><td>"Can I take your name and the best number to reach you?"</td><td>The callback</td><td>None needed: the caller's name is always captured</td></tr>
+    <tr><td>"Have you worked with our firm before?"</td><td>A client goes to their own team, not intake</td><td>Yes/No: Existing client</td></tr>
+    <tr><td>"In a sentence, what's this about?"</td><td>Practice area, and whether you take it</td><td>Choice: Practice area</td></tr>
+    <tr><td>"Who's on the other side? Their full name, or the company's."</td><td>The conflict check</td><td>Text: Other party</td></tr>
+    <tr><td>"Is there a court date or deadline in the next two weeks?"</td><td>Urgency, and who calls back first</td><td>Yes/No: Deadline in 14 days</td></tr>
+    <tr><td>"Which state and county did this happen in?"</td><td>Whether you can act there</td><td>Choice: State</td></tr>
+    <tr><td>"How did you hear about us?"</td><td>Which marketing works</td><td>Choice: Source</td></tr>
+  </tbody>
+</table>
+<p>Keep the wording plain. "Have you worked with our firm before?" gets a cleaner answer than "Are you a current or former client?", which some callers can't answer. Ask the other-side question as a name, never as "tell me about your dispute".</p>
+<p>Each practice area adds its own few. A personal injury caller needs the date of the accident and whether they've seen a doctor (<a href="/blog/personal-injury-intake-questions">personal injury intake questions</a>), and an immigration caller needs to be answered in their own language (<a href="/blog/immigration-law-firm-multilingual-intake">immigration law firm intake</a>).</p>
+
+<h2 id="what-not-to-ask">What to leave out of the first call</h2>
+<p>The first call isn't the consultation. Under Massachusetts' Rule 1.18, what a prospective client tells a lawyer stays protected even if they never hire the firm, and a lawyer who receives information that could significantly harm that person can be kept from representing the other side. Comment [4] advises limiting the first conversation to what reasonably appears necessary to decide whether to take the matter (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-118-duties-to-prospective-client" target="_blank" rel="noopener">Mass. SJC Rule 1.18</a>). Your state has its own version.</p>
+<p>So the divorcing caller should hear "Let's get the basics so a lawyer can call you back" before she gets to the business valuation. Leave these for the lawyer:</p>
+<ul>
+  <li>the full story, and the caller's documents;</li>
+  <li>account numbers, Social Security numbers and anything a caller might read off a card;</li>
+  <li>"Do I have a case?" and "What's it worth?", which only a lawyer answers.</li>
+</ul>
+<p>A caller will still volunteer things. CallForges can bleep 14 kinds of personal data, from Social Security and card numbers to dates of birth, out of the AI's recordings and transcripts: tick them under <strong>Remove personal data from transcripts and recordings</strong> ($0.012 a minute, Business and Scale).</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="ask-live">Ask them live, record them after</h2>
+<p>CallForges keeps two lists, and it's easy to mix them up. The agent asks what's in its <strong>Call flow instructions</strong>, on the <strong>Behaviour</strong> step. The <strong>After the call</strong> step only records answers from the conversation, and the agent doesn't bring those questions up on its own. So write the questions where the agent will ask them:</p>
+<p class="note">Rules<br>If the caller says someone is in danger, or describes violence happening now, tell them to hang up and call 911 first.<br>Ask, one at a time: name and best number; whether they've worked with us before; what it's about in a sentence; the other side's full name; any court date or deadline in the next two weeks; the state and county; how they heard about us.<br>Get the other side's name before any details of the matter.<br>Never say whether the caller has a case or what it's worth. Offer a callback from a lawyer.</p>
+<p>Then tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong> ($0.006 a minute, Business and Scale), so the last rule holds even when a caller pushes.</p>
+
+<h2 id="fields">Set the fields so the answers reach Clio</h2>
+<p>On <strong>After the call</strong>, add one field per question under <strong>Data extraction</strong>, with the type from the table above:</p>
+<ol>
+  <li><strong>Existing client</strong>, Yes/No.</li>
+  <li><strong>Practice area</strong>, Choice: Personal injury, Family, Criminal defense, Estate planning, Immigration, Other.</li>
+  <li><strong>Other party</strong>, Text.</li>
+  <li><strong>Deadline in 14 days</strong>, Yes/No.</li>
+  <li><strong>State</strong>, Choice: the states you practice in, plus Other.</li>
+  <li><strong>Source</strong>, Choice: Google, referral, past client, ad, other.</li>
+</ol>
+<p>Under <strong>When is a caller qualified?</strong>, write your rule in a sentence: "The matter is in a practice area we take, in a state where we practice, and the caller doesn't already have a lawyer on it."</p>
+<p>In Clio Manage, each AI call gets an "AI agent results" line: Qualified or Not qualified, the sentiment, then one line per field, such as "Practice area: Family" and "Deadline in 14 days: Yes". Yes/No, Number and Choice answers go to Clio. Text answers never leave CallForges, so the other party's name stays on the call page, where whoever runs your conflict check reads it (<a href="/help/articles/clio-integration">Clio integration</a>). In Call History's AI agent calls view, pick the agent and each Choice and Yes/No field becomes a column you can filter, so "Deadline in 14 days: Yes" is a one-click morning list.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>What questions should be asked during a legal intake call?</h3>
+<p>Name and number, whether they're already a client, the matter in a sentence, the other side's name, any deadline or court date, the state and county, and how they found you. Leave the full story for the lawyer.</p>
+<h3>Is a legal intake form better than a phone call?</h3>
+<p>Use both. A web form or questionnaire suits callers who write things down; a phone call catches the ones who won't fill one in. The questions can be the same, and in CallForges the call's answers land in Clio like a form's would.</p>
+<h3>How long should a legal intake call take?</h3>
+<p>A few minutes. Seven questions, one at a time, is enough for a conflict check and a callback decision.</p>
+<h3>Can an AI ask legal intake questions?</h3>
+<p>Yes. A CallForges AI agent asks the questions in its call flow, marks the caller Qualified or Not qualified, and hands urgent callers to a lawyer. It doesn't give legal advice with the safety setting on. <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a> covers the whole setup.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Paste the Rules above into an agent and call it with <strong>Test</strong> (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/what-is-a-legal-intake-service">What is a legal intake service?</a>, <a href="/blog/personal-injury-intake-questions">Personal injury intake questions</a>, <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a> and <a href="/blog/ai-receptionist-script">How to build an AI receptionist: the script</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

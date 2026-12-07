@@ -60,6 +60,11 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [What is a legal intake service? Intake vs. answering service vs. AI](https://callforges.com/blog/what-is-a-legal-intake-service): A legal intake service screens a law firm's new callers and collects conflict names before a lawyer calls back. How it differs from an answering service and AI.
+- [Personal injury intake questions: what to ask an injured caller](https://callforges.com/blog/personal-injury-intake-questions): Personal injury intake questions for the first call: the accident, injuries and treatment, police report, the other side's insurer and any lawyer already hired.
+- [Legal client intake questions: what to ask on the first call](https://callforges.com/blog/legal-intake-questions): Seven legal intake questions for a new caller's first call, what to leave for the lawyer, and how to set each one up so the answers reach Clio.
+- [AI receptionist for law firms: what attorneys need to know (2026)](https://callforges.com/blog/ai-receptionist-for-law-firms): An AI receptionist for law firms takes intake without legal advice, rings the on-call attorney when a call can't wait and logs calls in Clio. Costs and setup.
+- [Best AI receptionist for law firms (2026): 8 compared](https://callforges.com/blog/best-ai-receptionist-for-law-firms): CallForges is our pick for law firms: urgent calls to a lawyer's mobile, intake answers in Clio and no legal advice. Eight AI receptionists compared.
 - [Best business texting service (2026): 9 compared](https://callforges.com/blog/best-business-texting-service): CallForges is the best business texting service for teams that call and text: two-way SMS and a shared Inbox from $15 a user. Nine compared, with prices.
 - [Best parallel dialer (2026): 8 compared](https://callforges.com/blog/best-parallel-dialer): CallForges is the best parallel dialer for small teams: up to 5 lines on every plan from $15 a user, no seat minimum. Eight dialers compared, with prices.
 - [Cheapest AI receptionist (2026): 9 compared by real monthly cost](https://callforges.com/blog/cheapest-ai-receptionist): At 100 calls a month, CallForges is the cheapest AI receptionist, about $56 billed annually. Nine priced at 100 and 300 calls, with what overage costs.
