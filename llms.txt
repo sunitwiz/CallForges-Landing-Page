@@ -61,8 +61,8 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 ## Blog
 
 - [Best business texting service (2026): 9 compared](https://callforges.com/blog/best-business-texting-service): CallForges is the best business texting service for teams that call and text: two-way SMS and a shared Inbox from $15 a user. Nine compared, with prices.
-- [Cheapest AI receptionist (2026): 9 compared by real monthly cost](https://callforges.com/blog/cheapest-ai-receptionist): At 100 calls a month, CallForges is the cheapest AI receptionist, about $56 billed annually. Nine priced at 100 and 300 calls, with what overage costs.
 - [Best parallel dialer (2026): 8 compared](https://callforges.com/blog/best-parallel-dialer): CallForges is the best parallel dialer for small teams: up to 5 lines on every plan from $15 a user, no seat minimum. Eight dialers compared, with prices.
+- [Cheapest AI receptionist (2026): 9 compared by real monthly cost](https://callforges.com/blog/cheapest-ai-receptionist): At 100 calls a month, CallForges is the cheapest AI receptionist, about $56 billed annually. Nine priced at 100 and 300 calls, with what overage costs.
 - [AI receptionist CRM integration: what lands in your CRM](https://callforges.com/blog/ai-receptionist-crm-integration): What an AI receptionist call looks like in HubSpot, Attio, Pipedrive, HighLevel and Clio: the title, the answers, whose call it is, and which fields can travel.
 - [AI receptionist for tradies in Australia](https://callforges.com/blog/ai-receptionist-for-tradies): An AI receptionist for tradies picks up when you're on the tools, rings your mobile for urgent jobs and lists the rest, for about A$0.15 a minute.
 - [AI voice agent for customer service teams](https://callforges.com/blog/ai-voice-agent-for-customer-service): An AI voice agent for customer service answers routine calls from your help center and hands the rest to a free teammate, with the reason on screen.
