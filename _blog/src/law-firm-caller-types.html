@@ -1,0 +1,65 @@
+<!--
+title: New client, client, opposing counsel or court: sorting law firm calls
+desc: The six kinds of caller a law firm gets, where each call should go, and how one Choice field and five hand-offs sort them in an AI receptionist.
+date: 2026-12-07
+kicker: Voice agents
+-->
+<p class="lead">Calls to a law firm tend to come from one of six callers: a possible new client, an existing client, opposing counsel, the other party in a case, a court or clerk's office, and everyone else. Give each a route. New clients go to intake, clients to their own team, opposing counsel and the court to the people on the matter, and the other party gets a message taken and nothing more. It's 11:30 on a Monday, the clerk's office is calling to move Thursday's hearing, and your AI receptionist is the one that answers.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Sort the caller before anything else. "Who's calling, and are you already working with us?" decides where the call goes.</li>
+  <li>A party on the other side of a case gets a message taken, never a conversation about the case.</li>
+  <li>In CallForges, one Choice field records the caller type and up to 5 hand-offs route them, with the reason on the ring card.</li>
+</ul></div>
+
+<h2 id="six-callers">The six callers and where each goes</h2>
+<table>
+  <thead><tr><th>Caller</th><th>How the agent tells</th><th>Where it goes</th></tr></thead>
+  <tbody>
+    <tr><td>New client</td><td>Hasn't worked with the firm; describes a problem</td><td>Intake questions, then the intake team or a callback</td></tr>
+    <tr><td>Existing client</td><td>Says they're a client, or names their attorney</td><td>Their attorney's team</td></tr>
+    <tr><td>Opposing counsel</td><td>A lawyer calling about a case</td><td>The litigation team</td></tr>
+    <tr><td>Other party in a case</td><td>Names a case your firm is on, from the other side</td><td>A message only</td></tr>
+    <tr><td>Court or clerk</td><td>Calls from a court, about a hearing or filing</td><td>The litigation team, at once</td></tr>
+    <tr><td>Everyone else</td><td>Vendors, experts, other firms, job seekers</td><td>A message</td></tr>
+  </tbody>
+</table>
+<p>Two questions tell most of them apart: "Who's calling, and from where?" and "Are you already working with our firm?" A clerk says "Calling from the county court". A client says yes. Opposing counsel gives a firm name. New clients say no and start describing their problem.</p>
+
+<h2 id="other-party">When the other party calls you</h2>
+<p>This is the caller to get right. Under Massachusetts' Rule 4.2, a lawyer representing a client may not talk about the matter with someone the lawyer knows has their own lawyer in it, without that lawyer's consent or legal authority. Comment [3] says the rule applies even when the represented person starts the conversation or agrees to it, and Comment [4] says a lawyer may not do through someone else what the rule forbids (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-42-communication-with-person-represented-by-counsel" target="_blank" rel="noopener">Mass. SJC Rule 4.2</a>). A party with no lawyer falls under Rule 4.3 instead. Your state has its own versions.</p>
+<p>Your receptionist, human or AI, works for the firm. So when a husband calls your firm about his wife's divorce case, the agent shouldn't chat about the case, the hearing or the settlement. Put it in the agent's <strong>Call flow instructions</strong>, under Rules:</p>
+<p class="note">If the caller is on the other side of a case our firm is handling, or says they are the other party, don't discuss the case. Take their name, number and message, and say the right person will get it.</p>
+<p>The agent can always <strong>Take a message</strong>, with nothing to set up: the caller's name, number and message land on the call, and the message shows in the bell as <strong>Taken by AI agent</strong>. Whether to call back, and through whom, is your attorney's decision.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="routing">One Choice field, five hand-offs</h2>
+<p>On the agent's <strong>After the call</strong> step, add a Choice field named <strong>Caller type</strong>: New client, Existing client, Opposing counsel, Other party, Court or clerk, Other. Every call gets one answer, and in Call History's AI agent calls view you can filter by it: Monday's court calls in one list, last week's new clients in another.</p>
+<p>Above every route, write one rule first in the agent's <strong>Call flow instructions</strong>: a caller in danger, or reporting violence or an arrest in progress, is told to hang up and call 911 or their local emergency number. Then, on <strong>Hand-offs</strong>, give the agent its routes. You can have up to 5, and each rings a user, a team, the number's owner or an outside number for 5 to 60 seconds, then goes to voicemail or ends the call:</p>
+<ol>
+  <li><strong>Court or clerk:</strong> to the Litigation team, ringing for 30 seconds. "A court or clerk's office is calling about a hearing or filing."</li>
+  <li><strong>Existing client:</strong> to the Paralegals team, with <strong>Ring idle first</strong>, so whoever has been idle longest rings first.</li>
+  <li><strong>Opposing counsel:</strong> to the Litigation team.</li>
+  <li><strong>New client, urgent:</strong> to the intake team. "A new caller has a court date or deadline in the next two days."</li>
+  <li><strong>Emergency:</strong> to the on-call attorney's mobile, for anything that can't wait until morning.</li>
+</ol>
+<p>Everything else, the other party included, gets a message taken. When a hand-off rings someone in the app, their call card shows the route and the reason first, such as "AI agent Ava: Court or clerk. Moving Thursday's hearing to 2pm", with "Says: Dana, county clerk's office" for the name the caller gave. The paralegal picks up knowing who it is.</p>
+
+<h2 id="clients">Existing clients: the note your team leaves</h2>
+<p>A client calling for the third time this month shouldn't have to explain who they are. On a saved contact's page, the <strong>Notes from your team</strong> card has <strong>Add a note</strong>: up to 500 characters the AI agent is given first when that person calls, from any of their numbers. For example: "Client of Priya Shah. Questions about fees go to Marta. Prefers a call after 5pm." For a caller who isn't a contact yet, a call's page offers <strong>Add to contacts</strong>, then the note.</p>
+<p>Keep the note to routing and manners, never case facts. The agent uses it to steer the call, and a number can be shared by a family or change hands. That's also why <strong>Remember conversation history</strong> works the way it does: the agent knows what this number's calls in the last 180 days were about, but uses a name or detail only after the caller says who they are.</p>
+<p>When the client's call reaches Clio, it lands on their contact, and on their matter when they have exactly one open matter (<a href="/help/articles/clio-integration">Clio integration</a>).</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How do law firms screen incoming calls?</h3>
+<p>By asking who's calling and whether they already work with the firm, then routing: new clients to intake, clients to their team, courts and opposing counsel to the people on the matter. An AI receptionist such as CallForges asks both questions on every call and records the answer.</p>
+<h3>Should a receptionist talk to the opposing party?</h3>
+<p>Take a message and stop there. Rule 4.2 in its Massachusetts form bars a lawyer, directly or through someone else, from discussing a matter with a person known to have a lawyer in it.</p>
+<h3>Can an AI receptionist tell a client about their case?</h3>
+<p>Not a CallForges agent set up as above. It answers from your office facts and the team's note, and passes case questions to the client's team or takes a message.</p>
+<h3>What if the court calls after hours?</h3>
+<p>The agent takes the message, and it shows in the bell as Taken by AI agent for your team in the morning. If a hearing is today or tomorrow, the Court or clerk hand-off can ring an on-call mobile instead.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Add the Caller type field and call the agent with <strong>Test</strong> as a clerk (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a>, <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/family-law-intake-questions">Family law intake questions</a> and <a href="/blog/criminal-defense-intake-questions">Criminal defense intake questions</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

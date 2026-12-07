@@ -1,0 +1,85 @@
+<!--
+title: Family law intake questions: divorce, custody and support calls
+desc: Family law intake questions for divorce, custody and support calls: safety first, the other party's name before the story, children, hearings, safe callbacks.
+date: 2026-12-07
+kicker: Voice agents
+market: Law firms
+-->
+<p class="lead">Start a family law intake call by asking whether the caller is safe, then take the other party's full name before anything else. After that: what the matter is (divorce, custody, support or a change to an order), whether there are children, the county, whether anything is filed or a hearing is set, and whether it's safe to call back and leave a message. It's Wednesday at 9:20pm, and a father who was served with custody papers this afternoon is calling from a grocery store parking lot so nobody at home hears him.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best AI receptionist for family law firms</p>
+<ul>
+  <li>It asks for the other party's name first, so your team can run the conflict check before anyone hears the story.</li>
+  <li>It tells a caller in danger to call 911, and asks whether it's safe to call back or leave a message.</li>
+  <li>A hearing in the next two days rings an attorney, and every call reaches Clio with its answers, on Business and Scale.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Safety is the first question, not the last. A caller in danger needs 911, then a lawyer.</li>
+  <li>Get the other side's name before the story. A spouse who tells your firm everything can stop you representing the other spouse.</li>
+  <li>Ask whether a callback or voicemail is safe. A message on a shared phone can put a caller at risk.</li>
+</ul></div>
+
+<h2 id="safety">Safety comes before the story</h2>
+<p>Family law calls carry a particular risk: the person on the other side may live in the same house. So the agent's first rule, above every question:</p>
+<p class="note">If the caller says they or their children are in danger, or describes violence happening now, tell them to hang up and call 911 or their local emergency number. Say the firm will still call them back.</p>
+<p>The second safety question comes at the end of the call: "Is it safe for us to call you back at this number, and can we leave a message?" The father in the parking lot will say no to the message. Your callback person needs to know that before they dial, which is why it's a field, not a note in the summary.</p>
+
+<h2 id="name-first">Why the other party's name comes first</h2>
+<p>Under Massachusetts' Rule 1.18, a lawyer who receives information from a prospective client that could be significantly harmful to them may not represent someone on the other side of that matter. Comment [4] advises limiting the first conversation to what's needed to decide whether to take the case. Comment [2] adds that someone who talks to a lawyer in order to disqualify them isn't a prospective client at all (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-118-duties-to-prospective-client" target="_blank" rel="noopener">Mass. SJC Rule 1.18</a>). Your state has its own version.</p>
+<p>Family law is where those rules get tested. Two spouses may call the same firm in the same week, and an existing client's ex may call to ask about "their case". So the order is fixed: names first, conflict check, then the story with an attorney.</p>
+<p>In CallForges, make the other party's name a Text field. Text answers stay on the call page in CallForges and never go to Clio, so whoever runs your conflict check reads the name there before the matter is opened.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="questions">The questions</h2>
+<ol>
+  <li><strong>"Are you and your children safe right now?"</strong></li>
+  <li><strong>"What's the full name of the other person involved, and any other name they use?"</strong></li>
+  <li><strong>"What's this about?"</strong> Divorce, custody, child support, spousal support, changing an existing order, or a protective order.</li>
+  <li><strong>"Are there children under 18?"</strong> How many, not their names.</li>
+  <li><strong>"Which county, and which state?"</strong></li>
+  <li><strong>"Has anything been filed, or is there a hearing date?"</strong> If there's a date, when.</li>
+  <li><strong>"Do you or the other person already have a lawyer for this?"</strong></li>
+  <li><strong>"Is it safe to call you back at this number, and can we leave a message?"</strong></li>
+</ol>
+<p>Then stop. The caller will want to explain the marriage, and the agent should tell them an attorney will want to hear it on the callback. Write that into the call flow, and add the line "Never comment on custody, support amounts or who will win."</p>
+
+<h2 id="hearings">Hearings that can't wait</h2>
+<p>Many family law calls can wait for the morning. A hearing in the next two days can't, and neither can a caller who has just been served with an emergency order. Edit the agent's <strong>Emergency</strong> hand-off on <strong>Hand-offs</strong>:</p>
+<ul>
+  <li><strong>When it's used:</strong> "The caller has a court hearing today, tomorrow or the next day, or was just served with an emergency or protective order."</li>
+  <li><strong>Transfer to:</strong> the family attorney on call, by their user in CallForges or their mobile in international format.</li>
+  <li><strong>Ring for:</strong> 30 seconds, then <strong>Voicemail</strong>.</li>
+</ul>
+<p>When the hand-off rings an attorney in the app, their call card shows the reason before they answer, such as "AI agent Ava: Emergency. Hearing Friday 9am, served today", so they pick up knowing it's urgent. Callers who'd rather speak Spanish can: the agent speaks 30+ languages, and <strong>Add a language</strong> on <strong>Behaviour</strong> lets one agent use up to 5.</p>
+
+<h2 id="setup">The fields to add</h2>
+<p>On <strong>After the call</strong>, under <strong>Data extraction</strong>:</p>
+<table>
+  <thead><tr><th>Field</th><th>Type</th><th>Goes to Clio?</th></tr></thead>
+  <tbody>
+    <tr><td>Matter type: Divorce, Custody, Child support, Spousal support, Modification, Protective order, Other</td><td>Choice</td><td>Yes</td></tr>
+    <tr><td>Children under 18</td><td>Yes/No</td><td>Yes</td></tr>
+    <tr><td>Number of children</td><td>Number</td><td>Yes</td></tr>
+    <tr><td>Hearing within 7 days</td><td>Yes/No</td><td>Yes</td></tr>
+    <tr><td>Safe to leave a message</td><td>Yes/No</td><td>Yes</td></tr>
+    <tr><td>Other party's full name</td><td>Text</td><td>No, stays in CallForges</td></tr>
+  </tbody>
+</table>
+<p>Under <strong>When is a caller qualified?</strong>: "A family matter in a county where we practice, and the caller doesn't already have a lawyer on it." Tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong> ($0.006 a minute, Business and Scale), and connect Clio under <strong>Integrations</strong> (<a href="/help/articles/clio-integration">Clio integration</a>).</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>What questions are on a family law intake questionnaire?</h3>
+<p>Your safety, the other party's name, the kind of matter, children, the county, anything filed and any hearing date, whether either side has a lawyer, and whether it's safe to call back. A family law intake sheet adds the full history, which the attorney takes later.</p>
+<h3>What does a divorce lawyer ask on the first call?</h3>
+<p>Mostly the basics above. The finances, the marriage and the reasons come at the consultation, once the firm has checked it can take the case.</p>
+<h3>Can my spouse stop me hiring a lawyer by calling them first?</h3>
+<p>It depends on what they told the lawyer and on your state's rules. A comment to Massachusetts' Rule 1.18 says someone who talks to a lawyer only to disqualify them isn't a prospective client. Ask the firm; it will check for a conflict before taking your details.</p>
+<h3>Will an AI receptionist give me advice about custody?</h3>
+<p>Not a CallForges agent set up as above. It takes your details, asks if you're safe, and gets an attorney to call you back.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Add the safety rule, then call the agent with <strong>Test</strong> and tell it you're scared (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a>, <a href="/blog/law-firm-caller-types">New client, client, opposing counsel or court: sorting law firm calls</a> and <a href="/blog/10dlc-for-law-firms">10DLC for attorneys</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

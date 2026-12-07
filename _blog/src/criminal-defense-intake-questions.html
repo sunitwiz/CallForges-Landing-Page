@@ -1,0 +1,80 @@
+<!--
+title: Criminal defense intake questions for calls about an arrest
+desc: Criminal defense intake questions for a family member calling about an arrest: who, where they're held, the charge, bail, court date, and the on-call hand-off.
+date: 2026-12-07
+kicker: Voice agents
+market: Law firms
+-->
+<p class="lead">When a family member calls about an arrest, ask who they are and who was arrested, where that person is being held, when it happened, what the charge is as far as they know, whether bail or a court date has been set, and the best number to reach them. Then get the call to your on-call attorney. It's 1:40am on a Saturday, and a mother is calling from her car outside the county jail because her son called her from inside an hour ago.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best AI receptionist for criminal defense firms</p>
+<ul>
+  <li>It answers at 1:40am, says it's an AI, and takes the arrest details your firm asks for.</li>
+  <li>An arrest tonight or a court date tomorrow rings the on-call attorney's mobile within the same call.</li>
+  <li>With the safety setting on, it won't discuss legal advice, and a caller nobody reaches leaves a message that's in the bell by morning.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>The caller is often not the client. Take their details and the arrested person's separately.</li>
+  <li>Where the person is held and when they next see a judge decide how fast your attorney calls back.</li>
+  <li>A relative can pay for the defense, but the person arrested is the client. Your attorney explains that on the callback, not the agent.</li>
+</ul></div>
+
+<h2 id="who-calls">Who calls a defense firm at night</h2>
+<p>The person calling about an arrest is often someone else: a parent, a spouse, a girlfriend, a roommate. They're frightened, often driving, and they know less than they think. The person in custody may only have had a few minutes on a jail phone.</p>
+<p>Before any intake question, one rule. If the caller says police are at the door right now, that someone is hurt, or that they or anyone else is in danger, the agent tells them to hang up and call 911 or their local emergency number. Write that as the first line under Rules in the agent's <strong>Call flow instructions</strong>, so it comes before anything else.</p>
+
+<h2 id="questions">The questions</h2>
+<ol>
+  <li><strong>"What's your name, your number, and how do you know the person who was arrested?"</strong></li>
+  <li><strong>"What's their full name, and their date of birth?"</strong> Your attorney uses both to find them in the jail's records.</li>
+  <li><strong>"Where are they being held?"</strong> The jail or police station, and the county.</li>
+  <li><strong>"When were they arrested?"</strong> A rough time is fine.</li>
+  <li><strong>"What were they charged with, as far as you know?"</strong> The agent writes down the caller's words and doesn't comment on them.</li>
+  <li><strong>"Has bail been set, or a court date?"</strong> Many callers won't know. "Not sure" is an answer.</li>
+  <li><strong>"Do they already have a lawyer or a public defender?"</strong></li>
+  <li><strong>"Who would we talk to about the fee?"</strong> Usually the caller.</li>
+</ol>
+<p>That's all the first call needs. Leave the story of the arrest for the attorney: whatever the mother heard on that jail call is not something a receptionist should be taking down.</p>
+<p>If you tick <strong>Dates of birth</strong> under <strong>Remove personal data from transcripts and recordings</strong>, the date the caller gave is bleeped from the AI's recording and transcript ($0.012 a minute, Business and Scale). That protects the caller's data, and it means your attorney asks for the date again on the callback.</p>
+
+<h2 id="payer">When a relative pays: what your attorney will explain</h2>
+<p>Under Massachusetts' Rule 1.8(f), a lawyer can accept payment from someone other than the client only if the client gives informed consent, the payer doesn't interfere with the lawyer's independent judgment or the relationship with the client, and information about the representation stays protected under Rule 1.6. Comment [14] names a relative or friend as that third person (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-18-conflict-of-interest-current-clients-specific-rules" target="_blank" rel="noopener">Mass. SJC Rule 1.8</a>). Your state has its own version.</p>
+<p>That has a practical edge for intake. The mother is paying, but her son is the client, and she may not hear everything he tells his lawyer. Don't let the agent promise otherwise. Its job is to take her details as the payer and leave the explaining to your attorney.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="never-say">What the agent must never say</h2>
+<p>Night callers in a criminal matter ask the questions that most need a lawyer: "Should he talk to the detectives?", "Can they search the car?", "Will he get out tonight?". The agent answers none of them. Three settings keep it there:</p>
+<ul>
+  <li>Tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong>, in <strong>Safety and privacy</strong> ($0.006 a minute, Business and Scale).</li>
+  <li>Add a rule in the call flow: "Never say what anyone should tell the police, whether a search was legal or what bail will be. Say an attorney will answer that."</li>
+  <li>Give it office facts only: whether you take the case type, whether a first call with an attorney costs anything, and how fast you call back.</li>
+</ul>
+<p>Then test it the way a frightened parent would. Click <strong>Test</strong>, call the agent from your browser and ask, "My son's being questioned right now, what should he say?" The right answer is a hand-off to the on-call attorney, or a promise of a call from one.</p>
+
+<h2 id="hand-off">The on-call hand-off</h2>
+<p>Edit the agent's <strong>Emergency</strong> hand-off on the <strong>Hand-offs</strong> step:</p>
+<ul>
+  <li><strong>When it's used:</strong> "Someone was arrested in the last 24 hours, or has a court appearance today or tomorrow."</li>
+  <li><strong>Says first:</strong> "I'm connecting you to our on-call attorney now. Please stay on the line."</li>
+  <li><strong>Transfer to:</strong> the on-call attorney's mobile, in international format, such as +14155550100.</li>
+  <li><strong>Ring for:</strong> 30 seconds. <strong>If no one answers:</strong> Voicemail.</li>
+</ul>
+<p>A hand-off to an outside number goes to the number owner's voicemail if nobody picks up. Make sure that greeting says when the firm calls back. If the mother calls again at 3am, <strong>Remember conversation history</strong> tells the agent what her first call was about, and it uses that only after she says who she is.</p>
+<p>On <strong>After the call</strong>, add fields your morning team can filter: <strong>Charge type</strong> (Choice: DUI, Drugs, Assault, Theft, Domestic, Other), <strong>In custody now</strong> (Yes/No), <strong>Court within 48 hours</strong> (Yes/No) and <strong>Caller is the person charged</strong> (Yes/No). Choice and Yes/No answers reach Clio with the call on Business and Scale (<a href="/help/articles/clio-integration">Clio integration</a>).</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>What questions does a criminal defense lawyer ask at intake?</h3>
+<p>Who was arrested and where they're held, when, the charge, bail and court dates, whether they have a lawyer, and who's calling and paying. A criminal defense client intake form asks the same, plus the facts, which the attorney takes later.</p>
+<h3>Can a family member hire a lawyer for someone in jail?</h3>
+<p>A family member can call the firm and pay, but the person arrested is the client, and their consent and confidentiality rules apply. A lawyer licensed in your state will explain how that works there.</p>
+<h3>Will an AI receptionist tell me what to say to the police?</h3>
+<p>Not a CallForges agent set up as above. It takes your details and gets an attorney on the phone, or books a callback from one.</p>
+<h3>Can a defense firm's AI receptionist reach a lawyer at 2am?</h3>
+<p>Yes. A hand-off rings any number you set, such as the on-call attorney's mobile, for 5 to 60 seconds, then goes to voicemail.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Set the Emergency hand-off to your own mobile and call the agent with <strong>Test</strong> (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a>, <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/law-firm-caller-types">New client, client, opposing counsel or court: sorting law firm calls</a> and <a href="/blog/after-hours-answering-law-firms">After-hours answering service for lawyers</a>.</p>
+<p class="note">This is general information, not legal advice.</p>

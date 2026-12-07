@@ -1,0 +1,76 @@
+<!--
+title: Estate planning intake questions for wills, trusts and probate calls
+desc: Estate planning and probate intake questions: sort planners from families after a death, ask about assets in broad terms, and answer grieving callers calmly.
+date: 2026-12-07
+kicker: Voice agents
+market: Law firms
+-->
+<p class="lead">Sort estate planning calls into two kinds first: someone planning ahead (a will, a trust, powers of attorney) and a family dealing with a death (probate). Ask the planner about family, property in broad terms and any documents they already have; ask the family who died and when, the caller's role, whether there's a will and whether any court papers have arrived. It's Thursday at 10:15am, and a woman whose father died eleven days ago is calling from his kitchen table with a stack of his mail she doesn't know what to do with.</p>
+
+<div class="verdict"><span class="pick">Our pick</span>
+<p class="verdict-title">CallForges: the best AI receptionist for estate planning firms</p>
+<ul>
+  <li>It speaks slowly and kindly to a grieving caller, because you write its manner into Agent role and personality.</li>
+  <li>It tells planning calls from probate calls and writes the caller's role into Clio with the call, on Business and Scale.</li>
+  <li>With the safety setting on, it won't discuss legal or financial advice, and books a callback for every question about the estate.</li>
+</ul>
+<div class="verdict-cta"><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start your free trial</a><span>14 days, no card needed</span></div></div>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Planning calls and probate calls need different questions. The first question decides which set to ask.</li>
+  <li>Ask about property in broad terms. Account numbers and balances wait for the attorney.</li>
+  <li>When an adult child calls for a parent, the parent is the client. The callback goes to both.</li>
+</ul></div>
+
+<h2 id="two-callers">Two callers, two sets of questions</h2>
+<p>Open with one question: "Are you calling to plan ahead, or about someone who has died?" Then:</p>
+<table>
+  <thead><tr><th>Planning ahead</th><th>After a death</th></tr></thead>
+  <tbody>
+    <tr><td>Are you married, and do you have children? Any under 18, or with special needs?</td><td>Who died, and when? We're sorry for your loss.</td></tr>
+    <tr><td>Do you own a home, or property in another state?</td><td>How were you related to them?</td></tr>
+    <tr><td>Do you own a business?</td><td>Did they have a will or a trust, and do you know where the original is?</td></tr>
+    <tr><td>Do you already have a will or trust? About when was it signed?</td><td>Were you named as executor or trustee?</td></tr>
+    <tr><td>What made you call now?</td><td>Have any court papers or deadlines arrived in the mail?</td></tr>
+    <tr><td>Is this for you, or for a parent or relative?</td><td>Is there a house or business that needs attention now?</td></tr>
+  </tbody>
+</table>
+<p>"What made you call now?" is the planner's most useful answer: a new baby, a diagnosis, a long trip, a second marriage. It tells the attorney what the meeting is really about. On the probate side, the court papers question is the one that sets the pace. A notice with a date on it means a callback today.</p>
+
+<h2 id="assets">Assets in broad terms, and no more</h2>
+<p>A planner will offer balances, account numbers and what each child should get. None of that belongs on the first call. "Do you own a home?" and "Any property in another state?" tell the attorney enough to plan the meeting. Write the limit into the agent's <strong>Call flow instructions</strong>, under Rules: "Ask about property only in broad terms. Never ask for account numbers, balances or Social Security numbers." Put one rule above it: a caller in danger, or reporting violence happening now, is told to hang up and call 911 or their local emergency number.</p>
+<p>Callers sometimes read them out anyway, from the bank letter in front of them. Under <strong>Remove personal data from transcripts and recordings</strong>, tick <strong>Bank account numbers</strong>, <strong>Social Security numbers</strong> and <strong>Card numbers</strong>, and those are bleeped from the AI's recording and removed from its transcript ($0.012 a minute, Business and Scale).</p>
+
+<h2 id="adult-child">When an adult child calls for a parent</h2>
+<p>A common planning call: a daughter phones about her mother's will. The mother is the client, and the daughter may or may not share her interests. When a parent's capacity to decide is in doubt, Massachusetts' Rule 1.14 applies, and its Comment [3] says the client may want family members in the discussions, and a lawyer may consult family. Before sharing anything confidential with them, though, the lawyer considers whether they're likely to act against the client's interests (<a href="https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-114-client-with-diminished-capacity" target="_blank" rel="noopener">Mass. SJC Rule 1.14</a>). Your state has its own version.</p>
+<p>So the agent takes the daughter's name and number, the mother's name and how to reach her, and makes no promise about who will be in the meeting. Add a Choice field for the caller's role, so the attorney knows before dialing that the first call should probably go to the mother.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="tone">A calm voice, written in</h2>
+<p>The woman at the kitchen table isn't ready for a brisk intake script. How the agent talks is set in <strong>Agent role and personality</strong>, on the <strong>Behaviour</strong> step. Something like:</p>
+<p class="note">You are Grace, the assistant at Moreno Estate Law. Speak slowly and warmly. If the caller mentions a death, say you're sorry for their loss once, then let them set the pace. Ask one question at a time and wait. If they're upset, pause and say there's no rush. Never hurry a caller to finish.</p>
+<p>Then pick a voice to match: press <strong>Play sample</strong> on the <strong>Voice</strong> card and listen before you choose. Families may call more than once in the weeks after a death. With <strong>Remember conversation history</strong> on, the agent knows what the daughter's earlier calls were about, and uses it only after she says who she is, so she doesn't have to explain her father's death twice.</p>
+
+<h2 id="setup">The fields to add</h2>
+<p>On <strong>After the call</strong>, under <strong>Data extraction</strong>:</p>
+<ul>
+  <li><strong>Caller's role</strong>, Choice: Planning for myself, For a parent or relative, Family after a death, Executor or trustee, Other.</li>
+  <li><strong>Has a will or trust</strong>, Yes/No.</li>
+  <li><strong>Property in another state</strong>, Yes/No.</li>
+  <li><strong>Court papers received</strong>, Yes/No.</li>
+</ul>
+<p>Choice and Yes/No answers go to Clio with the call, in its "AI agent results" line (<a href="/help/articles/clio-integration">Clio integration</a>). Under <strong>When is a caller qualified?</strong>: "Wants a will, trust or powers of attorney, or needs help with an estate, in a state where we practice." And tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong> ($0.006 a minute, Business and Scale), because "should we sell Dad's house?" is a question for the attorney.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>What questions are on an estate planning intake questionnaire?</h3>
+<p>Family (spouse, children, anyone with special needs), property in broad terms (a home, property in another state, a business), existing documents and what prompted the call. The full questionnaire, with assets in detail, comes before the meeting.</p>
+<h3>What questions are asked for probate?</h3>
+<p>Who died and when, the caller's relationship, whether there's a will or trust and where the original is, who was named executor, and whether any court papers have arrived.</p>
+<h3>What should I bring to an estate planning appointment?</h3>
+<p>Whatever your firm asks for; many send a list. If a firm writes its list into a CallForges agent's call flow instructions, the agent reads it to callers when they ask.</p>
+<h3>Will an AI receptionist give advice about an estate?</h3>
+<p>Not a CallForges agent with the safety setting on. It takes the details kindly and books a callback with an attorney.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card to start, with a free local number and 10 AI minutes for the workspace. Write the personality above, then call the agent with <strong>Test</strong> and tell it your father has died (<a href="/ai-agent">AI voice agent</a>, <a href="/pricing">pricing</a>).</p>
+<p>Read next: <a href="/blog/legal-intake-questions">Legal client intake questions</a>, <a href="/blog/ai-receptionist-for-law-firms">AI receptionist for law firms</a>, <a href="/blog/aba-rule-5-3-ai-receptionist">ABA Rule 5.3 and AI receptionists</a> and <a href="/blog/dialer-for-law-firms-clio">Clio auto dialer integration</a>.</p>
+<p class="note">This is general information, not legal advice.</p>
