@@ -1038,7 +1038,7 @@ URL: https://callforges.com/auto-dialer-cost-calculator
 
 # Auto dialer cost calculator.
 
-Enter your team, its dials and its talk time to see what a month and a year cost on each CallForges plan: seats, calling minutes, AI agent minutes and extra numbers. Every price comes from our pricing page.
+In the US, an auto dialer on CallForges costs from $15 per user a month billed annually ($19 monthly), with the power and parallel dialers on every plan, 100 free minutes per user and no seat minimum. Enter your team, its dials and its talk time to see what a month and a year cost on each plan: seats, calling minutes, AI agent minutes and extra numbers. Every price comes from our pricing page.
 
 ## Your team
 
@@ -1108,7 +1108,7 @@ The calculator opens on this team. Five reps make 60 dials a day for 20 working 
 
 ### How much does an auto dialer cost per month?
 
-On CallForges, $15 to $45 per user a month billed annually, or $19 to $59 billed monthly, with the power dialer, the parallel dialer and voicemail drop on every plan. Each seat adds 100 to 1,000 free minutes to your team’s pool. Minutes past the pool, calls to other countries and extra numbers come on top.
+In the US, an auto dialer on CallForges costs $15 to $45 per user a month billed annually, or $19 to $59 billed monthly, with no seat minimum and the power dialer, the parallel dialer and voicemail drop on every plan. Each seat adds 100 to 1,000 free minutes for calls to and from the US, UK, Canada and Australia to your team’s pool. Minutes past the pool, calls to other countries and extra numbers come on top.
 
 ### Do unused minutes roll over?
 
