@@ -434,25 +434,83 @@ Start a 14-day free trial with no card. The power dialer starts with your plan, 
 
 URL: https://callforges.com/ai-agent
 
-# AI voice agent and AI receptionist. Every call answered.
+# AI receptionist for small business. Every call answered.
 
-When your team logs off, the CallForges agent picks up. It answers from your own help docs, in the caller's language, and books the callback for the morning.
+The CallForges AI receptionist is an AI answering service built into your business phone system. It answers your CallForges numbers always, after hours, or when nobody picks up. It answers from your docs and website, passes the call to the right person, and takes a message otherwise. Each call is recorded, summarized and logged.
 
 About $0.10 a minute on Starter · 30 minutes per user on Business · 60 on Scale 14-day free trial with 10 AI minutes, no card to start
 
-## Live in three steps.
+Updated 7 December 2026
 
-### Add your docs
+## The AI receptionist at a glance.
 
-Help articles, policies, FAQs. The agent answers from these and nothing else.
+Price | About $0.10 a minute, more with the Most human voices. Business includes 30 minutes per user a month and Scale 60, in one pool. Starter pays from credits.
 
-### Choose when it answers
+Free trial | 14 days, no card, with 10 AI minutes for the whole workspace
 
-Send calls to it after hours, on weekends, or whenever your routing says.
+When it answers | Always; After hours (Monday to Friday, 9:00 to 17:00, your team rings first); or When nobody answers
 
-### Turn it on
+Passes calls to | A user, a team, the number's owner or an outside number, with up to 5 hand-offs. If nobody picks up: voicemail or the end of the call, as you choose.
 
-Pick the number. Calls start getting answered tonight.
+Answers from | Texts, files, Q&A pairs and website links, with websites re-read every day. The first knowledge base is free on paid plans, then $10 a month each.
+
+After each call | Qualified or not, up to 20 fields of your own, and the caller's name, reason, a summary and the sentiment
+
+Recording and transcript | The agent's part of the call, on the call page, free
+
+Logged in | HubSpot, Attio, Pipedrive, HighLevel and Clio, on Business and Scale
+
+Numbers | One free local number per user in the US, UK, Canada or Australia, or bring yours
+
+Languages | 30+
+
+## What happens on a call.
+
+### It says what it is
+
+Every call opens with the automated-assistant line and says the call is recorded.
+
+### It answers from your sources
+
+Your texts, files, Q&A pairs and website, and nothing else.
+
+### It hands off with the reason
+
+Your screen shows why they're calling: “AI agent Ava: Asks for a person. Wants a quote for 40 seats”.
+
+### It takes a message
+
+The caller's name, number and message, and your bell shows “Taken by AI agent”.
+
+### It remembers callers
+
+Their calls from the last 180 days and your team's note on the contact. Callers never hear it.
+
+### It fills in your fields
+
+Qualified or not and your own answers after each call, written to your CRM.
+
+## Live in five steps.
+
+### Pick a template
+
+Receptionist, Lead intake or After hours, or start from scratch.
+
+### Describe your business
+
+One sentence is enough. Build with AI writes the first message, the call flow and the fields to fill in.
+
+### Add your docs or website
+
+Texts, files, Q&A pairs and web pages. The agent answers from these and nothing else.
+
+### Test it from your browser
+
+Call the draft with Test and read the live transcript as you talk.
+
+### Publish on your number
+
+Choose Always, After hours or When nobody answers, and publish.
 
 ## It never pretends to be a person.
 
@@ -461,6 +519,32 @@ Pick the number. Calls start getting answered tonight.
 - Callers can reach a person or leave a message at any point.
 
 - It only answers from the sources you give it.
+
+## Ways to cover the phone when nobody's free.
+
+Voicemail | Human answering service | In-house receptionist | CallForges AI receptionist
+
+Answers questions | No | From the instructions you give them | Yes | From your docs and website
+
+Hours | 24/7 | 24/7, by plan | Office hours | 24/7
+
+Gets the caller to your team | No, you call back | A message or a transfer | Yes | Rings who you choose, with the reason on screen; voicemail if nobody answers
+
+Cost | Included with your line | $395 to $405 a month for 100 minutes at Ruby | US median pay $38,010 a year, May 2025 (BLS) | About $0.10 a minute; 30 minutes per user included on Business
+
+In your CRM | No | Varies | Typed by hand | Logged with the summary and answers
+
+Outside prices checked 2026-12-07. More in AI receptionist vs human receptionist and What is an AI receptionist?
+
+## Built for teams that miss calls.
+
+- HVAC companies
+
+- Property managers
+
+- Law firms
+
+- Immigration law firms
 
 ## Pay for the minutes it talks.
 
@@ -490,6 +574,46 @@ Yes. The agent tells callers they're speaking with an automated assistant, and t
 
 Per minute the agent spends on the call, at about $0.10, more with the Most human voices. Business includes 30 agent minutes per user each month and Scale includes 60, pooled across your account. The free trial includes 10 for the whole workspace. Once a call is transferred to a person, the rest uses normal calling minutes.
 
+### Can I keep my business phone number?
+
+Yes. US local numbers move in through a self-serve porting wizard, at $10 a number, refunded for any number that never gets a port date. Other numbers are ported on request by our porting team. Or use the free local number every user gets in the US, UK, Canada or Australia.
+
+### Can it answer only after hours, or only when my team is busy?
+
+Yes. Pick one of three on the agent's Use on a number card. Always: the agent takes every call. After hours: Monday to Friday, 9:00 to 17:00, the number's owner and teams ring first, and the agent answers at any other time. When nobody answers: your people ring first, and the agent picks up if nobody does.
+
+### What happens when a caller asks for a person?
+
+The agent passes the call to the user, team, number's owner or outside number you chose, and the incoming call card shows why they're calling, for example "AI agent Ava: Asks for a person. Wants a quote for 40 seats". It rings for the time you set, 5 to 60 seconds, then goes to voicemail or ends the call, as you chose.
+
+### What if it doesn't know the answer?
+
+It takes the caller's name, number and message, and your bell shows it as "Taken by AI agent". If the agent can't take the call at all, the call rings the number's owner, then goes to voicemail.
+
+### Does it remember callers?
+
+Yes. Before it answers, the agent reads a private note about that number's calls from the last 180 days, up to 7 of them, and your team's note on the contact. Callers never hear the note. It's free and on for every inbound agent.
+
+### Can I hear what it said?
+
+Yes. The recording of the agent's part of the call and its transcript are on the call page, free.
+
+### Does it work with my CRM?
+
+Yes, on Business and Scale. A call the agent answered is logged in HubSpot, Attio, Pipedrive, HighLevel or Clio as "Inbound call answered by AI agent", with an "AI agent results" line: qualified or not, the sentiment and your Yes/No, Number and Choice answers. The summary goes too when Log AI summary is on.
+
+### Can I test it before callers hear it?
+
+Yes. Test, beside Publish, starts a call in your browser with a live transcript, so you hear the draft before any caller does. A call that's already live keeps the version it started on. Our guide to testing an AI voice agent has a script.
+
+### Can it keep card numbers out of recordings?
+
+Yes, on Business and Scale. Personal data removal takes personal data such as card numbers out of transcripts and recordings, for $0.012 a minute. The removed parts are bleeped in the recording.
+
+### Can Claude or ChatGPT read my AI agent's calls?
+
+Yes, through the CallForges MCP server and with your own permissions. They can list the calls your agent took and read each one's results and conversation. MCP: what you can do shows how.
+
 ## Agent guides.
 
 - What is an AI voice agent?
@@ -501,6 +625,12 @@ Per minute the agent spends on the call, at about $0.10, more with the Most huma
 - AI voice agent pricing
 
 - Best AI voice agents for small business
+
+- AI receptionist vs human receptionist
+
+- Is an AI receptionist worth it?
+
+- Free AI receptionist: what the free options include
 
 ## Tonight's calls, answered.
 
