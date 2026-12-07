@@ -1,0 +1,83 @@
+<!--
+title: AI receptionist CRM integration: what lands in your CRM
+desc: What an AI receptionist call looks like in HubSpot, Attio, Pipedrive, HighLevel and Clio: the title, the answers, whose call it is, and which fields can travel.
+date: 2026-12-07
+kicker: Voice agents
+-->
+<p class="lead">When the CallForges AI receptionist answers a call, your CRM gets it as an answered inbound call titled "Inbound call answered by AI agent", filed under the number's owner, with the AI's results in the note: Qualified or not, the caller's mood and your own Yes/No, Number and Choice answers. It works with HubSpot, Attio, Pipedrive, HighLevel and Clio. It's Monday morning, a sales manager opens HubSpot, and the nine calls the AI took over the weekend are already on the right contacts, each saying what the caller wanted.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A call the AI finished alone is logged as answered, never as missed, so your CRM doesn't open a follow-up task for a caller who was helped.</li>
+  <li>Only Yes/No, Number and Choice answers reach the CRM. Free text stays in CallForges.</li>
+  <li>The answers are note text. CallForges doesn't add fields or properties to your CRM.</li>
+</ul></div>
+
+<h2 id="note">What the CRM note says</h2>
+<p>Here's the shape of a note for a call the AI resolved on its own, with an agent named Riley and two fields:</p>
+<p class="note">Inbound call answered by AI agent<br>Answered by: AI agent Riley · Resolved<br>AI agent results: Riley · Qualified · Positive<br>Team size: 12 seats<br>Do you have a budget? Not said<br>AI agent summary: Asked about pricing for a 12-person sales team and wants a call back on Thursday.</p>
+<p>Line by line:</p>
+<ul>
+  <li><strong>The title</strong> says the AI took the call, so nobody reads it as a call a person answered.</li>
+  <li><strong>Answered by</strong> names the agent and how the call ended: Resolved, Message taken or Caller hung up.</li>
+  <li><strong>AI agent results</strong> arrive shortly after the call ends: Qualified or Not qualified by your own rule, then the sentiment.</li>
+  <li><strong>One line per field</strong> follows, for every Yes/No, Number or Choice field. A field the caller never answered reads "Not said".</li>
+  <li><strong>The AI agent summary</strong> appears while the connection's AI summary setting is on.</li>
+</ul>
+<p>When someone in your team corrects an answer in CallForges, the CRM record is written again with it, so the CRM doesn't keep the wrong value.</p>
+
+<h2 id="per-crm">How each CRM shows an AI-answered call</h2>
+<p>Each CRM stores calls its own way. Every one gets the same note and the outcome Connected, which is an option your CRM already has, so nothing new appears in its picklists.</p>
+<table>
+  <thead><tr><th>CRM</th><th>What it logs</th><th>Worth knowing</th></tr></thead>
+  <tbody>
+    <tr><td>HubSpot</td><td>A completed call on the contact, outcome Connected</td><td>Counts in HubSpot's call reports when you log calls as call activities</td></tr>
+    <tr><td>Pipedrive</td><td>A done call activity, with the title as its subject</td><td>No open activity is left behind</td></tr>
+    <tr><td>HighLevel</td><td>A completed Call message, tagged callforges-answered</td><td>Last call outcome reads Connected, and no missed-call follow-up task is made</td></tr>
+    <tr><td>Attio</td><td>A record in the Calls object, linked to the person, Outcome set to Connected</td><td>CallForges creates the Calls object the first time you choose it</td></tr>
+    <tr><td>Clio</td><td>A phone log</td><td>No time entry, because no lawyer spoke to the caller</td></tr>
+  </tbody>
+</table>
+<p>That last row is deliberate. A time entry for a call nobody at the firm took would bill a client for time nobody spent. If you run a law firm, <a href="/blog/after-hours-answering-law-firms">after-hours answering for law firms</a> covers the rest of the setup.</p>
+
+<h2 id="whose">Whose call it is in the CRM</h2>
+<p>An AI-answered call is logged under the number's owner while they're in your workspace, and otherwise under the user the call was filed under. That person has to be matched to a CRM user. In HubSpot, Pipedrive and Attio you do that on the <strong>Map users</strong> tab: <strong>Auto-map by e-mail</strong>, then pick anyone left. A call for a user who isn't mapped is skipped, and Activity shows it with the reason. Once you map them, you can send their skipped calls from Activity.</p>
+<p>So before you put an AI agent on a shared number, check who owns that number in CallForges and that they're mapped. If an AI call is missing from your CRM, check this first.</p>
+
+<h2 id="handed-off">Calls the AI handed to a person</h2>
+<p>When the AI passes a caller to someone, the call becomes that person's call in the CRM, logged like any other call they took. The note gains one line saying the AI was there first, such as "AI agent: Ava · Handed off: Sales". You see both facts in one place: a person spoke to the caller, and the AI is the reason they got the call with context.</p>
+
+<h2 id="fields">Choose fields that travel to the CRM</h2>
+<p>You add fields on the agent's <strong>After the call</strong> step with <strong>Add field</strong>. There are four types, and only three reach the CRM:</p>
+<table>
+  <thead><tr><th>Type</th><th>Example</th><th>In the CRM note</th></tr></thead>
+  <tbody>
+    <tr><td>Yes/No</td><td>Existing customer</td><td>Yes</td></tr>
+    <tr><td>Number</td><td>Team size, with the unit "seats"</td><td>Yes</td></tr>
+    <tr><td>Choice, 2 to 20 options</td><td>Best time to call back: Morning, Afternoon, Evening</td><td>Yes</td></tr>
+    <tr><td>Text</td><td>Reason for the call, in the caller's words</td><td>No, it stays in the call's details</td></tr>
+  </tbody>
+</table>
+<p>So if your sales team needs to see "budget" in HubSpot, make it a Number, not Text. A type can't change once it's saved; add a new field of the right type and publish. You can then fill it in for earlier calls with Ask past calls, paid per call from credits.</p>
+<p>Because the answers are note text, you can't filter on them inside your CRM. Filter them in CallForges instead: in Call History's AI agent calls view, pick one agent and each Yes/No, Number and Choice field becomes a column with its own filter.</p>
+
+<h2 id="setup">Set it up</h2>
+<ol>
+  <li>Connect your CRM and map your users. The help center has a guide for each: <a href="/help/articles/hubspot-integration">HubSpot</a>, <a href="/help/articles/attio-integration">Attio</a>, <a href="/help/articles/pipedrive-integration">Pipedrive</a>, <a href="/help/articles/highlevel-integration">HighLevel</a> and <a href="/help/articles/clio-integration">Clio</a>.</li>
+  <li>In the connection's settings, turn on AI summary if you want the summary line in the note.</li>
+  <li>On your agent's <strong>After the call</strong> step, write <strong>When is a caller qualified?</strong> and add your fields as Yes/No, Number or Choice.</li>
+  <li>Put the agent on a number whose owner is mapped, and <strong>Publish</strong>.</li>
+</ol>
+
+<h2 id="faq">FAQ</h2>
+<h3>Which CRMs does the AI receptionist log to?</h3>
+<p>HubSpot, Attio, Pipedrive, HighLevel and Clio, each as an answered inbound call with the AI's results in the note.</p>
+<h3>Does it create a contact for a new caller?</h3>
+<p>That follows your connection's settings. In HubSpot, for example, <strong>Create a HubSpot contact if the number isn't found</strong> decides it; with it off, the call isn't logged and Activity says the contact wasn't found.</p>
+<h3>Does it add custom fields to my CRM?</h3>
+<p>No. The answers are written into the call's note, so nothing changes in your CRM's fields, properties or picklists.</p>
+<h3>Can the AI update a deal or move a pipeline stage?</h3>
+<p>No. It logs the call and its answers. Moving a deal stays with your team.</p>
+
+<p>See it land in your own CRM. <a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card, with the AI agent and 10 AI minutes for the whole workspace. AI minutes cost about $0.10 after that (<a href="/pricing">pricing</a>), and the <a href="/ai-agent">AI receptionist page</a> has the rest.</p>
+
+<p>Read next: <a href="/blog/ai-receptionist-for-real-estate-agents">AI receptionist for real estate agents</a>, <a href="/blog/ai-receptionist-script">How to build an AI receptionist: the script</a> and <a href="/blog/attio-calling">Attio calling: call and log from your Attio lists</a>.</p>

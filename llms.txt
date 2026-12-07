@@ -60,6 +60,11 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [AI voice agent for customer service teams](https://callforges.com/blog/ai-voice-agent-for-customer-service): An AI voice agent for customer service answers routine calls from your help center and hands the rest to a free teammate, with the reason on screen.
+- [How to build an AI receptionist: the script](https://callforges.com/blog/ai-receptionist-script): An AI receptionist script has four parts: first message, personality, call flow rules and hand-offs. Three real scripts to copy, and what to leave out.
+- [AI receptionist for tradies in Australia](https://callforges.com/blog/ai-receptionist-for-tradies): An AI receptionist for tradies picks up when you're on the tools, rings your mobile for urgent jobs and lists the rest, for about A$0.15 a minute.
+- [AI receptionist CRM integration: what lands in your CRM](https://callforges.com/blog/ai-receptionist-crm-integration): What an AI receptionist call looks like in HubSpot, Attio, Pipedrive, HighLevel and Clio: the title, the answers, whose call it is, and which fields can travel.
+- [Can AI answer phone calls? Yes, for a business line](https://callforges.com/blog/can-ai-answer-phone-calls): Yes. An AI voice agent can answer your business's incoming calls, answer questions from your own information, pass callers to a person and write each call up.
 - [AI receptionist UK: numbers, prices and setup](https://callforges.com/blog/ai-receptionist-uk): A UK AI receptionist needs a UK number, British English and out-of-hours cover. What it costs in pounds, how UK number checks work, and how to set one up.
 - [AI receptionist for plumbers and plumbing companies](https://callforges.com/blog/ai-receptionist-for-plumbers): An AI receptionist for plumbers asks if water is still running, rings your on-call plumber for real emergencies and turns every other call into a morning list.
 - [AI receptionist for real estate agents](https://callforges.com/blog/ai-receptionist-for-real-estate-agents): An AI receptionist answers sign calls and listing questions while you're at a showing, finds out who's buying or selling and when, and logs it to your CRM.
