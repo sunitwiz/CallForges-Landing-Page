@@ -1668,7 +1668,7 @@ URL: https://callforges.com/mcp
 
 With the CallForges MCP server you make calls, run power and parallel dialer campaigns, set up your AI voice agent, send texts, manage numbers and read every call from Claude, ChatGPT and other AI tools. MCP (Model Context Protocol) is the open standard AI tools use to connect to other software.
 
-Included on Starter, Business and Scale · from $15 per user a month, billed annually 14-day free trial, no card to start · AI tools start with your plan
+Included on Starter, Business and Scale · from $15 per user a month, billed annually 14-day free trial, no card to start · AI tools work in the trial too
 
 ## All of CallForges, from the chat.
 
@@ -1770,7 +1770,7 @@ In Claude, add a custom connector; in ChatGPT, add a custom MCP server. Paste th
 
 Sign in with CallForges, pick your workspace and click Approve. Then ask your first question.
 
-You need the Connect AI tools (MCP) permission, which owners and admins have by default, and a paid plan: AI tools come with Starter, Business and Scale (pricing). For Cursor, VS Code or Claude Code, create a key instead: keys and code editors. How to connect Claude or ChatGPT to your business phone system has every click.
+You need the Connect AI tools (MCP) permission, which owners and admins have by default. AI tools work in the 14-day free trial and on Starter, Business and Scale (pricing). For Cursor, VS Code or Claude Code, create a key instead: keys and code editors. How to connect Claude or ChatGPT to your business phone system has every click.
 
 ## Safe by design.
 
@@ -1838,7 +1838,7 @@ Yes. The assistant works as you and does what your role in CallForges allows. It
 
 ### What does it cost?
 
-AI tools cost nothing extra: they're included on every CallForges plan, Starter $15, Business $29 and Scale $45 per user a month billed annually ($19, $39 and $59 billed monthly), with no seat minimum. What the assistant does is billed as in the app, so texts and calls beyond your free minutes come from your credits. The 14-day free trial needs no card, and AI tools start with your plan. See pricing.
+AI tools cost nothing extra: they're included on every CallForges plan, Starter $15, Business $29 and Scale $45 per user a month billed annually ($19, $39 and $59 billed monthly), with no seat minimum. What the assistant does is billed as in the app, so texts and calls beyond your free minutes come from your credits. The 14-day free trial needs no card, and AI tools work in the trial too. See pricing.
 
 ## MCP guides.
 
