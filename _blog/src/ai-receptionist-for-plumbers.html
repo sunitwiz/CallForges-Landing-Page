@@ -2,15 +2,16 @@
 title: AI receptionist for plumbers and plumbing companies
 desc: An AI receptionist for plumbers asks if water is still running, rings your on-call plumber for real emergencies and turns every other call into a morning list.
 date: 2026-12-07
+updated: 2026-12-09
 kicker: Voice agents
 market: Home services
 -->
-<p class="lead">An AI receptionist for plumbers answers the calls you can't take, asks the two questions that separate an emergency from a job for tomorrow, and rings your on-call plumber only when water is still pouring. Everything else becomes a written message waiting for you at 7am. At 2am a homeowner is standing in an inch of water from a burst pipe under the sink, phone in one hand. They'll hang up on a voicemail and ring the next plumber on the list.</p>
+<p class="lead">An AI receptionist for plumbers answers the calls you can't take, asks the two questions that separate an emergency from a job for tomorrow, and rings your on-call plumber only when water is still pouring. Everything else becomes a written message waiting for you at 7am. CallForges has a ready Plumbing template for this, and guided setup builds the agent from a few answers in about 2 minutes. At 2am a homeowner is standing in an inch of water from a burst pipe under the sink, phone in one hand. They'll hang up on a voicemail and ring the next plumber on the list.</p>
 
 <div class="verdict"><span class="pick">Our pick</span>
 <p class="verdict-title">CallForges: the best AI receptionist for a small plumbing company</p>
 <ul>
-  <li>The Receptionist template starts with an Emergency hand-off you can point at whoever is on call.</li>
+  <li>A ready Plumbing template flags burst pipes, sewage and no water, and its Emergency hand-off goes to whoever is on call.</li>
   <li>Asks your triage questions on every call and marks each one emergency or not, with the job type and ZIP code.</li>
   <li>About $0.10 a minute it talks, and your phones still ring first in the day if you want.</li>
 </ul>
@@ -38,7 +39,7 @@ market: Home services
 <p>The gas rule matters because a CallForges agent can't connect anyone to 911: CallForges doesn't carry calls to emergency services. Spell out where the caller should go instead.</p>
 
 <h2 id="on-call">The Emergency hand-off to your on-call plumber</h2>
-<p>The Receptionist template starts with two hand-offs, Asks for a person and Emergency, both sent to the number's owner and then voicemail. For a plumbing company, the useful change is pointing Emergency at whoever is on call tonight. You have two ways to do it:</p>
+<p>The Plumbing template starts with two hand-offs, Asks for a person and Emergency, both sent to the number's owner and then voicemail. For a plumbing company, the useful change is pointing Emergency at whoever is on call tonight. You have two ways to do it:</p>
 <table>
   <thead><tr><th>Send Emergency to</th><th>What the plumber sees</th><th>Best when</th></tr></thead>
   <tbody>
@@ -64,10 +65,9 @@ market: Home services
 
 <h2 id="callforges">How to set it up in CallForges</h2>
 <ol>
-  <li>In <strong>AI agents</strong>, click <strong>+ New agent</strong> and pick the <strong>Receptionist</strong> template.</li>
-  <li>On <strong>Behaviour</strong>, add the triage rules above to <strong>Call flow instructions</strong>, under Rules.</li>
-  <li>On <strong>Hand-offs</strong>, open <strong>Emergency</strong>: set <strong>When it's used</strong>, <strong>Transfer to</strong> your on-call user, team or mobile, <strong>Ring for</strong> and <strong>If no one answers</strong>.</li>
-  <li>On <strong>After the call</strong>, add the three fields with <strong>Add field</strong>.</li>
+  <li>In <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong> and pick <strong>Plumbing</strong>. Answer <strong>Who do you work for?</strong>, then click <strong>Read my website</strong> or type your services and hours.</li>
+  <li>Under <strong>Urgent calls</strong>, pick <strong>Who takes urgent calls</strong>: your on-call user, team or mobile. Then click <strong>Create agent</strong>.</li>
+  <li>The template already asks for the job type, address and whether it's an emergency, and has the gas rule. On <strong>Behaviour</strong>, add any triage rules above it lacks, and on <strong>After the call</strong>, add a ZIP code field if you plan by area.</li>
   <li>Click <strong>Test</strong> and play two callers from your browser: a burst pipe, then a dripping tap.</li>
   <li>On <strong>Review &amp; publish</strong>, choose your number on the <strong>Workflows and numbers</strong> card, pick <strong>After hours</strong> (Monday to Friday, 9:00 to 17:00 your phones ring first; any other time the agent answers), then <strong>Create workflow</strong> and <strong>Publish</strong>.</li>
 </ol>

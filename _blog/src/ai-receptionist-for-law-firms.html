@@ -2,10 +2,11 @@
 title: AI receptionist for law firms: what attorneys need to know (2026)
 desc: An AI receptionist for law firms takes intake without legal advice, rings the on-call attorney when a call can't wait and logs calls in Clio. Costs and setup.
 date: 2026-12-07
+updated: 2026-12-09
 kicker: Voice agents
 market: Law firms
 -->
-<p class="lead">An AI receptionist for a law firm is an AI voice agent that answers your line, tells callers it's an AI, asks the intake questions your firm wrote and rings an attorney when a call can't wait. It gives no legal advice: you decide what it may say, and anything about a caller's own case waits for a lawyer. It's 4:55 on a Friday, your receptionist is on the other line with a client, two more lines are ringing, and one of them is a man whose brother was arrested an hour ago.</p>
+<p class="lead">An AI receptionist for a law firm is an AI voice agent that answers your line, tells callers it's an AI, asks the intake questions your firm wrote and rings an attorney when a call can't wait. It gives no legal advice: you decide what it may say, and anything about a caller's own case waits for a lawyer. CallForges has a ready Law firm template built this way, and guided setup builds the agent in a few steps. It's 4:55 on a Friday, your receptionist is on the other line with a client, two more lines are ringing, and one of them is a man whose brother was arrested an hour ago.</p>
 
 <div class="verdict"><span class="pick">Our pick</span>
 <p class="verdict-title">CallForges: the best AI receptionist for small law firms</p>
@@ -27,8 +28,8 @@ market: Law firms
 <ol>
   <li>The firm's main number rings the number's owner and teams first. Nobody picks up, so the agent answers.</li>
   <li>It says what it is, for example: "Thanks for calling Harlow and Reyes. This is Ava, an AI assistant, and this call is recorded."</li>
-  <li>It asks the questions in its call flow: his name and number, what happened, where his brother is held.</li>
-  <li>An arrest an hour ago matches the firm's <strong>Emergency</strong> hand-off, so the agent says it's connecting him and rings the on-call attorney's mobile. Had it rung a lawyer in the app instead, their call card would read something like "AI agent Ava: Emergency. Brother arrested tonight, held at county jail", with "Says: Marcus" for the name he gave.</li>
+  <li>It asks the questions in its call flow: his name and number, whether his brother is in custody now and where he's held.</li>
+  <li>An arrest an hour ago matches the firm's <strong>Urgent legal matter</strong> hand-off, so the agent says it's connecting him and rings the on-call attorney's mobile. Had it rung a lawyer in the app instead, their call card would read something like "AI agent Ava: Urgent legal matter. Brother arrested tonight, held at county jail", with "Says: Marcus" for the name he gave.</li>
   <li>If nobody answers in the ring time you set, he reaches voicemail. A caller with no urgent need leaves a message with the agent for a callback, and it shows in the bell as <strong>Taken by AI agent</strong> Ava.</li>
   <li>After the call, the agent's summary, the recording and the transcript sit on the call page, and Clio gets the call.</li>
 </ol>
@@ -44,7 +45,7 @@ market: Law firms
 <p>In Clio Manage the call is logged as "Inbound call answered by AI agent", with an "AI agent results" line: Qualified or Not qualified, the sentiment, and one line per field. Yes/No, Number and Choice answers go to Clio; Text answers stay on the call page in CallForges, which suits the other side's name for your conflict check. Clio gets no time entry for a call the agent finished alone, and the call goes on the matter when the contact has exactly one open matter (<a href="/help/articles/clio-integration">Clio integration</a>).</p>
 
 <h2 id="urgent">Urgent calls, and the danger rule</h2>
-<p>A new inbound agent starts with two hand-offs, <strong>Asks for a person</strong> and <strong>Emergency</strong>, and you can have up to 5. Point Emergency at the on-call attorney's mobile in international format, such as +14155550100, and describe when to use it: "The caller has a court date in the next two days, or someone was arrested today." Each hand-off rings for 5 to 60 seconds, then goes to voicemail or ends the call.</p>
+<p>The Law firm template starts with two hand-offs, <strong>Asks for a person</strong> and <strong>Urgent legal matter</strong>, and you can have up to 5. Point Urgent legal matter at the on-call attorney's mobile in international format, such as +14155550100, and describe when to use it: "The caller has a court date in the next two days, or someone was arrested today." Each hand-off rings for 5 to 60 seconds, then goes to voicemail or ends the call.</p>
 <p>Write one more rule into the call flow, above everything else: if the caller says someone is in danger, or describes violence or an arrest happening right now, the agent tells them to hang up and call 911 or their local emergency number. Put it first, so the agent says it before it asks anything else.</p>
 <p>What counts as urgent changes by practice. <a href="/blog/personal-injury-intake-questions">Personal injury intake questions</a> covers what's urgent after an accident.</p>
 
@@ -75,10 +76,9 @@ market: Law firms
 
 <h2 id="setup">Set it up in CallForges</h2>
 <ol>
-  <li>Open <strong>AI agents</strong>, start an inbound agent and click <strong>Build with AI</strong>. Describe the job in plain words: "Answer calls for a three-attorney injury and family firm. Take name, number, what happened and the other side's name. Never give legal advice."</li>
-  <li>On <strong>Behaviour</strong>, add the danger rule and your questions under Rules in <strong>Call flow instructions</strong>. In <strong>Advanced settings</strong>, tick <strong>Legal, medical or financial advice</strong>.</li>
-  <li>On <strong>Hand-offs</strong>, point Emergency at the on-call mobile and Asks for a person at your intake team.</li>
-  <li>On <strong>After the call</strong>, write when a caller is qualified and add your fields.</li>
+  <li>Open <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong> and pick <strong>Law firm</strong>. Under <strong>What kind of law do you practice?</strong>, tick your areas, such as personal injury and family law.</li>
+  <li>Click <strong>Read my website</strong> or type your details, set your hours, and point <strong>Who takes urgent calls</strong> at the on-call mobile. Click <strong>Create agent</strong>.</li>
+  <li>The template already refuses legal advice, takes the other side's name before the story and fills in Practice area, Other people involved, Deadline or court date soon, Existing client and How they heard of us. On <strong>Hand-offs</strong>, point Asks for a person at your intake team. In <strong>Advanced settings</strong>, tick <strong>Legal, medical or financial advice</strong> as well.</li>
   <li>Click <strong>Test</strong> and call the agent from your browser, with a live transcript. Ask it whether you have a case.</li>
   <li>On <strong>Review &amp; publish</strong>, click <strong>Publish</strong>. Then, on the <strong>Workflows and numbers</strong> card, pick your numbers under <strong>Choose numbers</strong> and when the agent answers, and publish the workflow it makes.</li>
   <li>Connect Clio under <strong>Integrations</strong> (Business and Scale).</li>
