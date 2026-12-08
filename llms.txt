@@ -60,6 +60,9 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [AI call screening for business: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-spam-call-screening): Spam call screening is coming soon to the CallForges AI receptionist. Today it answers every call and hands real callers to your team. What to do now.
+- [Connect an AI receptionist to your calendar: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-calendar-booking-setup): Calendar booking is coming soon to the CallForges AI receptionist. Today it books a callback. Here's how to get Google Calendar or Outlook ready now.
+- [AI receptionist that books appointments: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-that-books-appointments): Calendar booking is coming soon to the CallForges AI receptionist. Today it books a callback and your team sets the time. Here's how booking will work.
 - [AI receptionist with human backup: calls go to your own team](https://callforges.com/blog/ai-receptionist-with-human-backup): Yes, an AI receptionist can hand callers to a real person. How CallForges passes calls to your team or a mobile, what they see, and what if nobody answers.
 - [Can an AI receptionist answer multiple calls at once?](https://callforges.com/blog/ai-receptionist-multiple-calls-at-once): Yes. A CallForges AI receptionist answers up to 3 calls at once per workspace, and a 4th caller rings your team, then voicemail. How it works and how to plan.
 - [Get every AI receptionist call in Slack (and by e-mail)](https://callforges.com/blog/ai-receptionist-slack): Yes, your AI receptionist can post every call it answers to Slack and e-mail your team after each one. What each shows, who gets it, and the urgent ones.
