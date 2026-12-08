@@ -15,7 +15,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Auto dialer pricing in the US: CallForges from $15 a user a month with power and parallel dialers, no seat minimum. Enter reps and dials to see your cost.
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 - [Calling and texting glossary](https://callforges.com/glossary): Plain-English definitions of 34 calling and texting terms: power and parallel dialers, connect rate, STIR/SHAKEN, CNAM, A2P 10DLC, IVR and more.
-- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs your calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and imports contacts to dial.
+- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and posts calls and texts to Slack.
 
 ## For AI agents
 
@@ -60,11 +60,13 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Get every AI receptionist call in Slack (and by e-mail)](https://callforges.com/blog/ai-receptionist-slack): Yes, your AI receptionist can post every call it answers to Slack and e-mail your team after each one. What each shows, who gets it, and the urgent ones.
+- [Send missed calls, voicemails and texts to Slack](https://callforges.com/blog/phone-system-slack-integration): Yes, your business phone can post missed calls, voicemails with transcripts, texts and call summaries to Slack. How CallForges rules work and how to set one up.
 - [AI receptionist for auto repair shops: vehicle details and callbacks](https://callforges.com/blog/ai-receptionist-for-auto-repair-shops): An AI receptionist for auto repair shops takes the year, make and model, the symptom and whether it's drivable, then books a callback. It never quotes.
+- [AI receptionist for electricians: what it flags as unsafe](https://callforges.com/blog/ai-receptionist-for-electricians): An AI receptionist for electricians answers while you're on a job, flags exposed wires and lost power, puts those calls through to you and takes the rest.
+- [AI receptionist for insurance agencies: quotes, claims and no coverage talk](https://callforges.com/blog/ai-receptionist-for-insurance-agencies): An AI receptionist for insurance agents and brokers sorts quotes from claims, puts urgent claims through and never says what a policy covers. How it works.
 - [AI receptionist for property management: repairs, emergencies and renters](https://callforges.com/blog/ai-receptionist-for-property-management): An AI receptionist for property managers takes tenant repair requests, puts floods and lockouts through to whoever's on call, and answers renters by your rules.
 - [AI receptionist for roofers: leaks, storm damage and busy days](https://callforges.com/blog/ai-receptionist-for-roofers): An AI receptionist for roofing companies flags active leaks and open roofs, asks about the storm and the claim, and never says insurance will pay.
-- [AI receptionist for insurance agencies: quotes, claims and no coverage talk](https://callforges.com/blog/ai-receptionist-for-insurance-agencies): An AI receptionist for insurance agents and brokers sorts quotes from claims, puts urgent claims through and never says what a policy covers. How it works.
-- [AI receptionist for electricians: what it flags as unsafe](https://callforges.com/blog/ai-receptionist-for-electricians): An AI receptionist for electricians answers while you're on a job, flags exposed wires and lost power, puts those calls through to you and takes the rest.
 - [AI receptionist templates: 9 industries ready to answer your calls](https://callforges.com/blog/ai-receptionist-templates): CallForges has nine AI receptionist templates, from plumbing to law firms, each with its own urgent calls, rules and questions. Guided setup makes yours.
 - [How to build an AI agent knowledge base from Claude](https://callforges.com/blog/ai-agent-knowledge-base-from-claude): Yes, Claude can build your AI agent's knowledge base in CallForges: create it, add web pages and text, refresh a changed page, attach it and publish.
 - [How to create an AI receptionist with ChatGPT](https://callforges.com/blog/create-ai-receptionist-with-chatgpt): Yes, ChatGPT can build an AI receptionist in CallForges through MCP. Which ChatGPT plans allow it, how it asks before each change, and a real estate example.

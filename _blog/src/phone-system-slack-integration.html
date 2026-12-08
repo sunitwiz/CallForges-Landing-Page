@@ -1,0 +1,83 @@
+<!--
+title: Send missed calls, voicemails and texts to Slack
+desc: Yes, your business phone can post missed calls, voicemails with transcripts, texts and call summaries to Slack. How CallForges rules work and how to set one up.
+date: 2026-12-09
+kicker: Calling
+-->
+<p class="lead">Yes, you can send missed calls, voicemails and texts from your business phone to Slack. In CallForges, a rule picks a Slack channel, the phone numbers it covers and the events to post, and each message says who called, on which line, what they said and has a button that opens the call. It's free on every plan. Picture a support team that lives in Slack all day: a customer rings the support line at 4:50pm, nobody picks up, and the voicemail sits unheard in an app nobody has open until the next morning.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A rule is three choices: a channel, the numbers it covers and the events it posts.</li>
+  <li>Voicemails arrive with their transcript, so most can be handled from the channel without playing anything.</li>
+  <li>Split rules by team. Sales missed calls in one channel, support voicemails in another, up to 20 rules per workspace.</li>
+</ul></div>
+
+<h2 id="why">Why send phone events to Slack</h2>
+<p>Missed calls get lost when the only place they show up is the phone app. The person who missed the call was busy, and nobody else on the team knows it happened. Posting it to a shared channel makes the missed call everyone's problem for a minute, and usually someone grabs it.</p>
+<p>It also cuts down on checking. A team that reads Slack all day shouldn't need a second app open just to learn that a customer texted the main line or left a voicemail about an order.</p>
+
+<h2 id="rules">How a rule works: a channel, numbers and events</h2>
+<p>Each rule in CallForges has three parts:</p>
+<ul>
+  <li><strong>Channel</strong>: the Slack channel it posts to.</li>
+  <li><strong>Numbers</strong>: <strong>All numbers</strong>, or only the phone numbers you choose.</li>
+  <li><strong>Events</strong>: any of the five below.</li>
+</ul>
+<table>
+  <thead><tr><th>Event</th><th>What it posts</th><th>When it arrives</th></tr></thead>
+  <tbody>
+    <tr><td>Missed calls</td><td>An incoming call nobody answered</td><td>About a minute after the call ends</td></tr>
+    <tr><td>Voicemails</td><td>A voicemail, with its transcript when the number has transcription on</td><td>Once the transcript is ready, at most 10 minutes after the call</td></tr>
+    <tr><td>Texts</td><td>A new incoming text on the number</td><td>As it comes in</td></tr>
+    <tr><td>Call summaries</td><td>The AI summary of an incoming call or a call dialed by hand</td><td>When the summary is ready</td></tr>
+    <tr><td>AI agent calls</td><td>What your AI agent did on a call it answered</td><td>When its results are in</td></tr>
+  </tbody>
+</table>
+<p>A few details keep the channel clean. A call one user missed but another answered isn't a missed call. An unanswered call with a voicemail posts once, as a voicemail, never as both. Campaign calls from the dialer aren't posted as summaries. And a rule only posts what happens after you create it, switch it on or widen it, so connecting Slack never floods a channel with old calls.</p>
+<p>You can have up to 20 rules, each with an on/off switch. A common setup is one rule per team: the sales line's missed calls and texts to #sales, the support line's voicemails to #support, and AI agent calls from every number to #front-desk. <a href="/blog/ai-receptionist-slack">Get every AI receptionist call in Slack</a> covers that last one.</p>
+
+<h2 id="message">What a Slack message shows</h2>
+<p>Every message starts with what happened: Missed call, Voicemail, New text, Call summary or AI agent call. Then:</p>
+<ul>
+  <li>Who: the contact's name if the number is saved as a contact, and the number. A hidden number shows as Private caller.</li>
+  <li>The line it came in on, with that number's label, such as "Line: Support (+1 512 555 0100)".</li>
+  <li>For a call: when, how long, and who answered or who was rung.</li>
+  <li>The voicemail transcript, the text (a photo shows as "Sent a picture") or the summary. A very long one is cut short.</li>
+  <li>An <strong>Open in CallForges</strong> button that opens the call or the text conversation.</li>
+</ul>
+<p>Names and texts appear exactly as typed. A message that couldn't be posted within 24 hours is dropped rather than posted late, so nobody calls back about yesterday's missed call thinking it's new.</p>
+
+<h2 id="setup">Set up Slack in CallForges</h2>
+<p>You need the owner or admin role, and the connection covers the whole workspace.</p>
+<ol>
+  <li>Open <strong>Integrations</strong> and choose <strong>Slack</strong>, under <strong>Team chat</strong>.</li>
+  <li>Click <strong>Connect Slack</strong>, then <strong>Allow</strong> in Slack. You come back to the Slack page, now <strong>Connected</strong>.</li>
+  <li>Click <strong>Add rule</strong>. Search for the <strong>Channel</strong>, pick <strong>All numbers</strong> or the numbers you want, and tick the <strong>Events</strong>.</li>
+  <li>Click <strong>Send test message</strong> to check a sample lands in the channel, then <strong>Save</strong>.</li>
+</ol>
+<p>A private channel shows in the list only after you invite CallForges to it: type <code>/invite @CallForges</code> in that channel, then open the rule again. If a channel is archived or deleted later, the Slack page names the problem on that rule. <strong>Reconnect</strong> keeps your rules; <strong>Disconnect</strong> removes them.</p>
+
+<h2 id="not-yet">What it doesn't do yet</h2>
+<p>The Slack integration posts to Slack. Replying and calling back happen in CallForges, one click away on the <strong>Open in CallForges</strong> button. These aren't built yet:</p>
+<ul>
+  <li>replying to a text or calling back from inside Slack, and slash commands;</li>
+  <li>direct messages to one user, or routing by team instead of by number;</li>
+  <li>summaries of campaign calls, and a daily digest;</li>
+  <li>an alert outside Slack when a rule stops posting, and a history of posted messages.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can I get missed call notifications in Slack?</h3>
+<p>Yes. Tick Missed calls on a rule, and each incoming call nobody answered posts to your channel about a minute after it ends.</p>
+<h3>Can I forward SMS to Slack?</h3>
+<p>Yes. Tick Texts and every new incoming text on the rule's numbers posts as it arrives. Replies go from the CallForges inbox.</p>
+<h3>Does it send voicemail to Slack with a transcript?</h3>
+<p>Yes, when the number has transcription on. Without it, the message still says a voicemail was left.</p>
+<h3>Does the Slack integration cost extra?</h3>
+<p>No. It's on every plan and the 14-day free trial at no extra cost. Plans start at $15 a user a month billed annually (<a href="/pricing">pricing</a>).</p>
+<h3>Does it work with our AI receptionist?</h3>
+<p>Yes. The AI agent calls event posts what the agent did on each call. More on the agent on the <a href="/ai-agent">AI receptionist page</a>.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed, with a free local number. Connect Slack on day one and watch your first missed call land in the channel.</p>
+
+<p>Read next: <a href="/blog/ai-receptionist-slack">Get every AI receptionist call in Slack (and by e-mail)</a>, <a href="/blog/set-up-missed-call-text-back">Missed call text back: how it works and how to set it up</a> and <a href="/blog/ai-receptionist-crm-integration">AI receptionist CRM integration: what lands in your CRM</a>.</p>

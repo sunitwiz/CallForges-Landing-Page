@@ -1504,7 +1504,7 @@ URL: https://callforges.com/integrations
 
 # CallForges integrations
 
-CallForges works with nine CRMs and sales tools: HubSpot, Pipedrive, HighLevel (GoHighLevel), Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly. Each one logs the calls your team makes and takes on the matching record, and every one but Clio lets you import contacts into a list your power or parallel dialer can call.
+CallForges works with nine CRMs and sales tools: HubSpot, Pipedrive, HighLevel (GoHighLevel), Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly. Each one logs the calls your team makes and takes on the matching record, and every one but Clio lets you import contacts into a list your power or parallel dialer can call. Slack, on every plan, posts missed calls, voicemails, texts and call summaries to your team's channels.
 
 ## The CRMs you can connect
 
@@ -1582,7 +1582,17 @@ Connect: Paste an API key from a paid Instantly plan.
 
 Setup guide · Read: Instantly cold calling
 
-Coming soon: Salesforce, Zoho, Slack, Zapier and Google Workspace.
+## Team chat
+
+### Slack
+
+Posts missed calls, voicemails with their transcript, texts, call summaries and AI agent calls to the Slack channels you choose, from the numbers you choose. Included in every plan and the free trial.
+
+Connect: Sign in to Slack, click Allow, then add a rule.
+
+Read: Send missed calls, voicemails and texts to Slack
+
+Coming soon: Salesforce, Zoho, Zapier and Google Workspace.
 
 ## What every integration does
 
@@ -1626,7 +1636,7 @@ Yes. Once a user is matched to a user in your CRM, each call they make or take i
 
 ### Is there an extra charge for integrations?
 
-No. The CallForges pricing page lists the CRM integrations as included in the Business plan, $29 per user a month billed annually ($39 monthly), and the Scale plan, $45 ($59 monthly). Starter, at $15, does not include them.
+No. The CallForges pricing page lists the CRM integrations as included in the Business plan, $29 per user a month billed annually ($39 monthly), and the Scale plan, $45 ($59 monthly). Starter, at $15, does not include them. Slack is included in every plan, Starter and the free trial too.
 
 ### Where do the recordings and transcripts go?
 
@@ -1635,6 +1645,10 @@ They stay in CallForges. The call logged in your CRM carries links to its record
 ### Who can connect a CRM?
 
 An owner or admin of your CallForges workspace connects, sets up and disconnects each integration. Other users don't see the settings, but their calls are logged once they are matched to a CRM user. One workspace connects to one account of each CRM.
+
+### Does CallForges integrate with Slack?
+
+Yes. An owner or admin connects Slack from Integrations, under Team chat, by signing in to Slack. Rules then post missed calls, voicemails with their transcript, texts, call summaries and AI agent calls from the numbers you choose to the Slack channels you choose. Slack is included in every plan and the free trial.
 
 ## Learn more
 
@@ -1651,6 +1665,8 @@ An owner or admin of your CallForges workspace connects, sets up and disconnects
 - Freshsales power dialer: call your contacts, log every call
 
 - Instantly cold calling: call the leads your emails warmed up
+
+- Send missed calls, voicemails and texts to Slack
 
 - What is a power dialer?
 

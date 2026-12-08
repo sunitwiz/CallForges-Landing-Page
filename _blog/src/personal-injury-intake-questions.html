@@ -2,6 +2,7 @@
 title: Personal injury intake questions: what to ask an injured caller
 desc: Personal injury intake questions for the first call: the accident, injuries and treatment, police report, the other side's insurer and any lawyer already hired.
 date: 2026-12-07
+updated: 2026-12-09
 kicker: Voice agents
 market: Law firms
 -->
@@ -45,7 +46,7 @@ market: Law firms
 <h2 id="speed">Get the callback made first</h2>
 <p>The driver on the couch has called three firms. We'd bet on whichever one calls him back first, and an AI agent that takes his details at 8:10pm doesn't help if nobody looks at them until 10am.</p>
 <p>Two settings fix that. First, a hand-off for the calls that can't wait until morning. We'd use it when the caller's vehicle is about to be repaired or scrapped, or an insurer wants a recorded statement tomorrow, because by the morning callback the decision is made. Point it at the on-call attorney's mobile, ringing for 30 seconds, then voicemail. Second, the morning list: in Call History's AI agent calls view, pick the agent and filter <strong>Qualified</strong> calls, and your intake team calls those first. Each callback they make from CallForges is logged in Clio too (<a href="/blog/dialer-for-law-firms-clio">Clio auto dialer integration</a>).</p>
-<p>A caller who reaches nobody isn't lost: the agent takes a message, which shows in the bell as <strong>Taken by AI agent</strong>, in browser pop-ups and in the daily e-mail once you turn those on in Settings → Notifications.</p>
+<p>A caller who reaches nobody isn't lost: the agent takes a message, and the people on the number get an e-mail about the call, with "Urgent call from" in the subject when nobody picked up the hand-off. It also shows in the bell as <strong>Taken by AI agent</strong>, and in browser pop-ups and the daily e-mail once you turn those on in Settings → Notifications.</p>
 
 <h2 id="setup">Set it up in CallForges</h2>
 <p>Put the nine questions under Rules in the agent's <strong>Call flow instructions</strong>, safety first. Tick <strong>Legal, medical or financial advice</strong> under <strong>Topics the agent must never discuss</strong> ($0.006 a minute, Business and Scale), so "what's my case worth?" gets a callback, not a number. Then, on <strong>After the call</strong>, add these fields under <strong>Data extraction</strong>:</p>
