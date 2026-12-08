@@ -1,0 +1,84 @@
+<!--
+title: MCP voice agent: what it is and how MCP builds one
+desc: Yes, you can build a voice agent with MCP. An MCP server lets Claude or ChatGPT create, publish and run an AI voice agent that answers your phone calls.
+date: 2026-12-08
+kicker: Voice agents
+-->
+<p class="lead">Yes, you can build a voice agent with MCP. An "MCP voice agent" is an AI voice agent that you create and run from an AI assistant such as Claude or ChatGPT, through an MCP server. The voice agent answers your phone calls; the MCP server is the connection that lets the assistant build it, publish it and read its calls. Think of an office manager who already spends the day in ChatGPT: with CallForges connected, the receptionist that answers the phones at night is something she can set up and adjust from that same chat window.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>MCP is the plug between an AI assistant and other software. It never talks on a phone call.</li>
+  <li>The CallForges MCP server has 30 tools for AI agents and their knowledge bases, from writing the script to putting the agent on a number.</li>
+  <li>The assistant works as you, within your role, and every change it makes is recorded.</li>
+</ul></div>
+
+<h2 id="mcp">What MCP is, in two sentences</h2>
+<p>MCP (Model Context Protocol) is "an open-source standard for connecting AI applications to external systems" (<a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">modelcontextprotocol.io</a>, checked 8 December 2026). A company publishes an MCP server for its product, and any assistant that speaks MCP, such as Claude, ChatGPT, Cursor or VS Code, can then read from that product and act in it.</p>
+<p>The phrase "MCP voice agent" mixes up two things, and it helps to keep them apart.</p>
+
+<h2 id="two-things">The voice agent and the MCP server are different things</h2>
+<table>
+  <thead><tr><th></th><th>AI voice agent</th><th>MCP server</th></tr></thead>
+  <tbody>
+    <tr><td>What it does</td><td>Answers your phone calls in a natural voice, hands callers to a person, takes messages</td><td>Lets an AI assistant work in your CallForges workspace</td></tr>
+    <tr><td>Who uses it</td><td>Your callers</td><td>You, through Claude, ChatGPT or another AI tool</td></tr>
+    <tr><td>Where it runs</td><td>On your CallForges number, through its call workflow</td><td>At <code>https://api.callforges.com/mcp</code></td></tr>
+    <tr><td>Is it on the call?</td><td>Yes</td><td>Never</td></tr>
+    <tr><td>Cost</td><td>About $0.10 a minute it talks</td><td>Included on every paid plan</td></tr>
+  </tbody>
+</table>
+<p>The agent picks up your phone and talks from the script and the knowledge you gave it. The assistant handles everything around the calls: building the agent, changing it and reading what happened. We think that split is right: the agent handles the live conversation, and the assistant does the slower work of writing, checking and summarizing.</p>
+
+<h2 id="what-it-can-do">What an assistant can do through the CallForges MCP server</h2>
+<p>The CallForges MCP server has 30 tools for AI agents and knowledge bases. In the groups a business owner would ask for:</p>
+<table>
+  <thead><tr><th>Group</th><th>What you can ask for</th></tr></thead>
+  <tbody>
+    <tr><td>Create</td><td>Create a new agent from a template, or duplicate one you have</td></tr>
+    <tr><td>Write</td><td>Write the script with Build with AI from a description, or improve one passage, such as the first message (free, 30 an hour per workspace)</td></tr>
+    <tr><td>Draft and publish</td><td>Change the draft, publish it, and turn the agent off or back on</td></tr>
+    <tr><td>Numbers</td><td>Put a published agent on your numbers: always, after hours or when nobody answers</td></tr>
+    <tr><td>Watch</td><td>Read where each agent is used, its calls in the last 7 days, and the transcript of a test call you started</td></tr>
+    <tr><td>Ask past calls</td><td>Answer a new question for the agent's earlier calls, after an estimate of what it costs</td></tr>
+    <tr><td>Knowledge bases</td><td>Create one, then add, update, refresh and delete its web pages, texts and Q&amp;As</td></tr>
+    <tr><td>Delete</td><td>Delete an agent, a knowledge base or a source, after you confirm</td></tr>
+  </tbody>
+</table>
+<p>The first knowledge base is free. For another, the assistant quotes $10 a month and charges your saved card only after you say yes. The same tools also read the calls your agent answered: who called, why, the summary, Qualified yes or no and the answers to your fields. <a href="/blog/create-ai-voice-agent-with-claude">How to create an AI voice agent with Claude</a> shows them in order, from one prompt to a live number.</p>
+
+<h2 id="in-the-app">What stays in the CallForges app</h2>
+<p>Two jobs need you in the app, and the assistant says so when you ask for them:</p>
+<ul>
+  <li><strong>Test calls.</strong> A test call runs in your browser, with your microphone, from <strong>Test</strong> on the agent. The assistant can read the transcript afterwards; only you can place the call.</li>
+  <li><strong>File uploads.</strong> To give a knowledge base a PDF or another file, upload it on the knowledge base's page. The assistant handles web pages, texts and Q&amp;As.</li>
+</ul>
+<p>Turning off the opening notice, where the agent says it's an AI assistant and the call is recorded, is app-only too: it needs a warning you accept on screen.</p>
+
+<h2 id="roles">Who can do what is set by your role</h2>
+<p>An assistant connected to CallForges works as you. It can't do anything your role can't do in the app, and a change to your role applies to it at once. Owners and admins can do everything above. With a custom role you can split the work, so one person drafts and another publishes:</p>
+<ul>
+  <li>Someone who can edit drafts may not be allowed to publish, turn an agent on or off, or put it on numbers.</li>
+  <li>Putting an agent on a number also needs permission to edit call workflows, and publishing that workflow needs permission to publish workflows.</li>
+  <li>Buying a knowledge base also needs permission to manage billing. The free one doesn't.</li>
+  <li>Reading a call's AI conversation line by line needs permission to listen to recordings.</li>
+</ul>
+<p>When a role is missing something, the assistant gets an answer naming the permission, and an owner or admin can add it in <strong>Settings → Roles &amp; permissions</strong>.</p>
+
+<h2 id="recorded">Every change is recorded, and the big ones ask first</h2>
+<p>Each change an assistant makes appears in <strong>Settings → Activity</strong> with an MCP badge and the connection's name, such as "Claude · connected app" or "ChatGPT · connected app". Reading changes nothing.</p>
+<p>CallForges marks every tool as a read, an addition or a change to what's there, and Claude and ChatGPT use that to decide when to show their own approval prompt. On top of that, the assistant is told to ask you before it publishes an agent or a workflow, turns an agent on or off, deletes anything, starts Ask past calls or buys a knowledge base. You can cut the connection off at any time in <strong>Settings → MCP access</strong>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can I build a voice agent with MCP?</h3>
+<p>Yes. Connect Claude, ChatGPT or another MCP client to CallForges, describe the agent, and the assistant creates it, publishes it after your yes and puts it on your number.</p>
+<h3>Is an MCP server a voice agent?</h3>
+<p>No. The MCP server connects your AI assistant to your phone system. The voice agent is what answers your callers.</p>
+<h3>What is an MCP agent?</h3>
+<p>The term means an AI assistant that uses MCP servers to act in other software. Claude connected to CallForges is one: it acts in your workspace as you.</p>
+<h3>Which AI tools can build a CallForges voice agent?</h3>
+<p>Claude, ChatGPT and VS Code sign in with your CallForges account. Cursor and other tools can use a personal key from Settings, with setup on <a href="/for-agents#key">our page for AI agents</a>. <a href="/blog/create-ai-receptionist-with-chatgpt">How to create an AI receptionist with ChatGPT</a> covers ChatGPT's plans.</p>
+<h3>What does it cost?</h3>
+<p>The MCP connection is included on Starter, Business and Scale, from $15 per user a month billed annually. The agent costs about $0.10 a minute it talks, with 30 AI minutes per user included on Business and 60 on Scale. See <a href="/pricing">pricing</a>.</p>
+
+<p>Try CallForges free for 14 days with no card. The trial includes the <a href="/ai-agent">AI voice agent</a> with 10 AI minutes for the workspace, and the MCP connection starts with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, or see every area an assistant can work in on <a href="/mcp">CallForges MCP</a>.</p>
+<p>Read next: <a href="/blog/create-ai-voice-agent-with-claude">How to create an AI voice agent with Claude (MCP)</a>, <a href="/blog/manage-ai-receptionist-from-claude">How to manage an AI receptionist from Claude</a> and <a href="/blog/what-is-an-ai-voice-agent">What is an AI voice agent?</a></p>

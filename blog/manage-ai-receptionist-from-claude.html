@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0b0d12">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to manage an AI receptionist from Claude | CallForges</title>
+<meta name="description" content="Run a live AI receptionist from Claude: turn it off and on, check its AI minutes, ask last week&#x27;s calls a new question, and rewrite and publish its greeting.">
+<link rel="canonical" href="https://callforges.com/blog/manage-ai-receptionist-from-claude">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CallForges">
+<meta property="og:title" content="How to manage an AI receptionist from Claude | CallForges">
+<meta property="og:description" content="Run a live AI receptionist from Claude: turn it off and on, check its AI minutes, ask last week&#x27;s calls a new question, and rewrite and publish its greeting.">
+<meta property="og:url" content="https://callforges.com/blog/manage-ai-receptionist-from-claude">
+<meta property="og:image" content="https://callforges.com/blog/img/manage-ai-receptionist-from-claude.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to manage an AI receptionist from Claude | CallForges">
+<meta name="twitter:description" content="Run a live AI receptionist from Claude: turn it off and on, check its AI minutes, ask last week&#x27;s calls a new question, and rewrite and publish its greeting.">
+<meta name="twitter:image" content="https://callforges.com/blog/img/manage-ai-receptionist-from-claude.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/help/help.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"How to manage an AI receptionist from Claude","description":"Run a live AI receptionist from Claude: turn it off and on, check its AI minutes, ask last week's calls a new question, and rewrite and publish its greeting.","datePublished":"2026-12-08","dateModified":"2026-12-08","image":"https://callforges.com/blog/img/manage-ai-receptionist-from-claude.png","author":{"@type":"Organization","name":"CallForges"},"publisher":{"@type":"Organization","name":"CallForges","logo":{"@type":"ImageObject","url":"https://callforges.com/logo.png"}},"mainEntityOfPage":"https://callforges.com/blog/manage-ai-receptionist-from-claude"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Blog","item":"https://callforges.com/blog"},{"@type":"ListItem","position":2,"name":"How to manage an AI receptionist from Claude","item":"https://callforges.com/blog/manage-ai-receptionist-from-claude"}]}]}</script>
+</head>
+<body>
+<script>
+/* Open every page at the top unless a #section was requested */
+(function(){try{history.scrollRestoration='manual'}catch(e){}
+ if(location.hash)return;var moved=false;
+ function top(){if(!moved)window.scrollTo({top:0,left:0,behavior:'instant'})}
+ ['wheel','touchstart','keydown','pointerdown'].forEach(function(t){addEventListener(t,function(){moved=true},{once:true,passive:true})});
+ top();addEventListener('DOMContentLoaded',top);addEventListener('load',function(){top();setTimeout(top,120);setTimeout(top,400)});addEventListener('pageshow',top);})();
+</script>
+<a class="skip" href="#main">Skip to content</a>
+<script src="/promo.js"></script>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#features">Product</a><a href="/auto-dialer">Auto Dialer</a><a href="/help/collections/messaging">SMS</a><a href="/ai-agent">AI Agent</a><a href="/pricing">Pricing</a><a href="/help">Help</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-login" href="https://app.callforges.com/login">Log In</a>
+      <a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup"><span class="lg">Start Free Trial</span><span class="sm">Try Free</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="#0b0d12" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="help-main">
+<nav class="help-crumbs" aria-label="Breadcrumb"><ol><li><a href="/blog">Blog</a></li><li aria-current="page">How to manage an AI receptionist from Claude</li></ol></nav>
+<article class="article">
+<p class="post-topic"><a href="/blog/topics/ai-voice-agents">AI voice agents</a></p>
+<h1>How to manage an AI receptionist from Claude</h1>
+<p class="lead">Once your AI receptionist is live, you can run it from Claude. Connected to CallForges, Claude turns the agent off and back on, reads how many AI minutes it used, asks its past calls a new question and rewrites its greeting, publishing each change after your yes. It's Sunday evening, the owner of a garage door company is planning the week from the sofa, and none of this needs a laptop open on the agent editor. We'd hand Claude four jobs, each one a prompt and what happens next.</p>
+<p class="byline"><img src="/callforge-mark.png" alt="" width="28" height="28">CallForges team · 8 December 2026</p>
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Turning the agent off sends its calls to the number's owner, then voicemail, and it stays on the number for when you turn it back on.</li>
+  <li>Ask past calls fills in a new question for earlier calls, after showing you the estimate.</li>
+  <li>A change to the script waits in the draft until you publish it, and a call already in progress keeps its version.</li>
+</ul></div>
+<nav class="toc" aria-label="In this post"><strong>In this post</strong><ol><li><a href="#off-on">Turn it off for a week, then back on</a></li><li><a href="#minutes">Check this month's AI minutes and calls</a></li><li><a href="#ask-past-calls">Ask last week's callers a new question</a></li><li><a href="#greeting">Improve the first message, then publish</a></li><li><a href="#table">The four jobs at a glance</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<p>These prompts assume the after-hours agent from <a href="/blog/create-ai-voice-agent-with-claude">How to create an AI voice agent with Claude</a>, called Summit, live on the company's main number. Your role sets what Claude may do: turning the agent off or on and publishing take the permission to publish AI agents, which owners and admins have.</p>
+
+<h2 id="off-on">Turn it off for a week, then back on</h2>
+<p>Say you're covering the phone yourself between Christmas and New Year and want every call to reach you:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Turn off the Summit agent until I say otherwise.</pre>
+<p>Claude asks first, because this changes live calls. Once it's off, new calls skip the agent and take the workflow's fallback: they ring the number's owner, then go to voicemail. A call already talking to the agent goes on to the end. On the <strong>AI agents</strong> page the status reads <strong>Off</strong>.</p>
+<p>We'd turn it off rather than take it off the number. The agent stays in the workflow, so on January 2 one line brings it back:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Turn the Summit agent back on.</pre>
+<p>Both work only on a published agent, and both cost nothing. Turning it back on means its calls are charged per minute again.</p>
+
+<h2 id="minutes">Check this month's AI minutes and calls</h2>
+<pre class="note" style="white-space:pre-wrap;font:inherit">How many AI minutes have we used this month, how many are left, and how many calls did Summit take in the last 7 days?</pre>
+<p>Claude reads your plan's AI minutes from billing, used and left in this cycle, if your role can see billing. It also reads where the agent is used and its calls in the last 7 days. AI minutes beyond what your plan includes are paid from credits, and they show as <strong>AI agent minutes</strong> in your credit statement, which Claude can read too.</p>
+<p>The maths, as an example: a three-user team on Business gets 30 AI minutes per user, so 90 in one pool for the month. If Summit talks for 120 minutes, the extra 30 come from credits at about $0.10 a minute, about $3. The Most human voices cost more per minute. <a href="/pricing">Pricing</a> has the current rates.</p>
+
+<h2 id="ask-past-calls">Ask last week's callers a new question</h2>
+<p>Say you raised the price of spring replacement and want to know how many after-hours callers asked about cost. The agent never had a field for that, so its earlier calls have no answer. Ask past calls fills it in for them. It takes three prompts:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Add a Yes/No field to Summit called Asked about price: did the caller ask what a repair or a new door costs? Then publish it.</pre>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Ask past calls for that field, for calls from December 1 to December 7. Tell me the cost first.</pre>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Which of those callers asked about price? Give me names and numbers.</pre>
+<p>The field has to be published first, because Ask past calls answers the published version's question. Then Claude gets an estimate: how many calls it would read, how many it skips and what it charges. Calls with an erased transcript or an answer someone edited are skipped and cost nothing, and test calls are never asked. After your yes, the run starts and charges your credits for each call it reads, so you need credits above zero. One run takes up to 10,000 calls, and Claude can stop it; the answers already made stay, and are paid for.</p>
+<p>From then on, every new call gets the field as well. In the app you'd find the answers in Call History's AI agent calls view, filtered by Yes.</p>
+
+<h2 id="greeting">Improve the first message, then publish</h2>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Improve Summit's first message: callers at night are stressed, so make it calmer and shorter. Show me before you save it, then publish.</pre>
+<p>Claude uses <strong>Improve</strong>, which rewrites one box from your note and saves nothing until you agree. It's free, up to 30 writings an hour for the whole workspace. Once saved, the agent shows <strong>Changes not published</strong>: callers still hear the old greeting. Claude asks before it publishes, and from then on new calls hear the new one.</p>
+<p>If someone edited the agent in the app since Claude last read it, the save is refused and Claude reads the draft again, so nobody's change is lost.</p>
+
+<h2 id="table">The four jobs at a glance</h2>
+<div class="tbl"><table>
+  <thead><tr><th>You ask</th><th>Claude does</th><th>Asks you first?</th><th>Cost</th></tr></thead>
+  <tbody>
+    <tr><td>Turn it off, or on</td><td>Switches the published agent</td><td>Yes</td><td>Free</td></tr>
+    <tr><td>How many minutes and calls</td><td>Reads billing and the agent's usage</td><td>No, a read changes nothing</td><td>Free</td></tr>
+    <tr><td>Ask past calls a question</td><td>Adds the field, publishes, estimates, runs</td><td>Yes, before publishing and before the run</td><td>Credits per call read</td></tr>
+    <tr><td>Rewrite the greeting</td><td>Improve, save the draft, publish</td><td>Yes, before publishing</td><td>Free</td></tr>
+  </tbody>
+</table></div>
+<p>Every change Claude makes appears in <strong>Settings → Activity</strong> with an MCP badge and "Claude · connected app", so a teammate can see who switched the agent off and when.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can Claude change my AI receptionist while it's on a call?</h3>
+<p>It can change the draft at any time, and publish it after your yes. A call already in progress keeps the version it started on; the next call gets the new one.</p>
+<h3>Can my office manager edit the agent without publishing it?</h3>
+<p>Yes, with a custom role that can edit AI agent drafts but not publish them. Claude then refuses to publish for her, and an owner or admin publishes.</p>
+<h3>Can Claude delete the agent?</h3>
+<p>Yes, after you confirm, and deleting is for good. CallForges refuses while a published workflow sends calls to the agent and names those numbers, so take it off them first. For a break, turn it off instead and keep it.</p>
+<h3>Can I manage the agent from ChatGPT instead?</h3>
+<p>Yes, on a ChatGPT plan with full access to custom MCP servers. See <a href="/blog/create-ai-receptionist-with-chatgpt">How to create an AI receptionist with ChatGPT</a>.</p>
+
+<p>Try CallForges free for 14 days with no card: the trial includes the <a href="/ai-agent">AI voice agent</a> with 10 AI minutes, and connecting Claude starts with your plan, from $15 per user a month billed annually. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every area Claude can work in on <a href="/mcp">CallForges MCP</a>.</p>
+<p>Read next: <a href="/blog/mcp-voice-agent">MCP voice agent: what it is and how MCP builds one</a>, <a href="/blog/ai-agent-knowledge-base-from-claude">How to build an AI agent knowledge base from Claude</a> and <a href="/blog/how-to-test-an-ai-voice-agent">How to test an AI voice agent before it takes real calls</a>.</p>
+</article>
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">More from the blog</h2><ul><li><a href="/blog/create-ai-voice-agent-with-claude">How to create an AI voice agent with Claude (MCP)<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li><li><a href="/blog/create-ai-receptionist-with-chatgpt">How to create an AI receptionist with ChatGPT<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li><li><a href="/blog/mcp-voice-agent">MCP voice agent: what it is and how MCP builds one<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li></ul></section>
+<div class="stillhelp"><p><strong>Try CallForges free for 14 days</strong>A free local number, 50 inbound and 50 outbound minutes. No card required to start.</p><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start Free Trial</a></div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a><p style="color:var(--muted);margin-top:12px;max-width:34ch;font-size:.93rem">Dialer, auto dialer and AI voice agent for teams calling the US, UK and Australia.</p></div>
+      <div><h4>Product</h4><ul><li><a href="/#features">Numbers</a></li><li><a href="/auto-dialer">Auto Dialer</a></li><li><a href="/parallel-dialer">Parallel Dialer</a></li><li><a href="/power-dialer">Power Dialer</a></li><li><a href="/#features">AI Notes</a></li><li><a href="/ai-agent">AI Voice Agent</a></li><li><a href="/#features">Routing</a></li><li><a href="/integrations">Integrations</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="/pricing">Pricing</a></li><li><a href="/compare">Compare</a></li><li><a href="/pricing#rates">Rates</a></li><li><a href="/fair-usage">Fair Usage</a></li><li><a href="/help">Help Center</a></li><li><a href="/blog">Blog</a></li><li><a href="/glossary">Glossary</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/contact">Contact</a></li><li><a href="https://status.callforges.com" target="_blank" rel="noopener">Status</a></li><li><a href="/reliability">Reliability</a></li><li><a href="https://app.callforges.com/login">Log In</a></li><li><a href="https://app.callforges.com/signup">Start Free Trial</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/fair-usage">Fair Usage Policy</a></li></ul></div>
+      <div><h4>For AI agents</h4><ul><li><a href="/mcp" target="_blank" rel="noopener">MCP: what you can do</a></li><li><a href="/for-agents" target="_blank" rel="noopener">Connect AI tools</a></li><li><a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a></li><li><a href="/llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a></li><li><a href="/sitemap.xml" target="_blank" rel="noopener">Sitemap</a></li><li><a href="/robots.txt" target="_blank" rel="noopener">robots.txt</a></li></ul></div>
+    </div>
+    <div class="foot-note"><span>© 2026 CallForges</span></div>
+  </div>
+</footer>
+<script>
+(function(){var n=document.getElementById('nav'),b=document.getElementById('menuBtn');document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();
+</script>
+</body>
+</html>

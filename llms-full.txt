@@ -1684,7 +1684,7 @@ Yes, build and run dialer campaigns. Paste a list or use your CRM contacts, and 
 
 ### AI voice agent
 
-Yes, set up your AI voice agent. Tell the assistant what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call: the outcome, a summary and the caller's answers.
+Yes, set up your AI voice agent. Tell the assistant what your AI voice agent should answer and when to hand a call to your team, and it writes the agent, saves it as a draft and publishes it after your yes. It puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call: the outcome, a summary and the caller's answers.
 
 ### Texts
 
@@ -1715,6 +1715,28 @@ Yes, get your numbers in seconds. Ask for today's calls, answer rates and talk t
 Yes, check billing and your team. See your credits, usage and invoices, and your users, teams and roles. To top up, change your plan, invite someone or change a role, the assistant opens that screen in CallForges in a new window, and you finish there after signing in.
 
 For developers: the server is `https://api.callforges.com/mcp`, with tools such as `search_calls`, `get_call_transcript`, `create_campaign`, `preview_text`, `send_text`, `publish_workflow` and `log_past_calls_to_crm`. Keys and code samples are on For AI agents.
+
+## Build an AI voice agent from the chat.
+
+Describe the agent in plain words. The assistant builds it in CallForges and asks before anything reaches your callers.
+
+- Create A new agent from a template, or a copy of one you have.
+
+- Write The script with Build with AI, or a better first message with Improve. Free.
+
+- Publish Save the draft, publish it after your yes, and turn the agent off or on.
+
+- Numbers Answer always, after hours or when nobody answers.
+
+- Watch Its calls in the last 7 days, and the transcript of a test call you made.
+
+- Ask past calls A new question answered for earlier calls, with the cost shown first.
+
+- Knowledge bases Web pages, text and Q&As. The first one is free.
+
+- In the app Test calls and file uploads stay here.
+
+Your role decides what the assistant may do, and each change shows in Settings → Activity. How to create an AI voice agent with Claude walks through one, from the first prompt to a live number.
 
 ## Your AI tools, connected.
 
@@ -1800,7 +1822,7 @@ Yes. Connected to CallForges, ChatGPT builds power and parallel dialer campaigns
 
 ### Can AI set up my AI voice agent?
 
-Yes. Tell Claude or ChatGPT what your AI voice agent should answer and when to hand a call to your team, and it sets the agent up with you, opening it in CallForges to finish after signing in. It then puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call. The agent costs about $0.10 a minute (more with the Most human voices), with 30 minutes per user included on Business and 60 on Scale.
+Yes. Tell Claude or ChatGPT what your AI voice agent should answer and when to hand a call to your team, and it writes the agent, saves it as a draft and publishes it after your yes; you test it with a call in the app. It then puts the agent on a number's call routing, publishes the change after your yes, and reads what the agent found out on every call. The agent costs about $0.10 a minute (more with the Most human voices), with 30 minutes per user included on Business and 60 on Scale.
 
 ### Can Claude buy a phone number?
 
@@ -1825,6 +1847,8 @@ AI tools cost nothing extra: they're included on every CallForges plan, Starter 
 - How to connect Claude or ChatGPT to your phone system
 
 - Build a power dialer campaign with Claude
+
+- How to create an AI voice agent with Claude
 
 - For AI agents: URLs, keys and code samples
 

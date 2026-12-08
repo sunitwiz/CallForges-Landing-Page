@@ -16,7 +16,7 @@
   <url><loc>https://callforges.com/security</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>
   <url><loc>https://callforges.com/reliability</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>
   <url><loc>https://callforges.com/for-agents</loc><lastmod>2026-12-05</lastmod><priority>0.4</priority></url>
-  <url><loc>https://callforges.com/mcp</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/mcp</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/glossary</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/help</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/help/collections/getting-started</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
@@ -61,20 +61,25 @@
   <url><loc>https://callforges.com/help/articles/instantly-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/activecampaign-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/capsule-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/blog</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/topics/dialers-and-calling</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/dialers-and-calling</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/call-routing</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/topics/ai-voice-agents</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/ai-voice-agents</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/numbers-and-caller-id</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/texting</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/alternatives</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/buyers-guide</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/topics/industries</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/topics/industries</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/create-ai-voice-agent-with-claude</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/create-ai-receptionist-with-chatgpt</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/mcp-voice-agent</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/manage-ai-receptionist-from-claude</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/ai-agent-knowledge-base-from-claude</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/aba-rule-5-3-ai-receptionist</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/estate-planning-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/law-firm-caller-types</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/family-law-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/criminal-defense-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/estate-planning-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/family-law-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/law-firm-caller-types</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/ai-receptionist-for-law-firms</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/best-ai-receptionist-for-law-firms</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/legal-intake-questions</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
@@ -112,7 +117,7 @@
   <url><loc>https://callforges.com/blog/how-to-test-an-ai-voice-agent</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/power-dialer-campaign-with-claude</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/can-claude-make-phone-calls</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/blog/connect-claude-chatgpt-to-phone-system</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/blog/connect-claude-chatgpt-to-phone-system</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/fix-wrong-person-ringing</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/number-rotation-spam-labels</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/what-is-connect-rate</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
