@@ -1,0 +1,75 @@
+<!--
+title: AI receptionist with human backup: calls go to your own team
+desc: Yes, an AI receptionist can hand callers to a real person. How CallForges passes calls to your team or a mobile, what they see, and what if nobody answers.
+date: 2026-12-09
+kicker: Voice agents
+-->
+<p class="lead">Yes, you can have an AI receptionist with a human backup. In CallForges, the AI agent answers and, when a caller asks for a person or has something urgent, hands the call to your own people: a user, a team, the number's owner or an outside number such as your mobile. It rings for 5 to 60 seconds, then goes to voicemail, and your team can be the AI's backup the other way round too. A caller rings your dental office at 12:30, the agent books her a callback for a cleaning, and then she says "Actually, can I talk to someone about my bill?"</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Hand-offs pass the caller to your team. The person who answers in CallForges sees why before they pick up.</li>
+  <li>It works both ways. Your team can ring first with the AI as backup, and the AI hands back to your team when a caller needs one.</li>
+  <li>The people are yours. CallForges doesn't staff an answering service behind the AI.</li>
+</ul></div>
+
+<h2 id="handoffs">How the AI passes a call to a person</h2>
+<p>A CallForges AI agent passes calls on through hand-offs. Every inbound agent starts with two:</p>
+<ul>
+  <li><strong>Asks for a person</strong>: the caller wants to speak to someone.</li>
+  <li><strong>Emergency</strong>, or your industry's urgent case, such as Urgent legal matter for a law firm or Broken down now for a repair shop.</li>
+</ul>
+<p>You can have up to 5. Each one has a name, a line telling the agent when to use it, what the agent says first ("Let me connect you with our sales team.") and where the call goes:</p>
+<table>
+  <thead><tr><th>Transfer to</th><th>Who rings</th></tr></thead>
+  <tbody>
+    <tr><td>A user</td><td>That person alone</td></tr>
+    <tr><td>A team, Ring all users</td><td>Every free member at once</td></tr>
+    <tr><td>A team, Ring idle first</td><td>One free member at a time, most idle first, up to 50 people</td></tr>
+    <tr><td>The number's owner</td><td>The owner alone</td></tr>
+    <tr><td>An outside number</td><td>Your mobile or any number in international format, such as +14155550100</td></tr>
+  </tbody>
+</table>
+<p>People who are busy on another call, set to unavailable, offline or out of hours are skipped, the same as on any ring. <strong>Ring for</strong> sets how long it rings, from 5 to 60 seconds, 25 to start.</p>
+
+<h2 id="ring-card">What your team sees before they answer</h2>
+<p>The agent doesn't stay on the line to introduce the caller. The incoming call card does that: it reads "AI agent Ava: Asks for a person. Wants to talk about her bill", with "Says: Dana Ruiz", the name the caller gave. Your front desk picks up already knowing who it is and why, so nobody asks the caller to start over. The caller stays on the line while it rings.</p>
+<p>A call forwarded to a mobile has no card, so the person answering hears the caller first. For an urgent line that goes to your own phone, that's usually fine: you'll know from the first sentence.</p>
+
+<h2 id="no-answer">If nobody picks up</h2>
+<p>Each hand-off has <strong>If no one answers</strong>: <strong>Voicemail</strong> (to start) or <strong>End the call</strong>. With voicemail, a hand-off to a user goes to that user's own voicemail, and the call is theirs. A team, the number's owner or an outside number goes to the number owner's voicemail.</p>
+<p>The people on the number also get an e-mail. Its subject reads "Urgent call from" the caller, and it carries what they already told the agent, so you can call back without playing anything. <a href="/blog/ai-receptionist-slack">Get every AI receptionist call in Slack (and by e-mail)</a> shows what's in it.</p>
+<p>The caller is never dropped by a setup mistake either. If the user was removed, the team was deleted or is empty, or the number has no owner, the call rings the number's owner and teams instead, then goes to voicemail.</p>
+
+<h2 id="both-ways">Your team as the AI's backup, and the other way round</h2>
+<p>When you put an agent on a number, you choose when it answers: <strong>Always</strong>, <strong>After hours</strong> or <strong>When nobody answers</strong>. The last one makes the AI the backup for your team. The number's owner and teams ring first, and the agent answers only if nobody picks up. A caller who then asks for a person goes back to your people through a hand-off.</p>
+<p>Your team is also the backup when the AI can't answer. If the agent is switched off, your workspace is out of AI minutes and credits, or 3 AI calls are already going in your workspace, the call rings the number's owner and the number's teams, then goes to voicemail. <a href="/blog/ai-receptionist-multiple-calls-at-once">Can an AI receptionist answer multiple calls at once?</a> covers that last case.</p>
+
+<h2 id="team-not-service">Your people, not a call center</h2>
+<p>Some answering services put their own staff behind the AI. CallForges doesn't. Every person a hand-off rings is someone on your team, or a number you chose. We think that's the right split for a small business: the AI takes the routine calls the same way every time, and the calls that need judgment reach people who know your customers. If you need humans answering around the clock and nobody on your team can cover nights, a staffed answering service is a different product.</p>
+
+<h2 id="templates">Both hand-offs come with every template</h2>
+<p>All nine industry templates, from plumbing to law firms, come with an Asks for a person hand-off and an urgent one. Guided setup asks <strong>Who takes urgent calls</strong>: a user, a team or an outside number, or the number's owner if you pick nobody. You can also set your closed hours to <strong>Urgent calls only</strong>, so urgent calls still reach a person at night and everything else becomes a message. <a href="/blog/ai-receptionist-templates">AI receptionist templates</a> lists what each one treats as urgent.</p>
+
+<h2 id="setup">Set it up in CallForges</h2>
+<ol>
+  <li>Open <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong> and pick your industry, or <strong>Other</strong>.</li>
+  <li>On <strong>Urgent calls</strong>, pick <strong>Who takes urgent calls</strong>, then click <strong>Create agent</strong>.</li>
+  <li>On the agent's <strong>Hand-offs</strong> step, check <strong>Transfer to</strong>, <strong>Ring for</strong> and <strong>If no one answers</strong> on each hand-off.</li>
+  <li>Click <strong>Test</strong> and ask the draft for a person. A test call doesn't ring anyone, so check the hand-off once it's live.</li>
+  <li>Click <strong>Publish</strong>, pick <strong>When nobody answers</strong> on the <strong>Workflows and numbers</strong> card, then call your number from your mobile and ask for a person.</li>
+</ol>
+<p>The agent costs about $0.10 a minute on Starter, $15 a user a month billed annually. Business ($29) includes 30 AI minutes per user a month and Scale ($45) 60, pooled (<a href="/pricing">pricing</a>).</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can an AI receptionist transfer a call to a live person?</h3>
+<p>Yes. A hand-off rings a user, a team, the number's owner or an outside number, and the person answering in CallForges sees the reason first.</p>
+<h3>Can it transfer to my cell phone?</h3>
+<p>Yes. Pick an outside number in international format, such as +14155550100.</p>
+<h3>What happens if nobody answers the transfer?</h3>
+<p>After the ring time, the caller reaches voicemail, or the call ends if you chose that, and you get an e-mail marked urgent.</p>
+<h3>Is this a live answering service?</h3>
+<p>No. The AI hands calls to your own team. CallForges doesn't provide receptionists.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed, with 10 AI minutes for the whole workspace. More on the <a href="/ai-agent">AI receptionist page</a>.</p>
+
+<p>Read next: <a href="/blog/ai-receptionist-vs-human-receptionist">AI receptionist vs human receptionist: cost and who does what</a>, <a href="/blog/ai-receptionist-multiple-calls-at-once">Can an AI receptionist answer multiple calls at once?</a> and <a href="/blog/ai-receptionist-templates">AI receptionist templates: 9 industries ready to answer your calls</a>.</p>
