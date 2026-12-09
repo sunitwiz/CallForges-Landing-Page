@@ -809,7 +809,7 @@ LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/a
              ('Optional', 'fair-usage.html', '/fair-usage'), ('Optional', 'terms.html', '/terms'),
              ('Optional', 'privacy.html', '/privacy')]
 LLM_SUMMARY = ('CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and '
-               'Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and '
+               'Australia, a power and parallel dialer, AI call notes, an AI receptionist (AI voice agent) with ready templates for nine industries, two-way SMS, call routing and '
                'CRM call logging. Every plan starts with a 14-day free trial.')
 LLM_ABOUT = ('The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: '
              f'{SITE}/pricing. Help center: {SITE}/help. The full text of this site: {SITE}/llms-full.txt. AI tools '

@@ -1,6 +1,6 @@
 # CallForges
 
-> CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI voice agent, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
+> CallForges is a cloud phone system for the sales and support teams of small and medium-sized businesses: local numbers in the US, UK, Canada and Australia, a power and parallel dialer, AI call notes, an AI receptionist (AI voice agent) with ready templates for nine industries, two-way SMS, call routing and CRM call logging. Every plan starts with a 14-day free trial.
 
 The app is at https://app.callforges.com (sign up at https://app.callforges.com/signup). Plans and prices: https://callforges.com/pricing. Help center: https://callforges.com/help. The full text of this site: https://callforges.com/llms-full.txt. AI tools can connect to a CallForges workspace through its MCP server: https://callforges.com/for-agents.
 
@@ -440,7 +440,7 @@ The CallForges AI receptionist is an AI answering service built into your busine
 
 About $0.10 a minute on Starter · 30 minutes per user on Business · 60 on Scale 14-day free trial with 10 AI minutes, no card to start
 
-Updated 7 December 2026
+Updated 10 December 2026
 
 ## The AI receptionist at a glance.
 
@@ -450,11 +450,17 @@ Free trial | 14 days, no card, with 10 AI minutes for the whole workspace
 
 When it answers | Always; After hours (Monday to Friday, 9:00 to 17:00, your team rings first); or When nobody answers
 
+Templates | Nine industries (plumbing, heating and cooling, electrical, roofing, real estate, property management, law firms, insurance agencies, auto repair), plus Receptionist, Lead intake, After hours and Start from scratch. Guided setup builds yours from a few answers in about 2 minutes.
+
 Passes calls to | A user, a team, the number's owner or an outside number, with up to 5 hand-offs. If nobody picks up: voicemail or the end of the call, as you choose.
+
+Calls at once | Up to 3 per workspace. A 4th caller rings the number's owner and teams, then voicemail, so no caller is lost (how it works)
 
 Answers from | Texts, files, Q&A pairs and website links, with websites re-read every day. The first knowledge base is free on paid plans, then $10 a month each.
 
 After each call | Qualified or not, up to 20 fields of your own, and the caller's name, reason, a summary and the sentiment
+
+Tells your team | An e-mail after each AI call to the number's people, and a post in the Slack channel you pick. Free on every plan and the trial.
 
 Recording and transcript | The agent's part of the call, on the call page, free
 
@@ -463,6 +469,10 @@ Logged in | HubSpot, Attio, Pipedrive, HighLevel and Clio, on Business and Scale
 Numbers | One free local number per user in the US, UK, Canada or Australia, or bring yours
 
 Languages | 30+
+
+Build it from a chat | Claude, ChatGPT, Cursor or VS Code can create, publish and run the agent through the CallForges MCP server
+
+Coming soon | Calendar booking (today it books a callback) and spam call screening
 
 ## What happens on a call.
 
@@ -494,7 +504,7 @@ Qualified or not and your own answers after each call, written to your CRM.
 
 ### Pick a template
 
-Receptionist, Lead intake or After hours, or start from scratch.
+One of nine industries, or Receptionist, Lead intake, After hours or start from scratch. Guided setup asks a few questions and writes the agent for you.
 
 ### Describe your business
 
@@ -538,9 +548,21 @@ Outside prices checked 2026-12-07. More in AI receptionist vs human receptionist
 
 ## Built for teams that miss calls.
 
+- Plumbers
+
 - HVAC companies
 
+- Electricians
+
+- Roofers
+
+- Real estate agents
+
 - Property managers
+
+- Insurance agencies
+
+- Auto repair shops
 
 - Law firms
 
