@@ -768,6 +768,8 @@ URL: https://callforges.com/call-recording
 
 Business call recording saves the audio of your team's phone calls so you can replay, search and share what was said. CallForges records calls on the numbers and campaigns where you turn it on, writes a searchable transcript of each recorded call, and adds an AI summary to every transcribed English call.
 
+A recorded call with its transcript, line by line.
+
 ## At a glance
 
 Where it is set | On each phone number, and on each dialer campaign. A new number starts with recording and transcription off.
@@ -798,6 +800,8 @@ A transcript usually arrives within a minute of the call ending. Open the call f
 
 The AI summary sits on the call's Insights tab: a short summary made from the transcript a moment after it is ready, so nobody replays ten minutes to find one answer. Transcribed calls can also get an AI score and coaching for the rep.
 
+The AI summary on the call’s Insights tab.
+
 ## Find, play and share a call
 
 In Call History, the Has recording and Has transcript filters narrow the list to calls you can play or read. Each call page plays the recording next to its transcript. Downloads and share links work while Secured recording links is off in Settings → Call settings; it is on by default, which keeps every recording inside CallForges.
@@ -812,13 +816,11 @@ US federal law lets you record a call you are on, but some states, such as Calif
 
 ## How it works
 
-- In Phone Numbers, open a number, go to Recording & transcripts and turn on Call recording.
+- In Phone Numbers, open a number, go to Recording & transcripts and turn on Call recording. Turn on Call transcription and summary for transcripts and AI summaries, and pick the Transcription language. Recording, transcription and the language for one number.
 
-- Turn on Call transcription and summary for transcripts and AI summaries, and pick the Transcription language.
+- For dialer campaigns, tick Enable default call recording for all calls in this campaign in the campaign. The campaign’s own recording switch.
 
-- For dialer campaigns, turn on Enable default call recording in the campaign.
-
-- After a call, open it from Call History to play it, read and search the transcript, and read the summary.
+- After a call, find it in Call History by the contact's name and open it to play it, read and search the transcript, and read the summary. Finding a call in Call History by the contact’s name.
 
 ## Questions
 
