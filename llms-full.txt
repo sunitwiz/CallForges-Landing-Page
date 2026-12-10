@@ -176,7 +176,7 @@ A short summary of the call, synced to your CRM.
 
 ### Recording and coaching
 
-Every call recorded. Scorecards and wallboards on Scale.
+Every call recorded. Scorecards and coaching on Business and Scale. Wallboards on Scale.
 
 ## Your CRM stays the record.
 
@@ -429,6 +429,646 @@ Use the power dialer when every lead should reach a ready rep, such as warm lead
 ## Hang up. It's ringing.
 
 Start a 14-day free trial with no card. The power dialer starts with your plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/call-routing
+
+# Call routing and IVR: every call to the right person
+
+Call routing is the set of rules that decides where an incoming call goes: who rings, in what order, at what hours, and what happens when nobody answers. In CallForges you build those rules as a workflow, with business hours, holidays, a phone menu, ring orders for users and teams, a queue, voicemail and an AI agent, and put any of your numbers on it.
+
+## At a glance
+
+Where | Workflows in the sidebar. One workflow can serve many numbers, and each number runs one workflow.
+
+Out of the box | Every new or ported number starts on Direct line: it rings the number's owner and teams, then takes a voicemail.
+
+Templates | Direct line, Business hours + voicemail, Business hours + forward, Single-level IVR menu, or start from scratch.
+
+Ring orders | Ring all, Ring in order, Ring idle and Ring in round robin.
+
+Missed calls | A queue, voicemail, a forward or an AI agent on the Unanswered path, plus the bell, browser pop-ups and a daily e-mail for the people who missed it.
+
+Who can edit | Owners and admins. Other users can view workflows.
+
+Plans and price | Workflows come with every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly). A text to the caller from a workflow starts with your plan, not in the trial.
+
+## The steps you can use
+
+A workflow starts at Incoming call. Click + under a step to add the next one, and click a step to set it up on the right. A path with nothing after it ends the call.
+
+- Time rule: different paths by day and time, in the time zone you pick. Calls outside every slot take At any other time.
+
+- Date rule: a holiday or other special date handled apart from Business days.
+
+- IVR menu: a path for each key the caller presses, with a No valid key path.
+
+- Ring users or teams: rings the number's owner, chosen users or teams, with an Answered and an Unanswered path.
+
+- Queue: holds callers with music or a message while your users are busy, and connects them in order.
+
+- Forward call: sends the call to a mobile or another office line.
+
+- Audio message and Voicemail: a typed, uploaded or recorded message, and a mailbox with your greeting.
+
+- AI agent: hands the call to your published AI voice agent, which answers from your own documents and can pass the caller back to your team.
+
+- Post-call survey: asks the caller to rate the call from 1 to 5 on their keypad.
+
+- Send SMS: texts the caller after a missed call, a voicemail or an answered call, from the number they called. See business texting.
+
+## Who rings, and in what order
+
+In a Ring users or teams step, Ring to picks the Number owner, Users or Teams. The Ringing order decides the rest: Ring all rings everyone available at once, Ring in order goes top to bottom, Ring idle starts with whoever answered the fewest calls lately, and Ring in round robin starts after whoever answered last, so calls are shared evenly. Each team can have its own order, and Ring for sets how long each ring lasts.
+
+CallForges skips anyone who isn't set to Available, is outside their working hours, is on a call or wrapping up, or doesn't have CallForges open. When nobody can take the call, it goes straight to the Unanswered path instead of ringing into silence.
+
+## Change it without breaking live calls
+
+Save draft keeps your edits, and a draft never takes calls. Publish makes it live; if a step is missing something, Can’t publish yet lists each problem with its step. Calls already in progress keep the version they started on, so you can edit during business hours.
+
+## How it works
+
+- Open Workflows, click New workflow, pick a template and click Use template.
+
+- Add and set up steps: hours, a menu, who rings, and what happens when nobody answers.
+
+- Click Publish, and fix anything Can’t publish yet lists.
+
+- Click Numbers, pick the numbers that should run it and click Save numbers. You can also change a number's workflow from the number itself, under Call routing.
+
+## Questions
+
+### What is call routing?
+
+Call routing decides where an incoming call goes: which person or team rings, in what order, at which hours, and what happens when nobody picks up. In CallForges it is a workflow you build and put on your numbers.
+
+### How do I set business hours for my business phone number?
+
+Create a workflow from the Business hours + voicemail or Business hours + forward template, change the days and times in its Time rule, publish it and put your number on it. Add a Date rule for holidays.
+
+### Can I set up an IVR phone menu, like press 1 for sales?
+
+Yes. Add an IVR menu step, set the message callers hear, and give each key its own path, such as ringing the Sales team. A No valid key path handles callers who press something else.
+
+### Can calls ring several people at once, or rotate between them?
+
+Yes. Ring all rings everyone available at once. Ring in round robin starts after whoever answered last, so calls are shared evenly, and Ring idle starts with whoever answered the fewest calls lately.
+
+### What happens when nobody answers?
+
+The call takes the step's Unanswered path: a queue, a voicemail, a forward to a mobile, or an AI agent. The users it rang see it in the bell, and can get a browser pop-up or a daily e-mail of missed calls.
+
+### Can an AI answer the calls my team misses?
+
+Yes. Put an AI agent step on the Unanswered path, or on the Time rule's At any other time path for closed hours. Only published inbound agents can be picked.
+
+### Does editing a workflow affect calls in progress?
+
+No. Calls in progress keep the version they started on. New calls use what you published, and a saved draft never takes calls.
+
+## Learn more
+
+- What is call routing? How phone call routing works
+
+- How to set up an IVR phone menu
+
+- Calls ringing the wrong person? How to fix your call routing
+
+- What is a call queue? How callers wait for the next person
+
+- Missed call text back: how it works and how to set it up
+
+- Help center: Build a call workflow
+
+## The right person, first ring.
+
+Start a 14-day free trial with no card. Workflows come with every plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/business-texting
+
+# Business texting: two-way SMS your whole team can answer
+
+Business texting is sending and receiving text messages with customers from a business phone number, through software the whole team shares. CallForges lets you text from the same numbers you call from, answer every conversation in one shared Inbox, and register your US numbers with the carriers from inside the app.
+
+## At a glance
+
+Where | Inbox, under Messaging in the sidebar. A conversation is one contact and one of your numbers.
+
+Who sees what | Each user sees and texts from the numbers they may call from. A role that reads every number's texts sees them all.
+
+Countries | Numbers that can text in 31 countries, including Canada, the UK, Australia, Germany and France, need no registration. US numbers text once their A2P 10DLC campaign is approved.
+
+Replies | Contacts text back to the same number, and the reply lands in the same conversation.
+
+Opt-outs | A contact who replies STOP is never texted again from any of your numbers until they reply START.
+
+Plans and price | Two-way SMS and the shared Inbox come with every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly). Each SMS you send or receive is billed per message, at the rate for the country it reaches, from your credits.
+
+## One shared Inbox for the team
+
+The Inbox sorts conversations into Open, Assigned to me, Unassigned, Drafts, Scheduled, Closed and Archived. Assign a conversation to a user, close it when it is done, archive it to put it away, or tick up to 100 and do it to all of them at once. A closed conversation reopens by itself when the contact texts again.
+
+Under each text you send, the Inbox shows Sending, Sent, Delivered or Not delivered, with the reason, such as a landline or a contact who replied STOP, and Try again. Schedule sends a text later, at the date and time you pick.
+
+## Write faster, sound like one team
+
+In Settings → Messaging settings, Saved replies keeps texts you write once and insert in any conversation, and Signatures adds a line to the end of each text: one for each user, each number, or a user on a number. AI Assist under the message box can draft a reply from the conversation or improve, shorten or tidy what you typed. Its suggestion is never sent by itself: you read it, change it and click Send.
+
+## Who answers a new conversation
+
+In the same settings, Conversations picks how a new conversation is assigned when a contact texts first: Remain assigned (it stays with whoever replied last), First response (the first user to reply keeps it) or Round robin (it goes at once to the number's users in turn). Each number can also have an Out-of-hours reply with its own opening hours, sent to a contact at most once every 24 hours.
+
+To text a caller automatically after a missed call or a voicemail, add a Send SMS step to your call routing.
+
+## Register US numbers for texting (A2P 10DLC)
+
+US carriers block business texts from a local number that isn't registered. In the Compliance center, Text messaging (A2P 10DLC) sits below your Business profile: click Add campaign, describe what you will text and how people agree to get your texts, add your numbers and submit. Carriers usually review a campaign in 1 to 3 weeks. Their fees are paid on your card when you submit, not from credits; see the registration fees. Your calls work as usual while you wait.
+
+## How it works
+
+- In Phone Numbers, the SMS chip in the Capabilities column shows which of your numbers can text. Register US numbers first.
+
+- Add credits: each text you send or receive is paid from them.
+
+- Open Inbox, click New message, pick a contact or type their number, write your text and click Send.
+
+- Set up saved replies, signatures, the out-of-hours reply and who gets new conversations in Settings → Messaging settings.
+
+## Questions
+
+### What is business texting?
+
+Business texting is two-way text messaging with customers from a business phone number, through software the team shares, so replies reach whoever is working instead of one person's own phone.
+
+### Can customers text my business number back?
+
+Yes. A reply, or a new text to one of your numbers that can text, lands in that contact's conversation in the Inbox and shows as unread.
+
+### Do I need to register to text from a US number?
+
+Yes. US carriers need A2P 10DLC registration for business texts from local and mobile numbers. You register in the Compliance center, and once the campaign is approved its numbers can text. Toll-free numbers can't text.
+
+### Which countries can I text from?
+
+Numbers that can text in 31 countries, including Canada, the UK, Australia, Germany, France, Spain, Mexico and Brazil, work with no registration. US, Puerto Rico and US Virgin Islands numbers need A2P 10DLC first. A number outside the US can't text a US contact.
+
+### How much does a business text cost?
+
+Each SMS you send or receive is billed per message at the rate for the country it reaches, paid from your credits. A long text goes out in parts, and each part counts as one.
+
+### Can I text during the free trial?
+
+You can send texts from a number that needs no registration, such as a Canadian or UK number, and a trial can register US numbers. Texts you receive during the trial stay locked until you choose a plan.
+
+### Can I send one text to many contacts at once?
+
+Not yet. Each text goes to one contact; you can schedule texts to go later. The Inbox's bulk actions close, reopen, archive or mark many conversations at once.
+
+## Learn more
+
+- What is business texting? Business text messaging explained
+
+- What is A2P 10DLC registration?
+
+- International SMS: how to send an international text
+
+- Help center: Get started with SMS
+
+- Help center: The Messaging Inbox
+
+- Help center: SMS opt-outs: STOP and START
+
+## Text from the same number.
+
+Start a 14-day free trial with no card. Two-way SMS and the shared Inbox come with every plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/phone-numbers
+
+# Business phone numbers: local numbers your team shares
+
+A business phone number is a number your team calls and texts from, apart from anyone's personal phone, so customers reach whoever is working. CallForges gives every user one free local number in the US, UK, Canada or Australia, sells local, mobile and toll-free numbers in 56 countries and territories, ports the numbers you already have, and registers your US numbers with the carriers for caller ID name and SHAKEN/STIR.
+
+## At a glance
+
+Free number | One local number per user, in the US, UK, Canada or Australia.
+
+Extra numbers | Local, mobile and toll-free, in 56 countries and territories, from $5 a month. Toll-free is $5 in the US, Canada and UK, $25 in Australia.
+
+Who uses a number | One owner, plus the users and teams you share it with.
+
+Porting | US local numbers through a wizard, $10 a number, refunded if a number never gets a port date. Other countries and US toll-free on request. Allowed in the free trial.
+
+Countries that verify | Some, such as the UK and New Zealand, check who a number belongs to before it is sold. The US and Canada never ask.
+
+US carrier registrations | Business profile, caller verification (SHAKEN/STIR), caller ID name (CNAM) and phone number reputation. Free to register.
+
+Plans and price | Every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly). The 14-day free trial includes one free number.
+
+## Choose a number
+
+In Phone Numbers, click Add Number. On Number details, pick a Country and a number type: Local number, Mobile number or Toll-free number. Each type says what its numbers can do, such as Call only or Call + SMS. Narrow it to a state or area code, or search for digits that contain, start with or end with what you type. Take the Suggested number or shuffle for another, then click Save & Next.
+
+On Confirm details, give it a Friendly name like Boston Main, choose its Owner, and add Share with users and Shared teams. Shared teams ring for its incoming calls by default. The number is ready as soon as the purchase goes through.
+
+## Countries that check who you are
+
+Some countries need to know who will use a number before it can be sold. Confirm details then shows Verification required: you verify once per country and number type, as a business or an individual, with a few details, a proof-of-identity document and an address. Review usually takes up to 3 business days. You can save the number while it is in review; CallForges buys it as soon as the verification is approved, and nothing is charged before that.
+
+## Keep the number you have
+
+Click Port number to move a number from your current provider. For US local numbers, a five-step wizard asks for your provider, a recent invoice, the numbers with their port-out PINs, and the account details exactly as the invoice shows them. The authorized representative signs by e-mail, and the Porting tab tracks each request: Submitted, Waiting for signature, In progress, Port date set and Completed. Other countries and US toll-free numbers go to our porting team on request. Keep your current service until the port completes.
+
+## Be trusted when you call US phones
+
+The Compliance center holds the carrier registrations. None of them is needed to make calls; they change how your calls are trusted and shown.
+
+- Business profile: your business, registered once, from any country.
+
+- Caller verification (SHAKEN/STIR): calls from your US numbers are signed at level B without your own profile. Once it is approved, verification starts by itself within 15 minutes for every US local and mobile number, and carriers move them to level A in about 72 hours.
+
+- Caller ID name (CNAM): your business name, up to 15 characters, on calls to US landlines and to mobiles whose carrier shows it. It needs an EIN or DUNS number, and shows 48 to 72 hours after approval.
+
+- Phone number reputation: registers your US numbers and why you call with the networks' spam labelling, so real calls are less likely to show as spam. Approval takes 24 to 72 hours. No registration can promise a number is never labelled.
+
+On the Dashboard, number health marks any number that may be labelled spam.
+
+## Set up each number its own way
+
+Each number has its own recording and transcript switches, its own call routing workflow, and, where the country allows, two-way texting.
+
+## How it works
+
+- In Phone Numbers, click Add Number, or Port number to bring your own.
+
+- Pick the country, type and digits, then click Save & Next.
+
+- Name the number, choose its owner and who shares it, and click Confirm & Purchase.
+
+- For US numbers, submit your Business profile in the Compliance center, then register a caller ID name and phone number reputation.
+
+## Questions
+
+### How do I get a business phone number?
+
+Sign up for CallForges, open Phone Numbers and click Add Number. Pick the country, the type and the digits, name it and confirm. Every user gets one free local number in the US, UK, Canada or Australia.
+
+### How much does a business phone number cost?
+
+One local number per user is free on every plan. Extra numbers start at $5 a month, depending on the country and type. Toll-free numbers are $5 a month in the US, Canada and UK and $25 in Australia.
+
+### Can I keep my existing business number?
+
+Yes. Port it with Port number in Phone Numbers. US local numbers go through a wizard for $10 a number, refunded if the port never gets a date. Other countries and US toll-free numbers are ported on request. Don't cancel your current service until the port is complete.
+
+### Can I port my number during the free trial?
+
+Yes. Porting works in the 14-day free trial, and the $10 fee for a US number is paid on your card when you submit the request.
+
+### How do I show my business name when I call?
+
+Register a caller ID name (CNAM) in the Compliance center. It needs an approved Business profile with an EIN or DUNS number, holds up to 15 characters, and shows on US landlines and on mobiles whose carrier offers it, 48 to 72 hours after approval.
+
+### How do I stop my number showing as spam?
+
+Get your Business profile approved so your calls are signed at SHAKEN/STIR level A, and register phone number reputation for your US numbers. Labels come from how a number is used, such as many short calls, so this lowers the risk but can't promise a label never appears.
+
+### Which countries need number verification?
+
+Countries that check who a number belongs to before selling it, such as the United Kingdom and New Zealand. The country picker says verification required. The United States and Canada never ask.
+
+## Learn more
+
+- What is number porting? Keep your number, switch providers
+
+- What is CNAM caller ID? Databases, delivery and providers
+
+- What is STIR/SHAKEN? Verified caller ID for business calls
+
+- Phone number reputation: how to check it and fix spam labels
+
+- Help center: Buy a phone number
+
+- Help center: Port your number to CallForges
+
+## Your number, your name.
+
+Start a 14-day free trial with no card. Your first local number is free, and porting works in the trial.
+
+---
+
+URL: https://callforges.com/call-recording
+
+# Call recording, transcripts and AI call summaries
+
+Business call recording saves the audio of your team's phone calls so you can replay, search and share what was said. CallForges records calls on the numbers and campaigns where you turn it on, writes a searchable transcript of each recorded call, and adds an AI summary to every transcribed English call.
+
+## At a glance
+
+Where it is set | On each phone number, and on each dialer campaign. A new number starts with recording and transcription off.
+
+Incoming calls | Recorded when the number that was called has recording on.
+
+Voicemail | Always recorded, and transcribed when the number has transcription on.
+
+Transcripts | Each side of a two-person call is on its own channel, so the transcript shows who said what.
+
+AI summary | On every transcribed English call, on every plan and in the trial. Its cost is inside the transcript's charge.
+
+Plans and price | Recording is included on every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly). Transcripts are billed per transcribed minute.
+
+Consent | Yours to handle. Some US states, such as California, and the EU and UK need everyone on the call to agree.
+
+## Turn recording on where calls start
+
+Recording belongs to the phone number. In Phone Numbers, open a number and go to Recording & transcripts. Call recording records the calls your team dials from that number and the calls that come in to it. Call transcription and summary adds a transcript and an AI summary; it needs recording on, and you accept a short note on consent before it turns on. Transcription language picks the language, or Multilingual (auto).
+
+The numbers list has a Recording column that reads Recording · Transcript, Recording, or Off, so you can see every line at a glance. Dialer campaigns have their own switch, Enable default call recording, so a campaign records the same way whichever number it calls from.
+
+On a paid plan, Split speakers separates the voices on transfer and conference calls into Speaker 1, Speaker 2 and so on. It is never applied to calls with a number in Illinois, Texas or Washington, because of those states' biometric privacy laws.
+
+## Transcripts and AI summaries
+
+A transcript usually arrives within a minute of the call ending. Open the call from Call History and the Transcript card shows the conversation line by line, with Search transcript to jump to a word such as a price or a date. If a recorded call has no transcript, Generate transcript makes one from the recording, billed per minute of audio.
+
+The AI summary sits on the call's Insights tab: a short summary made from the transcript a moment after it is ready, so nobody replays ten minutes to find one answer. Transcribed calls can also get an AI score and coaching for the rep.
+
+## Find, play and share a call
+
+In Call History, the Has recording and Has transcript filters narrow the list to calls you can play or read. Each call page plays the recording next to its transcript. Downloads and share links work while Secured recording links is off in Settings → Call settings; it is on by default, which keeps every recording inside CallForges.
+
+## Pause the recording during a call
+
+A call that records from the start connects with a red RECORDING badge. Press the Record tile to pause it, for example while a customer reads out a card number, and press it again to resume the same recording. On a call that was not recording, the same tile starts one.
+
+## Recording consent
+
+US federal law lets you record a call you are on, but some states, such as California and Washington, need everyone's consent, and so do the EU and UK. CallForges records when the switch is on; telling the other person is up to you. Say it at the top of the call, or play it to callers before they ring through, with an audio message in your call routing.
+
+## How it works
+
+- In Phone Numbers, open a number, go to Recording & transcripts and turn on Call recording.
+
+- Turn on Call transcription and summary for transcripts and AI summaries, and pick the Transcription language.
+
+- For dialer campaigns, turn on Enable default call recording in the campaign.
+
+- After a call, open it from Call History to play it, read and search the transcript, and read the summary.
+
+## Questions
+
+### How do I record business phone calls?
+
+In CallForges, open the number in Phone Numbers, go to Recording & transcripts and turn on Call recording. Calls made from that number and calls to it are recorded from then on. Dialer campaigns use their own Enable default call recording switch.
+
+### Is call recording included in every plan?
+
+Yes. Recording is included on Starter, Business and Scale. Transcripts are billed per transcribed minute from your credits, and the AI summary is inside that charge.
+
+### Are incoming calls and voicemails recorded?
+
+An incoming call is recorded when the number that was called has recording on. Voicemails are always recorded, and transcribed when the number has transcription on.
+
+### Do I need consent to record a call?
+
+It depends on where the people on the call are. Some US states, such as California and Washington, need everyone's consent, and so do the EU and UK. Telling the other person is up to you: say it at the top of the call or in a greeting.
+
+### Why was my call not recorded?
+
+Most often the number's Call recording switch was off (new numbers start with it off), a campaign call came from a campaign with recording off, or the recording was paused during the call.
+
+### Which languages can transcripts be in?
+
+English (US, UK, Australia, New Zealand or India), Hindi, Spanish, French, German, Portuguese, Italian, Dutch, Japanese and Russian, or Multilingual (auto). AI summaries are written for English calls.
+
+### Can I get a transcript of a call after it ended?
+
+Yes, if the call was recorded. Open it from Call History and use Generate transcript on the Transcript card. It is billed per minute of audio.
+
+## Learn more
+
+- AI call scoring and coaching
+
+- Business call recording: how it works and what to keep
+
+- Sales call recording: how to set it up for your team
+
+- Call not recorded? Why a recording is missing and the fix
+
+## Every call, written down.
+
+Start a 14-day free trial with no card. Recording comes with every plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/call-scoring
+
+# AI call scoring: a score and coaching on your team's calls
+
+AI call scoring reads the transcript of a call and grades how the rep handled it, so a manager can coach without listening to every recording. CallForges scores your team's transcribed English calls from 0 to 100 on five sales points, writes what went well and what to try next, and fills in your own scorecards on the calls you choose.
+
+## At a glance
+
+Which calls get a score | A call a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words.
+
+The score | 0 to 100, from five points. 70 and above reads Strong, 50 to 69 Could improve, under 50 Needs attention.
+
+Coaching | Up to 2 things that went well and up to 3 things to try next time.
+
+Scorecards | Up to 20 of your own, each with an Overall rating and 1 to 12 questions.
+
+Rules | Up to 50. Each one fills in a scorecard on the calls that match it.
+
+Plans and price | The 14-day free trial, Business ($29 per user a month billed annually, $39 monthly) and Scale ($45, or $59 monthly). Not on Starter.
+
+Usage | Each scored call, and each scorecard the AI fills in, is a small charge from your credits. Scorecards your team fills in cost nothing. Transcripts are billed per transcribed minute.
+
+## What the score looks at
+
+Every scored call is judged on the same five sales points: Strong opening, Discovery, Active listening, Handling concerns and Clear next step. Each gets 1 to 5 with one sentence saying why, or Not applicable when the call never got that far. The overall score is the average of the points that applied, times 20.
+
+Beside the score you get a customer experience section (empathy, politeness, and whether the customer sounded positive, neutral or negative) and a delivery section: talk to listen ratio, longest monologue and speaking pace. Delivery never changes the score. Then the coaching: up to two things the rep did well and up to three to try on the next call.
+
+The score shows on the call's Insights tab, above the AI summary, a few minutes after the transcript is ready. In Call History, Team calls has an AI score column, so you can open the calls that need attention first. Scores sit next to the recording and transcript of the same call.
+
+## Scorecards for your own questions
+
+The five points are the same for everyone. A scorecard is your own list of questions, such as whether the rep confirmed budget or booked the next meeting. In Settings → Call scoring, the Scorecards tab has New scorecard. Under Start from, pick SPICED, BANT, SPIN selling, MEDDIC, AIDA, CHAMP, Discovery call, Demo call, Follow up call, Closing call, Onboarding call, Customer support, or Blank, then change the questions to fit your team.
+
+Each question takes 1 to 5 stars, a yes or no, or a written answer, and can carry a note on what good looks like.
+
+## Rules: which calls the AI fills in
+
+On the Rules tab, New rule picks a scorecard and the calls it applies to: phone numbers, teams, users, inbound or outbound, manual, power or parallel calls, outcomes, and a call length range. A call must meet every condition you set, and any one value inside a condition: the Sales team AND outbound, from Anna OR Ben. A new rule applies to calls scored from then on, never to past calls.
+
+## Fill in a scorecard, or let the AI draft it
+
+On any call you can see, Add scorecard opens a side panel: give the Overall rating, answer each question with a comment if you like, then Submit. Several people can fill in scorecards on the same call, and each can edit only their own. Analyze call has the AI read the transcript and draft the scorecard you picked, with a sentence from the call behind each answer. Nothing is saved until you check it and submit. Call History's Scorecard rating column shows the average Overall rating of a call's scorecards.
+
+## How it works
+
+- Make sure the calls are transcribed: turn on Call transcription and summary for the numbers your team uses. A call without a transcript is never scored.
+
+- An owner or admin turns on Call scoring and coaching, the switch at the top of Settings → Call scoring. It stays off until then.
+
+- If you want your own questions, create a scorecard on the Scorecards tab and a rule on the Rules tab.
+
+- After each call, open it in Call History and read the score, the coaching and any scorecards on its Insights tab.
+
+Want the numbers across the whole team, like answer rate and talk time? That is call analytics.
+
+## Questions
+
+### What is AI call scoring?
+
+AI call scoring grades a recorded call from its transcript. In CallForges it gives each call a 0 to 100 score on five sales points, a customer experience read, and coaching for the rep: what went well and what to try next time.
+
+### Which calls does CallForges score?
+
+Calls a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words. Calls an AI agent answered are not scored. Each call is scored once, and only calls transcribed after call scoring was turned on.
+
+### Can I score calls against my own sales method, like BANT or MEDDIC?
+
+Yes. Create a scorecard from a template (SPICED, BANT, SPIN selling, MEDDIC, AIDA, CHAMP and more) or from Blank, then add a rule so the AI fills it in on the calls you pick, or fill it in yourself.
+
+### Is call scoring included in the free trial and on Starter?
+
+It is included in the 14-day free trial and on the Business and Scale plans. On Starter it reads "Upgrade to Business to use this." Each scored call is a small usage charge from your credits.
+
+### Can older calls be scored?
+
+No. A call is scored when its transcript is ready, if call scoring is on at that moment. Calls from before it was turned on are not scored later, and a new rule applies only to calls scored from then on.
+
+### Does call scoring work in other languages?
+
+Not yet. Only English calls are scored and can be analyzed. A call in another language shows "Not an English call" where the score would be.
+
+### Can a manager change a score the AI gave?
+
+The 0 to 100 score and a scorecard the AI filled in through a rule are read only. A manager can fill in their own scorecard on the same call, or use Analyze call to draft one and edit it before submitting.
+
+## Learn more
+
+- Call recording, transcripts and AI summaries
+
+- Sales call recording: how to set it up for your team
+
+- Business call recording: how it works and what to keep
+
+- Cold calling vs warm calling: what's the difference?
+
+- Calls per hour: 5 ways to make more, and how to measure it
+
+## Coach every rep from the transcript.
+
+Start a 14-day free trial with no card. Call scoring is included in the trial, and on Business and Scale from $29 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/call-analytics
+
+# Call analytics: see how every call went, live and over time
+
+Call analytics turns your team's calls into numbers you can act on: how many calls were made and answered, how long people talked, and which callers were missed. CallForges shows them on a Dashboard with Overview, Outbound, Inbound and Team tabs, shows the floor as it happens on Live and a TV wallboard, and e-mails the owner a weekly digest.
+
+## At a glance
+
+Dashboard tabs | Overview, Analytics, Outbound, Inbound, Team, Messaging and Voice agents.
+
+Date range | Today, Yesterday, Last 7 days (the default), Last 30 days, This month, Last month, or a custom range of up to a year, in your own time zone.
+
+Who sees what | Owners and admins see everyone's calls. Other users see the calls they placed, answered or were rung for, and their own My day.
+
+Click through | Click a count to open the matching calls in Call History.
+
+Live | Who is on a call, who is waiting, and today so far, refreshed every 5 seconds.
+
+Weekly digest | Last week's summary, every Monday from 08:00 in the owner's time zone, with admins copied.
+
+Plans and price | Call analytics come with every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+## Outbound: from dial to outcome
+
+The Outbound tab counts Dials, Answer rate, Conversations (answered calls with over 60 seconds of talk) and Positive outcomes (calls given an outcome you marked as positive). From dial to outcome follows them step by step for all calls or for manual, power or parallel dialing alone. Best time to call shows the answer rate by weekday and hour in each lead's local time, so you know when to run the next campaign.
+
+Number health compares each number's pick-up rate over the last 7 days with the 4 weeks before. A number whose rate fell well below its own and your other numbers' is marked May be labelled spam, so you can rest it. See phone numbers for the carrier registrations that help.
+
+## Inbound: answered, missed and why
+
+The Inbound tab shows Service level, the share of incoming calls answered within the time you set, against your target. Missed calls by reason splits misses into Voicemail, Hung up in queue, Hung up before ringing, Not picked up, Outside working hours and Nobody available, each with how many were called back. The Queue card shows callers who waited, the average and longest wait, and how many hung up. To change where those calls go, edit your call routing.
+
+## The team leaderboard
+
+The Team tab ranks every user by today's goal, total calls, dials, answer rate, conversations, talk time, average handle time, available time, positive outcomes, incoming answered and missed, and days on goal, with Export CSV. Each user gets My day on Overview: their dials and conversations against today's goal, missed calls still to call back, and their best hour to call.
+
+## Live and the TV wallboard
+
+Live shows each user as On a call, Available, Wrap-up, Away or Offline, with a timer, and lists callers waiting in a queue with their place in line. It is for owners, admins and anyone whose role is given live monitoring. Open wallboard opens Today on the floor in its own tab for a TV: dials, conversations, service level, the longest wait, and a race to today's goal. It shows users' names and counts only, never a contact's name or number, and it never rings.
+
+## Goals, service level and the weekly digest
+
+In Settings → Analytics, owners and admins set the service level (answer within 5 to 120 seconds, 30 by default, against a target of 80% by default) and daily goals for dials, conversations, talk time and positive outcomes, for the whole team or one user. The weekly digest compares last week's dials, answer rate, conversations and positive outcomes with the week before, names the top users, and lists numbers at risk of a spam label.
+
+## How it works
+
+- Open Dashboard and pick a date range. Every call your team makes or takes is already counted.
+
+- Set your service level and daily goals in Settings → Analytics.
+
+- On Live, click Open wallboard and put the tab on a TV.
+
+- Click any count to open those calls in Call History, with their recordings and transcripts.
+
+## Questions
+
+### What is call analytics?
+
+Call analytics measures your team's calls: how many were made and answered, how long people talked, what the outcomes were and which callers were missed. In CallForges it is the Dashboard, Live and the weekly digest.
+
+### How is answer rate calculated?
+
+Answer rate is the calls answered by a person divided by the calls placed. Calls that reached voicemail are not answered calls; Pick-up rate counts both.
+
+### What counts as a conversation?
+
+An answered call with over 60 seconds of talk. Shorter answered calls count toward answer rate but not conversations.
+
+### Can I show call stats on a TV in the office?
+
+Yes. On Live, click Open wallboard. Today on the floor opens in its own tab with dials, conversations, service level, the longest wait and a race to today's goal. It shows names and counts only and never rings.
+
+### What is service level in a call center?
+
+Service level is the share of incoming calls answered within a set time. In CallForges you choose the time (5 to 120 seconds) and the target; the default is 80% answered within 30 seconds.
+
+### Can users see each other's stats?
+
+Owners and admins see everyone's calls and the Team tab. Other users see only the calls they placed, answered or were rung for, and their own My day.
+
+### Can I export call reports?
+
+Yes. The Team tab's leaderboard has Export CSV, and every count opens the matching calls in Call History.
+
+## Learn more
+
+- What is connect rate? Connect rate vs answer rate
+
+- Calls per hour: 5 ways to make more, and how to measure it
+
+- What is a call queue? How callers wait for the next person
+
+- How to check if your number is flagged as spam
+
+- AI call scoring and coaching
+
+## Know how today is going.
+
+Start a 14-day free trial with no card. Call analytics come with every plan, from $15 per user a month, billed annually.
 
 ---
 
@@ -704,6 +1344,8 @@ Billed annually. $39 billed monthly.
 
 - AI summaries
 
+- AI call scoring, coaching and scorecards
+
 - Live transcription, billed per minute
 
 - IVR and routing by country or language
@@ -721,8 +1363,6 @@ Billed annually. $59 billed monthly.
 1,000 free minutes / user / month In & out calls · US, UK, CA, AU
 
 - Dialer campaigns with custom retry rules
-
-- AI coaching and scorecards
 
 - Keyword alerts and sentiment
 
@@ -788,7 +1428,7 @@ AI summaries | – | Included | Included
 
 AI voice agent (inbound, 24/7) | About $0.10 / min | 30 min / user, pooled | 60 min / user, pooled
 
-Coaching, scorecards, sentiment | – | – | Included
+Coaching, scorecards, sentiment | – | Included | Included
 
 Inbound & routing
 
@@ -1400,7 +2040,7 @@ Read more: Call attestation levels A, B and C: how to get level A
 
 CNAM, short for caller name, is the business name that shows next to your number when you call, such as ACME INC. The call doesn't carry it: the called person's carrier looks your number up in a CNAM database, so the name has to be registered there to show.
 
-Read more: What is CNAM? Caller ID names, databases and providers
+Read more: What is CNAM caller ID? Databases, delivery and providers
 
 ### Caller ID reputation
 
@@ -1426,7 +2066,7 @@ Read more: Should you rotate phone numbers to avoid spam labels?
 
 Business texting is sending and receiving texts with customers from a business phone number, through software the team shares, instead of from someone's own cell. Customers reply to the same number, and whoever is working answers.
 
-Read more: What is business texting? How two-way business SMS works
+Read more: What is business texting? Business text messaging explained
 
 ### A2P 10DLC
 
@@ -1462,7 +2102,7 @@ Read more: What is missed call text back and how does it work?
 
 Call routing is the set of rules that decides where an incoming call goes: which person or team rings, in what order, and what happens when nobody picks up. The rules can depend on the time of day or on the key a caller presses in a phone menu.
 
-Read more: What is call routing? How routing phone calls works
+Read more: What is call routing? How phone call routing works
 
 ### IVR (phone menu)
 
@@ -2433,7 +3073,7 @@ URL: https://callforges.com/privacy
 
 # Privacy Policy
 
-Last updated: 6 November 2026
+Last updated: 10 December 2026
 
 This Privacy Policy explains how CallForges ("we", "us") collects, uses and protects personal information when you visit our website, create an account, or use our cloud phone, auto dialer and AI services. It also explains the rights you have and how to use them.
 
@@ -2545,19 +3185,19 @@ To make a request, email privacy@callforges.com. We will verify your identity an
 
 Businesses use CallForges to call their contacts. If a business called you using CallForges, that business decides why and how your information is used, including whether calls are recorded. Please contact that business first. To stop receiving their calls, ask them directly or use the do-not-call register in your country. If you think a CallForges customer is misusing our service, tell us at abuse@callforges.com and we will investigate.
 
-## 12. Cookies
+## 13. Cookies
 
 We use essential cookies to run our website and app, and, with your consent where required, analytics cookies to understand how our website is used. You can change your choices in your browser or in our cookie settings. We do not use advertising cookies in the CallForges app.
 
-## 13. Children
+## 14. Children
 
 CallForges is a business service and is not intended for anyone under 18. We do not knowingly collect personal information from children.
 
-## 14. Changes
+## 15. Changes
 
 We may update this policy. We will post the new version here with a new date, and tell account owners by email or in the app about material changes.
 
-## 15. Contact
+## 16. Contact
 
 CallForges Privacy questions and requests: privacy@callforges.com Grievance Officer / Data Protection Officer: Sonali Gupta, sonali.gupta@callforges.com
 

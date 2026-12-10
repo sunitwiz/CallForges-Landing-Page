@@ -799,6 +799,9 @@ open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer'),
              ('Product', 'parallel-dialer.html', '/parallel-dialer'),
              ('Product', 'power-dialer.html', '/power-dialer'),
+             ('Product', 'call-routing.html', '/call-routing'), ('Product', 'business-texting.html', '/business-texting'),
+             ('Product', 'phone-numbers.html', '/phone-numbers'), ('Product', 'call-recording.html', '/call-recording'),
+             ('Product', 'call-scoring.html', '/call-scoring'), ('Product', 'call-analytics.html', '/call-analytics'),
              ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
              ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
              ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary'),
@@ -870,8 +873,13 @@ class PageText(HTMLParser):
             self.buf.append(data)
 
 
-def page_text(path, start, stop):
+def page_text(path, start, stop, leave_out=None):
     src = open(os.path.join(REPO, path)).read()
+    if leave_out:
+        j = src.find(leave_out)
+        if j < 0:
+            raise SystemExit(f'llms-full.txt: {path} has no {leave_out}')
+        src = src[:j] + src[src.index('<h2', j + len(leave_out)):]
     i = src.find(start)
     if i < 0:
         raise SystemExit(f'llms-full.txt: {path} has no {start}')
@@ -900,7 +908,8 @@ llms += ['## Blog\n\n' + '\n'.join(f'- [{p["title"]}]({SITE}/blog/{p["slug"]}): 
 llms += ['## Optional\n\n' + page_links('Optional')]
 full = [f'# CallForges\n\n> {LLM_SUMMARY}\n\n{LLM_ABOUT}\n\nThis file holds the text of the website and the help center. '
         f'The blog posts are listed, with links, in {SITE}/llms.txt.']
-full += [f'URL: {SITE}{u}\n\n' + page_text(f, '<main', '</main>') for s, f, u in LLM_PAGES]
+LLM_LEAVE_OUT = {'privacy.html': '<h2 id="extension">'}
+full += [f'URL: {SITE}{u}\n\n' + page_text(f, '<main', '</main>', LLM_LEAVE_OUT.get(f)) for s, f, u in LLM_PAGES]
 full += [f'URL: {SITE}/help/articles/{a["slug"]}\n\n' + page_text(f'help/articles/{a["slug"]}.html', '<article', '</article>')
          for a in ARTICLES]
 open(os.path.join(REPO, 'llms.txt'), 'w').write('\n\n'.join(llms) + '\n')
