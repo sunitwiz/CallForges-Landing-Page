@@ -198,6 +198,15 @@ export const sessions = [{ opts: { height: 1300 }, shots: [
   } },
   { name: 'why-a-call-didnt-ring-you-working-hours', async run(a, page) {
     await openSettings(a, page, 'user-settings', 'Working hours')
+    await a.click({ css: '[aria-label="Friday ends at"]' }, 700)
+    await a.click({ t: '17:00', sel: '[role=option]' }, 700)
+    await page.evaluate(() => {
+      document.activeElement?.blur()
+      const h = window.__find({ t: 'Working hours', sel: 'h3' })
+      h.scrollIntoView({ block: 'start' })
+      h.closest('.overflow-y-auto').scrollTop -= 16
+    })
+    await a.sleep(500)
     await snapShot(a, page, a.out('why-a-call-didnt-ring-you-working-hours'), {
       bound: DLG, parts: [{ t: 'Working hours', sel: 'h3' }, { t: 'Save working hours' }], stopAt: { spec: { t: 'Calling preferences', sel: 'h3' } },
       marks: [
@@ -229,7 +238,7 @@ export const sessions = [{ opts: { height: 1300 }, shots: [
     await a.sleep(800)
     await a.click({ t: 'Notifications, 6 unread', starts: true }, 1200)
     await snapShot(a, page, a.out('missed-calls-and-voicemail-alerts-bell'), {
-      bound: [DLG, { t: 'Notifications, 6 unread', starts: true }], boundPad: { l: 16, t: 8 }, keep: [DLG, { t: 'Notifications, 6 unread', starts: true }], keepPad: 0, blankColor: '#ffffff', fillX: true, fillY: true, pad: 0,
+      bound: [DLG, { t: 'Notifications, 6 unread', starts: true, closest: 'button' }], boundPad: { l: 16, t: 16 }, keep: [DLG, { t: 'Notifications, 6 unread', starts: true, closest: 'button' }], keepPad: 0, blankColor: 'rgb(244, 244, 247)', fillX: true, fillY: true, pad: 0,
       marks: [
         { n: 1, spec: { t: 'Notifications, 6 unread', starts: true, textRect: true }, gap: 2, at: 'br' },
         { n: 2, spec: { t: 'Missed call from Christopher Hayes', starts: true, has: true, sel: 'button,a,li', textRect: true } },
