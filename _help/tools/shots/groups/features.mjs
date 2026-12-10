@@ -56,6 +56,11 @@ const BOX = { css: '#__crop' }
 async function typeSlowly(a, page, spec, text, wait = 1500) {
   await a.click(spec, 400)
   await page.keyboard.type(text, { delay: 140 })
+  await a.sleep(600)
+  if ((await page.evaluate(() => document.activeElement?.value)) !== text) {
+    await page.evaluate(() => document.activeElement?.select?.())
+    await page.keyboard.type(text, { delay: 140 })
+  }
   await a.sleep(wait)
 }
 
@@ -74,7 +79,7 @@ const CALLS = [
   { name: 'call-scoring-hero', async run(a) {
     await a.shot(a.out('call-scoring-hero'), {
       crop: { t: 'Call score', sel: 'h2,h3,h4,p,span,div', within: DLG },
-      extra: [{ t: 'Conversation', starts: true, sel: 'button', within: DLG }, { t: 'A demo is booked for Thursday at 2 PM.', sel: 'p,span,div,td' }],
+      extra: [{ t: 'Conversation', starts: true, sel: 'button', within: DLG }, { t: 'A roof survey is booked for Thursday at 2 PM.', sel: 'p,span,div,td' }],
     })
   } },
   { name: 'call-scoring-insights', async run(a, page) {
@@ -102,11 +107,11 @@ const CALLS = [
   { name: 'call-recording-find', async run(a, page) {
     await a.nav('/call-logs', 2500)
     await scrollTableTo(page, 'Contact')
-    await typeSlowly(a, page, { t: 'Search contact name…', sel: 'input' }, 'Yuki', 2500)
+    await typeSlowly(a, page, { t: 'Search contact name…', sel: 'input' }, 'Megan', 2500)
     await scrollTableTo(page, 'Contact')
     await a.shot(a.out('call-recording-find'), {
-      crop: { t: 'Team calls', sel: 'button,[role=tab]' }, extra: [{ css: 'tbody tr td', nth: 3 }, { t: 'Clear filters', sel: 'button' }],
-      scrollTo: false,
+      crop: { t: 'Team calls', sel: 'button,[role=tab]' }, extra: [{ css: 'tbody tr', nth: 1 }, { t: 'Clear filters', sel: 'button' }],
+      scrollTo: false, padB: 0,
       marks: [
         { n: 3, spec: { t: 'Search contact name…', sel: 'input' } },
         { n: 3, spec: { css: 'tbody tr td', nth: 0 } },

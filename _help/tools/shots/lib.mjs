@@ -95,12 +95,13 @@ const IN_PAGE = () => {
     const badges = []
     for (const m of marks) {
       const o = document.createElement('div')
-      let x = m.x - GAP - STROKE, y = m.y - GAP - STROKE
-      let w = m.w + 2 * (GAP + STROKE), h = m.h + 2 * (GAP + STROKE)
+      const G = m.gap ?? GAP
+      let x = m.x - G - STROKE, y = m.y - G - STROKE
+      let w = m.w + 2 * (G + STROKE), h = m.h + 2 * (G + STROKE)
       if (y < 1) { h -= 1 - y; y = 1 }
       if (x < 1) { w -= 1 - x; x = 1 }
       if (x + w > innerWidth - 1) w = innerWidth - 1 - x
-      const rad = Math.min(14, Math.max(8, (parseFloat(m.radius) || 6) + GAP))
+      const rad = Math.min(14, Math.max(8, (parseFloat(m.radius) || 6) + G))
       o.style.cssText = `position:fixed;left:${x}px;top:${y}px;width:${w}px;height:${h}px;box-sizing:border-box;border:${STROKE}px solid #ff7a2e;border-radius:${rad}px;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 2px 10px rgba(255,122,46,.18)`
       layer.appendChild(o)
       const b = document.createElement('div')
@@ -166,7 +167,7 @@ export async function start({ scenario = null, width = 1280, height = 1000, logi
   }, scenario)
   await page.goto(ORIGIN + '/login', { waitUntil: 'networkidle0' })
   if (!login) return { browser, page, guard }
-  await page.type('#identifier,#email', 'ana@acme.com')
+  await page.type('#identifier,#email', 'alexander@summitsolar.com')
   await page.type('#password', 'demo-password-1')
   await page.click('button[type=submit]')
   await sleep(2500)
@@ -249,7 +250,7 @@ export function api(page, guard) {
         for (const sp of specs) rs.push(await self.rect(sp))
         const x = Math.min(...rs.map((r) => r.x)), y = Math.min(...rs.map((r) => r.y))
         const x2 = Math.max(...rs.map((r) => r.x + r.w)), y2 = Math.max(...rs.map((r) => r.y + r.h))
-        ms.push({ ...rs[0], x, y, w: x2 - x, h: y2 - y, n: m.n, text: rs.map((r) => r.text).join(' + ') })
+        ms.push({ ...rs[0], x, y, w: x2 - x, h: y2 - y, n: m.n, gap: m.gap, text: rs.map((r) => r.text).join(' + ') })
       }
       await page.evaluate((x) => window.__mark(x), ms)
       const rects = []
