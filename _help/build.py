@@ -74,6 +74,8 @@ COLLECTIONS = [
      'desc': 'Create an AI agent that answers your calls, give it your help docs, test it, put it on a number, and read its calls and minutes.'},
     {'slug': 'recordings-transcripts', 'title': 'Recordings and transcripts', 'icon': ico('M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2'),
      'desc': 'Call recording and consent, transcripts, AI summaries and sharing a recording.'},
+    {'slug': 'call-scoring', 'title': 'Call scoring and coaching', 'icon': ico('M12 14l4-4M3.3 19a10 10 0 1 1 17.4 0'),
+     'desc': 'Turn on AI call scoring, read a call\'s score and coaching, build scorecards from templates, and fill them in with rules or Analyze call.'},
     {'slug': 'contacts-lists', 'title': 'Contacts and lists', 'icon': ico('M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M20 8v6M23 11h-6'),
      'desc': 'Add and import contacts, build lists and keep a Do Not Call list.'},
     {'slug': 'team', 'title': 'Team and permissions', 'icon': ico('M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'),

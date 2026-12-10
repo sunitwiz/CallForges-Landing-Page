@@ -1,0 +1,41 @@
+<!--
+collection: call-scoring
+title: Fill in scorecards automatically with rules
+desc: Rules that tell the AI which calls to fill a scorecard in on, by number, team, user, direction, call type, disposition or length.
+order: 7
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A rule tells the AI which calls to fill a scorecard in on. Every scored call a rule matches gets that scorecard, filled in with an answer and a sentence from the call for each question.</p>
+
+<h2 id="create-a-rule">Create a rule</h2>
+<ol>
+  <li>Open <strong>Settings → Call settings → Call scoring</strong>, then the <strong>Rules</strong> tab, and click <strong>New rule</strong>. A scorecard's own <strong>Add rule</strong> link opens the same panel with that scorecard chosen.</li>
+  <li>Give it a <strong>Rule name</strong> of up to 35 characters.</li>
+  <li>Pick the <strong>Scorecard</strong> the AI fills in.</li>
+  <li>Under <strong>Which calls</strong>, set the conditions you want. Leave one at Any to match every call. <strong>Clear all</strong> empties them.</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+<figure data-shot="score-calls-automatically-with-rules-new.png">New rule: its name (1), the scorecard (2), Which calls (3) and Save (4).</figure>
+<h2 id="conditions">Conditions</h2>
+<ul>
+  <li><strong>Phone numbers</strong>, <strong>Teams</strong> and <strong>Users</strong>.</li>
+  <li><strong>Direction</strong>: Inbound or Outbound.</li>
+  <li><strong>Call type</strong>: Manual, Power dialer or Parallel dialer.</li>
+  <li><strong>Dispositions</strong>: the outcome logged on the call.</li>
+  <li><strong>Call length</strong>: a range of talk time from 0 to 240 minutes.</li>
+</ul>
+<p>A call must meet every condition you set, and any one of the values you picked inside a condition. For example: the Sales team and outbound calls, from Emily or Michael.</p>
+<h2 id="the-rules-list">Turn a rule on or off</h2>
+<ol>
+  <li>The <strong>Rules</strong> tab lists your rules. <strong>Applies to</strong> sums up each rule's conditions in one line.</li>
+  <li>Turn a rule's switch off to pause it, and on again to start it. The three dots open <strong>Edit</strong> and <strong>Delete</strong>.</li>
+</ol>
+<figure data-shot="score-calls-automatically-with-rules-list.png">The Rules tab: New rule (1), Applies to (2) and a rule's switch (3).</figure>
+<h2 id="how-rules-apply">How rules apply</h2>
+<ul>
+  <li>Every rule a call matches is applied, and each scorecard is filled in at most once on a call, however many rules pick it.</li>
+  <li>Rules apply only to calls that are scored. See <a href="/help/articles/why-a-call-has-no-score">Why a call has no score</a>.</li>
+  <li>A new or changed rule applies to calls scored from then on, never to past calls.</li>
+  <li>A workspace keeps up to 50 rules. Rules are made and changed by a role with <strong>Set service level and daily goals</strong>.</li>
+</ul>

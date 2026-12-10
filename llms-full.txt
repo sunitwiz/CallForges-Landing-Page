@@ -5333,6 +5333,428 @@ Your first knowledge base is free on every paid plan. Each one after that is $10
 
 ---
 
+URL: https://callforges.com/help/articles/turn-on-call-scoring
+
+# Turn on AI call scoring
+
+AI call scoring is off until someone who manages billing turns it on. From then on, every transcribed call a person handles gets a score from 0 to 100 and coaching for the rep.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Turn it on
+
+- Open Settings → Call settings → Call scoring.
+
+- Turn on Call scoring and coaching.
+
+Turn the same switch off to stop scoring new calls. Scores already made stay on their calls.
+
+Settings → Call scoring (1) and the Call scoring and coaching switch (2).
+
+## What it needs
+
+- A transcript. A call is scored from its transcript, so Call transcription and summary must be on for the number the call is made on or comes in to.
+
+- A plan that includes it: the free trial, Business or Scale. See Call scoring plans and price.
+
+## Which calls it scores
+
+Only calls transcribed after you turn it on are scored, each one once. Calls from before are never scored, and neither are calls transcribed while it was off. See Why a call has no score.
+
+## Who can turn it on and use it
+
+- A user whose role has Manage billing turns the switch on or off.
+
+- Anyone with Listen to recordings sees Settings → Call scoring and the scores of the calls they can see.
+
+- Scorecards and rules are created and changed by a role with Set service level and daily goals.
+
+---
+
+URL: https://callforges.com/help/articles/how-a-call-is-scored
+
+# How a call is scored
+
+The AI reads the call's transcript and rates how the rep did on each point of the conversation. Those ratings make an overall score from 0 to 100, and the AI writes coaching for the rep.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The three sections
+
+- Conversation: Strong opening, Discovery, Active listening, Handling concerns and Clear next step.
+
+- Customer experience: Empathy, Politeness and Customer sentiment, which is Positive, Neutral or Negative.
+
+- Delivery: Talk to listen ratio, Longest monologue and Speaking pace. Delivery is measured from the call and is not part of the score.
+
+Each point is rated from 1 to 5, except Customer sentiment, and has one sentence saying why it got its rating, and each section has a one-line summary and a percent. Click a section to open or close it.
+
+A call's score: the overall score (1), Conversation (2), Customer experience (3) and Delivery (4).
+
+## What each rating means
+
+- Good: 4 or 5.
+
+- Could improve: 3.
+
+- Needs attention: 1 or 2.
+
+- Not applicable: the call never got there, such as Handling concerns on a call where the customer raised none. A point that doesn't apply doesn't count.
+
+## The overall score
+
+The overall score is the average of every Conversation and Customer experience point that applied, times 20. Customer sentiment counts Positive as 5, Neutral as 3 and Negative as 1.
+
+- Strong: 70 and above.
+
+- Could improve: 50 to 69.
+
+- Needs attention: under 50.
+
+## Delivery
+
+Delivery shows how the rep spoke. These ranges read Good:
+
+- Talk to listen ratio: the rep talks 30% to 60% of the time.
+
+- Longest monologue: 90 seconds or less.
+
+- Speaking pace: 110 to 170 words a minute.
+
+Delivery is measured only on a call between two people. On a transferred or conference call the section reads "Delivery is measured only on a call between two people, so it is not shown here."
+
+## Coaching
+
+What went well lists up to 2 things the rep did well, and What to try next up to 3 things to do differently on the next call.
+
+## The same points on every call
+
+Every call is scored on the same points, whatever scorecards you have. To judge calls on your own questions, use a scorecard: see Create a scorecard.
+
+---
+
+URL: https://callforges.com/help/articles/read-a-call-score-and-coaching
+
+# See a call's score and coaching
+
+A call's score and coaching are on its Insights tab, above the AI summary. Call History shows the score of every call in a column of its own.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## On a call
+
+- In Call History, click a call.
+
+- Open the Insights tab.
+
+- Call score shows the score out of 100 and Strong, Could improve or Needs attention.
+
+- What went well and What to try next are the coaching for the rep. The sections below say how each point was rated.
+
+The score comes a few minutes after the transcript is ready. Until then the card reads "Scoring this call…" and fills in by itself.
+
+A call's Insights tab (1), its score (2) and the coaching (3).
+
+## In Call History
+
+The Team calls tab has two columns after Outcome:
+
+- AI score: the call's score, from 0 to 100.
+
+- Scorecard rating: a star and the average Overall rating of the scorecards filled in on the call, to one decimal.
+
+A dash means the call has none. For why, see Why a call has no score.
+
+Call History: AI score (1) and Scorecard rating (2).
+
+## Who sees scores
+
+Anyone whose role has Listen to recordings sees the score of each call they can see in Call History: their own calls, or everyone's with View everyone’s call logs.
+
+---
+
+URL: https://callforges.com/help/articles/why-a-call-has-no-score
+
+# Why a call has no score
+
+A call that was not scored says why on its Insights tab, in the Call score card. Most calls without a score were too short, not in English, or had no transcript.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## What each message means
+
+- This call was too short to score: 60 seconds of talk or less.
+
+- The transcript was too short to score: 150 words or fewer. Punctuation and speaker names aren't words.
+
+- Scores are available for English calls only.
+
+- An AI agent handled this call. Only calls a person handled are scored.
+
+- There was not enough conversation to score this call fairly. Fewer than 3 of the points applied to the call.
+
+- Call scoring was turned off before this call was scored.
+
+- This call could not be scored. If this keeps happening, contact support.
+
+A call that was not scored, and why (1).
+
+## When the call has no transcript
+
+A call is scored from its transcript, so a call without one says so:
+
+- There is no recording or transcript of this call, so there is nothing to score.
+
+- Transcription is off for this number, so there is nothing to score. Turn on Call transcription and summary for the number in Phone Numbers.
+
+- Not transcribed because your credits were at 0, so there is nothing to score.
+
+- The transcript is being made. Its score follows.
+
+- Transcription failed for this call, so there is nothing to score.
+
+## Calls that are never scored
+
+The card reads "No score for this call" when the call was transcribed before Call scoring and coaching was turned on, while it was off, or while your plan didn't include it. Only calls transcribed while call scoring is on are scored, and a call is never scored later.
+
+---
+
+URL: https://callforges.com/help/articles/create-a-scorecard
+
+# Create a scorecard
+
+A scorecard is your own list of questions to judge a call on. The AI fills it in on the calls a rule picks, and anyone who logs outcomes can fill it in by hand.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Create a scorecard
+
+- Open Settings → Call settings → Call scoring and click New scorecard.
+
+- Give it a Scorecard name.
+
+- In Start from, pick a template or Blank. A template fills in its questions. See Scorecard templates.
+
+- Change the questions: each has a Question, an Answer type and, if you like, What good looks like. Click Add question for another, and move one with its up and down arrows or by dragging it.
+
+- Click Save.
+
+A new scorecard: its name (1), Start from (2), a question and its answer type (3), and Save (4).
+
+## Questions and answers
+
+- Every scorecard starts with an Overall rating of 1 to 5 stars, always asked, then 1 to 12 questions of your own.
+
+- An answer type is 1 to 5 stars, Yes or no, or a Written answer of up to 1,000 characters. Any question can be marked not applicable when it's filled in.
+
+- A question is up to 80 characters, and What good looks like up to 300. The AI reads it as a guide to how to answer.
+
+- Each question can be asked only once in a scorecard.
+
+## Edit, duplicate or delete a scorecard
+
+- Pick a scorecard in the list and click Edit beside its name to change it.
+
+- Click the three dots beside a scorecard for Duplicate or Delete. A copy is named after the original, with "copy" after it.
+
+An edit applies to the scorecards filled in from then on. One already filled in on a call keeps its questions and answers, and so does a call after its scorecard is deleted.
+
+A scorecard that a rule uses can't be deleted: the message names the rule. Pick another scorecard in that rule, or delete the rule, first.
+
+Edit (1), and Duplicate or Delete under the three dots (2).
+
+## Limits and who can
+
+- A workspace keeps up to 20 scorecards, each with its own name of up to 80 characters.
+
+- Creating, changing and deleting scorecards needs a role with Set service level and daily goals. Anyone with Listen to recordings can see them.
+
+---
+
+URL: https://callforges.com/help/articles/scorecard-templates
+
+# Scorecard templates: SPICED, BANT, MEDDIC and more
+
+A template is a ready set of questions to start a scorecard from: six sales frameworks and six kinds of call. Pick one in Start from when you create a scorecard, then change anything.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Pick a template
+
+- Open Settings → Call settings → Call scoring and click New scorecard.
+
+- Open Start from and pick a template. Type to search the list.
+
+The template's questions fill in, each with its answer type and what good looks like. Add, change, move or remove any of them before you save. See Create a scorecard.
+
+Start from: Blank, the sales frameworks and the call types (1).
+
+## Sales frameworks
+
+- SPICED: situation, pain, impact, critical event and decision.
+
+- BANT: qualify budget, authority, need and timing.
+
+- SPIN selling: situation, problem, implication and need-payoff questions.
+
+- MEDDIC: qualify larger deals on metrics, the economic buyer, decision criteria, the decision process, the pain and a champion.
+
+- AIDA: attention, interest, desire and action on a pitch.
+
+- CHAMP: challenges first, then authority, money and prioritization.
+
+## Call types
+
+- Discovery call: a first call that learns the customer's world before any pitch.
+
+- Demo call: show the product around what the customer needs.
+
+- Follow-up call: pick up where the last conversation left off and move it forward.
+
+- Closing call: confirm the decision and get to a signature.
+
+- Onboarding call: get a new customer set up and confident.
+
+- Customer support: solve the customer's problem and leave them confident.
+
+## How templates mix answer types
+
+Each template mixes the three answer types: 1 to 5 stars for how well something was done, Yes or no for whether it happened, such as Agreed a next step, and a Written answer for what was said, such as the customer's timeline. Blank starts with one empty question.
+
+---
+
+URL: https://callforges.com/help/articles/score-calls-automatically-with-rules
+
+# Fill in scorecards automatically with rules
+
+A rule tells the AI which calls to fill a scorecard in on. Every scored call a rule matches gets that scorecard, filled in with an answer and a sentence from the call for each question.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Create a rule
+
+- Open Settings → Call settings → Call scoring, then the Rules tab, and click New rule. A scorecard's own Add rule link opens the same panel with that scorecard chosen.
+
+- Give it a Rule name of up to 35 characters.
+
+- Pick the Scorecard the AI fills in.
+
+- Under Which calls, set the conditions you want. Leave one at Any to match every call. Clear all empties them.
+
+- Click Save.
+
+New rule: its name (1), the scorecard (2), Which calls (3) and Save (4).
+
+## Conditions
+
+- Phone numbers, Teams and Users.
+
+- Direction: Inbound or Outbound.
+
+- Call type: Manual, Power dialer or Parallel dialer.
+
+- Dispositions: the outcome logged on the call.
+
+- Call length: a range of talk time from 0 to 240 minutes.
+
+A call must meet every condition you set, and any one of the values you picked inside a condition. For example: the Sales team and outbound calls, from Emily or Michael.
+
+## Turn a rule on or off
+
+- The Rules tab lists your rules. Applies to sums up each rule's conditions in one line.
+
+- Turn a rule's switch off to pause it, and on again to start it. The three dots open Edit and Delete.
+
+The Rules tab: New rule (1), Applies to (2) and a rule's switch (3).
+
+## How rules apply
+
+- Every rule a call matches is applied, and each scorecard is filled in at most once on a call, however many rules pick it.
+
+- Rules apply only to calls that are scored. See Why a call has no score.
+
+- A new or changed rule applies to calls scored from then on, never to past calls.
+
+- A workspace keeps up to 50 rules. Rules are made and changed by a role with Set service level and daily goals.
+
+---
+
+URL: https://callforges.com/help/articles/fill-in-a-scorecard-on-a-call
+
+# Fill in a scorecard on a call, or analyze it
+
+On a call's Insights tab you see every scorecard filled in on it, and you can fill in your own. Analyze call drafts the answers from the call for you to check before you submit.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Fill in a scorecard
+
+- Open the call, then its Insights tab. Under Scorecards, click Add scorecard.
+
+- Pick the Scorecard.
+
+- To have the AI draft the answers, click Analyze call.
+
+- Give the Overall rating, then answer each question, with a Comment if you like. Tick Not applicable for a question the call never reached.
+
+- Click Submit.
+
+Add scorecard: the scorecard (1), Analyze call (2), Overall rating (3) and Submit (4).
+
+## Analyze call
+
+Analyze call reads the transcript and fills in every answer, with one sentence from the call behind each in its Comment. Check and change anything. Nothing is saved until you click Submit, and Analyze again drafts it once more.
+
+The draft (1), and an answer with the words from the call behind it (2).
+
+Analyze works on a call a person handled, with a finished English transcript and more than 60 seconds of talk. It needs Call scoring and coaching turned on. A call can be analyzed 5 times an hour, and a workspace 100 times an hour. When a call can't be analyzed, the panel says why.
+
+## Filled scorecards
+
+- Each filled scorecard is a row under Scorecards with its overall rating. Click it to see the answers.
+
+- Several people can fill in scorecards on the same call. You can edit or delete only your own.
+
+- A scorecard the AI filled in through a rule can't be edited: fill in your own from it instead. Anyone who logs outcomes on the call can delete it.
+
+## Who can
+
+Anyone whose role has Log outcome and notes fills in scorecards on the calls they can see. Analyze call also needs Listen to recordings.
+
+---
+
+URL: https://callforges.com/help/articles/call-scoring-plans-and-price
+
+# Call scoring plans and price
+
+AI call scoring is included in the free trial and on the Business and Scale plans. Each scored call is a small usage charge from your credits.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Which plans include it
+
+- Free trial, Business and Scale: included. Business starts at $29 per user a month, billed annually. See Pricing.
+
+- Starter: the switch is greyed and reads "Upgrade to Business to use this." A user who manages billing sees Choose a plan beside it.
+
+After a downgrade to Starter, the scores, scorecards and rules you already have stay readable, but nothing new is scored or filled in.
+
+On Starter, the switch names the plan that includes it (1).
+
+## What it costs
+
+- Each scored call is one Call scoring line in your Billing usage, paid from credits.
+
+- Each scorecard the AI fills in through a rule, and each Analyze call, is one more such line.
+
+- A call that is skipped, a score that could not be made, and a scorecard you fill in yourself cost nothing.
+
+- The transcript a score is made from is billed on its own, per transcribed minute.
+
+In the free trial, scored calls are paid from your credits the same way.
+
+---
+
 URL: https://callforges.com/help/articles/invite-users
 
 # Invite users
