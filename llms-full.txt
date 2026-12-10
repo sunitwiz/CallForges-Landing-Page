@@ -240,6 +240,8 @@ URL: https://callforges.com/parallel-dialer
 
 A parallel dialer rings several phone numbers at the same time for one rep and connects the rep to the first person who answers. The CallForges parallel dialer rings up to 5 leads from your campaign at once, puts you through to whoever picks up first and hangs up the other lines.
 
+Three lines ring at once, and the first person to answer is put through.
+
 ## At a glance
 
 Leads ringing at once | Up to 5. You choose the number for each campaign.
@@ -268,13 +270,13 @@ Where it runs | In the CallForges web app, through your browser's microphone. On
 
 ## How it works
 
-- In Campaigns, click Create campaign, choose Parallel Dialer under Dialer Type, and set Number of parallel calls, Re-dial cancelled leads and, if you like, a Voicemail drop.
+- In Campaigns, click Create campaign, choose Parallel Dialer under Dialer Type, and set Number of parallel calls, Re-dial cancelled leads and, if you like, a Voicemail drop. Parallel Dialer and how many lines ring at once.
 
-- Pick the number your leads see under Call Via, add leads with Select a list or Upload leads (a CSV file), and click Create Campaign.
+- Pick the number your leads see under Call Via, add leads with Select a list or Upload leads (a CSV file), and click Create Campaign. The number your leads see, the list, and Create Campaign.
 
-- Click Start Campaign. Your own line connects first, then the next leads ring. The session bar shows how many lines are live, such as 3/3 lines, and a line that ends unanswered is replaced by the next lead.
+- Click Start Campaign. Your own line connects first, then the next leads ring. The session bar shows how many lines are live, such as 3/3 lines, and a line that ends unanswered is replaced by the next lead. The session bar counts the live lines, and the batch shows who is ringing.
 
-- The first person who answers is put through to you and their contact page opens. After the call, log the outcome in the post-call form; the next round starts when Next call in N secs runs out. Pause offers Pause now or Pause after this round.
+- The first person who answers is put through to you and their contact page opens. After the call, log the outcome in the post-call form; the next round starts when Next call in N secs runs out. Pause offers Pause now or Pause after this round. The lead who answers is put through, and their contact page opens. Pause now, or Pause after this round.
 
 Every setting is explained in the help article How the parallel dialer works.
 
@@ -338,6 +340,8 @@ URL: https://callforges.com/power-dialer
 
 A power dialer calls the leads on a list one at a time and rings the next lead as soon as the last call is done, so the rep never dials by hand. The CallForges power dialer works down your campaign from the top, waits a short countdown you control between calls, and drops a recorded voicemail in one click.
 
+A lead answers, and their contact page opens beside the call.
+
 ## At a glance
 
 Leads ringing at once | One. The next lead rings when you finish the call and a short countdown.
@@ -366,13 +370,13 @@ Where it runs | In the CallForges web app, through your browser's microphone. Ke
 
 ## How it works
 
-- In Campaigns, click Create campaign and choose Power Dialer under Dialer Type. Pick the number your leads see under Call Via and set the Cooldown duration between two calls.
+- In Campaigns, click Create campaign and choose Power Dialer under Dialer Type. Pick the number your leads see under Call Via and set the Cooldown duration between two calls. Power Dialer, the number your leads see and the cooldown.
 
-- Add leads with Select a list or Upload leads (a CSV file), choose the Active Days, Start Time and End Time in the lead's local time, and click Create Campaign.
+- Add leads with Select a list or Upload leads (a CSV file), choose the Active Days, Start Time and End Time in the lead's local time, and click Create Campaign. The leads, the days and hours they may be called, and Create Campaign.
 
-- Click Start Campaign. The strip shows Power Dialing… while the lead at the top of the list rings, then Connected when they answer, and their contact page opens. At a voicemail box, Drop voicemail leaves your recorded message.
+- Click Start Campaign. The strip shows Power Dialing… while the lead at the top of the list rings, then Connected when they answer, and their contact page opens. At a voicemail box, Drop voicemail leaves your recorded message. The call card shows Connected when the lead answers.
 
-- When the call ends, the strip shows Wrapping up… and Next call in … secs. Click Skip Cooldown to dial now, +10s for more time, or Log outcome to fill in the post-call form. The next lead rings when the countdown ends.
+- When the call ends, the strip shows Wrapping up… and Next call in … secs. Click Skip Cooldown to dial now, +10s for more time, or Log outcome to fill in the post-call form. The next lead rings when the countdown ends. Wrapping up: the countdown pill skips the cooldown when clicked, +10s adds time.
 
 The help articles Create a campaign and Start, pause, resume or stop a campaign cover every setting.
 
@@ -1110,6 +1114,8 @@ About $0.10 a minute on Starter · 30 minutes per user on Business · 60 on Scal
 
 Updated 10 December 2026
 
+Your AI agents, with the workflows and numbers each one answers.
+
 ## The AI receptionist at a glance.
 
 Price | About $0.10 a minute, more with the Most human voices. Business includes 30 minutes per user a month and Scale 60, in one pool. Starter pays from credits.
@@ -1168,6 +1174,8 @@ Their calls from the last 180 days and your team's note on the contact. Callers 
 
 Qualified or not and your own answers after each call, written to your CRM.
 
+After a call: what happened and the fields the agent filled in.
+
 ## Live in five steps.
 
 ### Pick a template
@@ -1189,6 +1197,16 @@ Call the draft with Test and read the live transcript as you talk.
 ### Publish on your number
 
 Choose Always, After hours or When nobody answers, and publish.
+
+Step 1. Pick your industry, and the guided setup writes the agent.
+
+Step 2. Describe the business in one sentence and click Build.
+
+Step 3. Add texts, links, files and Q&A pairs with Add source.
+
+Step 4. Call the draft with Test and read the live transcript.
+
+Step 5. Choose when it answers, then publish.
 
 Step by step, with screenshots: the AI voice agents help collection.
 
@@ -2477,6 +2495,10 @@ In Claude, add a custom connector; in ChatGPT, add a custom MCP server. Paste th
 ### Sign in and pick your workspace
 
 Sign in with CallForges, pick your workspace and click Approve. Then ask your first question.
+
+Step 1. Settings → MCP access, with the Server URL to copy.
+
+Step 3. Pick your workspace and click Approve.
 
 You need the Connect AI tools (MCP) permission, which owners and admins have by default. AI tools work in the 14-day free trial and on Starter, Business and Scale (pricing). For Cursor, VS Code or Claude Code, create a key instead: keys and code editors. How to connect Claude or ChatGPT to your business phone system has every click.
 
