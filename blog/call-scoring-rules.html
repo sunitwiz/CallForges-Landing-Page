@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0b0d12">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Call scoring rules: score the right calls automatically | CallForges</title>
+<meta name="description" content="Scorecard rules pick which calls the AI fills a scorecard in on, by team, user, number, direction or length. How to set them, plus scoring a call by hand.">
+<link rel="canonical" href="https://callforges.com/blog/call-scoring-rules">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CallForges">
+<meta property="og:title" content="Call scoring rules: score the right calls automatically | CallForges">
+<meta property="og:description" content="Scorecard rules pick which calls the AI fills a scorecard in on, by team, user, number, direction or length. How to set them, plus scoring a call by hand.">
+<meta property="og:url" content="https://callforges.com/blog/call-scoring-rules">
+<meta property="og:image" content="https://callforges.com/blog/img/call-scoring-rules.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Call scoring rules: score the right calls automatically | CallForges">
+<meta name="twitter:description" content="Scorecard rules pick which calls the AI fills a scorecard in on, by team, user, number, direction or length. How to set them, plus scoring a call by hand.">
+<meta name="twitter:image" content="https://callforges.com/blog/img/call-scoring-rules.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/help/help.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Call scoring rules: score the right calls automatically","description":"Scorecard rules pick which calls the AI fills a scorecard in on, by team, user, number, direction or length. How to set them, plus scoring a call by hand.","datePublished":"2026-12-11","dateModified":"2026-12-11","image":"https://callforges.com/blog/img/call-scoring-rules.png","author":{"@type":"Organization","name":"CallForges"},"publisher":{"@type":"Organization","name":"CallForges","logo":{"@type":"ImageObject","url":"https://callforges.com/logo.png"}},"mainEntityOfPage":"https://callforges.com/blog/call-scoring-rules"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Blog","item":"https://callforges.com/blog"},{"@type":"ListItem","position":2,"name":"Call scoring rules: score the right calls automatically","item":"https://callforges.com/blog/call-scoring-rules"}]}]}</script>
+</head>
+<body>
+<script>
+/* Open every page at the top unless a #section was requested */
+(function(){try{history.scrollRestoration='manual'}catch(e){}
+ if(location.hash)return;var moved=false;
+ function top(){if(!moved)window.scrollTo({top:0,left:0,behavior:'instant'})}
+ ['wheel','touchstart','keydown','pointerdown'].forEach(function(t){addEventListener(t,function(){moved=true},{once:true,passive:true})});
+ top();addEventListener('DOMContentLoaded',top);addEventListener('load',function(){top();setTimeout(top,120);setTimeout(top,400)});addEventListener('pageshow',top);})();
+</script>
+<a class="skip" href="#main">Skip to content</a>
+<script src="/promo.js"></script>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#features">Product</a><a href="/auto-dialer">Auto Dialer</a><a href="/help/collections/messaging">SMS</a><a href="/ai-agent">AI Agent</a><a href="/pricing">Pricing</a><a href="/help">Help</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-login" href="https://app.callforges.com/login">Log In</a>
+      <a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup"><span class="lg">Start Free Trial</span><span class="sm">Try Free</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="#0b0d12" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="help-main">
+<nav class="help-crumbs" aria-label="Breadcrumb"><ol><li><a href="/blog">Blog</a></li><li aria-current="page">Call scoring rules: score the right calls automatically</li></ol></nav>
+<article class="article">
+<p class="post-topic"><a href="/blog/topics/dialers-and-calling">Dialers and calling</a></p>
+<h1>Call scoring rules: score the right calls automatically</h1>
+<p class="lead">A call scoring rule tells the AI which calls to fill a scorecard in on, so your sales team's outbound calls get BANT, your support line gets the support scorecard, and nobody fills in forms by hand. In CallForges, a rule is a scorecard plus conditions: phone numbers, teams, users, direction, call type, dispositions and call length. Without a rule, the AI fills in no scorecard at all. For a single call, you can still add a scorecard yourself or let the AI draft one, then check it.</p>
+<p class="byline"><img src="/callforge-mark.png" alt="" width="28" height="28">CallForges team · 11 December 2026</p>
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A call must meet every condition in a rule, and any one of the values inside each condition.</li>
+  <li>Rules apply to calls scored from the moment you save them, never to past calls.</li>
+  <li>For a one-off review, Analyze drafts a scorecard from the call and you check it before you submit.</li>
+</ul></div>
+<nav class="toc" aria-label="In this post"><strong>In this post</strong><ol><li><a href="#why-rules">Why use rules instead of scoring by hand</a></li><li><a href="#conditions">How conditions work</a></li><li><a href="#which-calls">Which calls a rule can fill in</a></li><li><a href="#by-hand">Filling in a scorecard on one call</a></li><li><a href="#callforges">Set up a rule in CallForges</a></li><li><a href="#faq">Questions about call scoring rules</a></li></ol></nav>
+<h2 id="why-rules">Why use rules instead of scoring by hand</h2>
+<p>Picture a team of eight: five reps making outbound calls from a power dialer campaign, three people on the inbound support line. A manager who wants a BANT scorecard on every outbound call longer than two minutes would need to open each one, pick the scorecard and answer it. With a rule, she sets that once and the AI fills it in on every call that matches.</p>
+<p>Rules also keep the scorecards honest. A MEDDIC scorecard on a 90-second voicemail callback produces a page of "not applicable". A rule that only runs on calls over two minutes, or only on calls with a "Demo booked" outcome, puts the right questions on the right calls.</p>
+
+<h2 id="conditions">How conditions work</h2>
+<p>A rule has a name, one scorecard and up to seven conditions. Leave a condition empty and it matches every call.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Condition</th><th>What it matches</th></tr></thead>
+  <tbody>
+    <tr><td>Phone numbers</td><td>The number the call was made on or came in to</td></tr>
+    <tr><td>Teams</td><td>Calls by members of the team, as it is now</td></tr>
+    <tr><td>Users</td><td>The person who placed an outbound call, or answered an inbound one</td></tr>
+    <tr><td>Direction</td><td>Inbound or outbound</td></tr>
+    <tr><td>Call type</td><td>Manual, power dialer or parallel dialer calls (an inbound call has no call type, so it won't match)</td></tr>
+    <tr><td>Dispositions</td><td>The outcome set on the call, such as "Demo booked"</td></tr>
+    <tr><td>Call length</td><td>Talk time, from 0 to 240 minutes</td></tr>
+  </tbody>
+</table></div>
+<p>Conditions combine with AND; values inside a condition combine with OR. "Teams: Sales" plus "Direction: Outbound" plus "Users: Anna, Ben" means outbound calls by Anna or Ben, who must also be on the Sales team.</p>
+<p>Every rule a call matches applies. If two rules pick different scorecards for the same call, it gets both. If two rules pick the same scorecard, it's filled in once.</p>
+<p>A rule with a Dispositions condition waits for the outcome. The rep usually sets it in the post-call form; if none is set within 15 minutes of the transcript finishing, the rule checks the call without one, and a call with no outcome doesn't match a Dispositions condition.</p>
+
+<h2 id="which-calls">Which calls a rule can fill in</h2>
+<p>Rules only run on calls that get scored: a call a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words, while call scoring is on. A rule set to "any call length" still won't fill a scorecard on a 40-second call. The reasons a call gets no score are listed in <a href="/blog/ai-call-scoring">What is AI call scoring?</a></p>
+<p>A new or changed rule applies to calls scored from then on. Past calls keep what they had, so if you change a rule on Friday, Monday's numbers are the first full day under the new one.</p>
+
+<h2 id="by-hand">Filling in a scorecard on one call</h2>
+<p>Rules handle the volume. For a single call, such as a call a rep asks you to review or a deal you're about to forecast, fill one in on the call itself. You have two choices:</p>
+<ul>
+  <li><strong>Fill it in yourself.</strong> Pick the scorecard, give an overall rating, and answer each question, with a comment if you like.</li>
+  <li><strong>Let the AI draft it.</strong> The AI reads the transcript and answers each question with one sentence from the call behind it. You check it, change anything, and submit. Nothing is saved until you do.</li>
+</ul>
+<p>Several people can fill in scorecards on the same call, which helps when a team lead and a rep each score a call and compare. A scorecard the AI filled in through a rule can't be edited; fill in your own from it instead.</p>
+
+<h2 id="callforges">Set up a rule in CallForges</h2>
+<p>CallForges is our product. Owners and admins manage rules, and you'll need a scorecard first (see <a href="/blog/sales-call-scorecard-templates">sales call scorecard templates</a>).</p>
+<ol>
+  <li>Open <strong>Settings → Call scoring</strong>, the <strong>Rules</strong> tab, and click <strong>New rule</strong>. From a scorecard, its <strong>Add rule</strong> link opens the same panel with that scorecard chosen.</li>
+  <li>Give it a <strong>Rule name</strong> (up to 35 characters) and pick the <strong>Scorecard</strong>.</li>
+  <li>Under <strong>Which calls</strong>, set the conditions you need: <strong>Phone numbers</strong>, <strong>Teams</strong>, <strong>Users</strong>, <strong>Direction</strong>, <strong>Call type</strong>, <strong>Dispositions</strong> and <strong>Call length</strong>. <strong>Clear all</strong> empties them.</li>
+  <li>Click <strong>Save</strong>. The rule appears with an on and off switch, and the <strong>Applies to</strong> column sums it up, such as "Outbound · Sales team · over 2 min". The three dots open <strong>Edit</strong> and <strong>Delete</strong>.</li>
+</ol>
+<p>A workspace keeps up to 50 rules. To score one call by hand, open it, go to the <strong>Insights</strong> tab and click <strong>Add scorecard</strong>. Pick the scorecard, then fill it in or click <strong>Analyze call</strong> for a draft marked "Filled by AI. Check and change anything before you submit." and click <strong>Submit</strong>. Analyze needs permission to listen to recordings, and runs up to 5 times an hour per call and 100 times an hour per workspace.</p>
+<p>Results show on each call and in Call History's <strong>Team calls</strong>, where the <strong>Scorecard rating</strong> column averages the overall ratings of the call's scorecards. Call scoring is in the free trial and on the Business and Scale plans, not on Starter, and is billed per scored call from credits. See <a href="/pricing">pricing</a>.</p>
+
+<h2 id="faq">Questions about call scoring rules</h2>
+<h3>How do I score calls automatically?</h3>
+<p>Turn on call scoring, create a scorecard, then add a rule that picks the calls. The AI fills the scorecard in on every scored call the rule matches.</p>
+<h3>Can I score only one team's calls?</h3>
+<p>Yes. Set the Teams condition to that team. Add Direction or Call length if you only want, say, their outbound calls over two minutes.</p>
+<h3>Will a new rule score my past calls?</h3>
+<p>No. Rules apply to calls scored after you save them.</p>
+<h3>Can the AI fill in a scorecard on a single call?</h3>
+<p>Yes. On the call, add a scorecard and click Analyze call. The AI drafts the answers, and you check them before you submit.</p>
+<h3>Why didn't my rule fill in a scorecard?</h3>
+<p>Usually the call wasn't scored (too short, not English, or handled by an AI agent), it missed one of the conditions, or it was scored before the rule was saved.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Call scoring, scorecards and rules are included in the trial.</p>
+
+<p>Read next: <a href="/blog/ai-call-scoring">What is AI call scoring? How calls get a score and coaching</a>, <a href="/blog/sales-call-scorecard-templates">Sales call scorecard templates: SPICED, BANT, MEDDIC and nine more</a> and <a href="/blog/business-call-recording">Business call recording: how it works and what to keep</a>.</p>
+</article>
+<section class="related" aria-labelledby="related-h"><h2 id="related-h">More from the blog</h2><ul><li><a href="/blog/sales-call-scorecard-templates">Sales call scorecard templates: SPICED, BANT, MEDDIC and nine more<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li><li><a href="/blog/ai-call-scoring">What is AI call scoring? How calls get a score and coaching<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li><li><a href="/blog/dialer-silence-hang-ups">Dead air calls: why prospects hang up on dialer calls<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li></ul></section>
+<div class="stillhelp"><p><strong>Try CallForges free for 14 days</strong>A free local number, 50 inbound and 50 outbound minutes. No card required to start.</p><a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup">Start Free Trial</a></div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a><p style="color:var(--muted);margin-top:12px;max-width:34ch;font-size:.93rem">Dialer, auto dialer and AI voice agent for teams calling the US, UK and Australia.</p></div>
+      <div><h4>Product</h4><ul><li><a href="/#features">Numbers</a></li><li><a href="/auto-dialer">Auto Dialer</a></li><li><a href="/parallel-dialer">Parallel Dialer</a></li><li><a href="/power-dialer">Power Dialer</a></li><li><a href="/#features">AI Notes</a></li><li><a href="/ai-agent">AI Voice Agent</a></li><li><a href="/#features">Routing</a></li><li><a href="/integrations">Integrations</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="/pricing">Pricing</a></li><li><a href="/compare">Compare</a></li><li><a href="/pricing#rates">Rates</a></li><li><a href="/fair-usage">Fair Usage</a></li><li><a href="/help">Help Center</a></li><li><a href="/blog">Blog</a></li><li><a href="/glossary">Glossary</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/contact">Contact</a></li><li><a href="https://status.callforges.com" target="_blank" rel="noopener">Status</a></li><li><a href="/reliability">Reliability</a></li><li><a href="https://app.callforges.com/login">Log In</a></li><li><a href="https://app.callforges.com/signup">Start Free Trial</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/fair-usage">Fair Usage Policy</a></li></ul></div>
+      <div><h4>For AI agents</h4><ul><li><a href="/mcp" target="_blank" rel="noopener">MCP: what you can do</a></li><li><a href="/for-agents" target="_blank" rel="noopener">Connect AI tools</a></li><li><a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a></li><li><a href="/llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a></li><li><a href="/sitemap.xml" target="_blank" rel="noopener">Sitemap</a></li><li><a href="/robots.txt" target="_blank" rel="noopener">robots.txt</a></li></ul></div>
+    </div>
+    <div class="foot-note"><span>© 2026 CallForges</span></div>
+  </div>
+</footer>
+<script>
+(function(){var n=document.getElementById('nav'),b=document.getElementById('menuBtn');document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();
+</script>
+</body>
+</html>

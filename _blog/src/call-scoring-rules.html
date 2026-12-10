@@ -1,0 +1,75 @@
+<!--
+title: Call scoring rules: score the right calls automatically
+desc: Scorecard rules pick which calls the AI fills a scorecard in on, by team, user, number, direction or length. How to set them, plus scoring a call by hand.
+date: 2026-12-11
+kicker: Call scoring
+category: Calling
+-->
+<p class="lead">A call scoring rule tells the AI which calls to fill a scorecard in on, so your sales team's outbound calls get BANT, your support line gets the support scorecard, and nobody fills in forms by hand. In CallForges, a rule is a scorecard plus conditions: phone numbers, teams, users, direction, call type, dispositions and call length. Without a rule, the AI fills in no scorecard at all. For a single call, you can still add a scorecard yourself or let the AI draft one, then check it.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A call must meet every condition in a rule, and any one of the values inside each condition.</li>
+  <li>Rules apply to calls scored from the moment you save them, never to past calls.</li>
+  <li>For a one-off review, Analyze drafts a scorecard from the call and you check it before you submit.</li>
+</ul></div>
+
+<h2 id="why-rules">Why use rules instead of scoring by hand</h2>
+<p>Picture a team of eight: five reps making outbound calls from a power dialer campaign, three people on the inbound support line. A manager who wants a BANT scorecard on every outbound call longer than two minutes would need to open each one, pick the scorecard and answer it. With a rule, she sets that once and the AI fills it in on every call that matches.</p>
+<p>Rules also keep the scorecards honest. A MEDDIC scorecard on a 90-second voicemail callback produces a page of "not applicable". A rule that only runs on calls over two minutes, or only on calls with a "Demo booked" outcome, puts the right questions on the right calls.</p>
+
+<h2 id="conditions">How conditions work</h2>
+<p>A rule has a name, one scorecard and up to seven conditions. Leave a condition empty and it matches every call.</p>
+<table>
+  <thead><tr><th>Condition</th><th>What it matches</th></tr></thead>
+  <tbody>
+    <tr><td>Phone numbers</td><td>The number the call was made on or came in to</td></tr>
+    <tr><td>Teams</td><td>Calls by members of the team, as it is now</td></tr>
+    <tr><td>Users</td><td>The person who placed an outbound call, or answered an inbound one</td></tr>
+    <tr><td>Direction</td><td>Inbound or outbound</td></tr>
+    <tr><td>Call type</td><td>Manual, power dialer or parallel dialer calls (an inbound call has no call type, so it won't match)</td></tr>
+    <tr><td>Dispositions</td><td>The outcome set on the call, such as "Demo booked"</td></tr>
+    <tr><td>Call length</td><td>Talk time, from 0 to 240 minutes</td></tr>
+  </tbody>
+</table>
+<p>Conditions combine with AND; values inside a condition combine with OR. "Teams: Sales" plus "Direction: Outbound" plus "Users: Anna, Ben" means outbound calls by Anna or Ben, who must also be on the Sales team.</p>
+<p>Every rule a call matches applies. If two rules pick different scorecards for the same call, it gets both. If two rules pick the same scorecard, it's filled in once.</p>
+<p>A rule with a Dispositions condition waits for the outcome. The rep usually sets it in the post-call form; if none is set within 15 minutes of the transcript finishing, the rule checks the call without one, and a call with no outcome doesn't match a Dispositions condition.</p>
+
+<h2 id="which-calls">Which calls a rule can fill in</h2>
+<p>Rules only run on calls that get scored: a call a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words, while call scoring is on. A rule set to "any call length" still won't fill a scorecard on a 40-second call. The reasons a call gets no score are listed in <a href="/blog/ai-call-scoring">What is AI call scoring?</a></p>
+<p>A new or changed rule applies to calls scored from then on. Past calls keep what they had, so if you change a rule on Friday, Monday's numbers are the first full day under the new one.</p>
+
+<h2 id="by-hand">Filling in a scorecard on one call</h2>
+<p>Rules handle the volume. For a single call, such as a call a rep asks you to review or a deal you're about to forecast, fill one in on the call itself. You have two choices:</p>
+<ul>
+  <li><strong>Fill it in yourself.</strong> Pick the scorecard, give an overall rating, and answer each question, with a comment if you like.</li>
+  <li><strong>Let the AI draft it.</strong> The AI reads the transcript and answers each question with one sentence from the call behind it. You check it, change anything, and submit. Nothing is saved until you do.</li>
+</ul>
+<p>Several people can fill in scorecards on the same call, which helps when a team lead and a rep each score a call and compare. A scorecard the AI filled in through a rule can't be edited; fill in your own from it instead.</p>
+
+<h2 id="callforges">Set up a rule in CallForges</h2>
+<p>CallForges is our product. Owners and admins manage rules, and you'll need a scorecard first (see <a href="/blog/sales-call-scorecard-templates">sales call scorecard templates</a>).</p>
+<ol>
+  <li>Open <strong>Settings → Call scoring</strong>, the <strong>Rules</strong> tab, and click <strong>New rule</strong>. From a scorecard, its <strong>Add rule</strong> link opens the same panel with that scorecard chosen.</li>
+  <li>Give it a <strong>Rule name</strong> (up to 35 characters) and pick the <strong>Scorecard</strong>.</li>
+  <li>Under <strong>Which calls</strong>, set the conditions you need: <strong>Phone numbers</strong>, <strong>Teams</strong>, <strong>Users</strong>, <strong>Direction</strong>, <strong>Call type</strong>, <strong>Dispositions</strong> and <strong>Call length</strong>. <strong>Clear all</strong> empties them.</li>
+  <li>Click <strong>Save</strong>. The rule appears with an on and off switch, and the <strong>Applies to</strong> column sums it up, such as "Outbound · Sales team · over 2 min". The three dots open <strong>Edit</strong> and <strong>Delete</strong>.</li>
+</ol>
+<p>A workspace keeps up to 50 rules. To score one call by hand, open it, go to the <strong>Insights</strong> tab and click <strong>Add scorecard</strong>. Pick the scorecard, then fill it in or click <strong>Analyze call</strong> for a draft marked "Filled by AI. Check and change anything before you submit." and click <strong>Submit</strong>. Analyze needs permission to listen to recordings, and runs up to 5 times an hour per call and 100 times an hour per workspace.</p>
+<p>Results show on each call and in Call History's <strong>Team calls</strong>, where the <strong>Scorecard rating</strong> column averages the overall ratings of the call's scorecards. Call scoring is in the free trial and on the Business and Scale plans, not on Starter, and is billed per scored call from credits. See <a href="/pricing">pricing</a>.</p>
+
+<h2 id="faq">Questions about call scoring rules</h2>
+<h3>How do I score calls automatically?</h3>
+<p>Turn on call scoring, create a scorecard, then add a rule that picks the calls. The AI fills the scorecard in on every scored call the rule matches.</p>
+<h3>Can I score only one team's calls?</h3>
+<p>Yes. Set the Teams condition to that team. Add Direction or Call length if you only want, say, their outbound calls over two minutes.</p>
+<h3>Will a new rule score my past calls?</h3>
+<p>No. Rules apply to calls scored after you save them.</p>
+<h3>Can the AI fill in a scorecard on a single call?</h3>
+<p>Yes. On the call, add a scorecard and click Analyze call. The AI drafts the answers, and you check them before you submit.</p>
+<h3>Why didn't my rule fill in a scorecard?</h3>
+<p>Usually the call wasn't scored (too short, not English, or handled by an AI agent), it missed one of the conditions, or it was scored before the rule was saved.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Call scoring, scorecards and rules are included in the trial.</p>
+
+<p>Read next: <a href="/blog/ai-call-scoring">What is AI call scoring? How calls get a score and coaching</a>, <a href="/blog/sales-call-scorecard-templates">Sales call scorecard templates: SPICED, BANT, MEDDIC and nine more</a> and <a href="/blog/business-call-recording">Business call recording: how it works and what to keep</a>.</p>
