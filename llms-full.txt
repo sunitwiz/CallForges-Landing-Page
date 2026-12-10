@@ -438,6 +438,8 @@ URL: https://callforges.com/call-routing
 
 Call routing is the set of rules that decides where an incoming call goes: who rings, in what order, at what hours, and what happens when nobody answers. In CallForges you build those rules as a workflow, with business hours, holidays, a phone menu, ring orders for users and teams, a queue, voicemail and an AI agent, and put any of your numbers on it.
 
+A published workflow: business hours, a phone menu, who rings and voicemail.
+
 ## At a glance
 
 Where | Workflows in the sidebar. One workflow can serve many numbers, and each number runs one workflow.
@@ -490,13 +492,13 @@ Save draft keeps your edits, and a draft never takes calls. Publish makes it liv
 
 ## How it works
 
-- Open Workflows, click New workflow, pick a template and click Use template.
+- Open Workflows, click New workflow, pick a template and click Use template. Starting from the Single-level IVR menu template.
 
-- Add and set up steps: hours, a menu, who rings, and what happens when nobody answers.
+- Click + under a step to add the next one, and click a step to set it up on the right: hours, a menu, who rings, and what happens when nobody answers. An IVR menu step: a key for each team and the message callers hear.
 
-- Click Publish, and fix anything Can’t publish yet lists.
+- Click Publish, and fix anything Can’t publish yet lists. Publish makes the workflow live.
 
-- Click Numbers, pick the numbers that should run it and click Save numbers. You can also change a number's workflow from the number itself, under Call routing.
+- Click Numbers, pick the numbers that should run it and click Save numbers. You can also change a number's workflow from the number itself, under Call routing. Putting two numbers on the workflow. Or change a number’s workflow from the number itself.
 
 ## Questions
 
@@ -654,6 +656,8 @@ URL: https://callforges.com/phone-numbers
 
 A business phone number is a number your team calls and texts from, apart from anyone's personal phone, so customers reach whoever is working. CallForges gives every user one free local number in the US, UK, Canada or Australia, sells local, mobile and toll-free numbers in 56 countries and territories, ports the numbers you already have, and registers your US numbers with the carriers for caller ID name and SHAKEN/STIR.
 
+Every number in the workspace, what it can do and who shares it.
+
 ## At a glance
 
 Free number | One local number per user, in the US, UK, Canada or Australia.
@@ -684,6 +688,8 @@ Some countries need to know who will use a number before it can be sold. Confirm
 
 Click Port number to move a number from your current provider. For US local numbers, a five-step wizard asks for your provider, a recent invoice, the numbers with their port-out PINs, and the account details exactly as the invoice shows them. The authorized representative signs by e-mail, and the Porting tab tracks each request: Submitted, Waiting for signature, In progress, Port date set and Completed. Other countries and US toll-free numbers go to our porting team on request. Keep your current service until the port completes.
 
+Porting a US local number starts with the fee, the timeline and what you need.
+
 ## Be trusted when you call US phones
 
 The Compliance center holds the carrier registrations. None of them is needed to make calls; they change how your calls are trusted and shown.
@@ -704,13 +710,13 @@ Each number has its own recording and transcript switches, its own call routing 
 
 ## How it works
 
-- In Phone Numbers, click Add Number, or Port number to bring your own.
+- In Phone Numbers, click Add Number, or Port number to bring your own. Add Number buys a new number; Port number brings one you have.
 
-- Pick the country, type and digits, then click Save & Next.
+- Pick the Country and the Number type, keep the Suggested number or choose a different one, then click Save & Next. Picking the country, the type and a number.
 
-- Name the number, choose its owner and who shares it, and click Confirm & Purchase.
+- Give it a Friendly name, choose its Owner and who shares it, and click Confirm & Purchase. Naming the number and choosing who owns and shares it.
 
-- For US numbers, submit your Business profile in the Compliance center, then register a caller ID name and phone number reputation.
+- For US numbers, submit your Business profile in the Compliance center, then register a caller ID name, and click Register numbers under Phone number reputation. Registering numbers for phone number reputation.
 
 ## Questions
 
@@ -984,6 +990,8 @@ URL: https://callforges.com/call-analytics
 
 Call analytics turns your team's calls into numbers you can act on: how many calls were made and answered, how long people talked, and which callers were missed. CallForges shows them on a Dashboard with Overview, Outbound, Inbound and Team tabs, shows the floor as it happens on Live and a TV wallboard, and e-mails the owner a weekly digest.
 
+The Dashboard: how your team's calls went, with the week before beside each count.
+
 ## At a glance
 
 Dashboard tabs | Overview, Analytics, Outbound, Inbound, Team, Messaging and Voice agents.
@@ -1014,9 +1022,13 @@ The Inbound tab shows Service level, the share of incoming calls answered within
 
 The Team tab ranks every user by today's goal, total calls, dials, answer rate, conversations, talk time, average handle time, available time, positive outcomes, incoming answered and missed, and days on goal, with Export CSV. Each user gets My day on Overview: their dials and conversations against today's goal, missed calls still to call back, and their best hour to call.
 
+The Team tab and its leaderboard.
+
 ## Live and the TV wallboard
 
 Live shows each user as On a call, Available, Wrap-up, Away or Offline, with a timer, and lists callers waiting in a queue with their place in line. It is for owners, admins and anyone whose role is given live monitoring. Open wallboard opens Today on the floor in its own tab for a TV: dials, conversations, service level, the longest wait, and a race to today's goal. It shows users' names and counts only, never a contact's name or number, and it never rings.
+
+The wallboard, made to be read from across the room.
 
 ## Goals, service level and the weekly digest
 
@@ -1024,13 +1036,13 @@ In Settings → Analytics, owners and admins set the service level (answer withi
 
 ## How it works
 
-- Open Dashboard and pick a date range. Every call your team makes or takes is already counted.
+- Open Dashboard, click Last 7 days and pick another range, or choose your own dates. Every call your team makes or takes is already counted. Picking the range the Dashboard counts.
 
-- Set your service level and daily goals in Settings → Analytics.
+- In Settings → Analytics, set the Service level and Daily goals, then click Save. The service level and the daily goals.
 
-- On Live, click Open wallboard and put the tab on a TV.
+- On Live, click Open wallboard and put the tab on a TV. Live, with Open wallboard at the top right.
 
-- Click any count to open those calls in Call History, with their recordings and transcripts.
+- Click any count to open those calls in Call History, with their recordings and transcripts. Each count opens those calls in Call History.
 
 ## Questions
 
