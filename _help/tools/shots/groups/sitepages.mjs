@@ -42,6 +42,16 @@ async function onContactPage(a, page, ms = 30000) {
   throw new Error('the contact page never opened')
 }
 
+// The session bar's counts refresh on the campaign's 8 s poll; wait until they include the answered call.
+async function barCountsTheCall(a, page, ms = 20000) {
+  const t0 = Date.now()
+  while (Date.now() - t0 < ms) {
+    if (await page.evaluate(() => /\b[1-9]\d* connected/.test(document.querySelector('[data-testid=session-top-bar]')?.innerText || ''))) return
+    await a.sleep(250)
+  }
+  throw new Error('the session bar never counted the call')
+}
+
 async function box(page, { l, t, r, b }) {
   const missing = await page.evaluate((all) => all.map((s, i) => (window.__find(s) ? '' : 'ltrb'[i])).join(''), [l, t, r, b])
   if (missing) throw new Error('box edge not found: ' + missing)
@@ -67,9 +77,9 @@ const FORMS = [
     await a.nav('/campaigns/new', 1500)
     await waitFor(a, page, 'Dialer Type')
     await a.shot(a.out('power-dialer-setup'), {
-      crop: { label: 'Dialer Type', self: true }, extra: [{ label: 'Cooldown duration between two calls' }],
+      crop: { label: 'Dialer Type', self: true }, extra: [{ label: 'Cooldown duration between two calls' }], padT: 6,
       marks: [
-        { n: 1, spec: { t: 'Power Dialer', starts: true } },
+        { n: 1, spec: [{ label: 'Dialer Type', self: true, textRect: true }, { t: 'Power Dialer', starts: true }] },
         { n: 2, spec: { label: 'Call Via' } },
         { n: 3, spec: { label: 'Cooldown duration between two calls' } },
       ],
@@ -80,9 +90,9 @@ const FORMS = [
     await waitFor(a, page, 'Dialer Type')
     await pickList(a, 'Renewals Due')
     await a.shot(a.out('power-dialer-audience'), {
-      crop: { label: 'Audience', self: true }, extra: ['Create Campaign'],
+      crop: { label: 'Audience', self: true }, extra: ['Create Campaign'], padT: 4,
       marks: [
-        { n: 1, spec: [{ t: 'Select a list', starts: true }, { t: 'Upload leads', starts: true }] },
+        { n: 1, spec: [{ label: 'Audience', self: true }, { t: 'Select a list', starts: true }, { t: 'Upload leads', starts: true }] },
         { n: 2, spec: [{ label: 'Active Days' }, { label: 'Start Time' }, { label: 'End Time' }], gap: 4 },
         { n: 3, spec: 'Create Campaign' },
       ],
@@ -114,10 +124,10 @@ const TALL_FORM = [
     await page.evaluate(() => window.scrollBy(0, window.__find({ label: 'Call Via', self: true }).getBoundingClientRect().top - 34))
     await a.sleep(400)
     await a.shot(a.out('parallel-dialer-audience'), {
-      crop: { label: 'Call Via', self: true }, extra: ['Create Campaign'], scrollTo: false,
+      crop: { label: 'Call Via', self: true }, extra: ['Create Campaign'], scrollTo: false, padT: 4,
       marks: [
         { n: 1, spec: { label: 'Call Via' } },
-        { n: 2, spec: [{ t: 'Select a list', starts: true }, { t: 'Upload leads', starts: true }] },
+        { n: 2, spec: [{ label: 'Audience', self: true }, { t: 'Select a list', starts: true }, { t: 'Upload leads', starts: true }] },
         { n: 3, spec: 'Create Campaign' },
       ],
     })
@@ -135,13 +145,14 @@ const POWER = [
     await a.dialClick('Start Campaign', 600)
     await widgetSays(a, page, 'Connected')
     await onContactPage(a, page)
-    await a.sleep(1500)
+    await barCountsTheCall(a, page)
+    await a.sleep(800)
     await box(page, { l: BAR, t: BAR, r: BAR, b: WIDGET })
     await a.shot(a.out('power-dialer-hero'), { crop: BOX, scrollTo: false, pad: 0, padB: 16, maxCss: 1200 })
   } },
   { name: 'power-dialer-call', async run(a, page) {
     await a.shot(a.out('power-dialer-call'), {
-      crop: WIDGET, scrollTo: false, pad: 8, minCssW: 0,
+      crop: WIDGET, scrollTo: false, pad: 8, padT: 0, minCssW: 0,
       marks: [{ n: 1, spec: { t: 'Connected', has: true, sel: 'span,div,p', within: WIDGET }, gap: 2 }],
     })
   } },
@@ -175,7 +186,7 @@ const PARALLEL = [
   } },
   { name: 'parallel-dialer-round', async run(a, page) {
     await a.shot(a.out('parallel-dialer-round'), {
-      crop: STRIP, extra: [{ t: 'leads remaining', has: true, sel: 'p,div,span' }], scrollTo: false, padB: 2,
+      crop: STRIP, extra: [{ t: 'leads remaining', has: true, sel: 'p,div,span' }], scrollTo: false, padT: 10, padB: 2,
       marks: [
         { n: 1, spec: { t: '/3 lines', has: true, sel: 'span,div,button,p', minW: 90 } },
         { n: 2, spec: [{ t: 'Active batch', sel: 'h2,h3,h4,div,span,p' }, { t: 'leads remaining', has: true, sel: 'p,div,span' }] },
@@ -190,13 +201,14 @@ const PARALLEL_CALL = [
     await a.dialClick('Start Campaign', 600)
     await widgetSays(a, page, 'Connected', 40000)
     await onContactPage(a, page)
-    await a.sleep(1500)
+    await barCountsTheCall(a, page)
+    await a.sleep(800)
     await box(page, { l: BAR, t: BAR, r: BAR, b: WIDGET })
     await a.shot(a.out('parallel-dialer-connect'), {
       crop: BOX, scrollTo: false, pad: 0, padB: 16, maxCss: 1200,
       marks: [
         { n: 1, spec: { t: 'Log a call', sel: 'button', minW: 280 } },
-        { n: 2, spec: { t: 'Connected', has: true, sel: 'span,div,p', within: WIDGET }, gap: 2 },
+        { n: 2, spec: [{ t: 'DB', sel: 'div,span', within: WIDGET }, { t: 'Connected', has: true, sel: 'span,div,p', within: WIDGET, up: 1 }], gap: 4 },
       ],
     })
   } },

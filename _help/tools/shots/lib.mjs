@@ -225,7 +225,7 @@ export function api(page, guard) {
       await e.evaluate((x, b) => x.scrollIntoView({ block: b }), block)
       await sleep(wait)
     },
-    async shot(file, { marks = [], crop, pad = 18, padB, extra = [], maxCss = 800, scrollTo, minCssW = 600, leftOf }) {
+    async shot(file, { marks = [], crop, pad = 18, padT, padB, extra = [], maxCss = 800, scrollTo, minCssW = 600, leftOf }) {
       if (guard.armedAborts.length) throw new Error('GUARD: requests to other hosts after call/start: ' + guard.armedAborts.join(', '))
       await page.evaluate(() => document.getElementById('__marks')?.remove())
       const ms = []
@@ -259,7 +259,7 @@ export function api(page, guard) {
       for (const s of extra) rects.push(await self.rect(s))
       for (const m of ms) rects.push({ x: m.x - 22, y: m.y - 22, w: m.w + 36, h: m.h + 36 })
       let x0 = Math.min(...rects.map((r) => r.x)) - pad
-      let y0 = Math.min(...rects.map((r) => r.y)) - pad
+      let y0 = Math.min(...rects.map((r) => r.y)) - (padT ?? pad)
       let x1 = Math.max(...rects.map((r) => r.x + r.w)) + pad
       let y1 = Math.max(...rects.map((r) => r.y + r.h)) + (padB ?? pad)
       const vp = page.viewport()
