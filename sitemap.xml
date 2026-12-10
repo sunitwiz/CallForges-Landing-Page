@@ -33,6 +33,7 @@
   <url><loc>https://callforges.com/help/collections/phone-numbers</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/messaging</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/recordings-transcripts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/call-scoring</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/analytics</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
@@ -69,6 +70,16 @@
   <url><loc>https://callforges.com/help/articles/put-an-ai-agent-on-a-number</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/ai-agent-calls-and-summaries</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/ai-agent-minutes-and-billing</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/turn-on-call-recording</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/turn-on-transcripts-and-ai-summaries</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/record-campaign-calls</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/pause-or-start-recording-during-a-call</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/listen-to-a-recording-and-read-its-transcript</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/generate-a-transcript-for-a-call</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/read-a-call-ai-summary</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/share-or-download-a-recording</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/why-a-call-has-no-recording-or-transcript</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/recording-and-transcription-price</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/turn-on-call-scoring</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/how-a-call-is-scored</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/read-a-call-score-and-coaching</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>

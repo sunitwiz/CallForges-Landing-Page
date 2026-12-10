@@ -836,6 +836,8 @@ US federal law lets you record a call you are on, but some states, such as Calif
 
 - After a call, find it in Call History by the contact's name and open it to play it, read and search the transcript, and read the summary. Finding a call in Call History by the contact’s name.
 
+Every step, with screenshots, is in the help center: Recordings and transcripts.
+
 ## Questions
 
 ### How do I record business phone calls?
@@ -5357,6 +5359,412 @@ Your first knowledge base is free on every paid plan. Each one after that is $10
 
 ---
 
+URL: https://callforges.com/help/articles/turn-on-call-recording
+
+# Turn on call recording for a phone number
+
+Call recording is set on each phone number. Turn on Call recording, and every call made from that number or to it is recorded from then on. A new number starts with recording off.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Turn on call recording
+
+- Open Phone Numbers and click the number.
+
+- Go to Recording & transcripts.
+
+- Turn on Call recording.
+
+- Click Save changes.
+
+A number's Recording & transcripts (1), Call recording (2) and Save changes (3).
+
+## What is recorded
+
+- Calls you make from the number, and calls that come in to it.
+
+- Voicemails are always recorded, whatever the switch says.
+
+- Campaign calls follow the campaign's own recording switch, not the number's. See Record campaign calls.
+
+Turning Call recording off also turns off Call transcription and summary for the number, because a transcript is made from the recording.
+
+## See which numbers record
+
+In Phone Numbers, the Recording column reads Recording · Transcript when a number records and transcribes, Recording when it only records, and Off when it does neither.
+
+## Telling people they are recorded
+
+CallForges records when the switch is on. Telling the other person, and getting their agreement where the law asks for it, is up to you. Some US states, such as California, and the EU and UK need everyone on the call to agree. Say it at the start of the call, or play a message to callers in your call routing.
+
+## Who can change it
+
+Only owners and admins can change a number's recording and transcripts. It needs Change dialer settings, which belongs to those two roles and can't be given to another role. Anyone else sees the settings read only.
+
+---
+
+URL: https://callforges.com/help/articles/turn-on-transcripts-and-ai-summaries
+
+# Turn on call transcripts and AI summaries
+
+Turn on Call transcription and summary on a phone number, and every recorded call on it gets a transcript once it ends, with an AI summary for English calls. It needs Call recording on.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Turn on transcripts and summaries
+
+- Open Phone Numbers, click the number and go to Recording & transcripts.
+
+- Turn on Call recording if it is off. See Turn on call recording for a phone number.
+
+- Turn on Call transcription and summary.
+
+- Read the note on recording and consent, tick I agree to the Terms and Conditions, and click I agree, turn on. Your acceptance is saved with your name and the date.
+
+- Click Save changes.
+
+I agree to the Terms and Conditions (1) and I agree, turn on (2).
+
+## Choose the transcription language
+
+- In Transcription language, pick the language spoken on the number's calls: Multilingual (auto), English (US, UK, Australia, New Zealand or India), Hindi, Spanish, French, German, Portuguese, Italian, Dutch, Japanese or Russian.
+
+- Click Save changes.
+
+Multilingual handles calls that mix languages. AI summaries are written for English calls.
+
+Call transcription and summary (1), the Transcription language list (2) and Save changes (3).
+
+## What you get
+
+- A transcript usually arrives within a minute of the call ending. On a call between two people, each side is on its own channel, so the transcript shows who said what.
+
+- An AI summary follows a moment later on English calls. See Read a call's AI summary.
+
+- Transcription covers every recorded call on the number, campaign calls and voicemails included.
+
+## Split speakers on transfer and conference calls
+
+A call with a transfer or more than two people is transcribed as one conversation. Turn on Split speakers on the number, tick I agree to the Terms and Conditions in its note and click I agree, turn on, to split those transcripts into Speaker 1, Speaker 2 and so on. It is never applied to calls with a number in Illinois, Texas or Washington, because of those states' biometric privacy laws. Split speakers is on every paid plan and not in the free trial.
+
+---
+
+URL: https://callforges.com/help/articles/record-campaign-calls
+
+# Record power and parallel dialer campaign calls
+
+A dialer campaign has its own recording switch, so its calls are recorded the same way whichever number they go out from. A new campaign starts with it set the way its calling number records.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Record a new campaign's calls
+
+- Open Campaigns and click Create campaign.
+
+- In Call Via, pick the number to call from. Enable default call recording for all calls in this campaign is ticked when that number has Call recording on, and unticked when it doesn't.
+
+- Tick or untick it to choose for this campaign. Your choice stays, even if you pick another number after.
+
+- Click Create Campaign.
+
+Enable default call recording for all calls in this campaign (1).
+
+## Change it on a campaign
+
+- Open the campaign and click Settings.
+
+- In Dialing behavior, turn Record calls on or off.
+
+- Click Save changes.
+
+A completed or ended campaign's settings can't be changed.
+
+## How it works with the number
+
+- The campaign's switch decides whether its calls are recorded. The number's Call recording switch doesn't apply to them.
+
+- Transcripts follow the number: a recorded campaign call is transcribed when the number it went out from has Call transcription and summary on. See Turn on call transcripts and AI summaries.
+
+- During a call, the rep can still pause the recording. See Pause or start recording during a call.
+
+## Who can
+
+Creating and changing a campaign needs a role with Create and edit campaigns.
+
+---
+
+URL: https://callforges.com/help/articles/pause-or-start-recording-during-a-call
+
+# Pause or start recording during a call
+
+A call that records from the start connects with a red Recording badge. Press Record to pause it, for example while a customer reads out a card number, and press it again to resume the same recording.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Pause and resume a recording
+
+- On a recorded call, press Record. The badge turns grey and reads Recording paused.
+
+- Press Record again to resume. The badge turns red and reads Recording.
+
+Nothing said during a pause is recorded. There is no separate Stop: a paused recording closes when the call ends, as one file.
+
+Record (1) and the badge, here Recording paused (2).
+
+## Start recording a call that isn't recorded
+
+- On a call that is not recording, press Record.
+
+- The first time, your workspace confirms that the people you call are told they are recorded. An owner or admin clicks Confirm and record, and the recording starts.
+
+The confirmation is asked once and covers every call in the workspace. Anyone else reads "Only an owner or admin can confirm it. Ask one, then press Record again." Resuming a paused recording never asks.
+
+The one-time recording consent, and Confirm and record (1).
+
+## When Record can't be pressed
+
+- While the call is still ringing.
+
+- After a transfer has moved the call to someone else.
+
+Record shows for users whose role has Log outcome and notes.
+
+---
+
+URL: https://callforges.com/help/articles/listen-to-a-recording-and-read-its-transcript
+
+# Listen to a call recording and read its transcript
+
+Open a call from Call History. Its Info tab plays the recording and shows the transcript line by line, with who said what and when.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Play a recording and read the transcript
+
+- In Call History, click a call.
+
+- On the Info tab, click Play recording. It plays in the player at the bottom of the screen, so you can keep reading while you listen.
+
+- The Transcript card shows the conversation. Type in Search transcript to jump to a word, such as a price or a date.
+
+- While the recording plays, the line being spoken is lit. Auto-scroll: On keeps it in view; click it to scroll freely.
+
+Play recording (1) and Search transcript (2).
+
+## Find recorded calls
+
+- In Call History, the Recording & transcript column shows which calls you can play or read.
+
+- The Has recording and Has transcript filters narrow the list to those calls.
+
+- Search by the contact's name to find one call.
+
+## A call with a recording and no transcript
+
+Click Generate transcript on its Transcript card. See Generate a transcript for a recorded call.
+
+## Who can listen
+
+Playing a recording and reading its transcript need a role with Listen to recordings. You see your own calls, or everyone's with View everyone’s call logs.
+
+---
+
+URL: https://callforges.com/help/articles/generate-a-transcript-for-a-call
+
+# Generate a transcript for a recorded call
+
+A recorded call without a transcript offers Generate transcript on its Transcript card. It makes the transcript from the recording, with an AI summary for an English call, billed per minute of audio.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Generate a transcript
+
+- In Call History, open the call.
+
+- On its Transcript card, click Generate transcript.
+
+The card reads "Transcribing the recording. This usually takes under a minute." The transcript appears by itself when it is ready.
+
+A recorded call with no transcript, and Generate transcript (1).
+
+## When the number doesn't transcribe
+
+- If the call's number has Call transcription and summary off, a note asks Transcribe this call? It says the recording is sent for speech-to-text, and that telling people they were recorded is up to you.
+
+- Tick I agree to the Terms and Conditions and click I agree, transcribe. The note is asked on every such call.
+
+I agree to the Terms and Conditions (1) and I agree, transcribe (2).
+
+## When it isn't offered
+
+- The call has no recording: "No transcript. There is no recording to transcribe."
+
+- The recording was deleted: "No transcript. The recording was deleted."
+
+- The transcript failed: click Try again.
+
+## Who can
+
+A role with Request transcripts, on a call filed under you or, with View everyone’s call logs, on anyone's.
+
+---
+
+URL: https://callforges.com/help/articles/read-a-call-ai-summary
+
+# Read a call's AI summary
+
+Every transcribed English call gets a short AI summary, made from its transcript a moment after the transcript is ready. It is on the call's Insights tab.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read the summary
+
+- In Call History, open the call.
+
+- Open the Insights tab. The AI summary card shows the summary.
+
+The AI summary (1) on a call's Insights tab.
+
+## What the card can say instead
+
+- Summarizing…: the summary is being made. It appears by itself.
+
+- The transcript is being made. Its summary follows.
+
+- Summaries are available for English calls only.
+
+- This call was too short to summarize. The transcript has 50 words or fewer.
+
+- The summary could not be made. The transcript is not affected, and you are charged for the transcript only.
+
+- Transcription and summary are off for the number. Use Generate transcript on the call for this one, and turn on Call transcription and summary on the number for the calls after.
+
+- No summary for this call. The call has a transcript but no summary, for example one transcribed before summaries came with every transcript.
+
+## What it costs
+
+The summary is not charged on its own: its cost is inside the call's transcript charge, on every plan and in the free trial. There is no separate switch: Call transcription and summary turns on both.
+
+---
+
+URL: https://callforges.com/help/articles/share-or-download-a-recording
+
+# Share or download a call recording
+
+Recordings play only for people signed in to your workspace until you turn off Secured recording links. Then each call's recording can be shared as a link that works for 30 days, or downloaded.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Allow sharing and downloads
+
+- Open Settings → Call settings → Dialer settings.
+
+- Turn off Secured recording links.
+
+- Click Allow sharing.
+
+Allow sharing recordings?, and Allow sharing (1).
+
+## Share or download a recording
+
+- In Call History, open the call.
+
+- On its Recording card, click Share. The link is copied, and the message says the date it works until.
+
+- Or click Download to save the recording.
+
+Anyone with a shared link can listen without signing in, for 30 days.
+
+Share and Download (1) on a call's recording.
+
+## Stop every shared link
+
+Turn Secured recording links back on. Every link already shared stops working, and Share and Download are greyed on every call, with "Sharing and downloads are off while Secured recording links is on."
+
+## Who can
+
+- Only owners and admins can change Secured recording links, because it needs Change dialer settings. It is on by default.
+
+- A call's recording is shared by the user it is filed under, or by anyone with View everyone’s call logs.
+
+---
+
+URL: https://callforges.com/help/articles/why-a-call-has-no-recording-or-transcript
+
+# Why a call has no recording or transcript
+
+A call without a recording or a transcript says why on its Info tab. Most often the number's or the campaign's recording switch was off.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Why there is no recording
+
+- Recording is off for the number. Click Open number settings to turn on Call recording for the calls after.
+
+- Recording is off for this campaign. Click Open campaign settings to tick its recording switch.
+
+- The call never connected, so there was nothing to record.
+
+- Recording is on its way: the call ended moments ago, and the recording usually arrives within a minute.
+
+- The recording appears here once the call ends. The call is still going.
+
+- Recording was on, but no recording arrived for this call.
+
+- This recording was deleted.
+
+- No recording was kept for this call.
+
+A call can also be missing part of its recording when the rep paused it during the call.
+
+The Recording card says why there is no recording (1), and the Transcript card why there is no transcript (2).
+
+## Why there is no transcript
+
+- No transcript. There is no recording to transcribe.
+
+- No transcript. The recording was deleted.
+
+- Transcription and summary are off for the number. Click Generate transcript for this call, and turn on Call transcription and summary on the number for the calls after.
+
+- Not transcribed because your credits were at 0. Add credits for the calls after.
+
+- Transcription failed for this call.
+
+- Nothing was said on this call. The recording has no speech in it.
+
+## Fix it for the next calls
+
+See Turn on call recording for a phone number, Turn on call transcripts and AI summaries and Record power and parallel dialer campaign calls.
+
+---
+
+URL: https://callforges.com/help/articles/recording-and-transcription-price
+
+# What call recording, transcripts and AI summaries cost
+
+Call recording is included on every plan. Transcripts are billed per transcribed minute from your credits, and each call's AI summary is inside its transcript charge.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Recording
+
+Recording is included on Starter, Business and Scale: $15, $29 and $45 per user a month, billed annually, or $19, $39 and $59 billed monthly. See Pricing.
+
+## Transcripts and AI summaries
+
+- A transcript is billed per transcribed minute, at the published rate, and paid from your credits. A transcript you make with Generate transcript is billed the same way.
+
+- The AI summary has no charge of its own, on every plan and in the free trial: its cost is inside the call's transcript charge.
+
+- In Billing, a transcript's charge reads Transcription in your credit usage, its AI summary included.
+
+## When your credits run out
+
+New calls are not transcribed while your credits are at 0, and each one reads "Not transcribed because your credits were at 0." Recording goes on as before.
+
+---
+
 URL: https://callforges.com/help/articles/turn-on-call-scoring
 
 # Turn on AI call scoring
@@ -5377,7 +5785,7 @@ Settings → Call scoring (1) and the Call scoring and coaching switch (2).
 
 ## What it needs
 
-- A transcript. A call is scored from its transcript, so Call transcription and summary must be on for the number the call is made on or comes in to.
+- A transcript. A call is scored from its transcript, so Call transcription and summary must be on for the number the call is made on or comes in to. See Turn on call transcripts and AI summaries.
 
 - A plan that includes it: the free trial, Business or Scale. See Call scoring plans and price.
 
@@ -5529,7 +5937,7 @@ A call is scored from its transcript, so a call without one says so:
 
 - There is no recording or transcript of this call, so there is nothing to score.
 
-- Transcription is off for this number, so there is nothing to score. Turn on Call transcription and summary for the number in Phone Numbers.
+- Transcription is off for this number, so there is nothing to score. Turn on Call transcription and summary for the number in Phone Numbers. See Turn on call transcripts and AI summaries.
 
 - Not transcribed because your credits were at 0, so there is nothing to score.
 

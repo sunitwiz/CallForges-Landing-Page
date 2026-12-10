@@ -206,7 +206,7 @@ const CALLS = [
       extra: [{ t: 'What to try next', sel: 'p,span,div,h3,h4', within: DLG, up: 1 }],
       scrollTo: false, leftOf: DLG,
       marks: [
-        { n: 1, spec: { t: 'Insights', sel: 'button,a,[role=tab]', within: DLG } },
+        { n: 1, gap: 0, spec: { t: 'Insights', sel: 'button,a,[role=tab]', within: DLG } },
         { n: 2, spec: { t: 'Strong', sel: 'span,div,p', within: DLG, up: 1 } },
         { n: 3, spec: [{ t: 'What went well', sel: 'p,span,div,h3,h4', within: DLG, up: 1 }, { t: 'What to try next', sel: 'p,span,div,h3,h4', within: DLG, up: 1 }] },
       ],
