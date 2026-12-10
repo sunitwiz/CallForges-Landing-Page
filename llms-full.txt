@@ -966,7 +966,7 @@ No. A call is scored when its transcript is ready, if call scoring is on at that
 
 ### Does call scoring work in other languages?
 
-Not yet. Only English calls are scored and can be analyzed. A call in another language shows "Not an English call" where the score would be.
+Not yet. Only English calls are scored and can be analyzed. A call in another language shows "Scores are available for English calls only." in place of a score.
 
 ### Can a manager change a score the AI gave?
 
