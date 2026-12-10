@@ -504,6 +504,8 @@ Save draft keeps your edits, and a draft never takes calls. Publish makes it liv
 
 - Click Numbers, pick the numbers that should run it and click Save numbers. You can also change a number's workflow from the number itself, under Call routing. Putting two numbers on the workflow. Or change a number’s workflow from the number itself.
 
+Every step, with screenshots, is in the help center's Incoming calls and workflows guides.
+
 ## Questions
 
 ### What is call routing?
@@ -4058,6 +4060,384 @@ Save draft (1) keeps your changes and Publish (2) makes them live. The status (3
 You can also start from the number: open Phone Numbers, click the number, open Call routing and click Change workflow, pick a published workflow and click Use workflow. Choose Direct line · System default to go back to the default. If you delete a workflow, its numbers move to the Direct line.
 
 The Pause incoming calls switch under the workflow on Call routing stops the workflow from running: every incoming call on that number goes to voicemail until you turn it off.
+
+---
+
+URL: https://callforges.com/help/articles/set-business-hours-for-incoming-calls
+
+# Set business hours for incoming calls
+
+A Time rule sends each call down a branch by the day and time it arrives, in the time zone you pick. A call outside every branch's hours goes down At any other time.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add a Time rule
+
+- Open Workflows and open a workflow, or click New workflow and pick Business hours + voicemail: it already rings the number's owner Monday to Friday, 9 to 5.
+
+- Click + where the hours should decide, choose Time rule, and click the step to open its settings.
+
+- Pick the Time zone. Every branch of the rule uses it.
+
+- In the branch, click the days it covers and set its hours. Add time slot adds more hours on the same days, for example 9:00 to 12:00 and 13:00 to 17:00.
+
+- Click Add new branch for other hours, such as Saturday mornings, up to 10 branches. Click a branch's title to rename it.
+
+- On the canvas, add the steps for each branch and for At any other time, then click Publish.
+
+A Time rule: the Time zone (1), the branch's days (2), its hours with Add time slot (3), and Add new branch (4). At any other time catches every other call.
+
+## How a call picks a branch
+
+- The branches are checked from the top. The first one whose days and hours hold the call's time takes it.
+
+- The time is checked when the call reaches the Time rule, in the rule's time zone.
+
+- A time slot can't run past midnight.
+
+- Two slots that overlap in one branch stop you publishing, with Time slots overlap. A branch with no days shows Pick at least one day.
+
+These are your business's hours. Each user also has their own working hours, and a user outside them isn't rung. See Why an incoming call didn't ring you.
+
+For a holiday or a one-off closure, add a Date rule: see Route calls on holidays and special dates.
+
+---
+
+URL: https://callforges.com/help/articles/route-calls-on-holidays
+
+# Route calls on holidays and special dates
+
+A Date rule checks one special date, such as Christmas Day or an office closure. Calls on that date take the date's branch; every other day takes Business days.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add a Date rule
+
+- In the workflow, click + where the date should decide, usually right after Incoming call, and choose Date rule.
+
+- Under Special date, pick a date, or click New special date to make one.
+
+- On the canvas, add the steps for the date under its branch, such as a Voicemail, and your usual steps under Business days.
+
+- Click Publish.
+
+A Date rule: the Special date it checks (1), the pencil to edit that date (2), and New special date (3).
+
+If you add the Date rule above steps you already have, those steps move to the date's branch and Business days starts empty. Add the steps each branch needs before you publish.
+
+## Create or edit a special date
+
+- Click New special date, or the pencil next to a date.
+
+- Give it a Name, up to 35 characters.
+
+- Choose its Time zone.
+
+- Under Dates, set the first and last day. Leave All day on, or turn it off to set hours, for example 15:00 to 18:00 for an afternoon closure.
+
+- Click Add dates to add more days to the same special date, then click Save date.
+
+A special date: Name (1), Time zone (2), its dates (3), Add dates for more days (4), and Save date (5).
+
+## Good to know
+
+- Special dates are shared: every workflow in your workspace can use them.
+
+- A change to a special date routes calls at once, in every workflow that uses it, with no Publish. That is why creating, editing and deleting one needs the permission to publish workflows.
+
+- A special date doesn't repeat each year. Add next year's dates to it when you know them.
+
+- If you delete a special date that a workflow uses, its calls take Business days.
+
+- Each Date rule checks one special date. For another date, add a second Date rule under Business days.
+
+For your regular opening hours, use a Time rule: see Set business hours for incoming calls.
+
+---
+
+URL: https://callforges.com/help/articles/set-up-a-phone-menu
+
+# Set up a phone menu (IVR)
+
+An IVR menu plays a message and sends the caller down a path for each key they press, such as 1 for Sales and 2 for Support. A caller can press a key while the message is still playing.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add the menu and its keys
+
+- In a workflow, click + and choose IVR menu. Or click New workflow and pick Single-level IVR menu: keys 1 and 2 each ring the number's owner, then take a voicemail.
+
+- For each option, pick its Key, 0 to 9, and give it a Label of up to 30 characters, such as Sales. The bin removes a key.
+
+- Click Add key for another option.
+
+- Turn on Repeat the menu to give callers a key that plays the menu again.
+
+- Write the Menu message, up to 500 characters, and pick a Voice and Language. Or choose Custom message to upload audio, or Record audio. Leave it empty and callers hear the options read out: "Press 1 for Sales."
+
+- On the canvas, add a step under each key and under No valid key, then click Publish.
+
+An IVR menu: its keys and labels (1), Add key (2), Repeat the menu (3), and the Menu message (4).
+
+Put your welcome in the menu message itself. Keys pressed during an Audio message before the menu are lost.
+
+## When the caller presses a wrong key or nothing
+
+- If the caller presses a wrong key: what they hear before the menu plays again. It starts as "Sorry, that isn't one of the options."
+
+- If the caller presses nothing: the same, when no key comes. It starts as "Sorry, we didn't hear a choice."
+
+- Wait for a key: how long the menu waits after the message ends, 4 to 25 seconds.
+
+After 3 tries without a valid key, the call goes down No valid key. Add a step there, such as ringing your team or a Voicemail, so those callers aren't cut off.
+
+The two miss messages (1, 2) and Wait for a key (3).
+
+## Good to know
+
+- A key can lead to another IVR menu, for a second level of options.
+
+- Each digit can be used once: two keys, or a key and the repeat key, can't share it.
+
+- A Queue can't go under a menu key. It goes on a ring step's Unanswered path.
+
+---
+
+URL: https://callforges.com/help/articles/forward-calls-to-another-number
+
+# Forward calls to another number
+
+A Forward call step rings another phone number, such as your mobile or another office. If nobody answers there, the call goes down the step's Unanswered path.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add a forward
+
+- In a workflow, click + and choose Forward call. Or click New workflow and pick Business hours + forward: it rings the number's owner during business hours and forwards every other call.
+
+- Under Forward to, pick the country code and enter the number.
+
+- Set Ring for, 5 to 60 seconds. The carrier adds about 5 seconds.
+
+- Add steps under Unanswered, such as a Voicemail. When the forwarded call is answered, the workflow ends with that call.
+
+- Click Publish.
+
+A Forward call step: the number to forward to (2) and how long it rings (3).
+
+## Good to know
+
+- A forward is a new call from your calling account, so it uses credits like a call you make to that number.
+
+- The phone you forward to shows the caller's number. If the number they called has Mask incoming caller ID on, it shows your number instead.
+
+- A forward to another of your own numbers runs that number's workflow too, and counts as two calls. Numbers that forward to each other in a loop can't be published.
+
+- You can't forward to a number of another CallForges workspace: Publish refuses it.
+
+- On a free trial without a card, a forward only reaches numbers in the United States, Canada, the United Kingdom and Australia. A forward anywhere else goes down Unanswered.
+
+---
+
+URL: https://callforges.com/help/articles/voicemail-greetings-and-mailboxes
+
+# Set up voicemail and greetings
+
+The Voicemail step plays a greeting, a beep, then records the caller's message. You choose which greeting plays and whose mailbox the message is filed under.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set up the Voicemail step
+
+- In a workflow, click the Voicemail step, or click + and choose Voicemail.
+
+- Under Greeting, choose: The mailbox owner's greeting: the greeting they chose for themselves. Without one, the number's greeting plays, then a standard line.
+
+- The number's voicemail greeting: the one set on the number that was called.
+
+- A message for this step: type, upload or record what callers hear here.
+
+- Under Mailbox, choose whose voicemail it is: Number owner, a user or a team. The message is filed under this mailbox.
+
+- Click Publish.
+
+The Voicemail step: the Greeting (2) and the Mailbox (3).
+
+## Record your own greeting
+
+- Open Settings → My voicemail → Voicemail greeting and click Add greeting.
+
+- Give it a Name and choose a Source: Text to speech (type up to 1,000 characters and pick a voice and accent), Upload audio or Record. Click Save.
+
+- Next to the greeting callers should hear, click ⋯ and Use this greeting. It reads In use.
+
+Add greeting (1), Use this greeting in a greeting's menu (2), and the greeting in use (3).
+
+## Set a number's greeting
+
+- Open Phone Numbers, click the number and open Greetings.
+
+- Under Voicemail greeting, choose Default, which plays "Please leave a message after the tone.", or Custom text.
+
+- Type the greeting, up to 1,000 characters, and pick its Voice.
+
+- Click Save changes.
+
+A number's Greetings (1): Default or Custom text (2), the greeting (3), and Save changes (4).
+
+## The messages
+
+- A message can last up to 2 minutes. Recording stops after 5 seconds of silence, or when the caller presses #.
+
+- A caller who hangs up before the beep, or says nothing, is a missed call that reads No voicemail left.
+
+- Voicemails are always recorded. Find them in Call History under Voicemail, and in the bell: see Get told about missed calls and voicemails.
+
+---
+
+URL: https://callforges.com/help/articles/why-a-call-didnt-ring-you
+
+# Why an incoming call didn't ring you
+
+Before every ring, CallForges skips the users who can't take the call. If a call didn't ring you, one of these was true. When everyone on a ring step is skipped, the call goes straight down its Unanswered path.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Who is skipped
+
+- You weren't set to Available.
+
+- It was outside your working hours.
+
+- You were on another call, outgoing or incoming, a dialer call included.
+
+- You were in wrap-up time after your last call.
+
+- CallForges wasn't open: you need it open in a browser tab. Closing the last tab or signing out counts at once; a sleeping laptop or a lost connection within about a minute.
+
+## Set your availability
+
+- Click your status at the bottom of the sidebar.
+
+- Choose Available to take calls, or a reason under Set as unavailable, such as Break, Meeting, Out of office or Training.
+
+- Click Set working hours to change your hours.
+
+Your status (1), Available (2), and Set working hours (3).
+
+## Check your working hours
+
+- Open Settings → User settings.
+
+- Under Working hours, choose Always open, Always closed or Custom.
+
+- For Custom, pick your Working days and set each day's hours under Daily schedule. They are in your browser's time zone, and saving sets it as your profile's time zone.
+
+- Click Save working hours.
+
+Always open, Always closed or Custom (2), your working days (3), and Save working hours (4).
+
+## Take calls while you're busy
+
+Under Calling preferences in Settings → User settings:
+
+- Allow incoming calls while busy: incoming calls ring you during a dialer session, while it is paused or between calls. Answering pauses your session.
+
+- Ring me during a live call: incoming calls ring you while you're on a call or your outgoing call is ringing, and answering ends that call. During a campaign you only see who's calling. It needs the switch above on.
+
+- Wrap-up time: time after each call to finish your notes. Incoming calls don't ring you during it. Choose Disabled to have none.
+
+Click Save changes.
+
+Allow incoming calls while busy (1), Ring me during a live call (2), and Wrap-up time (3).
+
+## How many users ring at once
+
+- Ring all rings up to 10 available users at once. With more, they ring in waves of 10, those who took the fewest calls lately first, up to 3 waves.
+
+- Ring in order, Ring idle and Ring in round robin ring one user at a time.
+
+- Each user rings at most once in a step.
+
+To choose who rings and in what order, see Build a call workflow.
+
+---
+
+URL: https://callforges.com/help/articles/pause-incoming-calls-on-a-number
+
+# Pause incoming calls or change a number's workflow
+
+Each number runs one workflow. The number's Call routing page shows which one, lets you change it, and has a switch that sends every call straight to voicemail.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## See or change the workflow
+
+- Open Phone Numbers, click the number and open Call routing. The card shows the workflow, its status and the other numbers that use it.
+
+- Click Open workflow to edit it in the builder.
+
+- Click Change workflow, pick a published workflow and click Use workflow. Choose Direct line, the System default, to go back to ringing the number's owner and teams, then voicemail.
+
+A number's Call routing: Open workflow (2) and Change workflow (3).
+
+## Pause incoming calls
+
+- On Call routing, turn on Pause incoming calls. It applies at once, with no Save, and the number reads Incoming paused.
+
+- Turn it off when you want the workflow to run again.
+
+Pause incoming calls turned on (1).
+
+- While it is on, nobody rings. Callers go straight to the number's voicemail, filed under its owner.
+
+- Calls you make from the number aren't affected.
+
+- In Call History, those calls read Incoming calls paused.
+
+---
+
+URL: https://callforges.com/help/articles/missed-calls-and-voicemail-alerts
+
+# Get told about missed calls and voicemails
+
+CallForges tells you about the calls you missed and the voicemails left for you: in the bell, in a pop-up while CallForges is open, and in a morning e-mail if you turn it on.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The bell
+
+- Click the bell at the top of the sidebar, next to the CallForges logo. Its number counts what you haven't opened.
+
+- Click a missed call or a voicemail to open the call in Call History.
+
+- Click Unread to see only what you haven't opened.
+
+- Click Mark all as read to clear the count.
+
+The bell (1), a missed call (2), Unread (3), and Mark all as read (4).
+
+The bell updates by itself while CallForges is open, and it also lists your new texts and the conversations assigned to you.
+
+## Turn on pop-ups and the daily e-mail
+
+- Open Settings → Notifications and turn on Browser pop-ups: a pop-up for each missed call and voicemail while CallForges is open in a tab. Your browser asks first; if you blocked it, allow notifications for CallForges in the browser's site settings.
+
+- Turn on Daily e-mail: each morning at 8 AM in your profile's time zone, yesterday's missed calls and voicemails, sent to your sign-in e-mail. It isn't sent on a day with none.
+
+Browser pop-ups (1) and Daily e-mail (2). Both are off until you turn them on.
+
+## Who is told
+
+- A missed call: every user it rang. When it rang nobody, for example outside business hours, the user it is filed under, usually the number's owner.
+
+- A voicemail: the mailbox owner and every user it rang.
+
+- A user skipped because they were on a call, in wrap-up or had CallForges closed is told too.
+
+- To file every unanswered call on a number under one user, open the number's General page and choose them under Assign missed calls to.
+
+Every missed call and voicemail is in Call History, under Missed and Voicemail.
 
 ---
 

@@ -65,7 +65,7 @@ COLLECTIONS = [
     {'slug': 'parallel-dialer', 'title': 'Parallel dialer', 'icon': ico('M12 3l9 5-9 5-9-5zM3 13l9 5 9-5'),
      'desc': 'Call several leads at once and talk to the first one who answers.'},
     {'slug': 'incoming-calls', 'title': 'Incoming calls and workflows', 'icon': ico(PHONE + 'M15 3v6h6M21 3l-6 6'),
-     'desc': 'Build a workflow that decides who rings when a call comes in.'},
+     'desc': 'Build a workflow, set business hours and holidays, add a phone menu, forward calls and set up voicemail, pause a number, and find out why a call didn\'t ring you.'},
     {'slug': 'phone-numbers', 'title': 'Phone numbers', 'icon': ico('M5 9h14M5 15h14M10 3L8 21M16 3l-2 18'),
      'desc': 'Buy a number, or port your own number to CallForges.'},
     {'slug': 'messaging', 'title': 'Messaging', 'icon': ico('M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5'),

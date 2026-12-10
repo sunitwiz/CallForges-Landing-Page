@@ -1,0 +1,53 @@
+<!--
+collection: incoming-calls
+title: Why an incoming call didn't ring you
+desc: Your availability, working hours, a call in progress, wrap-up time or a closed tab each stop a call from ringing you, and how many users ring at once.
+order: 7
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Before every ring, CallForges skips the users who can't take the call. If a call didn't ring you, one of these was true. When everyone on a ring step is skipped, the call goes straight down its Unanswered path.</p>
+
+<h2 id="skipped">Who is skipped</h2>
+<ul>
+  <li>You weren't set to <strong>Available</strong>.</li>
+  <li>It was outside your working hours.</li>
+  <li>You were on another call, outgoing or incoming, a dialer call included.</li>
+  <li>You were in wrap-up time after your last call.</li>
+  <li>CallForges wasn't open: you need it open in a browser tab. Closing the last tab or signing out counts at once; a sleeping laptop or a lost connection within about a minute.</li>
+</ul>
+
+<h2 id="availability">Set your availability</h2>
+<ol>
+  <li>Click your status at the bottom of the sidebar.</li>
+  <li>Choose <strong>Available</strong> to take calls, or a reason under <strong>Set as unavailable</strong>, such as <strong>Break</strong>, <strong>Meeting</strong>, <strong>Out of office</strong> or <strong>Training</strong>.</li>
+  <li>Click <strong>Set working hours</strong> to change your hours.</li>
+</ol>
+<figure data-shot="why-a-call-didnt-ring-you-availability.png">Your status (1), Available (2), and Set working hours (3).</figure>
+
+<h2 id="working-hours">Check your working hours</h2>
+<ol>
+  <li>Open <strong>Settings → User settings</strong>.</li>
+  <li>Under <strong>Working hours</strong>, choose <strong>Always open</strong>, <strong>Always closed</strong> or <strong>Custom</strong>.</li>
+  <li>For <strong>Custom</strong>, pick your <strong>Working days</strong> and set each day's hours under <strong>Daily schedule</strong>. They are in your browser's time zone, and saving sets it as your profile's time zone.</li>
+  <li>Click <strong>Save working hours</strong>.</li>
+</ol>
+<figure data-shot="why-a-call-didnt-ring-you-working-hours.png">Always open, Always closed or Custom (2), your working days (3), and Save working hours (4).</figure>
+
+<h2 id="busy">Take calls while you're busy</h2>
+<p>Under <strong>Calling preferences</strong> in <strong>Settings → User settings</strong>:</p>
+<ol>
+  <li><strong>Allow incoming calls while busy</strong>: incoming calls ring you during a dialer session, while it is paused or between calls. Answering pauses your session.</li>
+  <li><strong>Ring me during a live call</strong>: incoming calls ring you while you're on a call or your outgoing call is ringing, and answering ends that call. During a campaign you only see who's calling. It needs the switch above on.</li>
+  <li><strong>Wrap-up time</strong>: time after each call to finish your notes. Incoming calls don't ring you during it. Choose <strong>Disabled</strong> to have none.</li>
+</ol>
+<p>Click <strong>Save changes</strong>.</p>
+<figure data-shot="why-a-call-didnt-ring-you-busy.png">Allow incoming calls while busy (1), Ring me during a live call (2), and Wrap-up time (3).</figure>
+
+<h2 id="how-many">How many users ring at once</h2>
+<ul>
+  <li><strong>Ring all</strong> rings up to 10 available users at once. With more, they ring in waves of 10, those who took the fewest calls lately first, up to 3 waves.</li>
+  <li><strong>Ring in order</strong>, <strong>Ring idle</strong> and <strong>Ring in round robin</strong> ring one user at a time.</li>
+  <li>Each user rings at most once in a step.</li>
+</ul>
+<p>To choose who rings and in what order, see <a href="/help/articles/build-a-call-workflow#ring">Build a call workflow</a>.</p>

@@ -1,0 +1,30 @@
+<!--
+collection: incoming-calls
+title: Set business hours for incoming calls
+desc: Ring your team during opening hours and send calls somewhere else at night and at weekends, with a Time rule.
+order: 2
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A Time rule sends each call down a branch by the day and time it arrives, in the time zone you pick. A call outside every branch's hours goes down <strong>At any other time</strong>.</p>
+
+<h2 id="add">Add a Time rule</h2>
+<ol>
+  <li>Open <strong>Workflows</strong> and open a workflow, or click <strong>New workflow</strong> and pick <strong>Business hours + voicemail</strong>: it already rings the number's owner Monday to Friday, 9 to 5.</li>
+  <li>Click <strong>+</strong> where the hours should decide, choose <strong>Time rule</strong>, and click the step to open its settings.</li>
+  <li>Pick the <strong>Time zone</strong>. Every branch of the rule uses it.</li>
+  <li>In the branch, click the days it covers and set its hours. <strong>Add time slot</strong> adds more hours on the same days, for example 9:00 to 12:00 and 13:00 to 17:00.</li>
+  <li>Click <strong>Add new branch</strong> for other hours, such as Saturday mornings, up to 10 branches. Click a branch's title to rename it.</li>
+  <li>On the canvas, add the steps for each branch and for <strong>At any other time</strong>, then click <strong>Publish</strong>.</li>
+</ol>
+<figure data-shot="set-business-hours-for-incoming-calls-time-rule.png">A Time rule: the Time zone (1), the branch's days (2), its hours with Add time slot (3), and Add new branch (4). At any other time catches every other call.</figure>
+
+<h2 id="which-branch">How a call picks a branch</h2>
+<ul>
+  <li>The branches are checked from the top. The first one whose days and hours hold the call's time takes it.</li>
+  <li>The time is checked when the call reaches the Time rule, in the rule's time zone.</li>
+  <li>A time slot can't run past midnight.</li>
+  <li>Two slots that overlap in one branch stop you publishing, with <strong>Time slots overlap.</strong> A branch with no days shows <strong>Pick at least one day.</strong></li>
+</ul>
+<p class="note">These are your business's hours. Each user also has their own working hours, and a user outside them isn't rung. See <a href="/help/articles/why-a-call-didnt-ring-you">Why an incoming call didn't ring you</a>.</p>
+<p>For a holiday or a one-off closure, add a Date rule: see <a href="/help/articles/route-calls-on-holidays">Route calls on holidays and special dates</a>.</p>

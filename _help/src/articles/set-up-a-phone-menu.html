@@ -1,0 +1,37 @@
+<!--
+collection: incoming-calls
+title: Set up a phone menu (IVR)
+desc: Let callers press 1 for sales or 2 for support, with an IVR menu step and what happens when they press a wrong key or nothing.
+order: 4
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">An IVR menu plays a message and sends the caller down a path for each key they press, such as 1 for Sales and 2 for Support. A caller can press a key while the message is still playing.</p>
+
+<h2 id="keys">Add the menu and its keys</h2>
+<ol>
+  <li>In a workflow, click <strong>+</strong> and choose <strong>IVR menu</strong>. Or click <strong>New workflow</strong> and pick <strong>Single-level IVR menu</strong>: keys 1 and 2 each ring the number's owner, then take a voicemail.</li>
+  <li>For each option, pick its <strong>Key</strong>, 0 to 9, and give it a <strong>Label</strong> of up to 30 characters, such as Sales. The bin removes a key.</li>
+  <li>Click <strong>Add key</strong> for another option.</li>
+  <li>Turn on <strong>Repeat the menu</strong> to give callers a key that plays the menu again.</li>
+  <li>Write the <strong>Menu message</strong>, up to 500 characters, and pick a <strong>Voice</strong> and <strong>Language</strong>. Or choose <strong>Custom message</strong> to upload audio, or <strong>Record audio</strong>. Leave it empty and callers hear the options read out: "Press 1 for Sales."</li>
+  <li>On the canvas, add a step under each key and under <strong>No valid key</strong>, then click <strong>Publish</strong>.</li>
+</ol>
+<figure data-shot="set-up-a-phone-menu-keys.png">An IVR menu: its keys and labels (1), Add key (2), Repeat the menu (3), and the Menu message (4).</figure>
+<p class="note">Put your welcome in the menu message itself. Keys pressed during an Audio message before the menu are lost.</p>
+
+<h2 id="no-key">When the caller presses a wrong key or nothing</h2>
+<ol>
+  <li><strong>If the caller presses a wrong key</strong>: what they hear before the menu plays again. It starts as "Sorry, that isn't one of the options."</li>
+  <li><strong>If the caller presses nothing</strong>: the same, when no key comes. It starts as "Sorry, we didn't hear a choice."</li>
+  <li><strong>Wait for a key</strong>: how long the menu waits after the message ends, 4 to 25 seconds.</li>
+</ol>
+<p>After 3 tries without a valid key, the call goes down <strong>No valid key</strong>. Add a step there, such as ringing your team or a Voicemail, so those callers aren't cut off.</p>
+<figure data-shot="set-up-a-phone-menu-no-key.png">The two miss messages (1, 2) and Wait for a key (3).</figure>
+
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+  <li>A key can lead to another IVR menu, for a second level of options.</li>
+  <li>Each digit can be used once: two keys, or a key and the repeat key, can't share it.</li>
+  <li>A Queue can't go under a menu key. It goes on a ring step's Unanswered path.</li>
+</ul>

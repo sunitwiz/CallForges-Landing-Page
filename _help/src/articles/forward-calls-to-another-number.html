@@ -1,0 +1,28 @@
+<!--
+collection: incoming-calls
+title: Forward calls to another number
+desc: Send incoming calls to a mobile, another office or an answering service, with a Forward call step.
+order: 5
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A Forward call step rings another phone number, such as your mobile or another office. If nobody answers there, the call goes down the step's <strong>Unanswered</strong> path.</p>
+
+<h2 id="add">Add a forward</h2>
+<ol>
+  <li>In a workflow, click <strong>+</strong> and choose <strong>Forward call</strong>. Or click <strong>New workflow</strong> and pick <strong>Business hours + forward</strong>: it rings the number's owner during business hours and forwards every other call.</li>
+  <li>Under <strong>Forward to</strong>, pick the country code and enter the number.</li>
+  <li>Set <strong>Ring for</strong>, 5 to 60 seconds. The carrier adds about 5 seconds.</li>
+  <li>Add steps under <strong>Unanswered</strong>, such as a Voicemail. When the forwarded call is answered, the workflow ends with that call.</li>
+  <li>Click <strong>Publish</strong>.</li>
+</ol>
+<figure data-shot="forward-calls-to-another-number-forward.png">A Forward call step: the number to forward to (2) and how long it rings (3).</figure>
+
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+  <li>A forward is a new call from your calling account, so it uses credits like a call you make to that number.</li>
+  <li>The phone you forward to shows the caller's number. If the number they called has <strong>Mask incoming caller ID</strong> on, it shows your number instead.</li>
+  <li>A forward to another of your own numbers runs that number's workflow too, and counts as two calls. Numbers that forward to each other in a loop can't be published.</li>
+  <li>You can't forward to a number of another CallForges workspace: Publish refuses it.</li>
+  <li>On a free trial without a card, a forward only reaches numbers in the United States, Canada, the United Kingdom and Australia. A forward anywhere else goes down Unanswered.</li>
+</ul>

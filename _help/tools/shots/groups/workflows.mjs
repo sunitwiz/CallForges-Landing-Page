@@ -37,8 +37,8 @@ export const sessions = [{ opts: { height: 1300 }, shots: [
     console.log('RINGTO', JSON.stringify(await a.texts('[role=option],[role=radio],[role=menuitem]')))
     await a.click({ t: 'Users', sel: '[role=option],[role=radio],[role=menuitem],button' }, 1000)
     await a.click({ t: 'Add users', sel: 'button,[role=combobox]', within: PANEL }, 900)
-    await a.click({ t: 'Priya Nair' }, 400)
-    await a.click({ t: 'Sam Ortiz' }, 400)
+    await a.click({ t: 'Emily Carter' }, 400)
+    await a.click({ t: 'Michael Bennett' }, 400)
     await a.click({ t: 'Done', sel: 'button', nth: 1 }, 900)
     await a.shot(a.out('build-a-call-workflow-ring'), {
       crop: { label: 'Ring to', within: PANEL }, extra: [{ label: 'Ring for', within: PANEL }], scrollTo: false,
