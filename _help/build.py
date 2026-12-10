@@ -79,7 +79,7 @@ COLLECTIONS = [
     {'slug': 'contacts-lists', 'title': 'Contacts and lists', 'icon': ico('M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M20 8v6M23 11h-6'),
      'desc': 'Add and import contacts, build lists and keep a Do Not Call list.'},
     {'slug': 'team', 'title': 'Team and permissions', 'icon': ico('M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'),
-     'desc': 'Invite users to your workspace and choose their roles.'},
+     'desc': 'Invite and remove users, choose what each role can do, build custom roles and teams, transfer ownership and switch workspace.'},
     {'slug': 'analytics', 'title': 'Dashboard, analytics and Live', 'icon': ico('M4 20V10M10 20V4M16 20v-7M22 20H2'),
      'desc': 'Read the Dashboard\'s tabs, number health and the team leaderboard, watch calls on Live and a TV wallboard, and set goals and the weekly digest.'},
     {'slug': 'billing', 'title': 'Billing and plans', 'icon': ico('M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 10h20M6 15h4'),

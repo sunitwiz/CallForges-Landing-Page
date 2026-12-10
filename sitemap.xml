@@ -34,7 +34,7 @@
   <url><loc>https://callforges.com/help/collections/messaging</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/call-scoring</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/analytics</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/billing</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/crm-integrations</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
@@ -79,6 +79,13 @@
   <url><loc>https://callforges.com/help/articles/fill-in-a-scorecard-on-a-call</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/call-scoring-plans-and-price</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/invite-users</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/user-roles-and-permissions</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/create-a-custom-role</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/change-a-users-role</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/remove-a-user</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/create-a-team</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/transfer-workspace-ownership</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/switch-or-create-a-workspace</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/read-the-dashboard</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/dashboard-overview</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/my-day</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>

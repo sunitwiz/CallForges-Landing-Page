@@ -5841,6 +5841,338 @@ To remove someone who already joined, open their row's menu and choose Remove fr
 
 ---
 
+URL: https://callforges.com/help/articles/user-roles-and-permissions
+
+# Roles and permissions: what Owner, Admin and Member can do
+
+Every user in a workspace has one role, and the role decides what they can see and change. Each workspace has three default roles, Owner, Admin and Member, and the owner can add custom roles.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## See your roles
+
+- Open Settings → Roles & permissions.
+
+- Read each row: the role and its description, the Users who hold it, Created by, how many Permissions it has and when it was Last updated.
+
+- Click a role to see every permission it holds.
+
+The default roles are marked Default and can't be edited. The owner can add a role with Create role. See Create a custom role.
+
+Roles & permissions: the three default roles (1), and Create role for a custom one (2).
+
+## The default roles
+
+Role | What they can do
+
+Owner | Full control of the workspace, including workspace and role management. The only role that can create custom roles, transfer ownership and create another workspace. There is one owner per workspace.
+
+Admin | Manages everything except custom roles: buys and assigns numbers, invites, changes roles and removes users, edits teams, changes workspace and dialer settings, sees everyone's calls, campaigns and contacts and everyone's numbers on the Dashboard, sets the daily goals and watches Live.
+
+Member | Runs the day job: creates, runs and deletes campaigns, imports and edits contacts and lists, logs call outcomes and notes, listens to recordings, and records their own voicemail greetings and drops. Sees everyone's calls, campaigns and contacts, and only their own numbers on the Dashboard.
+
+A member can't buy numbers, invite or remove users, edit teams, change workspace or dialer settings, or change the list of call outcomes.
+
+## What only the owner and admins can do
+
+Three permissions belong to the default Owner and Admin roles and can't be given to a custom role. In the role editor they read Owner and admin only:
+
+- Changing the workspace's name, description and status.
+
+- Changing dialer settings.
+
+- Creating and editing roles, and transferring ownership. Admins don't have this one either.
+
+Permissions marked Charged per use cost money each time they are used, such as buying a number or generating a transcript.
+
+## Who can give which role
+
+- Owners and admins change roles. You can only assign roles at or below your own, so an admin can make someone an admin, a member or a custom role, but not the owner.
+
+- You can't change your own role, or the role of someone at your level or above.
+
+- The owner's role moves only with Transfer ownership. See Transfer workspace ownership.
+
+- A custom role ranks with Member here.
+
+To give someone a different role, see Change a user's role, name or time zone. If you belong to more than one workspace, you have a separate role in each.
+
+---
+
+URL: https://callforges.com/help/articles/create-a-custom-role
+
+# Create a custom role
+
+A custom role gives users exactly the permissions they need, for example a team lead who can watch Live but can't buy numbers. Only the workspace owner can create and edit roles.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Choose the permissions
+
+- Open Settings → Roles & permissions and click Create role.
+
+- Type the Role name at the top, and a Description if you like.
+
+- The new role starts from the Member role. Pick a category on the left, such as Live monitoring.
+
+- Tick the permissions it needs, or click Select all. The view permission at the top of each category unlocks the rest of it.
+
+- Click Save role, or first give it to users as below.
+
+Summary on the left counts the permissions the role has.
+
+Create role: the Role name (1), a category (2), Select all (3) and Save role (4).
+
+## Give it to users
+
+- Click Assign users.
+
+- Tick each user who should get this role. Type in Search users… to find someone.
+
+- Click Save role.
+
+Everyone you pick gets this role when you save, and changes apply to them at once. Uncheck someone to move them back to the Member role. You can also give the role to one user from their Edit user page.
+
+Assign users (1): tick the users (2), then click Save role (3).
+
+## Role names
+
+- A name can be up to 50 characters.
+
+- Owner, Admin and Member are taken by the default roles: That name is reserved. Pick another name.
+
+- Each role needs its own name: That name is already taken.
+
+- A role needs at least one permission: Pick at least one permission.
+
+## Edit, duplicate or delete a role
+
+- Click the pencil on a custom role to change its name, description, permissions or users.
+
+- Open the row's menu and click Duplicate role to start a new role from a copy, named Copy of and the role's name.
+
+- Click Delete role, then Delete. If users still hold the role, move them to another role first.
+
+Some permissions can't go on a custom role. See What only the owner and admins can do.
+
+---
+
+URL: https://callforges.com/help/articles/change-a-users-role
+
+# Change a user's role, name or time zone
+
+Owners and admins can change a user's role and details from their Edit user page.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Change their name, email or time zone
+
+- Open Settings → Users & teams. On the Users tab, click the user's row, or open its menu and click Edit user.
+
+- Under Basic information, change their First name, Last name, Email, dial code or Time zone.
+
+- Click Save changes.
+
+Edit user: Basic information (1), Role (2) and Save changes (3).
+
+- The user signs in with the new email address.
+
+- A user's dial code is a number from 101 to 499 that teammates dial to reach them, and no two users can share one.
+
+- Their call logs and activity show in their time zone.
+
+- Nobody can set another user's password. A user who forgot theirs clicks Forgot password? on the sign-in page.
+
+## Give them a different role
+
+- On their Edit user page, click Role.
+
+- Pick the new role.
+
+- Click Save changes.
+
+You see Role updated. The new role applies to them at once.
+
+Pick the new role (1), then click Save changes (2).
+
+## When you can't change it
+
+- You can only assign roles at or below your own. Roles above yours are greyed out.
+
+- You cannot change your own role.
+
+- Only someone above this role can change this: an admin can't edit another admin.
+
+- Ownership moves through Transfer ownership. See Transfer workspace ownership.
+
+The Teams part shows the teams the user is in. To change them, see Create a team and add users.
+
+---
+
+URL: https://callforges.com/help/articles/remove-a-user
+
+# Remove a user from your workspace
+
+Remove a user when they leave your team. They lose access at once, and their calls and campaigns stay in the workspace.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Remove a user
+
+- Open Settings → Users & teams.
+
+- Open the user's menu and click Remove from workspace. Or open their Edit user page and click Remove user.
+
+- Click Remove.
+
+Click Remove (1) to take them out of the workspace.
+
+## What happens
+
+- They lose access to the workspace immediately.
+
+- Their call history and campaigns stay.
+
+- Their numbers move to the workspace owner.
+
+- They leave every team, and a team left with no members is deleted.
+
+- Their seat stays paid until the end of the billing period, and the next user you add takes it at no extra charge. See Plans and seats.
+
+## Who can remove whom
+
+- Owners and admins can remove users, and so can a custom role with Remove a user from this workspace.
+
+- You can only remove someone whose role is below yours, so an admin can't remove another admin.
+
+- The owner can't be removed. To leave as the owner, first transfer ownership.
+
+For someone who hasn't joined yet, revoke their invite instead. See Resend or revoke an invite.
+
+---
+
+URL: https://callforges.com/help/articles/create-a-team
+
+# Create a team and add users
+
+A team groups users so you can give them numbers together, ring them together in a call workflow, and filter the Dashboard by team.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Create a team
+
+- Open Settings → Users & teams and click the Teams tab.
+
+- Click Create team.
+
+- Type the team's Name, and a Description if you like. You can also give it a dial code from 501 to 999 that users dial to reach the team.
+
+- Under Users, tick each user in the team. Search by name or email to find them.
+
+- Click Create team.
+
+New team: the Name (2), the Users in it (3), then Create team (4).
+
+A team needs at least one member. A user can be in several teams.
+
+## Change or delete a team
+
+- Open the team's menu and click Edit team to rename it or change who is in it, then click Save changes.
+
+- Click Delete team, then Delete. Its users stay in the workspace, and its numbers keep their owner and are no longer shared with the team.
+
+- When the last user in a team is removed from the workspace, the team is deleted.
+
+## Where teams are used
+
+- Share a number with a team, so its users can call from it.
+
+- Ring a team in a call workflow. See Build a call workflow.
+
+- Filter the Dashboard by Teams. See Read the Dashboard.
+
+Owners and admins create and edit teams, and so can a custom role with Create a team, rename it, change who is in it and delete it.
+
+---
+
+URL: https://callforges.com/help/articles/transfer-workspace-ownership
+
+# Transfer workspace ownership
+
+Each workspace has one owner. The owner can hand ownership to another user, for example when the person who signed up is leaving.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Make someone else the owner
+
+- As the owner, open Settings → Users & teams and open the Edit user page of the new owner.
+
+- Click Role.
+
+- Click Transfer ownership.
+
+- Check the name in Make … the owner? and click Transfer ownership.
+
+On the new owner's Role part (1), click Transfer ownership (2).
+
+Click Transfer ownership (4) to confirm.
+
+## What changes
+
+- The new owner gets the Owner role, with everything it can do.
+
+- You become an admin.
+
+- Only the new owner can transfer ownership back.
+
+Only the owner sees Transfer ownership. Anyone else sees Only the owner can transfer ownership on the Owner role. The new owner must already be a user in the workspace: invite them first.
+
+---
+
+URL: https://callforges.com/help/articles/switch-or-create-a-workspace
+
+# Switch workspace or create a new one
+
+If you belong to more than one workspace, switch between them from the bottom of the sidebar. The owner can also create another workspace, with its own contacts, lists, numbers and campaigns.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Switch workspace
+
+- Click your workspace's name at the bottom of the sidebar.
+
+- Under Workspaces, click the one to open. A tick marks the one you're in.
+
+CallForges reloads in that workspace. You have a separate role in each workspace, so what you can see and change may differ, and nothing from the other workspace shows. If you can't switch, you see Could not switch workspace.
+
+Click your workspace (1), pick another under Workspaces (2), or click Create workspace (3).
+
+## Create a workspace
+
+- Click your workspace's name at the bottom of the sidebar.
+
+- Click Create workspace. Beside it, you see how many of your workspaces are used.
+
+- Type the new workspace's Name.
+
+- Click Create workspace.
+
+You see Workspace created, and CallForges opens it. You are its owner. Invite users to it separately: see Invite users.
+
+New workspace: type the Name (4), then click Create workspace (5).
+
+## Who can create one
+
+- Only the workspace owner can create workspaces. Admins and members can't.
+
+- When you have used them all, the menu reads Contact support for more.
+
+- If it reads Contact support to enable this., ask our support team to turn it on.
+
+To rename a workspace, open Settings → Company and change Workspace name.
+
+---
+
 URL: https://callforges.com/help/articles/read-the-dashboard
 
 # Read the Dashboard: tabs, dates and filters
