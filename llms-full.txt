@@ -4417,7 +4417,7 @@ Written by CallForges Support · Updated 11 December 2026
 
 - Click Mark all as read to clear the count.
 
-The bell (1), a missed call (2), Unread (3), and Mark all as read (4).
+The bell’s list: a missed call (2), Unread (3), and Mark all as read (4).
 
 The bell updates by itself while CallForges is open, and it also lists your new texts and the conversations assigned to you.
 
