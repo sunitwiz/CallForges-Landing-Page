@@ -1048,6 +1048,8 @@ In Settings → Analytics, owners and admins set the service level (answer withi
 
 - Click any count to open those calls in Call History, with their recordings and transcripts. Each count opens those calls in Call History.
 
+Step-by-step guides with screenshots are in the Dashboard, analytics and Live help collection.
+
 ## Questions
 
 ### What is call analytics?
@@ -5412,6 +5414,548 @@ If the page reads This invitation is no longer valid, the invite expired or was 
 Click Invited (1) to see pending invites. A row's menu has Resend invite (2) and Revoke invite (3).
 
 To remove someone who already joined, open their row's menu and choose Remove from workspace. They lose access immediately. Their call history and campaigns stay, and their numbers move to the workspace owner. To add a user to a team, use the Teams tab.
+
+---
+
+URL: https://callforges.com/help/articles/read-the-dashboard
+
+# Read the Dashboard: tabs, dates and filters
+
+The Dashboard shows how your calls are going. Pick a tab and a date range, narrow it to some users, teams or numbers if you like, and every count follows.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The tabs
+
+- Overview: calls placed, answer rate, talk time and voicemails. See Calls placed, answer rate and talk time on the Dashboard.
+
+- Analytics: calls in and out side by side, per day, per number and per user.
+
+- Outbound: dials, conversations, outcomes and the best time to call.
+
+- Inbound: the service level, missed calls by reason and the queue.
+
+- Team: the leaderboard, for owners and admins.
+
+- Messaging: your SMS conversations, reply times and opt-outs.
+
+- Voice agents: the calls your AI agents answered.
+
+## Filter by date, user, team or number
+
+- Open Dashboard and pick a tab.
+
+- Click the date range, Last 7 days at first, and pick Today, Yesterday, Last 7 days, Last 30 days, This month or Last month.
+
+- To see part of your team, pick them in Users, Teams or Numbers.
+
+Days start and end in your own time zone.
+
+The Dashboard: the tabs (1), the date range (2), and the Users, Teams and Numbers filters (3).
+
+## Pick your own dates
+
+- Click the date range and pick Custom range.
+
+- Click the first and last day on the calendar, or type them in From and To.
+
+- Click Apply.
+
+A custom range can span up to 1 year.
+
+Open the date range (1), click Custom range (2), pick the days, then click Apply (3).
+
+## Compare with the period before
+
+Most counts show their change against the period of the same length just before it, marked vs prev.: +25% for a count, or −3pt for a rate that fell by 3 points. Green is a change for the better and red one for the worse, so fewer missed calls show in green.
+
+## See the calls behind a count
+
+Click a count, a bar or See calls to open the matching calls in Call History, with their recordings and notes.
+
+## Who sees whose calls
+
+- Owners and admins see everyone's calls, with the Users and Teams filters, the Team tab, Number health, the Queue card and the service level.
+
+- Other users see only their own calls: the calls they placed, answered or were rung for. They get My day, Your campaigns, and Called back in place of the service level.
+
+- Everyone can filter by Numbers.
+
+A custom role sees everyone's calls with See every user's numbers on the Dashboard, set in Settings → Roles & permissions.
+
+---
+
+URL: https://callforges.com/help/articles/dashboard-overview
+
+# Calls placed, answer rate and talk time on the Dashboard
+
+The Overview tab tells you how many calls you placed, how many a person answered and how long you talked. The Analytics tab puts calls in and out side by side.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read Overview
+
+- Open Dashboard. It opens on Overview.
+
+- Read the four counts: Calls placed, Answer rate, Talk time and Voicemails, each with its change against the period before.
+
+- Under them, What changed points out up to 3 things worth a look. Click See calls on one to open those calls in Call History.
+
+Overview: a count with its change against the period before (1), and See calls under What changed (2).
+
+## What each count means
+
+- Calls placed: your outgoing calls, every parallel line included. A call refused before it dialed doesn't count.
+
+- Answer rate: calls answered by a person, divided by calls placed. A call that reached voicemail isn't answered.
+
+- Talk time: the time on answered calls, hold included.
+
+- Voicemails: calls that reached voicemail.
+
+## Further down Overview
+
+- What changed: a count that rose or fell, your busiest weekday and, for owners and admins, who made the most calls.
+
+- Call volume: calls per day, with the answered ones inside the total.
+
+- Outcomes: Answered by a person, No answer, Busy, Failed and By voicemail. Click one to see those calls.
+
+- Campaign performance: your top 5 campaigns by calls, with Calls, Answered and Rate.
+
+- Top numbers: the numbers that placed the most calls, with their answer rate.
+
+- Workspace: your contacts, lists, numbers and team at a glance.
+
+## Calls in and out on the Analytics tab
+
+- Click Analytics.
+
+- Read Outbound calls, Inbound calls, Missed calls and Talk time. Click View calls on one to open them in Call History.
+
+- In Calls over time, see the share of each and how many came each day.
+
+The Analytics tab (1): calls in and out, missed calls and talk time, then Calls over time.
+
+Further down:
+
+- Missed calls counts missed incoming calls, voicemails included. Talk time adds up answered calls in and out.
+
+- Numbers: outbound, inbound and missed calls for each number.
+
+- Team members, for owners and admins: each user's Last active, outbound and inbound calls, missed calls that rang them, and talk time.
+
+- Voicemail: voicemails received, the share called back within 24 hours, and the average time to call back.
+
+- Missed today: today's missed calls, each marked Called back or Not called back yet.
+
+- Busy hours: calls by weekday and hour, for All, Outbound, Inbound or Missed.
+
+---
+
+URL: https://callforges.com/help/articles/my-day
+
+# My day: your daily goals and missed calls to call back
+
+My day sits at the top of the Dashboard for users who see their own calls. It shows how today is going against your goals, and who you still need to call back.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read My day
+
+- Open Dashboard. My day is at the top of Overview, marked Today.
+
+- Check each goal: Dials and Conversations, and Talk time and Positive outcomes when your team has goals for them. A bar turns green once you reach its goal.
+
+- Beside missed calls to call back, click See calls to open them in Call History and call each one back.
+
+My day: your goals for today (1), and the missed calls to call back (2).
+
+## What each line counts
+
+- Dials: the calls you placed today.
+
+- Conversations: your answered calls with over a minute of talk.
+
+- Talk time: the time on your answered calls.
+
+- Positive outcomes: the calls you gave an outcome marked as positive.
+
+- Missed calls to call back: calls from the last 24 hours that rang you and were missed, voicemails included, that nobody has called back yet.
+
+- Your best hour: the weekday and hour with your highest answer rate over the last 30 days, once you have made at least 10 dials in it.
+
+## Where your goals come from
+
+Owners and admins set the daily goals for everyone, and can give you goals of your own. A line with no goal reads no goal. See Set daily goals and the service level.
+
+## Owners and admins
+
+Owners and admins see everyone's calls, so their Dashboard has no My day. They follow each user's goal on the Team tab and on Live.
+
+---
+
+URL: https://callforges.com/help/articles/outbound-call-analytics
+
+# Outbound stats: dials, conversations and the best time to call
+
+The Outbound tab follows your calls from the dial to the outcome, so you can see where calls are lost and when your leads pick up.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The four counts
+
+- Dials: outgoing calls placed.
+
+- Answer rate: calls answered by a person, divided by dials.
+
+- Conversations: answered calls with over 60 seconds of talk.
+
+- Positive outcomes: answered calls given an outcome marked as positive. Mark an outcome positive with its Positive outcome switch in Settings → Call dispositions.
+
+## From dial to outcome
+
+- Open Dashboard and click Outbound.
+
+- In From dial to outcome, pick All, Manual, Power or Parallel to see calls dialed that way.
+
+- Read Where the dials ended for the calls that never became a conversation, such as Picked up, no user free (parallel).
+
+Each step shows its share of the step before it. Positive outcomes shows its share of answered calls.
+
+From dial to outcome: pick how the calls were dialed (1), then see where the dials ended (2).
+
+## The other cards
+
+- Call outcomes: Answer rate (answered by a person) and Pick-up rate (a person or voicemail picked up), with every outcome under Picked up and Not picked up.
+
+- Call dispositions: dials for each outcome chosen after the call, and No outcome picked.
+
+- Best time to call: the answer rate by weekday and hour, in the lead's own local time. A cell with fewer than 10 dials stays grey.
+
+- Call handling: Avg call duration, Avg hold time, Avg wrap-up time, Voicemails left and Attempts per answer.
+
+- Call attempts: contacts grouped by how many times they were called, with their answer rate.
+
+- Number health, for owners and admins: see Number health: when a number may be labelled spam.
+
+---
+
+URL: https://callforges.com/help/articles/number-health
+
+# Number health: when a number may be labelled spam
+
+Carriers can label a number as spam when many people stop picking up its calls. Number health watches each number's pick-up rate, so you see a drop early.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Check your numbers
+
+- Open Dashboard and click Outbound.
+
+- Find Number health. Each number shows its Pick-up rate over the last 7 days, the rate of the 4 weeks before it in brackets, and a bar for each day.
+
+- Use the arrows at the bottom to see more numbers.
+
+Number health always compares the last 7 days with the 4 weeks before, whatever dates you picked. Lines the parallel dialer ended before an answer are left out. Owners and admins see it.
+
+Number health: a number marked May be labelled spam (1), with its pick-up rate now and before.
+
+## The labels
+
+- Healthy: the number's pick-up rate is normal.
+
+- Too few calls: not enough recent or earlier calls to judge.
+
+- May be labelled spam: its pick-up rate fell to 60% or less of both its own earlier rate and your other numbers' rate, and by 5 points or more. The card says Consider resting this number.
+
+## What to do about a falling number
+
+- Rest it: place calls from your other numbers for a while.
+
+- The weekly digest e-mail lists every number at risk, so you hear about it on Monday.
+
+To check a number from outside CallForges, see How to check if your number is flagged as spam.
+
+---
+
+URL: https://callforges.com/help/articles/inbound-call-analytics
+
+# Inbound stats: service level and missed calls
+
+The Inbound tab shows how quickly your team answers, which calls were missed and why, and whether someone called them back.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read the Inbound tab
+
+- Open Dashboard and click Inbound.
+
+- Check Service level against its target, for example Target 80% answered within 30s.
+
+- In Missed calls by reason, see why calls were missed and how many were called back.
+
+Inbound: Service level against its target (1), and Missed calls by reason (2).
+
+## The counts
+
+- Service level: incoming calls answered within your set time, divided by the calls offered to your team. Owners and admins see it. Set the time and the target in Settings → Analytics.
+
+- Answered: incoming calls a user answered. Calls an AI agent answered show under it as more answered by AI.
+
+- Missed: incoming calls nobody answered, voicemails included.
+
+- Avg answer time: from the first ring to the answer.
+
+- Called back: users who see only their own calls get this in place of Service level. It's the share of their missed calls called back within 24 hours.
+
+## Missed calls by reason
+
+Each missed call has one reason: Voicemail, Not picked up, Hung up in queue, Outside working hours, Nobody available, Hung up before ringing or Other. Each bar is split into Called back, Not called back and Missed under 24 h ago. At the top, Called back within 24 h gives the share for all of them.
+
+## The queue and the rest
+
+- Queue, for owners and admins: Callers who waited, Average wait, Longest wait and the share who Hung up while waiting.
+
+- Busy hours: incoming calls by weekday and hour.
+
+- Incoming calls per day: answered, voicemail, and missed with no voicemail.
+
+- Call handling: Avg call duration, Avg hold time, Transferred and Transfer answered.
+
+---
+
+URL: https://callforges.com/help/articles/team-leaderboard
+
+# Team leaderboard: compare your users and export a CSV
+
+The Team tab ranks your users side by side for the dates you pick. Owners and admins see it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Compare your users
+
+- Open Dashboard and click Team.
+
+- Read the counts at the top: Users dialing, Dials per user, Conversations and On goal today.
+
+- In Leaderboard, click a column's name to sort by it. Today's goal shows each user's dials against their goal for today.
+
+- Click Export CSV to download the leaderboard.
+
+The Team tab's leaderboard: Today's goal (1) and Export CSV (2).
+
+## The counts at the top
+
+- Users dialing: users with at least one dial.
+
+- Dials per user: dials divided by users dialing.
+
+- On goal today: users with a goal who met both their dials and conversations goals today.
+
+## The leaderboard's columns
+
+- Total calls, Dials and Answer rate.
+
+- Conversations: answered calls with over a minute of talk.
+
+- Talk time, and Avg handle: talk and wrap-up time for each call handled.
+
+- Available time: time set to Available, inside working hours, with CallForges open.
+
+- Positive: calls given an outcome marked as positive.
+
+- Incoming answered and Incoming missed.
+
+- Dialing time: time in campaign sessions, from start to end.
+
+- Days on goal: the days in your dates that the user met their goals.
+
+Goals are set in Settings → Analytics.
+
+---
+
+URL: https://callforges.com/help/articles/sms-stats
+
+# SMS stats on the Dashboard
+
+The Messaging tab shows how your SMS are going: how many conversations you had, how fast your team replied and how many contacts opted out.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read the Messaging tab
+
+- Open Dashboard and click Messaging.
+
+- Pick the dates and filters, as on any tab.
+
+- Read the counts, then Texts over time, Busy hours and By user further down.
+
+The Messaging tab (1) and its counts.
+
+## What each count means
+
+- Conversations: conversations with at least one SMS in your dates.
+
+- Texts sent: SMS your team sent, automatic replies included.
+
+- Texts received: SMS from your contacts.
+
+- Delivered: the share of SMS sent that arrived.
+
+- Avg first reply: how long a new conversation waited for your first reply.
+
+- Avg reply: how long a contact's SMS waited for an answer.
+
+- Reply rate: the share of conversations your team answered.
+
+- Opted out: contacts who replied STOP, and their share of SMS sent.
+
+## By user
+
+By user lists each user's Assigned, Open and Closed conversations, Texts sent and Avg reply. For the Inbox itself, see the Messaging collection.
+
+---
+
+URL: https://callforges.com/help/articles/live-and-wallboard
+
+# Live: see who is on a call and put a wallboard on a TV
+
+Live shows who is on a call, who is waiting and how today is going, as it happens. Open wallboard turns it into a screen for the office TV.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Watch the floor
+
+- Click Live in the sidebar.
+
+- Read the strip at the top: live calls, callers waiting, and users available, in wrap-up, away and offline, with Service level today against its target.
+
+- Each user's card shows their state and how long they have been in it. A live call reads Ringing, Talking, Transferring or On hold, with a timer.
+
+- Waiting lists the callers in a queue, with their wait, their place in line and the number they called.
+
+Live: the strip (1), a user's card (2), the callers Waiting (3) and Open wallboard (4).
+
+## What you see
+
+- On a call, Available (Ready for the next call), Wrap-up (Wrapping up the last call), Away with the reason the user picked, or Offline (Not signed in).
+
+- A card's footer shows the user's dials and conversations against today's goal.
+
+- Over SLA: the caller has waited longer than your service level time.
+
+- Today: Dials, Dials answered, and incoming calls Answered and Missed.
+
+The floor refreshes every 5 seconds and Today every 30 seconds.
+
+## Put the wallboard on a TV
+
+- On Live, click Open wallboard. Today on the floor opens in a new tab.
+
+- Move that tab to the TV's screen and make the browser full screen.
+
+- Leave it open. It keeps itself up to date.
+
+Today on the floor: dials, conversations, service level and waiting callers, then the race to today's goal.
+
+The wallboard shows Dials with how many were answered, Conversations, Service level against its target, and Waiting with the longest wait. Race to today's goal shows each user's dials against their goal, 8 users a page, changing every 15 seconds. It shows users' names and counts only, never a contact's name or number. The tab never rings, and it warns you when its figures are more than 30 seconds old.
+
+## Who can open Live
+
+Owners and admins, and any role with See every call in progress, the callers waiting and each user's state, and open the wallboard, under Live monitoring in Settings → Roles & permissions.
+
+---
+
+URL: https://callforges.com/help/articles/set-daily-goals
+
+# Set daily goals and the service level
+
+Goals and the service level tell the Dashboard and Live what good looks like. Owners and admins set them in Settings.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set the service level and daily goals
+
+- Open Settings → Call settings → Analytics.
+
+- Under Service level, set Answer within, from 5 to 120 seconds, and the Target share. The defaults are 30 seconds and 80%.
+
+- Under Daily goals, set Dials, Conversations, Talk time in minutes and Positive outcomes, for each user per day. 0 means no goal.
+
+- Click Save.
+
+Settings → Analytics: the service level (1), the daily goals (2) and Save (3).
+
+## Give some users goals of their own
+
+- Under Goals per user, click Add user goal.
+
+- Pick the User.
+
+- Fill in only the goals that differ. A field left empty uses the workspace goal, and 0 means no goal.
+
+- Click Save goals.
+
+Add user goal: pick the User (1), set their goals (2), then click Save goals (3).
+
+In the list, Default means that goal follows the workspace's. Edit changes a user's goals, and Reset puts them back on the workspace goals.
+
+## Where goals show
+
+- My day, for each user.
+
+- On Live, on each user's card, and in the wallboard's race to today's goal.
+
+- Today's goal, On goal today and Days on goal on the Team tab.
+
+- The goal days in the weekly digest e-mail.
+
+A custom role can change them with Set the service level target and the daily goals, for the workspace and for each user.
+
+---
+
+URL: https://callforges.com/help/articles/weekly-digest-email
+
+# The weekly digest e-mail
+
+Every Monday, the weekly digest e-mails the owner and admins last week's calls against the week before.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## What it shows
+
+- Dials, with the average a day.
+
+- Answer rate, with its change in points.
+
+- Conversations: answered calls with over 60 seconds of talk.
+
+- Positive outcomes.
+
+- The top users by conversations, with their goal days when they have a goal.
+
+- The numbers at risk of being labelled spam, with their pick-up rate now and before. See Number health.
+
+Open Dashboard in the e-mail opens that week on the Dashboard.
+
+## Who gets it and when
+
+- It goes on Monday from 08:00 in the owner's time zone, to the owner, with every admin copied.
+
+- It goes only when the workspace made a call that week.
+
+- If the owner turned it off, an admin gets it in their place.
+
+## Turn it off
+
+- Open Settings → Notifications.
+
+- Switch off Weekly digest e-mail.
+
+Settings → Notifications: the Weekly digest e-mail switch (1).
+
+This turns it off for you only. You can also click Turn off the weekly digest in the e-mail. Owners and admins see this switch.
 
 ---
 

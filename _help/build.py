@@ -79,7 +79,7 @@ COLLECTIONS = [
     {'slug': 'team', 'title': 'Team and permissions', 'icon': ico('M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'),
      'desc': 'Invite users to your workspace and choose their roles.'},
     {'slug': 'analytics', 'title': 'Dashboard, analytics and Live', 'icon': ico('M4 20V10M10 20V4M16 20v-7M22 20H2'),
-     'desc': 'Read your numbers, watch calls live and set daily goals.'},
+     'desc': 'Read the Dashboard\'s tabs, number health and the team leaderboard, watch calls on Live and a TV wallboard, and set goals and the weekly digest.'},
     {'slug': 'billing', 'title': 'Billing and plans', 'icon': ico('M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 10h20M6 15h4'),
      'desc': 'Plans and seats, and adding credits for calls.'},
     {'slug': 'compliance', 'title': 'Compliance center', 'icon': ico('M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'),
