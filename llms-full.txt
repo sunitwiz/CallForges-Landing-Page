@@ -872,6 +872,8 @@ URL: https://callforges.com/call-scoring
 
 AI call scoring reads the transcript of a call and grades how the rep handled it, so a manager can coach without listening to every recording. CallForges scores your team's transcribed English calls from 0 to 100 on five sales points, writes what went well and what to try next, and fills in your own scorecards on the calls you choose.
 
+A scored call: 86 out of 100, with coaching for the rep beside it.
+
 ## At a glance
 
 Which calls get a score | A call a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words.
@@ -896,6 +898,8 @@ Beside the score you get a customer experience section (empathy, politeness, and
 
 The score shows on the call's Insights tab, above the AI summary, a few minutes after the transcript is ready. In Call History, Team calls has an AI score column, so you can open the calls that need attention first. Scores sit next to the recording and transcript of the same call.
 
+The AI score column in Call History.
+
 ## Scorecards for your own questions
 
 The five points are the same for everyone. A scorecard is your own list of questions, such as whether the rep confirmed budget or booked the next meeting. In Settings → Call scoring, the Scorecards tab has New scorecard. Under Start from, pick SPICED, BANT, SPIN selling, MEDDIC, AIDA, CHAMP, Discovery call, Demo call, Follow up call, Closing call, Onboarding call, Customer support, or Blank, then change the questions to fit your team.
@@ -910,15 +914,17 @@ On the Rules tab, New rule picks a scorecard and the calls it applies to: phone 
 
 On any call you can see, Add scorecard opens a side panel: give the Overall rating, answer each question with a comment if you like, then Submit. Several people can fill in scorecards on the same call, and each can edit only their own. Analyze call has the AI read the transcript and draft the scorecard you picked, with a sentence from the call behind each answer. Nothing is saved until you check it and submit. Call History's Scorecard rating column shows the average Overall rating of a call's scorecards.
 
+A scorecard the AI filled in on a call.
+
 ## How it works
 
-- Make sure the calls are transcribed: turn on Call transcription and summary for the numbers your team uses. A call without a transcript is never scored.
+- Make sure the calls are transcribed: turn on Call transcription and summary for the numbers your team uses. A call without a transcript is never scored. Recording and transcription turned on for one number.
 
-- An owner or admin turns on Call scoring and coaching, the switch at the top of Settings → Call scoring. It stays off until then.
+- An owner or admin turns on Call scoring and coaching, the switch at the top of Settings → Call scoring. It stays off until then. The Call scoring and coaching switch.
 
-- If you want your own questions, create a scorecard on the Scorecards tab and a rule on the Rules tab.
+- If you want your own questions, click New scorecard on the Scorecards tab, pick a template under Start from and click Save. Then click New rule on the Rules tab, choose the Scorecard and pick the calls it applies to. A new scorecard started from the Discovery call template. A rule that fills in Outbound discovery on outbound calls.
 
-- After each call, open it in Call History and read the score, the coaching and any scorecards on its Insights tab.
+- After each call, open it in Call History and read the score, the coaching and any scorecards on its Insights tab. The score and coaching on the call’s Insights tab.
 
 Want the numbers across the whole team, like answer rate and talk time? That is call analytics.
 

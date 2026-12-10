@@ -188,3 +188,5 @@ thead th.us{color:var(--amber)}
 .hub-group{margin-top:36px}
 .hub-group h2{margin:0 0 12px;font-size:1.2rem;letter-spacing:-.01em;line-height:1.25}
 @media (pointer:coarse),(max-width:900px){.article .post-topic a{display:inline-flex;align-items:center;min-height:44px}}
+/* App screenshots on the feature pages */
+.shot{margin:20px 0 28px}.shot img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow);background:#fff}.shot figcaption{margin-top:10px;font-size:.86rem;line-height:1.5;color:var(--dim)}.legal>.shot{margin-inline:calc((100% - min(960px,100vw - 32px))/2)}

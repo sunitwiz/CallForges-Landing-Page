@@ -1,7 +1,7 @@
 import puppeteer from 'puppeteer-core'
 
-export const ORIGIN = 'http://127.0.0.1:5191'
-const WS_ORIGIN = 'ws://127.0.0.1:5191'
+export const ORIGIN = process.env.SHOTS_ORIGIN || 'http://127.0.0.1:5191'
+const WS_ORIGIN = ORIGIN.replace(/^http/, 'ws')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 const IN_PAGE = () => {
@@ -166,7 +166,7 @@ export async function start({ scenario = null, width = 1280, height = 1000, logi
   }, scenario)
   await page.goto(ORIGIN + '/login', { waitUntil: 'networkidle0' })
   if (!login) return { browser, page, guard }
-  await page.type('#identifier', 'ana@acme.com')
+  await page.type('#identifier,#email', 'ana@acme.com')
   await page.type('#password', 'demo-password-1')
   await page.click('button[type=submit]')
   await sleep(2500)
