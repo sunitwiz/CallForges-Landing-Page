@@ -940,6 +940,8 @@ A scorecard the AI filled in on a call.
 
 Want the numbers across the whole team, like answer rate and talk time? That is call analytics.
 
+Every step, with screenshots, is in the help center: Call scoring and coaching.
+
 ## Questions
 
 ### What is AI call scoring?
