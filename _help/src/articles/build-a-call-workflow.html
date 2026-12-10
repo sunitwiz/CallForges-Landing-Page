@@ -17,7 +17,7 @@ order: 1
 <h2 id="create">Create a workflow</h2>
 <ol>
   <li>Open <strong>Workflows</strong> and click <strong>New workflow</strong>.</li>
-  <li>Pick a template, or <strong>Start from scratch</strong>, and click <strong>Use template</strong>:
+  <li>Pick a template, or <strong>Start from scratch</strong>:
     <ul>
       <li><strong>Direct line</strong>: ring the number's owner, then take a voicemail.</li>
       <li><strong>Business hours + voicemail</strong>: ring the owner Monday to Friday, 9 to 5. At any other time, take a voicemail.</li>
@@ -25,9 +25,10 @@ order: 1
       <li><strong>Single-level IVR menu</strong>: callers press 1 or 2, and each key rings the owner, then takes a voicemail.</li>
     </ul>
   </li>
+  <li>Click <strong>Use template</strong>.</li>
   <li>Click the pencil next to the name to rename the workflow.</li>
 </ol>
-<figure data-shot="build-a-call-workflow-create.png">Pick a template, then click Use template (step 2).</figure>
+<figure data-shot="build-a-call-workflow-create.png">Pick a template (2), then click Use template (3).</figure>
 
 <h2 id="steps">Add and set up steps</h2>
 <p>A workflow starts with the <strong>Incoming call</strong> trigger. Click <strong>+</strong> under a step to add the next one. The menu shows only the steps that fit there; click <strong>View more blocks</strong> for the rest. Click a step to open its settings on the right.</p>
@@ -53,11 +54,10 @@ order: 1
 <ol>
   <li>Click a <strong>Ring users or teams</strong> step.</li>
   <li>Under <strong>Ring to</strong>, choose <strong>Number owner</strong>, <strong>Users</strong> or <strong>Teams</strong>, and add the users or teams.</li>
-  <li>Choose a <strong>Ringing order</strong>: <strong>Ring all</strong> (available users at once), <strong>Ring in order</strong> (top to bottom), <strong>Ring idle</strong> (whoever answered the fewest calls recently first) or <strong>Ring in round robin</strong> (starts after whoever answered last, so calls are shared evenly).</li>
-  <li>For teams, each team also has its own ring order: <strong>Ring all users</strong>, <strong>Ring idle first</strong> or <strong>Ring in round robin</strong>.</li>
+  <li>Choose a <strong>Ringing order</strong>: <strong>Ring all</strong> (available users at once), <strong>Ring in order</strong> (top to bottom), <strong>Ring idle</strong> (whoever answered the fewest calls recently first) or <strong>Ring in round robin</strong> (starts after whoever answered last, so calls are shared evenly). For teams, each team also has its own ring order: <strong>Ring all users</strong>, <strong>Ring idle first</strong> or <strong>Ring in round robin</strong>.</li>
   <li>Set <strong>Ring for</strong>: how long each ring lasts before the next user or the Unanswered path.</li>
 </ol>
-<figure data-shot="build-a-call-workflow-ring.png">A Ring users or teams step: Ring to (step 2), Ringing order (step 3) and Ring for (step 5).</figure>
+<figure data-shot="build-a-call-workflow-ring.png">A Ring users or teams step: Ring to (2), Ringing order (3) and Ring for (4).</figure>
 <p class="note">CallForges skips users who aren't set to Available, are outside their working hours, are on a call or wrapping up, or don't have CallForges open. If nobody can take the call, it goes straight to the Unanswered path.</p>
 
 <h2 id="publish">Save and publish</h2>

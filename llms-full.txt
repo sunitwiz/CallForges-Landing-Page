@@ -3981,7 +3981,7 @@ Written by CallForges Support · Updated 31 October 2026
 
 - Open Workflows and click New workflow.
 
-- Pick a template, or Start from scratch, and click Use template: Direct line: ring the number's owner, then take a voicemail.
+- Pick a template, or Start from scratch: Direct line: ring the number's owner, then take a voicemail.
 
 - Business hours + voicemail: ring the owner Monday to Friday, 9 to 5. At any other time, take a voicemail.
 
@@ -3989,9 +3989,11 @@ Written by CallForges Support · Updated 31 October 2026
 
 - Single-level IVR menu: callers press 1 or 2, and each key rings the owner, then takes a voicemail.
 
+- Click Use template.
+
 - Click the pencil next to the name to rename the workflow.
 
-Pick a template, then click Use template (step 2).
+Pick a template (2), then click Use template (3).
 
 ## Add and set up steps
 
@@ -4029,13 +4031,11 @@ A path with nothing after it ends the call. Click Add a note to leave a note for
 
 - Under Ring to, choose Number owner, Users or Teams, and add the users or teams.
 
-- Choose a Ringing order: Ring all (available users at once), Ring in order (top to bottom), Ring idle (whoever answered the fewest calls recently first) or Ring in round robin (starts after whoever answered last, so calls are shared evenly).
-
-- For teams, each team also has its own ring order: Ring all users, Ring idle first or Ring in round robin.
+- Choose a Ringing order: Ring all (available users at once), Ring in order (top to bottom), Ring idle (whoever answered the fewest calls recently first) or Ring in round robin (starts after whoever answered last, so calls are shared evenly). For teams, each team also has its own ring order: Ring all users, Ring idle first or Ring in round robin.
 
 - Set Ring for: how long each ring lasts before the next user or the Unanswered path.
 
-A Ring users or teams step: Ring to (step 2), Ringing order (step 3) and Ring for (step 5).
+A Ring users or teams step: Ring to (2), Ringing order (3) and Ring for (4).
 
 CallForges skips users who aren't set to Available, are outside their working hours, are on a call or wrapping up, or don't have CallForges open. If nobody can take the call, it goes straight to the Unanswered path.
 
@@ -4085,7 +4085,7 @@ Written by CallForges Support · Updated 11 December 2026
 
 - On the canvas, add the steps for each branch and for At any other time, then click Publish.
 
-A Time rule: the Time zone (1), the branch's days (2), its hours with Add time slot (3), and Add new branch (4). At any other time catches every other call.
+A Time rule: the Time zone (3), the branch's days and hours with Add time slot (4), and Add new branch (5). At any other time catches every other call.
 
 ## How a call picks a branch
 
@@ -4115,13 +4115,15 @@ Written by CallForges Support · Updated 11 December 2026
 
 - In the workflow, click + where the date should decide, usually right after Incoming call, and choose Date rule.
 
-- Under Special date, pick a date, or click New special date to make one.
+- Under Special date, pick a date.
+
+- If the date isn't listed, click New special date to make it: see below.
 
 - On the canvas, add the steps for the date under its branch, such as a Voicemail, and your usual steps under Business days.
 
 - Click Publish.
 
-A Date rule: the Special date it checks (1), the pencil to edit that date (2), and New special date (3).
+A Date rule: the Special date it checks (2), and New special date (3). The pencil beside a date edits it.
 
 If you add the Date rule above steps you already have, those steps move to the date's branch and Business days starts empty. Add the steps each branch needs before you publish.
 
@@ -4177,7 +4179,7 @@ Written by CallForges Support · Updated 11 December 2026
 
 - On the canvas, add a step under each key and under No valid key, then click Publish.
 
-An IVR menu: its keys and labels (1), Add key (2), Repeat the menu (3), and the Menu message (4).
+An IVR menu: its keys and labels (2), Add key (3), Repeat the menu (4), and the Menu message with its voice and language (5).
 
 Put your welcome in the menu message itself. Keys pressed during an Audio message before the menu are lost.
 
@@ -4265,11 +4267,11 @@ The Voicemail step: the Greeting (2) and the Mailbox (3).
 
 ## Record your own greeting
 
-- Open Settings → My voicemail → Voicemail greeting and click Add greeting.
+- Open Settings → My voicemail → Voicemail greeting and click Add greeting. Give it a Name and choose a Source: Text to speech (type up to 1,000 characters and pick a voice and accent), Upload audio or Record. Click Save.
 
-- Give it a Name and choose a Source: Text to speech (type up to 1,000 characters and pick a voice and accent), Upload audio or Record. Click Save.
+- Next to the greeting callers should hear, click ⋯ and Use this greeting.
 
-- Next to the greeting callers should hear, click ⋯ and Use this greeting. It reads In use.
+- The greeting now reads In use, and plays to your callers.
 
 Add greeting (1), Use this greeting in a greeting's menu (2), and the greeting in use (3).
 
