@@ -1,0 +1,37 @@
+<!--
+collection: ai-agents
+title: Hand callers from the AI agent to your team
+desc: Add a hand-off, choose who rings and for how long, what happens if no one answers, and what the agent always does on its own.
+order: 6
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A hand-off is a way the AI agent passes a call to a person. You say when it's used, who rings, for how long, and what happens if no one answers.</p>
+
+<h2 id="add">Add a hand-off</h2>
+<ol>
+  <li>Open the agent and go to <strong>Hand-offs</strong>. Click <strong>Add hand-off</strong>.</li>
+  <li>Give it a <strong>Name</strong>, such as "Talk to sales".</li>
+  <li>In <strong>When it's used</strong>, describe when to hand off, such as "The caller wants a quote for panels or a battery". The agent reads this to decide.</li>
+  <li>In <strong>Says first</strong>, write what the agent tells the caller before the transfer.</li>
+  <li>Under <strong>Transfer to</strong>, pick a user, a team, the number's owner, or a phone number outside CallForges in international format, like +14155550100. For a team, choose its ring order.</li>
+  <li>Set <strong>Ring for</strong>, 5 to 60 seconds, and <strong>If no one answers</strong>: <strong>Voicemail</strong> or <strong>End the call</strong>. Click <strong>Save</strong>.</li>
+</ol>
+<p>An agent can have up to 5 hand-offs. A new inbound agent starts with two, "Asks for a person" and "Emergency", both to the number's owner, then voicemail.</p>
+<figure data-shot="ai-agent-hand-offs-add.png">Add hand-off: its Name (1), Transfer to (2), and Ring for with If no one answers (3).</figure>
+
+<h2 id="always">What the agent always does</h2>
+<ul>
+  <li><strong>Take a message</strong>: when nobody can help, it takes the caller's name, number and message. You find it on the call, and the bell shows "Taken by AI agent".</li>
+  <li><strong>End the call</strong>: when it has answered everything, it says goodbye and hangs up.</li>
+</ul>
+<p>You don't add these anywhere. If the agent can't take the call at all, the call rings the number's owner, then goes to voicemail.</p>
+
+<h2 id="who-rings">Who rings and whose voicemail</h2>
+<ul>
+  <li>A user rings alone. A hand-off to a user goes to that user's own voicemail.</li>
+  <li>A team rings its free members, all at once or one at a time, by the order you chose.</li>
+  <li>The number's owner rings alone. A team, the number's owner or an outside number goes to the number owner's voicemail.</li>
+  <li>Users who are busy, unavailable, offline or out of hours are skipped.</li>
+</ul>
+<p>When the call reaches your team, the incoming call card shows why the caller is calling and the name they gave the agent, before you answer.</p>

@@ -24,7 +24,7 @@
   <url><loc>https://callforges.com/for-agents</loc><lastmod>2026-12-11</lastmod><priority>0.4</priority></url>
   <url><loc>https://callforges.com/mcp</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/glossary</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-  <url><loc>https://callforges.com/help</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://callforges.com/help</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/help/collections/getting-started</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/making-calls</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/power-dialer</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
@@ -32,6 +32,7 @@
   <url><loc>https://callforges.com/help/collections/incoming-calls</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/phone-numbers</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/messaging</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/billing</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/crm-integrations</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
@@ -55,6 +56,17 @@
   <url><loc>https://callforges.com/help/articles/sms-signatures-and-saved-replies</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/sms-to-other-countries</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/sms-length-and-sending-rules</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/get-started-with-ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/create-an-ai-agent</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-greeting-and-instructions</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-voice-and-language</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-knowledge-base</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-hand-offs</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-questions</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/test-your-ai-agent</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/put-an-ai-agent-on-a-number</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-calls-and-summaries</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/ai-agent-minutes-and-billing</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/invite-users</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/plans-and-seats</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/add-credits</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>

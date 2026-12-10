@@ -1182,6 +1182,8 @@ Call the draft with Test and read the live transcript as you talk.
 
 Choose Always, After hours or When nobody answers, and publish.
 
+Step by step, with screenshots: the AI voice agents help collection.
+
 ## It never pretends to be a person.
 
 - Every call starts by saying it's an automated assistant.
@@ -4760,6 +4762,568 @@ An SMS goes out when you send it, or at the time you scheduled it, whatever the 
 - A contact in the US is sent SMS only from a US number.
 
 A scheduled SMS is checked again at its time. An SMS refused by one of these checks never leaves, so it costs nothing. An SMS the carriers fail to deliver after it leaves can carry a small fee for the failed message, charged from your credits about two days later.
+
+---
+
+URL: https://callforges.com/help/articles/get-started-with-ai-agents
+
+# Get started with AI voice agents
+
+An AI agent answers incoming calls on your CallForges numbers in a natural voice. It answers from what you give it, passes callers to your team, and takes a message when nobody can help.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## What an AI agent does
+
+- It answers the calls a number's workflow sends it: always, after hours, or when nobody answers.
+
+- Every call starts by saying it's an AI assistant and that the call is recorded.
+
+- It answers only from its instructions and your knowledge bases. When it doesn't know, it offers a callback.
+
+- It hands the caller to a user, a team, the number's owner or an outside number, or takes their name, number and message.
+
+- After the call you get a summary, the transcript and recording, whether the caller is qualified, and the answers to your own fields.
+
+AI agents answer incoming calls. They don't call your contacts.
+
+## Find your AI agents
+
+- Click AI agents in the sidebar. The same group holds Knowledge bases.
+
+- The list shows each agent's Type, Status, the Workflows and Phone numbers that use it, and its Calls (7 days).
+
+- Click Set up an AI receptionist to build one from a few answers, or New agent to start in the editor. See Create an AI agent.
+
+The status says where an agent stands: Live (published and on), Draft (never published), Changes not published (live, with saved changes callers don't hear yet) and Off.
+
+AI agents: Set up an AI receptionist (1), New agent (2) and an agent's status (3).
+
+## Which plans include it
+
+- Free trial: AI agents with 10 AI minutes for the whole workspace.
+
+- Starter: no minutes included. AI calls are paid from your credits, at about $0.10 a minute.
+
+- Business: 30 AI minutes per user a month, in one pool for the workspace.
+
+- Scale: 60 AI minutes per user a month, in one pool.
+
+After the included minutes, AI calls cost about $0.10 a minute, more with the Most human voices. See AI agent minutes and billing.
+
+## Live in five steps
+
+- Create the agent from a template, a few answers or a sentence.
+
+- Write its greeting and instructions.
+
+- Add your help docs if the instructions aren't enough.
+
+- Test it from your browser.
+
+- Publish it and put it on a number.
+
+## Who can change AI agents
+
+Each kind of work has its own permission in Settings → Roles & permissions, under AI agents: viewing, editing drafts, publishing, test calls, deleting and knowledge bases. Owners and admins have all of them.
+
+---
+
+URL: https://callforges.com/help/articles/create-an-ai-agent
+
+# Create an AI agent
+
+You can start an AI agent three ways: the guided setup writes it from a few answers, a template gives you a starting point, and Build with AI writes its script from a sentence. You can change everything afterwards.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set up an AI receptionist from a few answers
+
+- On AI agents, click Set up an AI receptionist.
+
+- Pick your industry, such as Plumbing, Electrical, Real estate agent or Law firm, or Other to say it in your own words. Click Continue.
+
+- Fill in your business: a website address with Read my website to fill in the rest, or type your Business name, the area you serve and your services.
+
+- Choose your opening hours, and what the agent does when you're closed: Take a message or Urgent calls only.
+
+- Say what counts as urgent and who takes urgent calls: a user, a team or an outside number.
+
+- Check your answers on Review and click Create agent.
+
+It takes about 2 minutes. Your answers save as you go, so you can close it and come back. The new agent opens as a draft: nothing changes for callers until you publish it.
+
+Set up your AI receptionist: pick your industry (1), then Continue (2).
+
+## Start from a template
+
+- On AI agents, click New agent. The editor opens on Setup.
+
+- Under Type, keep Inbound: it answers calls to your numbers.
+
+- Under Start from, pick a template. General has Receptionist, Lead intake, After hours and Start from scratch. By industry has nine kinds of business, such as plumbing, roofing, real estate and auto repair.
+
+- Or click Start setup to answer the guided setup's questions instead.
+
+You can pick another template until the agent is published. It replaces what you wrote in every step, so the editor asks first.
+
+Setup: the templates (1) and Start setup for the guided setup (2).
+
+## Write it with Build with AI
+
+- On Setup, once a template is picked, click Describe your agent.
+
+- Describe what the agent does in plain words, such as "Answer calls for Summit Solar, a solar panel installer. Book free site surveys and pass urgent faults to the on-call engineer."
+
+- Click Build. It writes the first message, the role and personality, the call flow instructions and up to 4 fields to fill in after each call.
+
+- Read them, then click Use this, or Cancel to keep what you had.
+
+Build with AI is free. With Improve, it shares a limit of 30 requests an hour for the whole workspace. It doesn't write hand-offs: you add those yourself, because each one needs a real person, team or number.
+
+Build with AI: describe what the agent does (1), then Build (2).
+
+## The agent's name
+
+The name at the top of the editor is the name the agent says on calls, such as Ava. Click it to rename the agent. A new agent is named after its voice.
+
+The editor saves your draft as you go, and "Draft saved" shows in the header. There is no Save button.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-greeting-and-instructions
+
+# Write the AI agent's greeting and instructions
+
+What the agent says first is on the What it says step. How it speaks and what it does on a call are on Behaviour. Improve rewrites any of the three for you.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The editor's six steps
+
+- Setup: the type and the template.
+
+- Behaviour: the voice, the language, the role and the call flow.
+
+- What it says: the first message and the knowledge bases.
+
+- Hand-offs: who takes the call.
+
+- After the call: qualification and the data to find out.
+
+- Review & publish: check, test and publish.
+
+The editor saves your draft as you go. Callers hear nothing new until you click Publish, and a call that's already on keeps the version it started with.
+
+## The greeting
+
+- Open the What it says step. Every call starts with locked words that name your workspace and the agent, and say it's an AI assistant and the call is recorded: "Hi, you've reached Summit Solar. This is Ava, an AI assistant, and this call is recorded."
+
+- Write your first message under them, up to 600 characters. It carries on from the locked words, so it doesn't need the names again: "How can I help you today?"
+
+- Say first keeps the locked words on. The law in the EU and many US states requires telling callers this first. Turning it off asks you to confirm, and the call is still recorded.
+
+What it says: the first message (1), Say first (2) and Improve (3).
+
+## The role and the call flow
+
+- Open the Behaviour step.
+
+- In Agent role and personality, say who the agent is and how it speaks, such as warm, calm and brief.
+
+- In Call flow instructions, write the steps it follows on a call, under the template's headings What we do and Rules. Anything the agent must find out from the caller goes under Rules.
+
+- Click Personalize to insert a variable, such as the agent's name or your workspace's name.
+
+Short facts, such as your hours, prices and address, can go in the call flow instructions at no extra cost. For long documents and website pages, use a knowledge base.
+
+## Rewrite a text with Improve
+
+- Click Improve under the first message, the role and personality, or the call flow instructions.
+
+- Under What to change (optional), add a short note, such as "Make it friendlier" or "Offer a free site survey".
+
+- Click Improve, read the new text, then click Use this or Keep mine.
+
+Improve is free and greyed on an empty box. It keeps the variables you use and never repeats the opening notice.
+
+Behaviour: Agent role and personality (1), Call flow instructions (2) and the Improve box (3).
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-voice-and-language
+
+# Choose the AI agent's voice and language
+
+The voice and the language are on the agent's Behaviour step. Listen before you choose: nothing changes for callers until you publish.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Change the voice
+
+- Open the agent and go to Behaviour. The Voice card shows the voice in use with its accent and gender.
+
+- Click Play sample to hear it.
+
+- Click Change voice. Search by name, accent or gender, or use the Gender, Accent and Age filters. Press play on any voice to hear it, then click it to pick it.
+
+- Click Save. Cancel leaves the agent as it was.
+
+Adjust voice, beside Change voice, sets the Speed, the Volume and, for the voices that have it, Calm or emotional. Reset puts them back.
+
+Behaviour: Play sample (1), Change voice (2) and the language (3).
+
+## The Most human voices
+
+The voices that sound most like a person have their own tab in Change voice, with their price a minute beside its name. Every other tab reads Included. They come with Business and Scale and cost more a minute. On the trial and Starter they stay in view, greyed, with the plan that has them.
+
+## Choose the language
+
+- On Behaviour, open the Language list.
+
+- Pick the language the agent speaks and listens in: English (US, UK or Australia), Spanish (Spain or Latin America), French, German or Portuguese (Portugal or Brazil).
+
+- To answer callers in more than one, click Add a language (optional), up to 5 in all.
+
+Changing the language picks a voice that fits it. The voices recommended in Change voice are the ones made for the agent's language.
+
+## The name it says
+
+The agent introduces itself with its name, the title at the top of the editor, such as "This is Ava". Click the name to change it.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-knowledge-base
+
+# Add your help docs as a knowledge base
+
+A knowledge base holds what your AI agents answer from: long texts, website pages, files and Q&A pairs. Several agents can share one. Your first one is free on every paid plan.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Do you need one
+
+No, a knowledge base is optional. Short facts, such as your hours, prices, address and a few FAQs, can go in the agent's call flow instructions at no extra cost. Use a knowledge base when the text is long, or when you have website pages or documents to add.
+
+The agent answers only from its instructions and knowledge bases. When it doesn't know, it offers a callback instead of guessing.
+
+## Create a knowledge base
+
+- Click Knowledge bases in the sidebar, under AI agents, then New knowledge base.
+
+- Give it a Name. You can rename it later.
+
+- Your plan's first knowledge base is free: click Create. Each one after that costs $10 a month: click Pay and create to pay $10 on your card now, then $10 a month on your invoice.
+
+New knowledge base: its Name (1), and Pay and create (2) for a knowledge base after your free one.
+
+## Add sources
+
+- Open the knowledge base and click Add source.
+
+- Pick what to add: Text for long text, like a policy; Link for a page of your website; File for a PDF, Word or Excel file; or Q&A pair for one question and its answer.
+
+- Each source shows Ready, Updating or Failed with the reason.
+
+Websites are re-read every day, so the agent sees your changes. A change to a knowledge base reaches the live calls of every agent that uses it at once. The line under the title says how many more texts, files and links you can add this month.
+
+A knowledge base: Add source (1) and the kinds of source (2).
+
+## Give it to an agent
+
+- Open the agent and go to What it says.
+
+- Under Knowledge base (optional), click Add or remove and pick one or more.
+
+- Or click New knowledge base to make one from there.
+
+- Publish the agent: the change reaches callers when you publish.
+
+What it says: Add or remove (1) and New knowledge base (2).
+
+## What it costs
+
+- The first knowledge base is free on every paid plan. Each one after that is $10 a month.
+
+- Deleting one stops its monthly charge. The month already paid isn't refunded.
+
+- On the free trial, New knowledge base is greyed with the plan that includes it.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-hand-offs
+
+# Hand callers from the AI agent to your team
+
+A hand-off is a way the AI agent passes a call to a person. You say when it's used, who rings, for how long, and what happens if no one answers.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add a hand-off
+
+- Open the agent and go to Hand-offs. Click Add hand-off.
+
+- Give it a Name, such as "Talk to sales".
+
+- In When it's used, describe when to hand off, such as "The caller wants a quote for panels or a battery". The agent reads this to decide.
+
+- In Says first, write what the agent tells the caller before the transfer.
+
+- Under Transfer to, pick a user, a team, the number's owner, or a phone number outside CallForges in international format, like +14155550100. For a team, choose its ring order.
+
+- Set Ring for, 5 to 60 seconds, and If no one answers: Voicemail or End the call. Click Save.
+
+An agent can have up to 5 hand-offs. A new inbound agent starts with two, "Asks for a person" and "Emergency", both to the number's owner, then voicemail.
+
+Add hand-off: its Name (1), Transfer to (2), and Ring for with If no one answers (3).
+
+## What the agent always does
+
+- Take a message: when nobody can help, it takes the caller's name, number and message. You find it on the call, and the bell shows "Taken by AI agent".
+
+- End the call: when it has answered everything, it says goodbye and hangs up.
+
+You don't add these anywhere. If the agent can't take the call at all, the call rings the number's owner, then goes to voicemail.
+
+## Who rings and whose voicemail
+
+- A user rings alone. A hand-off to a user goes to that user's own voicemail.
+
+- A team rings its free members, all at once or one at a time, by the order you chose.
+
+- The number's owner rings alone. A team, the number's owner or an outside number goes to the number owner's voicemail.
+
+- Users who are busy, unavailable, offline or out of hours are skipped.
+
+When the call reaches your team, the incoming call card shows why the caller is calling and the name they gave the agent, before you answer.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-questions
+
+# Choose what the AI agent finds out from each call
+
+On the After the call step you choose what the AI works out from each call once it ends: whether the caller is qualified, and the answers to your own fields. The answers show on the call and in Call History.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Say when a caller is qualified
+
+These are read from the conversation after the call. To have the agent ask a question during the call, write it in the call flow instructions, under Rules.
+
+- Open the agent and go to After the call.
+
+- Under When is a caller qualified?, describe a qualified caller, such as "The caller has a need we can help with and left a way to reach them."
+
+Every call is then shown as Qualified or Not qualified.
+
+After the call: When is a caller qualified? (1), your fields (2) and Add field (3).
+
+## Add your own fields
+
+- Under Data extraction, click Add field.
+
+- Give it a Name, such as "Has a home battery".
+
+- Pick its Type: Yes/No, Number (with an optional unit, such as $), Choice (one answer from 2 to 20 options you write) or Text (free words).
+
+- In What to find out (optional), say what to look for. Left blank, it goes by the name. Click Add field.
+
+A field's type can't change once it's saved: add a new field instead. An agent has up to 20 fields, Qualification included. A removed field keeps its past answers.
+
+New field: its Name (1), Type (2) and What to find out (3).
+
+## Where the answers show
+
+- On the call's page, under Results, with the caller's name, what they need, the outcome and the sentiment, which every call gets. Click the pencil to correct an answer. See Your AI agent's calls and summaries.
+
+- In Call History → AI agent calls, pick one agent in the AI agent filter: its Yes/No, Number and Choice fields become columns, each with its own filter. Text answers show only in the call's details.
+
+- In your CRM, on Business and Scale, with the call.
+
+An answer reads Not said when the caller never said it.
+
+---
+
+URL: https://callforges.com/help/articles/test-your-ai-agent
+
+# Test your AI agent
+
+Test starts a call with your agent's draft from your browser, with a live transcript, before any caller hears it. You don't need to publish first.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Start a test call
+
+- Open the agent and click Test, beside Publish, on any step. You can also click Test call on Review & publish, or Test on the agent's row in the list.
+
+- Click Start test call, and allow the microphone if your browser asks.
+
+- Talk to the agent. The Live transcript shows what each of you says, a moment after it's said.
+
+- Click Mute to stop it hearing you, and End call when you're done. Start another test call runs it again.
+
+A test call: the Live transcript (1), Mute (2) and End call (3).
+
+## It uses your draft
+
+- A test always uses the draft as it is on screen. Change something, press Test again, and you hear the change.
+
+- Publishing only decides what your callers hear. You don't publish to test again.
+
+- If the draft can't be saved, the test doesn't start and nothing is charged. The panel says what to fix.
+
+## How a test call is charged
+
+A test call is charged per minute like any AI call, and shows on Billing. It never shows in Call History or in an agent's Calls column.
+
+Only roles with Make test calls to AI agents can test. If your browser blocks the microphone, allow it for this site, then try again.
+
+---
+
+URL: https://callforges.com/help/articles/put-an-ai-agent-on-a-number
+
+# Put an AI agent on a number
+
+An AI agent answers a number's calls through that number's workflow. The agent must be published first, and the number reaches the agent only when the workflow is published.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Publish the agent
+
+- Open the agent and go to Review & publish. It reads Ready to publish, or lists what to fix under each step.
+
+- Click Publish. The status beside the name turns Live.
+
+A workflow lists only published inbound agents. Each later change reaches callers when you publish again, and a call that's already on keeps the version it started with.
+
+## Put it on numbers from the agent
+
+- On Review & publish, find Workflows and numbers. It lists every workflow that uses the agent and its numbers.
+
+- Under New workflow, open Choose numbers and pick one number or several.
+
+- Choose when the agent answers: Always, After hours (Monday to Friday, 9:00 to 17:00 in your time zone, your team rings first) or When nobody answers (your team rings first).
+
+- Click Create workflow. It makes a draft workflow named after the agent and the number.
+
+- Click Publish beside its numbers. The numbers then send their calls to the agent.
+
+A number runs one workflow at a time. If it runs another one now, it moves when this one is published. Add numbers under a published workflow adds numbers to it at once, after you confirm.
+
+Workflows and numbers: Choose numbers (1), when the agent answers (2) and Create workflow (3).
+
+## Add the AI agent step in a workflow
+
+- Open Workflows and the number's workflow.
+
+- Click + where the AI should pick up, then View more blocks, and choose AI agent. Where you put it decides when it answers: straight after the trigger for every call, on a Time rule's At any other time path for after hours, or on a Ring step's Unanswered path for when nobody answers.
+
+- Under AI agent, pick the agent. Its hand-offs are listed below, read only.
+
+- Click Publish. A draft workflow never answers calls.
+
+The AI agent step is the last step on its path: the agent passes the call on through its own hand-offs. Publish stops if the agent isn't published yet, and asks you to publish the agent first.
+
+The AI agent step on the after-hours path (1), the agent it uses (2) and Publish (3).
+
+## If the agent can't answer
+
+If the agent is turned off, or can't take the call, the call rings the number's owner, then goes to voicemail, so no caller is lost.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-calls-and-summaries
+
+# Your AI agent's calls, transcripts and summaries
+
+Every call an AI agent answered is in Call History's AI agent calls view, with what it found out. Click one to read its summary, its transcript and its results, and to listen to it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Find the agent's calls
+
+- Open Call History and click AI agent calls.
+
+- Pick a tab: All, Resolved, Handed off, Message taken or Failed.
+
+- Narrow it with the filters: AI agent, Direction, CallForges number, Outcome, Qualified, Sentiment and the dates. It opens on the last 7 days.
+
+- Pick exactly one agent in the AI agent filter to see its own fields as columns, each with a filter.
+
+A call the agent finished by itself is only in AI agent calls. A call it handed to a person is also in Team calls, with a From AI agent tag.
+
+Call History: AI agent calls (1), the outcome tabs (2) and the AI agent filter (3).
+
+## Read one call
+
+- Click a call in the list.
+
+- Under AI conversation, read What happened: the summary, then how long the agent talked and how the call ended.
+
+- Check the Exit it took, such as Hand to a person: Emergency, and the Reason. The transcript follows, with what the agent and the caller said.
+
+- Under Results, read the answers to your fields, the caller's name and need, the outcome and the sentiment. Click the pencil to correct an answer: the call then shows who edited it.
+
+The results arrive a few seconds after the call ends. Until then the call reads "Making results…".
+
+A call Ava handed to the on-call team: the summary, exit and reason under AI conversation, and the Results.
+
+## Listen to the call
+
+- The recording of the agent's part of the call is always on the call's page, free. It shows a minute or two after the call ends.
+
+- A call handed to a person has two recordings: the agent's part and the person's part. The person's part is recorded when recording is on for your number.
+
+## Messages the agent took
+
+When the agent takes a message, the bell shows it as "Taken by AI agent", with the caller's name, number and message on the call.
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-minutes-and-billing
+
+# AI agent minutes and billing
+
+An AI agent call uses your plan's AI minutes first, then your credits at about $0.10 a minute. Business includes 30 AI minutes per user a month and Scale 60, in one pool for the workspace.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## AI minutes by plan
+
+- Free trial: 10 AI minutes for the whole workspace.
+
+- Starter: no AI minutes included. AI calls are paid from your credits.
+
+- Business: 30 AI minutes per user a month, pooled across the workspace.
+
+- Scale: 60 AI minutes per user a month, pooled.
+
+AI minutes are separate from your calling minutes. See pricing for the plans.
+
+## How a call is charged
+
+- You pay for the minutes the agent spends on the call, at about $0.10 a minute, more with the Most human voices.
+
+- Once the agent hands the call to a person, the rest of the call uses your normal calling minutes.
+
+- A call the agent never picked up uses no AI minutes. Test calls are charged like any AI call.
+
+- With no AI minutes and no credits left, the call skips the agent and rings the number's owner, then goes to voicemail, so the caller still reaches a person.
+
+## See the AI minutes you used
+
+- Open Billing and click Usage balance.
+
+- Under Included minutes, AI agent minutes shows how many are left and how many of your plan's minutes are used this period.
+
+- Further down, AI calls paid from credits show as AI agent minutes.
+
+Usage balance: the AI agent minutes left this period (1).
+
+## Knowledge bases
+
+Your first knowledge base is free on every paid plan. Each one after that is $10 a month. See Add your help docs as a knowledge base.
 
 ---
 

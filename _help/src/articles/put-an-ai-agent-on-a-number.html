@@ -1,0 +1,40 @@
+<!--
+collection: ai-agents
+title: Put an AI agent on a number
+desc: Publish the agent, then send a number's calls to it through a workflow: always, after hours or when nobody answers, from the agent or in the workflow builder.
+order: 9
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">An AI agent answers a number's calls through that number's workflow. The agent must be published first, and the number reaches the agent only when the workflow is published.</p>
+
+<h2 id="publish-agent">Publish the agent</h2>
+<ol>
+  <li>Open the agent and go to <strong>Review &amp; publish</strong>. It reads <strong>Ready to publish</strong>, or lists what to fix under each step.</li>
+  <li>Click <strong>Publish</strong>. The status beside the name turns <strong>Live</strong>.</li>
+</ol>
+<p>A workflow lists only published inbound agents. Each later change reaches callers when you publish again, and a call that's already on keeps the version it started with.</p>
+
+<h2 id="from-the-agent">Put it on numbers from the agent</h2>
+<ol>
+  <li>On <strong>Review &amp; publish</strong>, find <strong>Workflows and numbers</strong>. It lists every workflow that uses the agent and its numbers.</li>
+  <li>Under <strong>New workflow</strong>, open <strong>Choose numbers</strong> and pick one number or several.</li>
+  <li>Choose when the agent answers: <strong>Always</strong>, <strong>After hours</strong> (Monday to Friday, 9:00 to 17:00 in your time zone, your team rings first) or <strong>When nobody answers</strong> (your team rings first).</li>
+  <li>Click <strong>Create workflow</strong>. It makes a draft workflow named after the agent and the number.</li>
+  <li>Click <strong>Publish</strong> beside its numbers. The numbers then send their calls to the agent.</li>
+</ol>
+<p>A number runs one workflow at a time. If it runs another one now, it moves when this one is published. <strong>Add numbers</strong> under a published workflow adds numbers to it at once, after you confirm.</p>
+<figure data-shot="put-an-ai-agent-on-a-number-use-on-number.png">Workflows and numbers: Choose numbers (1), when the agent answers (2) and Create workflow (3).</figure>
+
+<h2 id="workflow-builder">Add the AI agent step in a workflow</h2>
+<ol>
+  <li>Open <strong>Workflows</strong> and the number's workflow.</li>
+  <li>Click <strong>+</strong> where the AI should pick up, then <strong>View more blocks</strong>, and choose <strong>AI agent</strong>. Where you put it decides when it answers: straight after the trigger for every call, on a Time rule's <strong>At any other time</strong> path for after hours, or on a Ring step's <strong>Unanswered</strong> path for when nobody answers.</li>
+  <li>Under <strong>AI agent</strong>, pick the agent. Its hand-offs are listed below, read only.</li>
+  <li>Click <strong>Publish</strong>. A draft workflow never answers calls.</li>
+</ol>
+<p>The AI agent step is the last step on its path: the agent passes the call on through its own hand-offs. Publish stops if the agent isn't published yet, and asks you to publish the agent first.</p>
+<figure data-shot="put-an-ai-agent-on-a-number-workflow-step.png">The AI agent step on the after-hours path (1), the agent it uses (2) and Publish (3).</figure>
+
+<h2 id="cant-answer">If the agent can't answer</h2>
+<p>If the agent is turned off, or can't take the call, the call rings the number's owner, then goes to voicemail, so no caller is lost.</p>
