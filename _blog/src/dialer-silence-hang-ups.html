@@ -1,0 +1,72 @@
+<!--
+title: Dead air calls: why prospects hang up on dialer calls
+desc: Dead air is the silence after a prospect says hello, usually from a dialer ringing more people than reps can take. The causes and the settings that stop it.
+date: 2026-12-11
+kicker: Calling
+-->
+<p class="lead">A dead air call is one where the person picks up, says "Hello? Hello?" into silence, and hangs up before anyone speaks. On a sales floor it usually means the dialer connected the call before a rep was on the line. The fix is a dialer that has you on the line before the lead can answer, and settings that never ring more people than you can talk to.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Dead air comes from the dialer, not the rep: more lines ringing than free people, or software listening before it connects.</li>
+  <li>A power dialer avoids it by design, because you hear the ringing and the hello yourself.</li>
+  <li>On a parallel dialer, the line count and machine detection are the two settings that decide how much silence your leads hear.</li>
+</ul></div>
+
+<h2 id="causes">What causes dead air calls?</h2>
+<p>Three things cause most of it, and the first causes the most. Each has its own fix, so it's worth knowing which one you have before you change anything.</p>
+<ol>
+  <li><strong>More lines ringing than free reps.</strong> A predictive dialer rings ahead of your team and guesses someone will be free when a person answers. A parallel dialer rings several leads for one rep. Either way, when two people answer at nearly the same time, one of them reaches a rep and the other reaches nobody.</li>
+  <li><strong>Answering machine detection that listens first.</strong> Some dialers hold the call while software decides whether a person or a voicemail box picked up. The person says hello, the software listens, and the line stays quiet while it makes up its mind.</li>
+  <li><strong>A rep who isn't ready.</strong> The headset is muted, the rep is still typing notes from the last call, or a recorded message plays before the rep joins. The dialer did its job, and the first seconds are still empty.</li>
+</ol>
+<p>Network delay gets blamed a lot, and it does add a beat on a bad connection. But a pause long enough to make someone hang up usually traces back to one of the three above. If the same rep gets dead air on one list and not another, look at the dialer settings, not the Wi-Fi.</p>
+
+<h2 id="why-they-hang-up">Why a few seconds of silence ends the call</h2>
+<p>People have learned what silence means. A robocall or a scam often starts with a pause while a system decides what to do, so a prospect who hears nothing after hello assumes it's one of those. They hang up, and the next time your number shows on their screen, they don't answer.</p>
+<p>Regulators treat that silence as a problem too:</p>
+<ul>
+  <li><strong>US (law).</strong> For telemarketing calls, the FCC's rule counts a call as abandoned when the person isn't connected to a live sales rep within two seconds of finishing their greeting. No more than 3 percent of calls answered by a person may be abandoned, measured per campaign over 30 days, and each abandoned call must play a short recorded message naming the seller (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200" target="_blank" rel="noopener">47 CFR 64.1200(a)(7), eCFR 2026</a>).</li>
+  <li><strong>UK (regulator policy).</strong> Ofcom's policy on persistent misuse covers silent and abandoned calls, expects an information message within two seconds when no agent is free, and treats silent calls as the more harmful kind (<a href="https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/7837-review-of-how-we-use-persistent-misuse-powers/summary/persistent-misuse-policy-statement.pdf" target="_blank" rel="noopener">Ofcom persistent misuse statement, 2016</a>).</li>
+</ul>
+<p>Who the rules apply to depends on the call: the FCC's limit is for telemarketing calls, and our post on <a href="/blog/dialer-dropping-calls">calls that drop the moment a lead answers</a> goes through the details. Even where no rule applies, the lead you dropped into silence is a lead you paid for.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="power-dialer">Why a power dialer never has dead air</h2>
+<p>A <a href="/blog/what-is-a-power-dialer">power dialer</a> rings one lead at a time, with you already on the call. You hear it ring, you hear the click when they pick up, and you hear "Hello?" the moment they say it. There's no handover, so there's nothing to wait for.</p>
+<p>In CallForges, the power dialer places each call from your own line. If you switch on answering machine detection, it only labels the call as a person or a machine; you're already listening, so it can't hold a real person in silence. When the call ends, the post-call form opens, and the next lead rings once the countdown between calls runs out. You choose that countdown, so you're never mid-sentence in your notes when someone answers.</p>
+<p>The trade-off is pace. On a cold list where most calls ring out, one line at a time is slow. For inbound leads, callbacks and warm lists, where people tend to pick up, we'd use the power dialer every time: the first thing a hot lead hears is you.</p>
+
+<h2 id="parallel-dialer">Parallel dialer settings that keep the line live</h2>
+<p>A <a href="/blog/what-is-a-parallel-dialer">parallel dialer</a> rings several leads at once and connects you to the first person who answers. CallForges builds it so the silence stays rare:</p>
+<ul>
+  <li><strong>Your line connects first.</strong> The dialer rings leads only after your own line is open and waiting, so the first person who answers is put straight through to you.</li>
+  <li><strong>The other lines stop at once.</strong> As soon as one lead answers, the dialer hangs up every other line that is still ringing. Those people never picked up, so they hear no silence.</li>
+  <li><strong>No new round while you're busy.</strong> The next round waits until your post-call form is closed and the countdown ends.</li>
+</ul>
+<p>The one gap is two answers at nearly the same moment. One reaches you, and the dialer ends the other, because nobody is free to take it. Fewer lines means fewer of those. On a list where people tend to answer, we'd run two or three lines, not five.</p>
+<p>Machine detection works differently here. On a parallel call, the dialer waits for the verdict before it puts anyone through, so it can tell a voicemail box from a person. That's what lets your voicemail drop play to machines without you, and it also means a real person can hear a moment of silence while it listens. If your list is mostly people who answer, leave it off. If you work big cold lists where voicemail drops save you hours, turn it on and accept the pause.</p>
+<p>Last, anything that plays before you join counts against those first seconds. An outbound call message, such as a recording notice, is sometimes needed. Keep it short.</p>
+
+<h2 id="callforges">How to set it up in CallForges</h2>
+<ol>
+  <li>Open <strong>Campaigns</strong> and click <strong>Create campaign</strong>.</li>
+  <li>Under <strong>Dialer Type</strong>, choose <strong>Power Dialer</strong> for warm leads. For a cold list, choose <strong>Parallel Dialer</strong> and set <strong>Number of parallel calls</strong> low to start.</li>
+  <li>Set <strong>Cooldown duration between two calls</strong> long enough to log a call. During a session you can click <strong>Skip Cooldown</strong> or <strong>Extend</strong>.</li>
+  <li>In <strong>Settings → Dialer settings</strong>, decide on <strong>Auto machine detection</strong>. It's off by default and charged per call. Turn it on only if you'll use a <strong>Voicemail drop</strong> on parallel campaigns.</li>
+  <li>In <strong>Phone Numbers</strong>, open the number you call from and check <strong>Greetings</strong>. With no <strong>Outbound call message</strong>, calls connect straight away.</li>
+</ol>
+<p>The help center has the full walk-through in <a href="/help/articles/how-the-parallel-dialer-works">How the parallel dialer works</a>. For the bigger picture of picking lines and lists, see <a href="/blog/parallel-dialer-burning-numbers">Parallel dialing burning your numbers and your list</a>.</p>
+
+<h2 id="faq">Questions about dead air calls</h2>
+<h3>What is a dead air call?</h3>
+<p>It's a call where the person answers and hears nothing. In sales it usually means a dialer connected the call before a rep was on the line, or held it while software listened.</p>
+<h3>What causes dead air calls in a call center?</h3>
+<p>Mostly a dialer that rings more people than there are free agents, so someone answers with nobody to take the call. Answering machine detection that listens before connecting, and reps who aren't ready, cause the rest.</p>
+<h3>Is a parallel dialer the same as a predictive dialer?</h3>
+<p>No. A predictive dialer rings ahead for a whole team and guesses who'll be free. A parallel dialer rings a few leads for one rep who is already waiting on the line. Both can drop a second answer, so line count matters on both. Our comparison of <a href="/blog/power-dialer-vs-predictive-dialer">power and predictive dialers</a> goes further.</p>
+<h3>Does answering machine detection cause silence?</h3>
+<p>It can. When a dialer holds the call until it knows whether a person answered, that person hears a pause. In CallForges this happens only on parallel campaigns with Auto machine detection on.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Dialer campaigns start with a paid plan. See <a href="/pricing">pricing</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a>, <a href="/blog/dialer-dropping-calls">Dialer dropping calls? The 5 causes and the fix for each</a> and <a href="/blog/more-calls-per-hour">Calls per hour: 5 ways to make more, and how to measure it</a>.</p>

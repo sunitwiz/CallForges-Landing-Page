@@ -60,6 +60,12 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Emergency maintenance line: who gets the call at 2am](https://callforges.com/blog/emergency-maintenance-line): Who gets a tenant's emergency maintenance call after hours: what counts as an emergency, forwarding to the on-call phone, an AI agent first, voicemail last.
+- [Speed to lead statistics: what the studies say](https://callforges.com/blog/speed-to-lead-statistics): The speed to lead figures everyone quotes, traced to their studies: who ran each one, when, on how many leads, and which are now over 15 years old.
+- [What is speed to lead, and why minutes matter](https://callforges.com/blog/what-is-speed-to-lead): Speed to lead is the time from a lead reaching out to your first real reply. What it measures, what the research says, a good target and how to hit it.
+- [Dead air calls: why prospects hang up on dialer calls](https://callforges.com/blog/dialer-silence-hang-ups): Dead air is the silence after a prospect says hello, usually from a dialer ringing more people than reps can take. The causes and the settings that stop it.
+- [How to choose a business texting service: a checklist](https://callforges.com/blog/choose-a-business-texting-service): Seven questions to ask before you pick a business texting service: US registration, the shared inbox, numbers, opt-outs, users and the real price per text.
+- [Why web leads go cold before anyone calls them](https://callforges.com/blog/why-web-leads-go-cold): A lead fills in your form, then hears nothing for hours. The six handoff problems that make web leads go cold, how to spot each one, and the fix for each.
 - [AI call screening for business: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-spam-call-screening): Spam call screening is coming soon to the CallForges AI receptionist. Today it answers every call and hands real callers to your team. What to do now.
 - [AI receptionist that books appointments: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-that-books-appointments): Calendar booking is coming soon to the CallForges AI receptionist. Today it books a callback and your team sets the time. Here's how booking will work.
 - [Connect an AI receptionist to your calendar: coming soon to CallForges](https://callforges.com/blog/ai-receptionist-calendar-booking-setup): Calendar booking is coming soon to the CallForges AI receptionist. Today it books a callback. Here's how to get Google Calendar or Outlook ready now.

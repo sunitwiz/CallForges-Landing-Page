@@ -1,0 +1,78 @@
+<!--
+title: Emergency maintenance line: who gets the call at 2am
+desc: Who gets a tenant's emergency maintenance call after hours: what counts as an emergency, forwarding to the on-call phone, an AI agent first, voicemail last.
+date: 2026-12-11
+kicker: Workflows
+market: Property management
+-->
+<p class="lead">An emergency maintenance line is the number tenants call when a repair can't wait for the morning. The hard part is deciding who answers it at 2am. The setup that works: the office rings in open hours; after hours, calls go to whoever is on call, either straight to their phone or through an AI agent that puts real emergencies through and takes the rest as messages; and voicemail comes last, never first. It's 2:07 on a Saturday morning, and the tenant in unit 4C is standing in an inch of water from a burst pipe.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Write down what counts as an emergency before you decide who gets woken up.</li>
+  <li>Small portfolios can forward after-hours calls to the on-call phone, with a backup phone behind it.</li>
+  <li>Larger ones do better with an AI agent answering first, so the on-call person only hears about floods and lockouts, not dripping taps.</li>
+</ul></div>
+
+<h2 id="what-counts">What counts as an emergency maintenance request?</h2>
+<p>Anything that makes the home unsafe, insecure or unlivable, or that will cause serious damage if it waits. Your own list should be short enough that a tenant, a new team member and an AI agent all read it the same way. A typical residential list:</p>
+<ul>
+  <li>Flooding or a burst pipe.</li>
+  <li>Sewage backing up.</li>
+  <li>No water.</li>
+  <li>No heat in freezing weather.</li>
+  <li>A door or window that won't lock.</li>
+  <li>A tenant locked out.</li>
+</ul>
+<p>Those six are what the CallForges Property management template treats as urgent for residential rentals. Some places define the list in law: Victoria in Australia, for example, names a burst water service, a gas leak, a serious roof leak, a dangerous electrical fault, and broken hot water, cooking or heating among its urgent repairs (<a href="https://www.consumer.vic.gov.au/housing/renting/repairs-alterations-safety-and-pets/repairs/repairs-in-rental-properties" target="_blank" rel="noopener">Consumer Affairs Victoria, updated February 2026</a>).</p>
+<p>Some calls shouldn't come to you at all. Smoke, sparks, a gas smell or someone hurt means emergency services first. CallForges doesn't carry calls to emergency services, so your greeting and your agent should tell callers to hang up and dial 911 (000 in Australia, 999 in the UK).</p>
+
+<h2 id="who-answers">Who gets the call: two setups that work</h2>
+<table>
+  <thead><tr><th>Setup</th><th>Who answers first after hours</th><th>Good for</th><th>Watch out for</th></tr></thead>
+  <tbody>
+    <tr><td>Forward to the on-call phone</td><td>The on-call person's mobile, then a backup's</td><td>Small portfolios, where most night calls are real</td><td>Every call wakes someone, dripping taps included</td></tr>
+    <tr><td>AI agent first</td><td>The AI agent, which puts emergencies through</td><td>Larger portfolios with many routine night calls</td><td>AI minutes cost money, and some tenants want a person straight away</td></tr>
+  </tbody>
+</table>
+<p>The setup that doesn't work is voicemail first. A tenant with water coming through the ceiling won't leave a calm message and wait. They'll call again and again, then call a plumber themselves, and the bill or the complaint lands on you anyway.</p>
+<p>We'd pick by volume. In a small portfolio, a forward to the on-call phone with a backup behind it is simple and cheap, and most after-hours calls are worth answering. As the portfolio grows, the routine calls (a noisy neighbour, a question about rent, a tap that drips) start to cost your on-call person their sleep. That's when an agent that sorts them first is worth its per-minute cost.</p>
+
+<h2 id="rules">Why the line has to be answered</h2>
+<p>Beyond tenant goodwill, some tenancy laws assume someone picks up. In Victoria, renters are told to use the emergency phone number they were given when they moved in. If the rental provider or agent doesn't respond to an urgent repair, the renter can arrange it, up to $2,500, and the provider must pay them back within 7 days (<a href="https://www.consumer.vic.gov.au/housing/renting/repairs-alterations-safety-and-pets/repairs/repairs-in-rental-properties" target="_blank" rel="noopener">Consumer Affairs Victoria</a>). In the US, repair duties come from state and city law and from your leases, so check what yours say about response times.</p>
+<p>A call record helps too. Every answered, forwarded and voicemail call shows in Call History with its time, so you can show when a tenant reported a problem and when you responded.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<h2 id="callforges">How to set it up in CallForges</h2>
+<p>CallForges is our product. <strong>Option 1: forward to the on-call phone.</strong> Workflows can be edited by users with the Owner or Admin role.</p>
+<ol>
+  <li>Open <strong>Workflows</strong> and start from the <strong>Business hours + forward</strong> template.</li>
+  <li>In the <strong>Time rule</strong>, set your office hours. On the open-hours path, <strong>Ring users or teams</strong> rings the office, with <strong>Voicemail</strong> on its <strong>Unanswered</strong> path.</li>
+  <li>On <strong>At any other time</strong>, the <strong>Forward call</strong> goes to the on-call mobile. Enter it with its country code and set <strong>Ring for</strong> a little shorter than that phone's own voicemail delay, so a missed call comes back to you instead of landing in a personal mailbox.</li>
+  <li>On that forward's <strong>Unanswered</strong> path, add a second <strong>Forward call</strong> to the backup, then <strong>Voicemail</strong> after it.</li>
+  <li>Add a <strong>Date rule</strong> for public holidays and send it down the same on-call path.</li>
+  <li>Click <strong>Save draft</strong>, then <strong>Publish</strong>. Click <strong>Numbers</strong>, pick the maintenance number and click <strong>Save numbers</strong>.</li>
+</ol>
+<p>We forward after hours rather than ringing the on-call user in CallForges, because a ring step skips anyone who isn't set to Available, is outside their working hours, or doesn't have CallForges open, and at 2am that's most people. On handover day, change the number in both forwards and publish again. Calls already in progress finish on the version they started with.</p>
+<p><strong>Option 2: an AI agent first.</strong></p>
+<ol>
+  <li>On <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong> and pick <strong>Property management</strong>.</li>
+  <li>Under <strong>When are you open?</strong>, set your hours and choose <strong>Urgent calls only</strong> for closed hours.</li>
+  <li>Under <strong>Urgent calls</strong>, check the list and pick <strong>Who takes urgent calls</strong>: the on-call phone, a maintenance team or a user.</li>
+  <li>Click <strong>Create agent</strong>, try it with <strong>Test</strong>, then <strong>Publish</strong>, and on the <strong>Workflows and numbers</strong> card choose the maintenance number and <strong>After hours</strong>.</li>
+</ol>
+<p>When a call matches your list, the agent says it's putting the caller through and rings the on-call phone. If nobody answers, the call goes to voicemail and you get an e-mail marked urgent with what the tenant said. Everything else becomes a message with the unit and the problem, e-mailed after the call. To change who's on call, edit the transfer on the agent's <strong>Hand-offs</strong> step and publish. The full template is in <a href="/blog/ai-receptionist-for-property-management">AI receptionist for property management</a>.</p>
+<p>On cost: a forwarded call uses minutes for both legs, the tenant's and the one out to the mobile. AI agent time comes from your plan's pool on Business (30 minutes a user) and Scale (60), then about $0.10 a minute. See <a href="/pricing">pricing</a>.</p>
+
+<h2 id="faq">Questions about emergency maintenance lines</h2>
+<h3>What is considered an emergency maintenance request?</h3>
+<p>A problem that makes the home unsafe, insecure or unlivable, or that will cause serious damage by morning: flooding, sewage, no water, no heat in freezing weather, a door that won't lock, a tenant locked out. Smoke, sparks or a gas smell go to emergency services first.</p>
+<h3>Do property managers have to answer the phone 24/7?</h3>
+<p>Someone has to answer emergency calls, whether that's an on-call manager, a maintenance company or a service. Routine calls can wait for the morning.</p>
+<h3>Should the emergency maintenance number be separate from the office number?</h3>
+<p>It can be one number. A Time rule sends the same number to the office in the day and the on-call phone at night, so tenants only need to remember one.</p>
+<h3>What happens if the on-call person doesn't answer?</h3>
+<p>Put a backup behind them: a second forward, then voicemail. With an AI agent, the call goes to voicemail and an urgent e-mail goes out, so someone can call the tenant back.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 10 AI minutes for the whole workspace.</p>
+
+<p>Read next: <a href="/blog/what-is-call-routing">What is call routing? How phone call routing works</a>, <a href="/blog/ai-receptionist-for-property-management">AI receptionist for property management: repairs, emergencies and renters</a> and <a href="/blog/tenant-text-line-property-managers">Tenant texts: one shared line for property managers</a>.</p>
