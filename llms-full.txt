@@ -556,6 +556,8 @@ URL: https://callforges.com/business-texting
 
 Business texting is sending and receiving text messages with customers from a business phone number, through software the whole team shares. CallForges lets you text from the same numbers you call from, answer every conversation in one shared Inbox, and register your US numbers with the carriers from inside the app.
 
+The shared Inbox: every conversation on a number, with each text’s delivery status.
+
 ## At a glance
 
 Where | Inbox, under Messaging in the sidebar. A conversation is one contact and one of your numbers.
@@ -590,15 +592,17 @@ To text a caller automatically after a missed call or a voicemail, add a Send SM
 
 US carriers block business texts from a local number that isn't registered. In the Compliance center, Text messaging (A2P 10DLC) sits below your Business profile: click Add campaign, describe what you will text and how people agree to get your texts, add your numbers and submit. Carriers usually review a campaign in 1 to 3 weeks. Their fees are paid on your card when you submit, not from credits; see the registration fees. Your calls work as usual while you wait.
 
+Your US texting campaigns and their status in the Compliance center.
+
 ## How it works
 
-- In Phone Numbers, the SMS chip in the Capabilities column shows which of your numbers can text. Register US numbers first.
+- In Phone Numbers, the SMS chip in the Capabilities column shows which of your numbers can text. Register US numbers first. The SMS chip on a number that can text.
 
-- Add credits: each text you send or receive is paid from them.
+- Click Credits in the sidebar, choose Add credits, pick an amount and click Continue to payment. Each text you send or receive is paid from your credits. Adding credits before you text.
 
-- Open Inbox, click New message, pick a contact or type their number, write your text and click Send.
+- Open Inbox, click New message, pick a contact or type their number, write your text and click Send. A new text to a contact.
 
-- Set up saved replies, signatures, the out-of-hours reply and who gets new conversations in Settings → Messaging settings.
+- In Settings, under Messaging settings, set up signatures, the out-of-hours reply and who gets new conversations on Messaging, and texts you reuse on Saved replies. Signatures and the out-of-hours reply, under Messaging settings.
 
 ## Questions
 
@@ -1022,7 +1026,7 @@ The Inbound tab shows Service level, the share of incoming calls answered within
 
 The Team tab ranks every user by today's goal, total calls, dials, answer rate, conversations, talk time, average handle time, available time, positive outcomes, incoming answered and missed, and days on goal, with Export CSV. Each user gets My day on Overview: their dials and conversations against today's goal, missed calls still to call back, and their best hour to call.
 
-The Team tab and its leaderboard.
+The leaderboard on the Team tab.
 
 ## Live and the TV wallboard
 

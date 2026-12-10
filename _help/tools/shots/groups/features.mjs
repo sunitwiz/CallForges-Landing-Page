@@ -365,14 +365,6 @@ const ANALYTICS = [
       marks: [{ n: 4, spec: { t: 'No answer', within: { card: 'Outcomes' } } }],
     })
   } },
-  { name: 'call-analytics-team', async run(a, page) {
-    await a.click({ t: 'Team', sel: '[role=tab],button' }, 2500)
-    await page.waitForFunction(() => document.body.innerText.includes('Leaderboard'), { timeout: 15000 })
-    await a.shot(a.out('call-analytics-team'), {
-      crop: { t: 'Overview', sel: '[role=tab],button' }, extra: [{ card: 'Leaderboard' }],
-      leftOf: { css: 'main' }, scrollTo: false,
-    })
-  } },
   { name: 'call-analytics-goals', async run(a) {
     await a.nav('/settings?section=analytics', 2500)
     await a.shot(a.out('call-analytics-goals'), {
@@ -424,7 +416,7 @@ const SEND = [
 const WALL = [
   { name: 'call-analytics-wallboard', async run(a) {
     await a.load('/live/wallboard', 4000)
-    await a.shot(a.out('call-analytics-wallboard'), { crop: { css: 'body' }, pad: 0, scrollTo: false, maxCss: 1600 })
+    await a.shot(a.out('call-analytics-wallboard'), { crop: { css: 'body' }, pad: 0, scrollTo: false, maxCss: 1440 })
   } },
 ]
 
@@ -439,7 +431,7 @@ export const sessions = [
       await a.shot(a.out('call-routing-hero'), { crop: { css: 'body' }, pad: 0, scrollTo: false, maxCss: 1440 })
     } },
   ] },
-  { opts: { width: 1280, height: 860 }, shots: [
+  { opts: { width: 1600, height: 1000 }, shots: [
   { name: 'business-texting-hero', async run(a, page) {
     await a.nav('/messages', 2500)
     await page.waitForFunction(() => document.body.innerText.includes('Lauren Price'), { timeout: 15000 })
@@ -447,7 +439,7 @@ export const sessions = [
     await page.evaluate(() => window.scrollTo(0, 0))
     await a.sleep(300)
     await a.shot(a.out('business-texting-hero'), {
-      ...INBOX_AREA, extra: [{ t: 'Send', starts: true, sel: 'button' }, { t: 'New message', sel: 'button' }],
+      ...INBOX_AREA, extra: [{ t: 'Send', starts: true, sel: 'button' }, { t: 'New message', sel: 'button' }, { card: 'Sorted by recent' }],
     })
   } },
   ] },
@@ -466,5 +458,26 @@ export const sessions = [
       })
     } },
   ] },
-  { opts: { width: 1600, height: 1000 }, shots: WALL },
+  { opts: { width: 1600, height: 1000 }, shots: [
+    { name: 'call-analytics-team-nav', async run(a) { await a.nav('/dashboard', 2800) } },
+    { name: 'call-analytics-team', async run(a, page) {
+      await a.click({ t: 'Team', sel: '[role=tab],button' }, 2500)
+      await page.waitForFunction(() => document.body.innerText.includes('Leaderboard'), { timeout: 15000 })
+      const cols = await page.evaluate(() => {
+        document.getElementById('__crop')?.remove()
+        const card = window.__find({ card: 'Leaderboard' }).getBoundingClientRect()
+        const exp = window.__find({ t: 'Export CSV', starts: true, sel: 'button,a' }).getBoundingClientRect()
+        const ths = [...document.querySelectorAll('th')].filter((h) => h.getBoundingClientRect().right < exp.left - 16)
+        const last = ths[ths.length - 1].getBoundingClientRect()
+        const d = document.createElement('div')
+        d.id = '__crop'
+        d.style.cssText = `position:fixed;left:${card.left - 18}px;top:${card.top - 18}px;width:${last.right - card.left + 18}px;height:${card.height + 36}px;pointer-events:none`
+        document.body.appendChild(d)
+        return ths.map((h) => h.innerText.trim())
+      })
+      console.log('COLS', JSON.stringify(cols))
+      await a.shot(a.out('call-analytics-team'), { crop: BOX, pad: 0, scrollTo: false })
+    } },
+  ] },
+  { opts: { width: 1440, height: 900 }, shots: WALL },
 ]
