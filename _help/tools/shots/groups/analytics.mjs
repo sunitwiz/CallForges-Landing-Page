@@ -43,12 +43,13 @@ const DASHBOARD = [
       ],
     })
   } },
+  // After the run, trimmed to the popover's right and bottom edges: the top left 1452x1058 px.
   { name: 'read-the-dashboard-dates', async run(a) {
     await a.click({ t: 'Last 7 days', sel: 'button' }, 1200)
     await a.click({ t: 'Custom range', sel: 'button,[role=option],[role=menuitem],li' }, 900)
     await a.shot(a.out('read-the-dashboard-dates'), {
       crop: { t: 'Last 7 days', sel: 'button' }, extra: [{ t: 'Apply', sel: 'button' }, { css: '[role=tablist]' }, { css: '[data-radix-popper-content-wrapper]' }],
-      scrollTo: false,
+      scrollTo: false, pad: 0, padB: 12,
       marks: [
         { n: 1, spec: { t: 'Last 7 days', sel: 'button', nth: 0 } },
         { n: 2, spec: { t: 'Custom range', sel: 'button,[role=option],[role=menuitem],li' } },
@@ -89,15 +90,6 @@ const DASHBOARD = [
       ],
     })
   } },
-  { name: 'number-health-card', async run(a, page) {
-    await tab(a, page, 'Outbound', 'Number health')
-    const CARD = { card: 'Number health' }
-    await a.scrollTo(CARD, 'center', 600)
-    await a.shot(a.out('number-health-card'), {
-      crop: CARD, scrollTo: false, pad: 10, leftOf: CARD,
-      marks: [{ n: 1, spec: { t: 'May be labelled spam', sel: 'span,p,div' } }],
-    })
-  } },
   { name: 'inbound-call-analytics-missed', async run(a, page) {
     await tab(a, page, 'Inbound', 'Missed calls by reason')
     const MISSED = { card: 'Missed calls by reason' }
@@ -110,6 +102,31 @@ const DASHBOARD = [
       ],
     })
   } },
+  { name: 'sms-stats-messaging-tab', async run(a, page) {
+    await tab(a, page, 'Messaging', 'Texts over time')
+    await box(page, { l: { css: '[role=tablist]' }, t: { css: '[role=tablist]' }, r: TILE('Opted out'), b: TILE('Opted out') })
+    await a.shot(a.out('sms-stats-messaging-tab'), {
+      crop: BOX, scrollTo: false,
+      marks: [{ n: 1, spec: { t: 'Messaging', sel: '[role=tab]' } }],
+    })
+  } },
+]
+
+// Wide enough that the card shows each number in full.
+const NUMBER_HEALTH = [
+  { name: 'number-health-card', async run(a, page) {
+    await tab(a, page, 'Outbound', 'Number health')
+    const CARD = { card: 'Number health' }
+    await a.scrollTo(CARD, 'center', 600)
+    await a.shot(a.out('number-health-card'), {
+      crop: CARD, scrollTo: false, pad: 10, leftOf: CARD,
+      marks: [{ n: 1, spec: { t: 'May be labelled spam', sel: 'span,p,div' } }],
+    })
+  } },
+]
+
+// The leaderboard scrolls sideways inside its card; at 1350 px the card ends exactly after Avg handle.
+const LEADERBOARD = [
   { name: 'team-leaderboard-export', async run(a, page) {
     await tab(a, page, 'Team', 'Leaderboard')
     await box(page, { l: TILE('Users dialing'), t: TILE('Users dialing'), r: TILE('On goal today'), b: { css: 'tbody tr:last-child' } })
@@ -119,14 +136,6 @@ const DASHBOARD = [
         { n: 1, spec: { t: 'Today’s goal', starts: true, sel: 'th' } },
         { n: 2, spec: { t: 'Export CSV', sel: 'button' } },
       ],
-    })
-  } },
-  { name: 'sms-stats-messaging-tab', async run(a, page) {
-    await tab(a, page, 'Messaging', 'Texts over time')
-    await box(page, { l: { css: '[role=tablist]' }, t: { css: '[role=tablist]' }, r: TILE('Opted out'), b: TILE('Opted out') })
-    await a.shot(a.out('sms-stats-messaging-tab'), {
-      crop: BOX, scrollTo: false,
-      marks: [{ n: 1, spec: { t: 'Messaging', sel: '[role=tab]' } }],
     })
   } },
 ]
@@ -161,7 +170,7 @@ const LIVE = [
         { n: 1, spec: { t: 'live calls', has: true, sel: 'div', minW: 900 } },
         { n: 2, spec: { t: 'Emily Carter', sel: 'p,span,div', within: { css: 'main' }, minH: 140 } },
         { n: 3, spec: { card: 'Waiting' } },
-        { n: 4, spec: W },
+        { n: 4, spec: W, gap: 2 },
       ],
     })
   } },
@@ -222,6 +231,8 @@ const WALL = [
 
 export const sessions = [
   { opts: { width: 1280, height: 1000 }, shots: DASHBOARD },
+  { opts: { width: 1600, height: 1000 }, shots: NUMBER_HEALTH },
+  { opts: { width: 1350, height: 1000 }, shots: LEADERBOARD },
   { opts: { width: 1280, height: 1100 }, shots: LIVE },
   { opts: { width: 1100, height: 1000 }, shots: MEMBER },
   { opts: { width: 1600, height: 1000 }, shots: WALL },
