@@ -1,0 +1,42 @@
+<!--
+collection: parallel-dialer
+title: Why parallel dialing paused or stopped
+desc: What each message means when a parallel dialing session pauses on its own, what NOT DIALING means, and how to get dialing again.
+order: 7
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A parallel session pauses on its own when something would put a lead at risk of a dropped call, such as your own line going down. A message at the top of the screen says why. Fix the cause, then resume.</p>
+
+<h2 id="messages">The messages and what to do</h2>
+<table>
+  <thead><tr><th>Message</th><th>What happened</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Your calling line dropped, so dialing was paused.</strong></td><td>Your own connection to CallForges ended, so nobody could take an answer.</td><td>Check your internet connection and headset, then resume.</td></tr>
+    <tr><td><strong>Your calling line could not connect, so dialing is paused.</strong></td><td>Your line could not be set up when the session started, so no lead was rung.</td><td>Check that your browser may use your microphone and that you are online, then resume.</td></tr>
+    <tr><td><strong>Your calling line was not ready, so dialing is paused.</strong></td><td>The next round could not start because your line was not ready yet.</td><td>Resume. If it keeps happening, reload the page first.</td></tr>
+    <tr><td><strong>Live call status is unavailable. Retrying…</strong></td><td>CallForges can't get the latest status of the ringing lines and is trying again.</td><td>Wait a moment. Dialing carries on once the status is back.</td></tr>
+    <tr><td><strong>Live call status is unavailable, so dialing is paused. Resume to try again.</strong></td><td>When the session started, CallForges could not check calls live, so no lead was rung.</td><td>Check your connection, then resume.</td></tr>
+    <tr><td><strong>The next calls could not be placed, so dialing was paused.</strong></td><td>The next round could not be started.</td><td>Resume. If it happens again, contact support.</td></tr>
+    <tr><td><strong>Another user or tab is already dialing this campaign.</strong></td><td>Only one person, in one tab, can run a parallel campaign at a time.</td><td>Close the other tab, or ask the teammate who is dialing it.</td></tr>
+    <tr><td><strong>You're on another call, so dialing is paused.</strong></td><td>You are already on a call in CallForges, in this tab or another one.</td><td>Finish that call, then resume.</td></tr>
+  </tbody>
+</table>
+<p>To carry on, click <strong>Resume</strong> in the strip. A new round starts with the next leads. If leads were ringing when it paused, those lines are hung up and the leads show <strong>Cancelled</strong>. They are called again only if <strong>Re-dial cancelled leads</strong> allows it: see <a href="/help/articles/parallel-dropped-calls-and-redials">Re-dial leads the parallel dialer cut off</a>.</p>
+
+<h2 id="not-dialing">NOT DIALING</h2>
+<p>A campaign shows <strong>NOT DIALING</strong> when it is still running but no dialing session is open in this tab, for example after you reloaded the page or dialed it from another tab.</p>
+<figure data-shot="why-a-parallel-session-stops-not-dialing.png">The strip says no session runs in this tab (1). Resume dialing (2) picks up where it stopped.</figure>
+<ul>
+  <li>Click <strong>Resume dialing</strong> to start a session here. Dialing carries on from the next lead.</li>
+  <li>Click <strong>Stop</strong>, then <strong>Stop campaign</strong>, only if you want to end the campaign for good. It can't be resumed afterwards.</li>
+</ul>
+
+<h2 id="other">Other reasons a session stops</h2>
+<ul>
+  <li>You clicked <strong>Pause</strong>, or <strong>Edit</strong> or <strong>Settings</strong> and confirmed <strong>Pause and edit</strong>.</li>
+  <li>You closed or reloaded the tab.</li>
+  <li>The workspace ran out of credits. The campaign pauses after the current round.</li>
+  <li>No leads are left to dial. The campaign is completed.</li>
+</ul>
+<p>The full list is in <a href="/help/articles/start-pause-resume-stop">Start, pause, resume or stop a campaign</a>.</p>

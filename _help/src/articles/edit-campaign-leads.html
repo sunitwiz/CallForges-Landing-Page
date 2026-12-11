@@ -1,0 +1,42 @@
+<!--
+collection: power-dialer
+title: Add, remove or reorder a campaign's leads
+desc: Add a list or single contacts to a campaign, remove leads that were never called, and change the order they are dialed in.
+order: 4
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A campaign dials its leads from the top of its dial order down. In <strong>Edit campaign</strong> you add more leads, take out leads that haven't been called, and move leads up or down so the right people are called first.</p>
+
+<h2 id="open">Open Edit campaign</h2>
+<ol>
+  <li>Open the campaign and click <strong>Edit</strong> at the top of its page. You can also click <strong>Edit leads</strong> above its lead list.</li>
+  <li>If the campaign is running, CallForges asks <strong>Pause campaign to edit?</strong>. Click <strong>Pause and edit</strong>. The current call finishes on its own, and nothing new is dialed until you resume.</li>
+</ol>
+<p><strong>Edit campaign</strong> opens with the <strong>Dial order</strong>: every lead, numbered in the order they will be called. Each row shows the lead's number, <strong>Status</strong>, <strong>Disposition</strong>, <strong>Timezone</strong> and <strong>Attempts</strong>.</p>
+<figure data-shot="edit-campaign-leads-dial-order.png">Add a list or Pick contacts (1) adds leads. The handle and arrows (2) move a lead. The × (3) removes a lead that was never called.</figure>
+
+<h2 id="add">Add leads</h2>
+<p>New leads go to the end of the dial order.</p>
+<ul>
+  <li><strong>Add a list</strong>: open <strong>Choose a list…</strong>, pick one of your contact lists and click <strong>Add list</strong>. A message confirms how many leads were added, for example <strong>Added 15 leads</strong>.</li>
+  <li><strong>Pick contacts</strong>: search your contacts, or show only <strong>Contacts</strong> or <strong>Leads</strong>, tick the ones you want, and click the <strong>Add</strong> button, which shows how many it will add. <strong>Back to queue</strong> returns to the dial order.</li>
+</ul>
+<figure data-shot="edit-campaign-leads-pick.png">Tick the contacts to add (1), then click Add 3 leads (2).</figure>
+<p>A contact is called once per campaign. If some of the contacts you add are already in it, CallForges tells you how many: they stay where they are, and only the others are added.</p>
+
+<h2 id="order">Change the dial order</h2>
+<ol>
+  <li>Drag a lead by its handle, or use its up and down arrows.</li>
+  <li>To sort the whole list, click a column header, such as <strong>Timezone</strong>. The sorted order becomes the dial order when you save.</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+<p>The next call always goes to the topmost lead that is still <strong>Pending</strong>. While a search or a filter is on, the order can't be changed: clear them first.</p>
+<p class="note">Added and removed leads are saved right away. Only a new order needs <strong>Save</strong>.</p>
+
+<h2 id="remove">Remove a lead</h2>
+<p>Click the <strong>×</strong> at the end of a lead's row. Only leads that were never dialed have it. A lead that was already called stays in the campaign, so its calls and outcome are kept.</p>
+
+<h2 id="find">Find leads</h2>
+<p>Use <strong>Search leads…</strong> to find a lead by name, company or number, and the <strong>Status</strong>, <strong>Disposition</strong> and <strong>Timezone</strong> filters to narrow the list. <strong>Clear filters</strong> shows every lead again.</p>
+<p>A completed or ended campaign opens read-only: <strong>This campaign has finished and is read-only.</strong> You can still search and filter it. To call its leads again, start a follow-up campaign: see <a href="/help/articles/create-a-campaign#follow-up">Call the same leads again</a>.</p>

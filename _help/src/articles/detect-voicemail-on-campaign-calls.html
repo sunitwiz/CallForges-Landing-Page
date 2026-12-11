@@ -1,0 +1,47 @@
+<!--
+collection: power-dialer
+title: Detect voicemail and leave a recorded message
+desc: Turn on machine detection so campaign calls that reach voicemail are labelled, and leave a recorded voicemail drop instead of speaking.
+order: 7
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Many campaign calls reach a voicemail box. CallForges can spot an answering machine and label the call, and you can leave a message you recorded once, a voicemail drop, instead of speaking it every time.</p>
+
+<h2 id="amd">Turn on machine detection</h2>
+<p>An owner or admin turns this on once for the whole workspace:</p>
+<ol>
+  <li>Open <strong>Settings → Dialer settings</strong>.</li>
+  <li>Under <strong>Workspace switches</strong>, turn on <strong>Auto machine detection</strong>.</li>
+</ol>
+<figure data-shot="detect-voicemail-on-campaign-calls-amd.png">Auto machine detection (1) turns on for every user in the workspace.</figure>
+<p>CallForges then listens to the first seconds of each answered call and decides whether a person or a machine picked up. A machine answer is labelled <strong>Voicemail</strong> in the campaign's lead list, its progress and Call History. Detection is charged per call, so it is off by default. It is less accurate with long greetings, phone menus or background noise.</p>
+
+<h2 id="recordings">Record your voicemail drops</h2>
+<ol>
+  <li>Open <strong>Settings → Voicemail drops</strong>, under <strong>My voicemail</strong>.</li>
+  <li>Click <strong>Add voicemail drop</strong>.</li>
+  <li>Give it a <strong>Name</strong>, such as <strong>Follow-up after a demo</strong>.</li>
+  <li>Under <strong>Source</strong>, choose <strong>Record</strong> to record it with your microphone, or <strong>Upload audio</strong> to add an MP3 file of up to 10 MB and 3 minutes.</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+<figure data-shot="detect-voicemail-on-campaign-calls-drops.png">Add voicemail drop (1) records or uploads a new one. Each drop (2) shows how it was made and how long it is.</figure>
+<p>Voicemail drops are shared by everyone in the workspace. Click play to hear one. A drop whose upload failed can't be used: add it again.</p>
+
+<h2 id="drop">Leave a drop on a power dialer call</h2>
+<p>When a lead's voicemail answers:</p>
+<ol>
+  <li>In the call panel, click <strong>Voicemail</strong>.</li>
+  <li>Choose a drop under <strong>Pick a recording…</strong>. The panel reminds you to <strong>Drop it after the beep.</strong></li>
+  <li>Wait for the beep, then click <strong>Drop voicemail</strong>. A message confirms <strong>Voicemail dropped</strong>.</li>
+</ol>
+<p>Your line is freed at once, and the recording plays to the voicemail box on its own. The lead is marked <strong>Voicemail dropped</strong>, so you can move on to the next lead while it plays.</p>
+<ul>
+  <li><strong>Voicemail</strong> turns on once the call is connected and confirmed. It is not available while the call is on hold or after it was transferred.</li>
+  <li>You don't need machine detection to leave a drop: you decide when the voicemail has answered.</li>
+  <li>With no drops yet, the panel reads <strong>No voicemail recordings yet. Record one in Settings</strong>.</li>
+</ul>
+<p class="note">The same button works on calls you place from the dialer. A parallel campaign plays its drop for you instead: see <a href="/help/articles/parallel-voicemail-drop">Leave a voicemail on parallel dialer calls</a>.</p>
+
+<h2 id="results">See voicemail results</h2>
+<p>A campaign's progress counts machine answers and drops together under <strong>Voicemail</strong>. Its lead list shows each lead as <strong>Voicemail</strong> or <strong>Voicemail dropped</strong>, and its <strong>Analysis</strong> shows the <strong>Voicemail rate</strong>. See <a href="/help/articles/track-campaign-progress">Track a campaign's progress and results</a>.</p>

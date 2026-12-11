@@ -1,0 +1,38 @@
+<!--
+collection: parallel-dialer
+title: Leave a voicemail on parallel dialer calls
+desc: Pick a voicemail drop for a parallel campaign so a recorded message is left on every answering machine, while you stay free for the next live answer.
+order: 6
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">On a parallel campaign you don't leave voicemails yourself. The campaign plays a recorded voicemail drop whenever an answering machine picks up, and you stay free for the next person who answers.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Turn on <strong>Auto machine detection</strong> in <strong>Settings → Dialer settings</strong>. An owner or admin can change it. Detection is charged per call.</li>
+  <li>Record or upload at least one voicemail drop in <strong>Settings → Voicemail drops</strong>. See <a href="/help/articles/detect-voicemail-on-campaign-calls#recordings">Record your voicemail drops</a>.</li>
+</ul>
+
+<h2 id="pick">Pick the campaign's voicemail drop</h2>
+<ol>
+  <li>Open the campaign and click <strong>Settings</strong>. If the campaign is running, click <strong>Pause and edit</strong> first.</li>
+  <li>Under <strong>Dialing behavior</strong>, open <strong>Voicemail drop</strong>. It shows <strong>None</strong> until you choose one.</li>
+  <li>Pick a drop from the list, or type in <strong>Search voicemail drops…</strong> to find one.</li>
+  <li>Click <strong>Save changes</strong>.</li>
+</ol>
+<figure data-shot="parallel-voicemail-drop-picker.png">Voicemail drop (1) chooses the recording. The line under it (2) reminds you that it plays only when answering-machine detection is on.</figure>
+<p>Only drops that are ready to play are listed. You can also pick one when you create the campaign.</p>
+
+<h2 id="what-happens">What happens when a machine answers</h2>
+<table>
+  <thead><tr><th>Machine detection</th><th>Voicemail drop</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>On</td><td>Chosen</td><td>The recording plays to the voicemail box and the dialer moves on. The lead shows <strong>Voicemail dropped</strong>. You are never connected to the machine.</td></tr>
+    <tr><td>On</td><td><strong>None</strong></td><td>The line is hung up and the lead shows <strong>Voicemail</strong>. You are never connected to the machine.</td></tr>
+    <tr><td>Off</td><td>Either</td><td>The machine counts as an answer and is connected to you, like a person. No drop plays.</td></tr>
+  </tbody>
+</table>
+<p>If the drop can't play, for example because it was deleted, the lead stays <strong>Voicemail</strong>. The picker then reads <strong>This voicemail was deleted. Pick another.</strong></p>
+<p>Both <strong>Voicemail</strong> and <strong>Voicemail dropped</strong> count under <strong>Voicemail</strong> in the campaign's progress.</p>
+<p class="note">The power dialer works differently: you click <strong>Voicemail</strong> during the call and pick a drop yourself. See <a href="/help/articles/detect-voicemail-on-campaign-calls">Detect voicemail and leave a recorded message</a>.</p>

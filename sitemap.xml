@@ -27,8 +27,8 @@
   <url><loc>https://callforges.com/help</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/help/collections/getting-started</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/making-calls</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/help/collections/power-dialer</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/help/collections/parallel-dialer</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/power-dialer</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/parallel-dialer</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/incoming-calls</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/phone-numbers</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/messaging</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
@@ -48,7 +48,19 @@
   <url><loc>https://callforges.com/help/articles/transfer-a-call</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/create-a-campaign</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/start-pause-resume-stop</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/change-campaign-settings</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/edit-campaign-leads</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/power-dialer-call-screen</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/campaign-call-dispositions</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/detect-voicemail-on-campaign-calls</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/track-campaign-progress</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/how-the-parallel-dialer-works</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/power-or-parallel-dialer</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/choose-parallel-lines</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/parallel-dialer-call-screen</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/parallel-dropped-calls-and-redials</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/parallel-voicemail-drop</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/why-a-parallel-session-stops</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/build-a-call-workflow</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/set-business-hours-for-incoming-calls</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/route-calls-on-holidays</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>

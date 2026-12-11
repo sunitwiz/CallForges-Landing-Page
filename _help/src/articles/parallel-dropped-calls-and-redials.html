@@ -1,0 +1,38 @@
+<!--
+collection: parallel-dialer
+title: Re-dial leads the parallel dialer cut off
+desc: Why the parallel dialer hangs up some leads, what a dropped call sounds like to the lead, and how to call cut leads again with Re-dial cancelled leads.
+order: 5
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Because the parallel dialer rings several leads at once, it sometimes has to hang up on one of them. Those leads show as <strong>Cancelled</strong>. You decide whether, and how many times, they are called again.</p>
+
+<h2 id="why">Why a lead is cut</h2>
+<p>The dialer hangs up a lead when:</p>
+<ul>
+  <li><strong>Another lead answered first.</strong> The other lines that were still ringing are hung up, so those leads never hear you.</li>
+  <li><strong>The lead answered, but nobody was free to take the call.</strong> This happens when two leads answer at about the same time, or when your own line dropped. The lead picked up and hears the line go dead.</li>
+  <li><strong>You chose Pause now</strong> while the line was ringing.</li>
+</ul>
+<p>A lead that rings out, is busy or fails is not cut. It keeps its own outcome, such as <strong>No answer</strong>, and is not re-dialed.</p>
+<p class="note">The second case is a dropped call: the lead answered and nobody was there. Some places have rules about how often that may happen. Fewer lines mean fewer dropped calls: see <a href="/help/articles/choose-parallel-lines">Choose how many leads to ring at once</a>.</p>
+
+<h2 id="setting">Choose how many times to re-dial</h2>
+<ol>
+  <li>Open the campaign and click <strong>Settings</strong>. If the campaign is running, click <strong>Pause and edit</strong> first.</li>
+  <li>Under <strong>Dialing behavior</strong>, open <strong>Re-dial cancelled leads</strong>.</li>
+  <li>Choose <strong>Never</strong>, or <strong>1 time</strong> up to <strong>5 times</strong>, and click <strong>Save changes</strong>.</li>
+</ol>
+<figure data-shot="parallel-dropped-calls-and-redials-setting.png">Re-dial cancelled leads (1) sets how many more times a cut lead is called.</figure>
+<p><strong>Never</strong> is the default: a cut lead is not called again. You can also set this when you create the campaign.</p>
+
+<h2 id="see">See which leads were cut</h2>
+<ul>
+  <li>A cut lead moves to the bottom of the dial order and shows <strong>Cancelled</strong> in the campaign's lead list.</li>
+  <li>While it has re-dials left, a muted line under the status says how many, for example <strong>2 re-dials left</strong>. It is called again when its turn comes.</li>
+  <li>The progress line shows how many leads are <strong>waiting for a re-dial</strong>, next to those still to dial.</li>
+  <li>A lead cut more times than the setting allows stays <strong>Cancelled</strong> and is not called again.</li>
+</ul>
+<figure data-shot="parallel-dropped-calls-and-redials-leads.png">The progress line (1) counts the leads waiting for a re-dial. A cut lead (2) shows Cancelled and how many re-dials it has left.</figure>
+<p>To call cut leads again after the campaign has finished, filter its lead list by <strong>Status</strong>, tick the leads and click <strong>Create campaign</strong>. See <a href="/help/articles/create-a-campaign#follow-up">Call the same leads again</a>.</p>

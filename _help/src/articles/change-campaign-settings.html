@@ -1,0 +1,56 @@
+<!--
+collection: power-dialer
+title: Change a campaign's settings
+desc: Rename a campaign, change its caller number, its ring, wrap-up and cooldown timers, recording, Do Not Call and its calling window.
+order: 3
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Every campaign has its own settings: the number leads see, how long each call rings, how much time you get after a call, and the hours leads may be called. You can change them at any time before the campaign finishes.</p>
+
+<h2 id="open">Open the settings</h2>
+<ol>
+  <li>Open <strong>Campaigns</strong> and click the campaign.</li>
+  <li>Click <strong>Settings</strong> at the top of its page. <strong>Campaign settings</strong> opens.</li>
+  <li>Change what you need and click <strong>Save changes</strong>.</li>
+</ol>
+<p>Changes apply to the next dialing session. If the campaign is running, CallForges first asks <strong>Pause campaign to edit?</strong>. Click <strong>Pause and edit</strong>: the current call finishes on its own and no new call is placed until you resume. The settings then read <strong>The campaign is paused. Changes apply when you resume.</strong></p>
+<p class="note">A completed or ended campaign can't be changed, so its <strong>Settings</strong> button is greyed out.</p>
+
+<h2 id="general">Name and caller number</h2>
+<ul>
+  <li><strong>Campaign name</strong>: the name shown in your campaign list and in the call panel.</li>
+  <li><strong>Caller number</strong>: the number your leads see when you call. Pick one of your active numbers. <strong>Manage numbers</strong> opens your phone numbers.</li>
+</ul>
+<p>The chip at the top of <strong>General</strong> shows the dialer type, <strong>Power</strong> or <strong>Parallel</strong>. It can't be changed after the campaign is created. A parallel campaign also shows <strong>Number of parallel calls</strong> here: see <a href="/help/articles/choose-parallel-lines">Choose how many leads to ring at once</a>.</p>
+<figure data-shot="change-campaign-settings-general.png">The Campaign name (1), and the Caller number with Manage numbers (2).</figure>
+
+<h2 id="behavior">Dialing behavior</h2>
+<table>
+  <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Skip Do-Not-Call contacts</strong></td><td>Leads on your Do Not Call list are not dialed. They show <strong>Do not call</strong> in the campaign's lead list.</td></tr>
+    <tr><td><strong>Record calls</strong></td><td>Records each connected call. See <a href="/help/articles/record-campaign-calls">Record campaign calls</a>.</td></tr>
+    <tr><td><strong>Ring timeout</strong></td><td>How long a call rings before it counts as <strong>No answer</strong>: 15 to 60 seconds.</td></tr>
+    <tr><td><strong>Wrap-up time</strong></td><td>Time after each call to log the outcome and notes: 0 to 120 seconds.</td></tr>
+    <tr><td><strong>Cooldown between calls</strong></td><td>How long to wait before the next lead is dialed: 0 to 180 seconds.</td></tr>
+    <tr><td><strong>Auto-advance</strong></td><td>Power campaigns only. When it is on, the next lead is dialed when the countdown ends. When it is off, you click <strong>Dial next</strong> for each call.</td></tr>
+  </tbody>
+</table>
+<figure data-shot="change-campaign-settings-behavior.png">Drag the sliders to set Ring timeout, Wrap-up time and Cooldown between calls (1). Auto-advance (2) dials the next lead for you.</figure>
+<p>A parallel campaign shows <strong>Re-dial cancelled leads</strong> and <strong>Voicemail drop</strong> here instead of Auto-advance. See <a href="/help/articles/parallel-dropped-calls-and-redials">Re-dial leads the parallel dialer cut off</a> and <a href="/help/articles/parallel-voicemail-drop">Leave a voicemail on parallel dialer calls</a>.</p>
+
+<h2 id="window">Calling window</h2>
+<p>The calling window keeps calls inside each lead's own working hours.</p>
+<ol>
+  <li>Turn on <strong>Follow calling window</strong>. When it is off, calls can go out at any hour on any day.</li>
+  <li>Choose the <strong>Active days</strong>, a <strong>Start time</strong> and an <strong>End time</strong>. The line under them sums it up, for example <strong>Calls allowed Mon to Fri, 9:00 AM to 8:00 PM lead-local time.</strong></li>
+</ol>
+<figure data-shot="change-campaign-settings-window.png">Turn on Follow calling window (1), then choose the days and times (2).</figure>
+<p>The times are in each lead's local time. A lead whose turn comes outside these hours is skipped and shows <strong>Out of timezone</strong>. A lead with no time zone is always called, and a US number uses its area code's time zone.</p>
+
+<h2 id="related">Related</h2>
+<ul>
+  <li><a href="/help/articles/edit-campaign-leads">Add, remove or reorder a campaign's leads</a></li>
+  <li><a href="/help/articles/start-pause-resume-stop">Start, pause, resume or stop a campaign</a></li>
+</ul>

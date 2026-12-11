@@ -1,0 +1,41 @@
+<!--
+collection: parallel-dialer
+title: What you see and hear on a parallel call
+desc: The top bar, the lead's contact page and the call panel when a lead answers, what the lead hears first, and the wrap-up strip after the call.
+order: 4
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">When one of the ringing leads answers, the parallel dialer connects them to you and opens their details. After the call you get a short wrap-up before the next round. This is what you see at each point.</p>
+
+<h2 id="connected">When a lead answers</h2>
+<ul>
+  <li>The lead's contact page opens, with their details, tags, lists and earlier calls.</li>
+  <li>A dark bar across the top shows the campaign, <strong>Live · Parallel</strong>, and how many leads were dialed and connected. <strong>Open campaign</strong> takes you back to the campaign page. The call carries on.</li>
+  <li>The call panel at the bottom right shows the lead's name and number, <strong>Connected</strong> and a timer.</li>
+</ul>
+<figure data-shot="parallel-dialer-call-screen-connected.png">Open campaign (1) in the top bar, the lead's contact page (2), who you are talking to (3) and End (4).</figure>
+<p>The other lines were hung up the moment this lead answered, so nothing else rings while you talk.</p>
+
+<h2 id="hear">What the lead hears</h2>
+<ul>
+  <li>If your caller number has an <strong>Outbound call message</strong>, the lead hears it as soon as they answer, then is connected to you.</li>
+  <li>If you click <strong>Hold</strong>, the lead hears your number's <strong>Hold message</strong>. Without one, they hear silence.</li>
+</ul>
+<p>Both messages belong to the phone number, not the campaign. Set them in <strong>Phone Numbers</strong>: click the number and choose <strong>Greetings</strong>.</p>
+
+<h2 id="controls">The call controls</h2>
+<p>The call panel has <strong>Keypad</strong>, <strong>Note</strong>, <strong>Mute</strong>, <strong>Hold</strong>, <strong>Record</strong> and <strong>Transfer</strong>. They work as on any call: see <a href="/help/articles/place-a-call">Place a call from the dialer</a> and <a href="/help/articles/transfer-a-call">Transfer a call</a>.</p>
+<p>There is no <strong>Voicemail</strong> button on a parallel call. Voicemail boxes are handled by the campaign's own voicemail drop: see <a href="/help/articles/parallel-voicemail-drop">Leave a voicemail on parallel dialer calls</a>.</p>
+<p>Click <strong>End</strong> to hang up.</p>
+
+<h2 id="wrap">After the call</h2>
+<p>When the call ends, CallForges takes you back to the campaign page. The strip reads <strong>Wrapping up…</strong> and counts down to the next round.</p>
+<figure data-shot="parallel-dialer-call-screen-wrap.png">Wrapping up… (1) shows you are between calls. The countdown and Extend (2) control when the next round starts. Log outcome (3) opens the post-call form.</figure>
+<ul>
+  <li><strong>Next call in N secs</strong>: click it to <strong>Skip Cooldown</strong> and start the next round now.</li>
+  <li><strong>Extend</strong>: stop the countdown and finish wrap-up at your own pace. When you are ready, click <strong>Dial next</strong>. On the last lead it reads <strong>Finish session</strong>.</li>
+  <li><strong>Log outcome</strong>: open the post-call form. While it is open, the strip reads <strong>Next call after you log the outcome</strong>.</li>
+  <li><strong>Pause</strong> and <strong>End session</strong> stop dialing: see <a href="/help/articles/how-the-parallel-dialer-works#pause-end">Pause, resume and end</a>.</li>
+</ul>
+<p>Logging outcomes is covered in <a href="/help/articles/campaign-call-dispositions">Log outcomes and notes on campaign calls</a>.</p>

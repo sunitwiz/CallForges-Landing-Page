@@ -322,6 +322,8 @@ No. A parallel dialer rings a set number of leads for one rep who is already on 
 
 - Parallel dialing burning your numbers and your list
 
+- Help center: Parallel dialer, every article
+
 - Help center: How the parallel dialer works
 
 - Help center: Create a campaign
@@ -425,6 +427,8 @@ Use the power dialer when every lead should reach a ready rep, such as warm lead
 - Power dialer vs predictive dialer: what's the difference?
 
 - Campaign retry rules: when to call a lead back
+
+- Help center: Power dialer and campaigns, every article
 
 - Help center: Create a campaign
 
@@ -3721,6 +3725,8 @@ On the campaign's page: Edit (1) adds leads and changes the dial order; Settings
 
 If the campaign is running, Edit and Settings first ask Pause campaign to edit?. The current call finishes, and nothing new is dialed until you resume. On a completed or ended campaign, Edit is read-only and Settings is greyed out.
 
+Each step is explained in Add, remove or reorder a campaign's leads and Change a campaign's settings.
+
 ## Call the same leads again
 
 To call back leads from an earlier campaign, for example everyone who didn't answer:
@@ -3865,6 +3871,354 @@ Insufficient credits | The call to this lead was not placed because of billing.
 
 ---
 
+URL: https://callforges.com/help/articles/change-campaign-settings
+
+# Change a campaign's settings
+
+Every campaign has its own settings: the number leads see, how long each call rings, how much time you get after a call, and the hours leads may be called. You can change them at any time before the campaign finishes.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Open the settings
+
+- Open Campaigns and click the campaign.
+
+- Click Settings at the top of its page. Campaign settings opens.
+
+- Change what you need and click Save changes.
+
+Changes apply to the next dialing session. If the campaign is running, CallForges first asks Pause campaign to edit?. Click Pause and edit: the current call finishes on its own and no new call is placed until you resume. The settings then read The campaign is paused. Changes apply when you resume.
+
+A completed or ended campaign can't be changed, so its Settings button is greyed out.
+
+## Name and caller number
+
+- Campaign name: the name shown in your campaign list and in the call panel.
+
+- Caller number: the number your leads see when you call. Pick one of your active numbers. Manage numbers opens your phone numbers.
+
+The chip at the top of General shows the dialer type, Power or Parallel. It can't be changed after the campaign is created. A parallel campaign also shows Number of parallel calls here: see Choose how many leads to ring at once.
+
+The Campaign name (1), and the Caller number with Manage numbers (2).
+
+## Dialing behavior
+
+Setting | What it does
+
+Skip Do-Not-Call contacts | Leads on your Do Not Call list are not dialed. They show Do not call in the campaign's lead list.
+
+Record calls | Records each connected call. See Record campaign calls.
+
+Ring timeout | How long a call rings before it counts as No answer: 15 to 60 seconds.
+
+Wrap-up time | Time after each call to log the outcome and notes: 0 to 120 seconds.
+
+Cooldown between calls | How long to wait before the next lead is dialed: 0 to 180 seconds.
+
+Auto-advance | Power campaigns only. When it is on, the next lead is dialed when the countdown ends. When it is off, you click Dial next for each call.
+
+Drag the sliders to set Ring timeout, Wrap-up time and Cooldown between calls (1). Auto-advance (2) dials the next lead for you.
+
+A parallel campaign shows Re-dial cancelled leads and Voicemail drop here instead of Auto-advance. See Re-dial leads the parallel dialer cut off and Leave a voicemail on parallel dialer calls.
+
+## Calling window
+
+The calling window keeps calls inside each lead's own working hours.
+
+- Turn on Follow calling window. When it is off, calls can go out at any hour on any day.
+
+- Choose the Active days, a Start time and an End time. The line under them sums it up, for example Calls allowed Mon to Fri, 9:00 AM to 8:00 PM lead-local time.
+
+Turn on Follow calling window (1), then choose the days and times (2).
+
+The times are in each lead's local time. A lead whose turn comes outside these hours is skipped and shows Out of timezone. A lead with no time zone is always called, and a US number uses its area code's time zone.
+
+## Related
+
+- Add, remove or reorder a campaign's leads
+
+- Start, pause, resume or stop a campaign
+
+---
+
+URL: https://callforges.com/help/articles/edit-campaign-leads
+
+# Add, remove or reorder a campaign's leads
+
+A campaign dials its leads from the top of its dial order down. In Edit campaign you add more leads, take out leads that haven't been called, and move leads up or down so the right people are called first.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Open Edit campaign
+
+- Open the campaign and click Edit at the top of its page. You can also click Edit leads above its lead list.
+
+- If the campaign is running, CallForges asks Pause campaign to edit?. Click Pause and edit. The current call finishes on its own, and nothing new is dialed until you resume.
+
+Edit campaign opens with the Dial order: every lead, numbered in the order they will be called. Each row shows the lead's number, Status, Disposition, Timezone and Attempts.
+
+Add a list or Pick contacts (1) adds leads. The handle and arrows (2) move a lead. The × (3) removes a lead that was never called.
+
+## Add leads
+
+New leads go to the end of the dial order.
+
+- Add a list: open Choose a list…, pick one of your contact lists and click Add list. A message confirms how many leads were added, for example Added 15 leads.
+
+- Pick contacts: search your contacts, or show only Contacts or Leads, tick the ones you want, and click the Add button, which shows how many it will add. Back to queue returns to the dial order.
+
+Tick the contacts to add (1), then click Add 3 leads (2).
+
+A contact is called once per campaign. If some of the contacts you add are already in it, CallForges tells you how many: they stay where they are, and only the others are added.
+
+## Change the dial order
+
+- Drag a lead by its handle, or use its up and down arrows.
+
+- To sort the whole list, click a column header, such as Timezone. The sorted order becomes the dial order when you save.
+
+- Click Save.
+
+The next call always goes to the topmost lead that is still Pending. While a search or a filter is on, the order can't be changed: clear them first.
+
+Added and removed leads are saved right away. Only a new order needs Save.
+
+## Remove a lead
+
+Click the × at the end of a lead's row. Only leads that were never dialed have it. A lead that was already called stays in the campaign, so its calls and outcome are kept.
+
+## Find leads
+
+Use Search leads… to find a lead by name, company or number, and the Status, Disposition and Timezone filters to narrow the list. Clear filters shows every lead again.
+
+A completed or ended campaign opens read-only: This campaign has finished and is read-only. You can still search and filter it. To call its leads again, start a follow-up campaign: see Call the same leads again.
+
+---
+
+URL: https://callforges.com/help/articles/power-dialer-call-screen
+
+# What you see during a power dialer call
+
+While a power campaign runs, CallForges shows you who is being called, opens the lead's details when they answer, and keeps the call controls in one panel. This is what each part of the screen tells you.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## While the lead's phone rings
+
+- The strip on the campaign page reads Power Dialing….
+
+- The call panel opens at the bottom right. It names the campaign, then shows the lead's name and number with Dialing, then Ringing.
+
+- The phone rings for the campaign's Ring timeout. If nobody answers, the lead is marked No answer and the countdown to the next call starts.
+
+- Click End to hang up before the lead answers. The lead is marked Cancelled by user.
+
+The strip shows the session (1). The call panel shows who is ringing (2). End (3) hangs up.
+
+## When the lead answers
+
+- The lead's contact page opens, so you see their details, tags, lists and earlier calls while you talk.
+
+- A dark bar across the top of every page shows the campaign, Live · Power, and how many leads were dialed and connected. Click Open campaign to go back to the campaign page. The call carries on.
+
+- The call panel shows Connected and a timer.
+
+Open campaign (1) in the top bar, the lead's contact page (2), the call controls (3) and End (4).
+
+The call panel has the same controls as any call: Keypad, Note, Mute, Hold, Record, Voicemail and Transfer. Record, Voicemail and Transfer turn on a moment after the lead answers, once the call is confirmed. What each one does is in Place a call from the dialer, and Transfer a call covers handing the lead to a teammate.
+
+If your caller number has an Outbound call message, the lead hears it as soon as they answer, before you are connected. It is set in Phone Numbers: click the number and choose Greetings.
+
+Reached a voicemail box? Click Voicemail to leave a recorded message. See Detect voicemail and leave a recorded message.
+
+## When the call ends
+
+- Click End, or wait for the lead to hang up.
+
+- CallForges takes you back to the campaign page. The strip reads Wrapping up… and counts down to the next call.
+
+- Log the outcome and a note. See Log outcomes and notes on campaign calls.
+
+The countdown, +10s, Dial next, Pause and End session are explained in Start, pause, resume or stop a campaign.
+
+---
+
+URL: https://callforges.com/help/articles/campaign-call-dispositions
+
+# Log outcomes and notes on campaign calls
+
+A disposition is the outcome of a call, such as Interested or Callback Requested. Logging one after each campaign call, with a short note, tells your team what happened and feeds your reports.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Open the post-call form after every call
+
+An owner or admin sets this once for the whole workspace:
+
+- Open Settings → Dialer settings and find Call experience.
+
+- Turn on Post-call details form. The form then opens by itself after every connected call: campaign, manual or inbound.
+
+- To make an outcome required, also turn on Make call disposition mandatory to log calls. Users then have to choose an outcome before the form can close. It can only be turned on when the post-call form is on.
+
+Post-call details form (1) opens the form after each call. Make call disposition mandatory to log calls (2) makes an outcome required.
+
+When the form is off, open it yourself after a call: click Log outcome in the campaign's strip during wrap-up.
+
+## Log the outcome
+
+- In the post-call form, pick a Disposition. On a campaign call you can also press 1 to 9 to pick the disposition in that position.
+
+- Add a Note and a Rating if you like. Tick Add to Do Not Call list if the lead asked not to be called again.
+
+- Click Save.
+
+While the form is open the countdown to the next call waits, and the strip reads Next call after you log the outcome. The next call goes out once you save or skip. The form's fields are described in Place a call from the dialer.
+
+## Set up your dispositions
+
+Every workspace starts with Interested, Callback Requested, Not Interested, Wrong Number and Do Not Call. To change them, open Settings → Call dispositions:
+
+- Type a name in Add a disposition and press Enter… and press Enter, or click Add.
+
+- Click a disposition's name to rename it.
+
+- Drag a row, or use its arrows, to change the order. The order is the one users see in the form, and sets the number key for each.
+
+- Turn on Positive outcome for each outcome that counts as a win. Calls given one add up to Positive outcomes on the Dashboard.
+
+- Point at a row and click its bin to delete it. This removes it for everyone, and past calls tagged with it no longer show a label.
+
+Add a disposition (1). Positive outcome (2) counts a disposition as a win on the Dashboard.
+
+Each row shows how many calls have that disposition. To change the list, your role needs Edit the outcome catalogue. Owners and admins have it.
+
+## Find calls by outcome
+
+On a campaign's page, the Disposition filter above its lead list shows only the leads with the outcomes you choose. Tick those leads and click Create campaign to call them again, for example every Callback Requested: see Call the same leads again.
+
+---
+
+URL: https://callforges.com/help/articles/detect-voicemail-on-campaign-calls
+
+# Detect voicemail and leave a recorded message
+
+Many campaign calls reach a voicemail box. CallForges can spot an answering machine and label the call, and you can leave a message you recorded once, a voicemail drop, instead of speaking it every time.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Turn on machine detection
+
+An owner or admin turns this on once for the whole workspace:
+
+- Open Settings → Dialer settings.
+
+- Under Workspace switches, turn on Auto machine detection.
+
+Auto machine detection (1) turns on for every user in the workspace.
+
+CallForges then listens to the first seconds of each answered call and decides whether a person or a machine picked up. A machine answer is labelled Voicemail in the campaign's lead list, its progress and Call History. Detection is charged per call, so it is off by default. It is less accurate with long greetings, phone menus or background noise.
+
+## Record your voicemail drops
+
+- Open Settings → Voicemail drops, under My voicemail.
+
+- Click Add voicemail drop.
+
+- Give it a Name, such as Follow-up after a demo.
+
+- Under Source, choose Record to record it with your microphone, or Upload audio to add an MP3 file of up to 10 MB and 3 minutes.
+
+- Click Save.
+
+Add voicemail drop (1) records or uploads a new one. Each drop (2) shows how it was made and how long it is.
+
+Voicemail drops are shared by everyone in the workspace. Click play to hear one. A drop whose upload failed can't be used: add it again.
+
+## Leave a drop on a power dialer call
+
+When a lead's voicemail answers:
+
+- In the call panel, click Voicemail.
+
+- Choose a drop under Pick a recording…. The panel reminds you to Drop it after the beep.
+
+- Wait for the beep, then click Drop voicemail. A message confirms Voicemail dropped.
+
+Your line is freed at once, and the recording plays to the voicemail box on its own. The lead is marked Voicemail dropped, so you can move on to the next lead while it plays.
+
+- Voicemail turns on once the call is connected and confirmed. It is not available while the call is on hold or after it was transferred.
+
+- You don't need machine detection to leave a drop: you decide when the voicemail has answered.
+
+- With no drops yet, the panel reads No voicemail recordings yet. Record one in Settings.
+
+The same button works on calls you place from the dialer. A parallel campaign plays its drop for you instead: see Leave a voicemail on parallel dialer calls.
+
+## See voicemail results
+
+A campaign's progress counts machine answers and drops together under Voicemail. Its lead list shows each lead as Voicemail or Voicemail dropped, and its Analysis shows the Voicemail rate. See Track a campaign's progress and results.
+
+---
+
+URL: https://callforges.com/help/articles/track-campaign-progress
+
+# Track a campaign's progress and results
+
+Every campaign keeps count as it dials: how many leads are left, how each call ended and who placed the calls. These numbers work the same for power and parallel campaigns.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Progress on the campaign page
+
+The card under the session strip shows where the campaign stands:
+
+- The ring shows the share of leads that are finished, and how many of the total.
+
+- The line beside it shows how many leads are still to dial and how many are finished. A parallel campaign also shows how many are waiting for a re-dial.
+
+- The counts below show how the finished calls ended: Connected, Voicemail, No answer, Busy, Failed and Skipped.
+
+The ring (1) shows how much is finished. The line (2) shows what is left to dial. The counts (3) show how calls ended.
+
+When every lead is done the line reads All contacts dialed. If some leads could not be called, for example because they are on your Do Not Call list or outside the calling window, it reads All contacts settled with how many were dialed and how many were skipped or blocked. Nothing to dial means no lead in the campaign can be called.
+
+The lead list below the card shows each lead's own status and disposition. Filter it by Status, Disposition or Timezone. What each status means is in Start, pause, resume or stop a campaign.
+
+## See who dialed what
+
+Click Analysis at the top of a campaign's page:
+
+- The totals show Total calls, Connected with its share of calls, Talk time and how many Users dialed.
+
+- Who dialled when lists each stretch of dialing: who placed the calls, from when to when, and how many calls connected.
+
+- By user shows each user's calls, connected calls, voicemails, no answers, busy and failed calls, talk time and last call.
+
+The campaign's totals (1), each stretch of dialing (2) and each user's results (3).
+
+With View everyone's call logs you see every user's calls. Without it, Analysis shows only the calls you placed.
+
+## Totals across your campaigns
+
+The cards at the top of Campaigns add up every campaign you can see:
+
+- Total campaigns, with how many are drafts and how many were launched.
+
+- Active now, with how many are live, ready to launch and finished.
+
+- Calls dialed, with how many were answered and how many got no answer, were busy or failed.
+
+- Answer rate, with the Voicemail rate.
+
+The totals (1) and the tabs (2) that filter campaigns by status.
+
+The tabs show All, Draft, Active, Paused, Completed or Ended campaigns. Use Created by, Ended by and Search campaigns… to find one.
+
+For calls across the whole workspace, not only campaigns, open the Dashboard's Outbound tab: see Outbound stats.
+
+---
+
 URL: https://callforges.com/help/articles/how-the-parallel-dialer-works
 
 # How the parallel dialer works
@@ -3964,6 +4318,310 @@ More detail is in Start, pause, resume or stop a campaign.
 ## Incoming calls during a session
 
 You are never rung for an incoming call while your line is connecting, while leads are ringing, or while you are on a call. When the session is paused, in wrap-up or counting down, incoming calls ring you only if Allow incoming calls while busy is on in Settings → User settings. Answering one pauses your session.
+
+---
+
+URL: https://callforges.com/help/articles/power-or-parallel-dialer
+
+# Power or parallel: which dialer to use
+
+Every campaign uses one of two dialers. The power dialer calls one lead at a time. The parallel dialer rings several leads at once and connects you to the first person who answers. You choose when you create the campaign.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Choose the dialer
+
+When you create a campaign, pick one of the two cards under Dialer Type:
+
+- Power Dialer: dials one prospect at a time and connects you only when they pick up, minimizing dropped calls.
+
+- Parallel Dialer: dials multiple prospects simultaneously and connects you to the first who answers, minimizing downtime.
+
+Power Dialer (1) calls one lead at a time. Parallel Dialer (2) rings several at once.
+
+The dialer type can't be changed after the campaign is created. To switch, create a new campaign with the same leads.
+
+## How they differ
+
+Power dialer | Parallel dialer
+
+Leads rung at once | One | 2 to 5, set in Number of parallel calls
+
+Who you talk to | The lead that was dialed | The first lead who answers. The other lines are hung up.
+
+Leads cut off | None | When two leads answer at once, only one reaches you and the other is hung up. See Re-dial leads the parallel dialer cut off.
+
+Next call | After the countdown, or when you click Dial next. Turn off Auto-advance to dial each lead yourself. | After the countdown, a new round rings the next leads.
+
+Voicemail | Click Voicemail during the call to leave a recorded drop. | The campaign's Voicemail drop plays when a machine answers, with machine detection on.
+
+Pause | Pauses after the current call. | Pause now or Pause after this round while lines ring.
+
+## Which one fits your list
+
+- Use the power dialer for warm leads, existing customers and lists where most people pick up. Every lead who answers reaches you, and you see who you are calling before they pick up.
+
+- Use the parallel dialer for large cold lists where most calls ring out or reach voicemail. You spend more time talking and less time waiting.
+
+Some places limit how many answered calls may be dropped. If that applies to you, use fewer lines or the power dialer. See Choose how many leads to ring at once.
+
+## What works the same
+
+Both dialers use the same caller number, calling window, Do Not Call skipping, recording, wrap-up time and cooldown. They show the same progress and Analysis, and both open the post-call form after a call when it is turned on. See Change a campaign's settings and Track a campaign's progress and results.
+
+---
+
+URL: https://callforges.com/help/articles/choose-parallel-lines
+
+# Choose how many leads to ring at once
+
+A parallel campaign rings several leads at once, one per line. The number of lines decides how quickly you reach people and how often a lead who answers has to be cut off.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set the number of lines
+
+- Open the campaign and click Settings. If the campaign is running, click Pause and edit first.
+
+- Under General, open Number of parallel calls and choose 2 lines, 3 lines, 4 lines or 5 lines.
+
+- Click Save changes. The new number applies from the next dialing session.
+
+Number of parallel calls (1) sets how many leads ring at once.
+
+You can also choose it when you create the campaign, under Parallel Dialer. See Create a campaign.
+
+## What the lines do during a session
+
+- The session bar shows how many lines are live, for example 3/3 lines.
+
+- When a line ends without an answer, the next lead rings in its place, so the lines stay full.
+
+- When someone answers, you are connected and the other lines are hung up.
+
+- Near the end of the list, fewer leads may be left than lines, so fewer ring.
+
+The full cycle is in How the parallel dialer works.
+
+## How many lines to use
+
+Lines | Good for
+
+2 lines | Lists where people often pick up, or when you want as few leads cut off as possible.
+
+3 lines | A middle ground for most cold lists.
+
+4 lines or 5 lines | Large lists where most calls ring out or reach voicemail.
+
+More lines mean less waiting between conversations. They also make it more likely that two leads answer at about the same time. Only one of them can reach you, so the other is cut off and hears the line go dead. Start low, check how many leads show Cancelled in the campaign, and add lines only if few are cut.
+
+Some places have rules about answered calls that are dropped without anyone to talk to. Check what applies to the people you call. Using fewer lines, or the power dialer, keeps dropped calls low.
+
+Leads that are cut can be called again: see Re-dial leads the parallel dialer cut off.
+
+---
+
+URL: https://callforges.com/help/articles/parallel-dialer-call-screen
+
+# What you see and hear on a parallel call
+
+When one of the ringing leads answers, the parallel dialer connects them to you and opens their details. After the call you get a short wrap-up before the next round. This is what you see at each point.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## When a lead answers
+
+- The lead's contact page opens, with their details, tags, lists and earlier calls.
+
+- A dark bar across the top shows the campaign, Live · Parallel, and how many leads were dialed and connected. Open campaign takes you back to the campaign page. The call carries on.
+
+- The call panel at the bottom right shows the lead's name and number, Connected and a timer.
+
+Open campaign (1) in the top bar, the lead's contact page (2), who you are talking to (3) and End (4).
+
+The other lines were hung up the moment this lead answered, so nothing else rings while you talk.
+
+## What the lead hears
+
+- If your caller number has an Outbound call message, the lead hears it as soon as they answer, then is connected to you.
+
+- If you click Hold, the lead hears your number's Hold message. Without one, they hear silence.
+
+Both messages belong to the phone number, not the campaign. Set them in Phone Numbers: click the number and choose Greetings.
+
+## The call controls
+
+The call panel has Keypad, Note, Mute, Hold, Record and Transfer. They work as on any call: see Place a call from the dialer and Transfer a call.
+
+There is no Voicemail button on a parallel call. Voicemail boxes are handled by the campaign's own voicemail drop: see Leave a voicemail on parallel dialer calls.
+
+Click End to hang up.
+
+## After the call
+
+When the call ends, CallForges takes you back to the campaign page. The strip reads Wrapping up… and counts down to the next round.
+
+Wrapping up… (1) shows you are between calls. The countdown and Extend (2) control when the next round starts. Log outcome (3) opens the post-call form.
+
+- Next call in N secs: click it to Skip Cooldown and start the next round now.
+
+- Extend: stop the countdown and finish wrap-up at your own pace. When you are ready, click Dial next. On the last lead it reads Finish session.
+
+- Log outcome: open the post-call form. While it is open, the strip reads Next call after you log the outcome.
+
+- Pause and End session stop dialing: see Pause, resume and end.
+
+Logging outcomes is covered in Log outcomes and notes on campaign calls.
+
+---
+
+URL: https://callforges.com/help/articles/parallel-dropped-calls-and-redials
+
+# Re-dial leads the parallel dialer cut off
+
+Because the parallel dialer rings several leads at once, it sometimes has to hang up on one of them. Those leads show as Cancelled. You decide whether, and how many times, they are called again.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Why a lead is cut
+
+The dialer hangs up a lead when:
+
+- Another lead answered first. The other lines that were still ringing are hung up, so those leads never hear you.
+
+- The lead answered, but nobody was free to take the call. This happens when two leads answer at about the same time, or when your own line dropped. The lead picked up and hears the line go dead.
+
+- You chose Pause now while the line was ringing.
+
+A lead that rings out, is busy or fails is not cut. It keeps its own outcome, such as No answer, and is not re-dialed.
+
+The second case is a dropped call: the lead answered and nobody was there. Some places have rules about how often that may happen. Fewer lines mean fewer dropped calls: see Choose how many leads to ring at once.
+
+## Choose how many times to re-dial
+
+- Open the campaign and click Settings. If the campaign is running, click Pause and edit first.
+
+- Under Dialing behavior, open Re-dial cancelled leads.
+
+- Choose Never, or 1 time up to 5 times, and click Save changes.
+
+Re-dial cancelled leads (1) sets how many more times a cut lead is called.
+
+Never is the default: a cut lead is not called again. You can also set this when you create the campaign.
+
+## See which leads were cut
+
+- A cut lead moves to the bottom of the dial order and shows Cancelled in the campaign's lead list.
+
+- While it has re-dials left, a muted line under the status says how many, for example 2 re-dials left. It is called again when its turn comes.
+
+- The progress line shows how many leads are waiting for a re-dial, next to those still to dial.
+
+- A lead cut more times than the setting allows stays Cancelled and is not called again.
+
+The progress line (1) counts the leads waiting for a re-dial. A cut lead (2) shows Cancelled and how many re-dials it has left.
+
+To call cut leads again after the campaign has finished, filter its lead list by Status, tick the leads and click Create campaign. See Call the same leads again.
+
+---
+
+URL: https://callforges.com/help/articles/parallel-voicemail-drop
+
+# Leave a voicemail on parallel dialer calls
+
+On a parallel campaign you don't leave voicemails yourself. The campaign plays a recorded voicemail drop whenever an answering machine picks up, and you stay free for the next person who answers.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Turn on Auto machine detection in Settings → Dialer settings. An owner or admin can change it. Detection is charged per call.
+
+- Record or upload at least one voicemail drop in Settings → Voicemail drops. See Record your voicemail drops.
+
+## Pick the campaign's voicemail drop
+
+- Open the campaign and click Settings. If the campaign is running, click Pause and edit first.
+
+- Under Dialing behavior, open Voicemail drop. It shows None until you choose one.
+
+- Pick a drop from the list, or type in Search voicemail drops… to find one.
+
+- Click Save changes.
+
+Voicemail drop (1) chooses the recording. The line under it (2) reminds you that it plays only when answering-machine detection is on.
+
+Only drops that are ready to play are listed. You can also pick one when you create the campaign.
+
+## What happens when a machine answers
+
+Machine detection | Voicemail drop | What happens
+
+On | Chosen | The recording plays to the voicemail box and the dialer moves on. The lead shows Voicemail dropped. You are never connected to the machine.
+
+On | None | The line is hung up and the lead shows Voicemail. You are never connected to the machine.
+
+Off | Either | The machine counts as an answer and is connected to you, like a person. No drop plays.
+
+If the drop can't play, for example because it was deleted, the lead stays Voicemail. The picker then reads This voicemail was deleted. Pick another.
+
+Both Voicemail and Voicemail dropped count under Voicemail in the campaign's progress.
+
+The power dialer works differently: you click Voicemail during the call and pick a drop yourself. See Detect voicemail and leave a recorded message.
+
+---
+
+URL: https://callforges.com/help/articles/why-a-parallel-session-stops
+
+# Why parallel dialing paused or stopped
+
+A parallel session pauses on its own when something would put a lead at risk of a dropped call, such as your own line going down. A message at the top of the screen says why. Fix the cause, then resume.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The messages and what to do
+
+Message | What happened | What to do
+
+Your calling line dropped, so dialing was paused. | Your own connection to CallForges ended, so nobody could take an answer. | Check your internet connection and headset, then resume.
+
+Your calling line could not connect, so dialing is paused. | Your line could not be set up when the session started, so no lead was rung. | Check that your browser may use your microphone and that you are online, then resume.
+
+Your calling line was not ready, so dialing is paused. | The next round could not start because your line was not ready yet. | Resume. If it keeps happening, reload the page first.
+
+Live call status is unavailable. Retrying… | CallForges can't get the latest status of the ringing lines and is trying again. | Wait a moment. Dialing carries on once the status is back.
+
+Live call status is unavailable, so dialing is paused. Resume to try again. | When the session started, CallForges could not check calls live, so no lead was rung. | Check your connection, then resume.
+
+The next calls could not be placed, so dialing was paused. | The next round could not be started. | Resume. If it happens again, contact support.
+
+Another user or tab is already dialing this campaign. | Only one person, in one tab, can run a parallel campaign at a time. | Close the other tab, or ask the teammate who is dialing it.
+
+You're on another call, so dialing is paused. | You are already on a call in CallForges, in this tab or another one. | Finish that call, then resume.
+
+To carry on, click Resume in the strip. A new round starts with the next leads. If leads were ringing when it paused, those lines are hung up and the leads show Cancelled. They are called again only if Re-dial cancelled leads allows it: see Re-dial leads the parallel dialer cut off.
+
+## NOT DIALING
+
+A campaign shows NOT DIALING when it is still running but no dialing session is open in this tab, for example after you reloaded the page or dialed it from another tab.
+
+The strip says no session runs in this tab (1). Resume dialing (2) picks up where it stopped.
+
+- Click Resume dialing to start a session here. Dialing carries on from the next lead.
+
+- Click Stop, then Stop campaign, only if you want to end the campaign for good. It can't be resumed afterwards.
+
+## Other reasons a session stops
+
+- You clicked Pause, or Edit or Settings and confirmed Pause and edit.
+
+- You closed or reloaded the tab.
+
+- The workspace ran out of credits. The campaign pauses after the current round.
+
+- No leads are left to dial. The campaign is completed.
+
+The full list is in Start, pause, resume or stop a campaign.
 
 ---
 
