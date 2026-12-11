@@ -4007,13 +4007,15 @@ Written by CallForges Support · Updated 11 December 2026
 
 - The strip on the campaign page reads Power Dialing….
 
+- In the campaign's lead list, the lead being called shows Ringing.
+
 - The call panel opens at the bottom right. It names the campaign, then shows the lead's name and number with Dialing, then Ringing.
 
 - The phone rings for the campaign's Ring timeout. If nobody answers, the lead is marked No answer and the countdown to the next call starts.
 
 - Click End to hang up before the lead answers. The lead is marked Cancelled by user.
 
-The strip shows the session (1). The call panel shows who is ringing (2). End (3) hangs up.
+The strip shows the session (1). The lead being called reads Ringing in the list (2) and in the call panel (3). End (4) hangs up.
 
 ## When the lead answers
 

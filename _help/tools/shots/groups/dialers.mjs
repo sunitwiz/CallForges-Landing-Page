@@ -335,16 +335,37 @@ async function tagHas(page, tag, needs, { scope = 'body', withSel = null, boxed 
   }, tag, needs, scope, withSel, boxed)
 }
 
+// The call panel's "Your connection" box fills from the voice SDK's samples, which a simulated call never
+// sends: feed it the samples a clean line reports, through the same store the app reads.
+async function cleanLine(page) {
+  await page.evaluate(async () => {
+    const m = await import('/src/voice/connectionQuality.ts')
+    const legId = m.getConnectionQuality().legId ?? 'line'
+    for (const [rtt, jitter] of [[41, 3], [38, 2], [44, 3], [40, 2], [39, 2]]) {
+      m.recordConnectionSample(legId, { mos: 4.3, rtt, jitter, packetsLostFraction: 0 })
+    }
+  })
+}
+
+const barCounts = (a, page) => waitFor(a, page, () => /\b[1-9]\d* connected/.test(document.querySelector('[data-testid=session-top-bar]')?.innerText || ''), null, 'the bar to count the call', 15000)
+
 const POWER_RING = [
   { name: 'power-dialer-call-screen-ringing', async run(a, page) {
     await a.load('/campaigns/3002', 2500)
-    await a.type({ css: 'main input[placeholder="Search leads…"]' }, '7135550108', 1200)
     await page.evaluate((b) => { window.__base = b }, 0.6)
     await a.dialClick('Start Campaign', 600)
     await dockSays(a, page, 'Ringing', 20000)
     await a.sleep(1200)
     await page.mouse.move(4, 4)
+    await page.evaluate(() => {
+      const rows = [...document.querySelectorAll('main [role=table] [role=row]')].slice(1)
+      rows.slice(5).forEach((r) => { r.style.display = 'none' })
+      const pagers = [...document.querySelectorAll('main *')].filter((e) => /per page/.test(e.innerText || '') && /\bof 12\b/.test(e.innerText || ''))
+      if (pagers.length) pagers[pagers.length - 1].style.display = 'none'
+    })
+    await a.sleep(300)
     await tagHas(page, 'ringstat', ['Ringing', 'View profile'], { scope: '.fixed.right-6.bottom-6' })
+    await tagHas(page, 'ringpill', ['Ringing'], { scope: 'main [role=table]' })
     await tagHas(page, 'strip', ['Power dialing', 'Pause'], { scope: 'main' })
     await tagHas(page, 'stripstat', ['Power dialing session'], { scope: '[data-h3=strip]' })
     await spanBox(page, { l: { css: 'main' }, t: { t: 'Renewal Follow-ups', sel: 'main h1' }, r: { css: 'main' }, b: WIDGET })
@@ -352,8 +373,9 @@ const POWER_RING = [
       bound: BOX, boundPad: { t: 16, b: 12 }, fillX: true, fillY: true, pad: 0,
       marks: [
         tl(1, T('stripstat'), 4),
-        tl(2, T('ringstat'), 4),
-        { n: 3, spec: { t: 'End', sel: 'button', within: WIDGET, has: true }, gap: 4, at: 'left', force: true },
+        { n: 2, spec: T('ringpill'), gap: 4, at: 'right', force: true },
+        tl(3, T('ringstat'), 4),
+        { n: 4, spec: { t: 'End', sel: 'button', within: WIDGET, has: true }, gap: 4, at: 'left', force: true },
       ],
     })
   } },
@@ -366,7 +388,9 @@ const POWER_CALL = [
     await a.dialClick('Start Campaign', 300)
     await dockSays(a, page, 'Connected', 30000)
     await onPath(a, page, '/contacts/', 20000)
-    await a.sleep(2500)
+    await barCounts(a, page)
+    await cleanLine(page)
+    await a.sleep(1500)
     await page.mouse.move(4, 4)
     await tagHas(page, 'hdr', ['Log a call', 'Edit'], { scope: 'main', boxed: true })
     await tagHas(page, 'tiles', ['Connected', 'View profile'], { scope: '.fixed.right-6.bottom-6' })
@@ -394,8 +418,9 @@ const PARALLEL_CALL = [
     await a.dialClick('Start Campaign', 600)
     await onPath(a, page, '/contacts/', 40000)
     await dockSays(a, page, 'Connected', 10000)
-    await waitFor(a, page, () => /\b[1-9]\d* connected/.test(document.querySelector('[data-testid=session-top-bar]')?.innerText || ''), null, 'the bar to count the call', 12000).catch(() => {})
-    await a.sleep(400)
+    await barCounts(a, page)
+    await cleanLine(page)
+    await a.sleep(600)
     await page.mouse.move(4, 4)
     await tagHas(page, 'hdr', ['Log a call', 'Edit'], { scope: 'main', boxed: true })
     await tagHas(page, 'pstat', ['Connected', 'View profile'], { scope: '.fixed.right-6.bottom-6' })
