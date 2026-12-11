@@ -181,7 +181,7 @@ def png_size(path):
 
 def figure(name, text):
     w, h = png_size(os.path.join(SHOTS, name))
-    return f'<figure><a href="/help/img/{name}" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}" style="max-width:{min(int(w) // 2, 680)}px" loading="lazy" decoding="async"></a><figcaption>{html.escape(text)}</figcaption></figure>'
+    return f'<figure><a href="/help/img/{name}" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}" style="max-width:min(100%,{min(int(w) // 2, 680)}px)" loading="lazy" decoding="async"></a><figcaption>{html.escape(text)}</figcaption></figure>'
 
 
 def shot_figures(sec, slug):
@@ -475,8 +475,8 @@ def blog_figures(body, slug):
         if not text:
             raise SystemExit(f'_blog/src/{slug}.html: image {name} needs a caption')
         w, h = png_size(os.path.join(BLOG_IMG, name))
-        tall = ' style="max-width:480px;margin-inline:auto"' if h > w else ''
-        return f'<figure><img src="/blog/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}"{tall} loading="lazy" decoding="async"><figcaption>{html.escape(text)}</figcaption></figure>'
+        cap = min(int(w) // 2, 480 if h > w else 680)
+        return f'<figure><a href="/blog/img/{name}" target="_blank" rel="noopener" title="Open full size" style="display:block;cursor:zoom-in"><img src="/blog/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}" style="max-width:min(100%,{cap}px);margin-inline:auto" loading="lazy" decoding="async"></a><figcaption>{html.escape(text)}</figcaption></figure>'
     return re.sub(r'<figure data-img="([^"]+)">(.*?)</figure>', render, body, flags=re.S)
 
 

@@ -59,7 +59,8 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
 - `build.py` stops on a missing field, an unknown collection, a missing screenshot or a link to an article that does not
   exist. It takes the menu and footer from `fair-usage.html`, so rerun it after changing the menu, footer or logo.
 - Write only what is live in the app, with the app's own labels. Leave out anything the app shows as "Coming soon".
-- Screenshots use sample data only (user "Ana Ruiz", workspace "Acme", 555-01xx numbers), never a real call or number. They
+- Screenshots use sample data only (company "Summit Solar", owner "Alexander Morgan", popular real-sounding names, 555-01xx numbers), never a real call or number, and never "Ana Ruiz", "Priya Nair", "Sam Ortiz" or "Acme".
+- **Screenshot display size (owner, 2026-12-11), on every page: help, blog and product pages.** A screenshot is shown at its real on-screen size (half its pixel width), never stretched to the column: at most 680 px wide in help articles and blog posts (480 px for a tall image), at most 760 px on product pages. Each one is a link that opens the full-size image in a new tab. `build.py` does this for help and blog figures; on a hand-written page write `<figure class="shot"><a href="IMG" target="_blank" rel="noopener" title="Open full size"><img src="IMG" style="max-width:min(100%,NNNpx)" width= height=></a>`. The reference for how a help article should look is a JustCall help article: compare against one before publishing a new kind of page. They
   are taken at 2×, cropped to the card, at most 1600 px wide, with an orange (`#ff7a2e`) outline and a numbered badge on the
   control each step names. The capture tool is `_help/tools/shots`; `_help/tools/README.md` explains it. It needs the
   app's frontend running in sample-data mode.
