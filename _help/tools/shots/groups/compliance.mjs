@@ -107,7 +107,7 @@ export const sessions = [
     } },
     { name: 'register-your-business-profile-general', async run(a, page) {
       await page.evaluate(() => localStorage.setItem('h3.bpDraft', '1'))
-      await page.goto(page.url().replace(/\/numbers.*/, '/compliance'), { waitUntil: 'networkidle0' })
+      await a.nav('/compliance', 1000)
       await waitText(page, 'Carrier registrations')
       await a.sleep(1200)
       await a.click({ t: 'Continue', starts: true, sel: 'button,a' }, 2500)

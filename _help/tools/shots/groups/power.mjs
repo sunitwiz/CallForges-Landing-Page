@@ -1,3 +1,4 @@
+import { snapShot } from './_snap.mjs'
 const STRIP = { t: 'End session', sel: 'button', minW: 700 }
 async function waitText(a, page, re, ms = 20000) {
   const t0 = Date.now()
@@ -50,19 +51,28 @@ export const sessions = [{ opts: { width: 1100 }, shots: [
       ],
     })
   } },
+]}, { opts: { width: 1100, height: 1000 }, shots: [
   { name: 'create-a-campaign-follow-up', async run(a, page) {
+    await a.nav('/campaigns/3002', 1800)
+    await page.evaluate(() => { window.__base = 0.6 })
+    await a.dialClick('Start Campaign', 3000)
+    await a.click({ t: 'Pause', sel: 'button' }, 1500)
     await a.click({ t: 'Status', sel: 'button' }, 700)
     await a.click({ t: 'Pending', has: true, sel: '[role=option],[role=menuitemcheckbox],[role=checkbox],label' }, 700)
     await a.key('Escape', 900)
-    const names = await page.evaluate(() => [...document.querySelectorAll('[aria-label^="Select "]')].map((e) => e.getAttribute('aria-label')).filter((n) => !/all leads/.test(n)).slice(0, 2))
-    console.log('PICK', names)
-    await a.click({ t: names[0] }, 400)
-    await a.click({ t: names[1] }, 900)
-    globalThis.__picked = names
-    await a.shot(a.out('create-a-campaign-follow-up'), {
-      crop: { t: 'Create campaign', sel: 'button', minW: 600 }, extra: [{ t: globalThis.__picked[1], minW: 600 }, { t: 'Status', starts: true, sel: 'button' }],
+    const names = await page.evaluate(() => [...document.querySelectorAll('[aria-label^="Select "]')].map((e) => e.getAttribute('aria-label')).filter((n) => !/all leads/.test(n)).slice(0, 3))
+    await page.click(`[aria-label="${names[0]}"]`)
+    await a.sleep(400)
+    await page.click(`[aria-label="${names[1]}"]`)
+    await a.sleep(900)
+    await page.evaluate(() => document.querySelector('[aria-label="Select all leads on this page"]').scrollIntoView({ block: 'center' }))
+    await a.sleep(500)
+    await snapShot(a, page, a.out('create-a-campaign-follow-up'), {
+      bound: { css: '[role=table]', closest: '[data-slot=card],.rounded-xl,.rounded-2xl,section' }, boundPad: { t: 10, l: 10, r: 10 }, fillX: true,
+      parts: [{ t: 'Edit leads', sel: 'button' }, { css: `[aria-label="${names[1]}"]`, closest: '[role=row]' }],
+      stopAt: { spec: { css: `[aria-label="${names[2]}"]`, closest: '[role=row]' }, gap: 0 },
       marks: [
-        { n: 1, spec: [{ t: globalThis.__picked[0] }, { t: globalThis.__picked[1] }] },
+        { n: 1, spec: [{ css: `[aria-label="${names[0]}"]` }, { css: `[aria-label="${names[1]}"]` }] },
         { n: 2, spec: { t: 'Create campaign', sel: 'button' } },
       ],
     })

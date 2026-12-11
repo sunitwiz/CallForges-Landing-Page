@@ -111,7 +111,7 @@ export const sessions = [
           { n: 2, spec: { label: 'Name' } },
           { n: 3, spec: { label: 'Owner' } },
           { n: 4, spec: { label: 'Share with users', starts: true } },
-          { n: 5, spec: { label: 'Shared teams', starts: true } },
+          { n: 5, spec: { label: 'Shared teams', starts: true }, at: 'tlo' },
         ],
       })
     } },
@@ -122,8 +122,8 @@ export const sessions = [
           { n: 1, spec: { label: 'Ring incoming calls for' } },
           { n: 2, spec: { label: 'Incoming call ringtone type' } },
           { n: 3, spec: { label: 'Outbound caller ID' } },
-          { n: 4, spec: { label: 'Mask incoming caller ID' } },
-          { n: 5, spec: { label: 'Look up caller names' } },
+          { n: 4, spec: { label: 'Mask incoming caller ID' }, at: 'tlo' },
+          { n: 5, spec: { label: 'Look up caller names' }, at: 'tlo' },
           { n: 6, spec: { label: 'Assign missed calls to' } },
         ],
       })

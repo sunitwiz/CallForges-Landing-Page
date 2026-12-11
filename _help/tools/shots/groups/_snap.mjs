@@ -94,7 +94,7 @@ const PAGE = () => {
     document.body.appendChild(layer)
     return { cells: cells.map((c) => c.bg) }
   }
-  window.__placeBadges = (box, prefs = []) => {
+  window.__placeBadges = (box, prefs = [], forces = []) => {
     const layer = document.getElementById('__marks')
     if (!layer) return []
     const kids = [...layer.children]
@@ -107,8 +107,8 @@ const PAGE = () => {
     const clash = (r) => placed.filter((p) => Math.min(p.x2, r.x2) - Math.max(p.x, r.x) > -3 && Math.min(p.y2, r.y2) - Math.max(p.y, r.y) > -3).length
     badges.forEach((b, i) => {
       const o = outlines[i].getBoundingClientRect(), R = 12
-      const named = { tl: [o.left, o.top], tr: [o.right, o.top], bl: [o.left, o.bottom], br: [o.right, o.bottom], left: [o.left - R - 4, o.top + o.height / 2], right: [o.right + R + 4, o.top + o.height / 2], top: [o.left + o.width / 2, o.top], bottom: [o.left + o.width / 2, o.bottom], topr: [o.left + o.width * 0.75, o.top], topl: [o.left + o.width * 0.25, o.top], below: [o.left + o.width / 2, o.bottom + R + 3], above: [o.left + o.width / 2, o.top - R - 3] }
-      const order = [...(prefs[i] ? [prefs[i]] : []), 'tl', 'tr', 'bl', 'br', 'left', 'right', 'top', 'topr', 'topl', 'bottom', 'below', 'above']
+      const named = { tl: [o.left, o.top], tlo: [o.left - 6, o.top - 6], tr: [o.right, o.top], bl: [o.left, o.bottom], br: [o.right, o.bottom], left: [o.left - R - 4, o.top + o.height / 2], right: [o.right + R + 4, o.top + o.height / 2], top: [o.left + o.width / 2, o.top], bottom: [o.left + o.width / 2, o.bottom], topr: [o.left + o.width * 0.75, o.top], topl: [o.left + o.width * 0.25, o.top], below: [o.left + o.width / 2, o.bottom + R + 3], above: [o.left + o.width / 2, o.top - R - 3] }
+      const order = forces[i] && prefs[i] ? [prefs[i]] : [...(prefs[i] ? [prefs[i]] : []), 'tl', 'tr', 'bl', 'br', 'left', 'right', 'top', 'topr', 'topl', 'bottom', 'below', 'above']
       const spots = order.map((k) => named[k])
       let best = null
       for (const [cx, cy] of spots) {
@@ -145,7 +145,7 @@ export async function snapShot(a, page, file, { parts = [], marks = [], bound, p
     for (const sp of Array.isArray(m.spec) ? m.spec : [m.spec]) rs.push(await a.rect(sp))
     const x = Math.min(...rs.map((r) => r.x)), y = Math.min(...rs.map((r) => r.y))
     const x2 = Math.max(...rs.map((r) => r.x + r.w)), y2 = Math.max(...rs.map((r) => r.y + r.h))
-    ms.push({ ...rs[0], x, y, w: x2 - x, h: y2 - y, n: m.n, at: m.at, gap: m.gap, text: rs.map((r) => r.text).join(' + ') })
+    ms.push({ ...rs[0], x, y, w: x2 - x, h: y2 - y, n: m.n, at: m.at, force: m.force, gap: m.gap, text: rs.map((r) => r.text).join(' + ') })
   }
   if (process.env.SNAPDEBUG) console.log('MS', JSON.stringify(ms.map((m) => [m.n, Math.round(m.x), Math.round(m.y), Math.round(m.w), Math.round(m.h), m.gap])))
   const rects = []
@@ -181,7 +181,7 @@ export async function snapShot(a, page, file, { parts = [], marks = [], bound, p
     d.style.cssText = `position:fixed;left:${b.x}px;top:${b.y}px;width:${b.x2 - b.x}px;height:${b.y2 - b.y}px;pointer-events:none;z-index:-1`
     document.body.appendChild(d)
     window.__mark(list)
-    const out = window.__placeBadges(b, list.map((m) => m.at))
+    const out = window.__placeBadges(b, list.map((m) => m.at), list.map((m) => m.force))
     const layer = document.getElementById('__marks')
     if (layer) layer.id = '__marks2'
     const seenInside = (t) => {

@@ -42,7 +42,7 @@ export const sessions = [
     { name: 'plans-and-seats-add-seats', async run(a) {
       await a.nav('/billing/overview')
       await a.shot(a.out('plans-and-seats-add-seats'), {
-        crop: PLAN, pad: 14,
+        crop: PLAN, pad: 14, padT: 10,
         marks: [
           { n: 1, spec: { t: 'Add seats', within: PLAN } },
           { n: 2, spec: { t: 'Invite user', sel: 'a,button', within: PLAN } },
