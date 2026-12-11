@@ -1,0 +1,59 @@
+<!--
+collection: ai-agents
+title: Start an AI agent from a template
+desc: Every AI agent template, general and by industry: what each one handles, what it asks callers first, and what to change after you pick it. How to search, pick and switch templates.
+order: 4
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">On <strong>AI agents</strong>, click <strong>New agent</strong> and pick a template under <strong>Start from</strong>. A general template fills every step with text you can edit. An industry template opens the guided setup with your industry already picked, so you answer a few questions and get a complete agent. Either way, change the services, urgent cases and questions to match your business before you publish.</p>
+
+<h2 id="pick">Pick a template</h2>
+<ol>
+  <li>In the sidebar, click <strong>AI agents</strong>, then <strong>New agent</strong>. The editor opens on <strong>Setup</strong>.</li>
+  <li>Under <strong>Type</strong>, keep <strong>Inbound</strong>.</li>
+  <li>Under <strong>Start from</strong>, type your trade in <strong>Search templates</strong>, such as "plumber" or "law firm", or look through <strong>General</strong> and <strong>By industry</strong>.</li>
+  <li>Click a template. A general template fills every step. An industry template opens <a href="/help/articles/set-up-an-ai-receptionist">the guided setup</a> with that industry picked. On a draft the setup doesn't offer, the industry template fills the editor with its usual answers.</li>
+</ol>
+<p>Templates follow your workspace's country. UK and Australian workspaces get their own wording, like "Blocked drains" or "Tyres".</p>
+<figure data-shot="start-an-ai-agent-from-a-template-picker.png">Start from: search templates (1) or pick a General template (2). The industry templates come after them.</figure>
+
+<h2 id="templates">Every template</h2>
+<table>
+  <thead><tr><th>Template</th><th>What it handles</th><th>What it says first</th><th>Change after picking</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Receptionist</strong></td><td>Answers questions, takes messages and callback requests. Passes on a caller who asks for a person, and urgent calls.</td><td>"How can I help you today?"</td><td>Your facts in the call flow instructions, and who takes each hand-off</td></tr>
+    <tr><td><strong>Lead intake</strong></td><td>Finds out what the caller needs, where and by when, and whether they qualify. Asks for name, number and email.</td><td>"What can we help you with today?"</td><td>The services and area you cover, and <strong>When is a caller qualified?</strong></td></tr>
+    <tr><td><strong>After hours</strong></td><td>Takes a message while you're closed, and puts an urgent caller through to someone.</td><td>"We're closed right now, but I can take a message for the team."</td><td>Who takes urgent calls at night. Put it on a number for <strong>After hours</strong>.</td></tr>
+    <tr><td><strong>Start from scratch</strong></td><td>Nothing yet: you write every step.</td><td>"How can I help you today?"</td><td>Everything</td></tr>
+    <tr><td><strong>Plumbing</strong></td><td>Leaks, clogged drains, water heaters, toilets, faucets and new installs. Urgent: a burst pipe, a leak they can't stop, sewage coming back up, no water.</td><td>"What's going on with your plumbing?"</td><td>Your services and area, and who takes emergencies</td></tr>
+    <tr><td><strong>Heating and cooling</strong></td><td>Heating and air conditioning repairs, maintenance and new systems. Urgent: no heat in freezing weather, no cooling in extreme heat with someone vulnerable at home, a carbon monoxide alarm.</td><td>"Is this about your heating or your air conditioning?"</td><td>Your services and area, and who takes emergencies</td></tr>
+    <tr><td><strong>Electrical</strong></td><td>Repairs, troubleshooting, rewiring, lighting, panels and new circuits. Urgent: the whole home without power when there's no outage, exposed wires.</td><td>"What electrical work do you need help with?"</td><td>Your services and area, and who takes emergencies</td></tr>
+    <tr><td><strong>Roofing</strong></td><td>Leak repairs, storm damage, inspections and new roofs. Urgent: water coming in now, a roof left open by a storm. Never says whether insurance will pay.</td><td>"What's happening with your roof?"</td><td>Whether you do storm and insurance work, and who takes urgent calls</td></tr>
+    <tr><td><strong>Real estate agent</strong></td><td>Buyer, seller and renter calls, and finds the callers ready to move. Never gives a price opinion or promises a showing.</td><td>"Are you looking to buy, sell, or asking about a property?"</td><td>The kinds of property work you do, and who takes a caller ready to move now</td></tr>
+    <tr><td><strong>Property management</strong></td><td>Tenant repair requests, emergencies and rental questions. Never promises repair timing or gives out door codes.</td><td>"Are you a tenant with a repair, or asking about a rental?"</td><td>The kinds of property you manage, and who takes emergencies</td></tr>
+    <tr><td><strong>Law firm</strong></td><td>Calls from new clients. Asks who else is involved before the caller's story, and never gives legal advice or says whether they have a case.</td><td>"Can I start with your name, please?"</td><td>Your practice areas, and who takes an urgent legal matter</td></tr>
+    <tr><td><strong>Insurance agency</strong></td><td>Quote requests, claims and policy questions. Never says what a policy covers or takes card or bank numbers.</td><td>"Are you calling about a quote, a claim, or your policy?"</td><td>The kinds of insurance you sell, and who takes urgent matters</td></tr>
+    <tr><td><strong>Auto repair</strong></td><td>Calls for a repair shop. Takes the vehicle details and never says what's wrong, what it costs or whether it's safe to drive.</td><td>"What's going on with your vehicle?"</td><td>The kind of shop you are, and who takes a caller broken down now</td></tr>
+  </tbody>
+</table>
+<p>Unless you turn off <strong>Say first</strong>, the agent opens with a notice before the first message, with your workspace's name and its own: "Hi, you've reached Summit Solar. This is Harper, an AI assistant, and this call is recorded." Every template can also take a message and end the call on its own.</p>
+
+<h2 id="change">Make it yours</h2>
+<ol>
+  <li>On <strong>Behaviour</strong>, add your services, area, hours and the prices you're happy to say to the call flow instructions. See <a href="/help/articles/ai-agent-greeting-and-instructions">Write the AI agent's greeting and instructions</a>.</li>
+  <li>On <strong>What it says</strong>, add a <a href="/help/articles/ai-agent-knowledge-base">knowledge base</a> for long price lists or FAQs.</li>
+  <li>On <strong>Hand-offs</strong>, set who each hand-off rings under <strong>Transfer to</strong>. See <a href="/help/articles/ai-agent-hand-offs">Hand callers from the AI agent to your team</a>.</li>
+  <li>On <strong>After the call</strong>, keep the questions you'll use. See <a href="/help/articles/ai-agent-questions">Choose what the AI agent finds out</a>.</li>
+  <li><a href="/help/articles/test-your-ai-agent">Test it</a>, publish, and <a href="/help/articles/put-an-ai-agent-on-a-number">put it on a number</a>.</li>
+</ol>
+
+<h2 id="switch">Switch to another template</h2>
+<ol>
+  <li>On <strong>Setup</strong>, click another template.</li>
+  <li>If you've changed any text, the editor asks first: "This replaces what you wrote in every step with the template's starting point." Click <strong>Switch</strong>, or <strong>Cancel</strong> to keep your work.</li>
+</ol>
+<p>Templates can be changed only before the agent is published. After that, its type and template are fixed.</p>
+<figure data-shot="start-an-ai-agent-from-a-template-replace.png">Switching templates on an agent you've changed.</figure>
+
+<p>Next: <a href="/help/articles/build-an-ai-agent-with-ai">rewrite the texts from your own description with Build with AI</a>. More about the AI agent on <a href="/ai-agent">callforges.com/ai-agent</a>.</p>

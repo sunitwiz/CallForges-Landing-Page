@@ -71,7 +71,7 @@ COLLECTIONS = [
     {'slug': 'messaging', 'title': 'Messaging', 'icon': ico('M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5'),
      'desc': 'Register for SMS in the US, send and receive SMS, and work your conversations in the Inbox.'},
     {'slug': 'ai-agents', 'title': 'AI voice agents', 'icon': ico('M12 8V4H8M5 8h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM2 14h1M21 14h1M9 13v2M15 13v2'),
-     'desc': 'Create an AI agent that answers your calls, give it your help docs, test it, put it on a number, and read its calls and minutes.'},
+     'desc': 'Set up an AI agent that answers your calls from a few questions, a template or your own words, give it your help docs, test it, put it on a number, and read its calls and minutes.'},
     {'slug': 'recordings-transcripts', 'title': 'Recordings and transcripts', 'icon': ico('M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2'),
      'desc': 'Turn on call recording and transcripts for a number or a campaign, pause a recording during a call, play, read, share or download it, and why a call has none.'},
     {'slug': 'call-scoring', 'title': 'Call scoring and coaching', 'icon': ico('M12 14l4-4M3.3 19a10 10 0 1 1 17.4 0'),

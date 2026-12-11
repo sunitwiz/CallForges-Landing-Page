@@ -11,9 +11,9 @@ export const sessions = [{ opts: { width: 1100 }, shots: [
     await a.shot(a.out('how-the-parallel-dialer-works-round'), {
       crop: STRIP, padB: 0, padT: 4,
       marks: [
-        { n: 2, spec: { t: '/3 lines', has: true, sel: 'span.tabular-nums', up: 1 } },
-        { n: 2, spec: [{ t: 'Active batch', sel: 'h2,h3,h4,div,span,p' }, { t: 'leads remaining', has: true, sel: 'p,div,span' }] },
-        { n: 4, spec: { t: 'First pickup wins', has: true, sel: 'p,div,span' } },
+        { n: 1, spec: { t: '/3 lines', has: true, sel: 'span.tabular-nums', up: 1 } },
+        { n: 3, spec: [{ t: 'Active batch', sel: 'h2,h3,h4,div,span,p' }, { t: 'leads remaining', has: true, sel: 'p,div,span' }] },
+        { n: 2, spec: { t: 'First pickup wins', has: true, sel: 'p,div,span' } },
       ],
     })
   } },

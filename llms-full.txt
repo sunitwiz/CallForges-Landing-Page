@@ -4273,7 +4273,7 @@ The voicemail drop plays only when Auto machine detection is on in Settings → 
 
 - The session bar reads Connected with a timer, and CallForges opens the lead's contact page.
 
-The session bar shows how many lines are live, and the Active batch table shows each line and its status (step 2). First pickup wins (step 4).
+How many lines are live (1), First pickup wins (2), and the Active batch table with each line and its status (3).
 
 ## After each call
 
@@ -6129,63 +6129,337 @@ Each kind of work has its own permission in Settings → Roles & permissions, un
 
 URL: https://callforges.com/help/articles/create-an-ai-agent
 
-# Create an AI agent
+# Create an AI agent: which way to start
 
-You can start an AI agent three ways: the guided setup writes it from a few answers, a template gives you a starting point, and Build with AI writes its script from a sentence. You can change everything afterwards.
+If your business is one of the nine industries we list, click Set up an AI receptionist and answer a few questions: it writes the whole agent in about 2 minutes. If it isn't, pick the Receptionist template and describe your business with Build with AI. Whichever way you start, you can change everything before you publish.
 
 Written by CallForges Support · Updated 11 December 2026
 
-## Set up an AI receptionist from a few answers
+## The two buttons on AI agents
+
+- In the sidebar, under AI agents, click AI agents.
+
+- Click Set up an AI receptionist for the guided setup, or New agent to open the editor on a blank agent and pick a template.
+
+You need a role that can manage AI agents. Without it, both buttons are greyed out with "Only roles that can manage AI agents can make one." If your plan doesn't include AI agents, the page says so, with Choose a plan.
+
+Set up an AI receptionist (1) opens the guided setup. New agent (2) opens the editor.
+
+## Compare the ways to start
+
+Way to start | Where | Best when | What it fills in
+
+Guided setup | Set up an AI receptionist, or Start setup in the editor | Your business is plumbing, heating and cooling, electrical, roofing, real estate, property management, a law firm, an insurance agency or auto repair. Other works for any business. | Everything: the role, the instructions with your services, hours and rules, urgent hand-offs, the questions after each call and a voice. About 2 minutes, and it can read your website.
+
+Industry template | New agent, then a tile under By industry | The same nine businesses | On a new agent it opens the guided setup with that industry picked, so you get the same agent.
+
+General template | New agent, then Receptionist, Lead intake or After hours | You want a working starting point to edit by hand | Every step, with general text you edit: no services, hours or area of your own.
+
+Build with AI | On Setup once a template is picked: Describe your agent | Your business isn't listed and you can describe it in a few sentences | The first message, the role, the call flow instructions and new questions. Not hand-offs or settings.
+
+Start from scratch | New agent, then Start from scratch | You already have a script | Only the first message, "How can I help you today?". You write the rest.
+
+A copy | The agent's row on AI agents: Duplicate | You want a second agent like one you have | Everything, as a new draft named "<name> copy".
+
+## What you see on Setup
+
+A new agent opens on Setup, the first of six steps. Before you pick a template, Test and Publish wait with "Pick a template first."
+
+- The Set up an AI receptionist card starts the guided setup. On a draft, the agent it makes replaces the draft.
+
+- Once a template is picked, the Build with AI card writes the texts from your description.
+
+- Under Type, keep Inbound: the agent answers calls to your numbers. Outbound is coming soon.
+
+- Under Start from, pick a template. Search finds a trade or business, such as "plumber" or "law firm".
+
+Setup on a draft: the guided setup card (1), Build with AI (2) and the general templates (3).
+
+## Which one should I pick?
+
+- You run one of the nine businesses: the guided setup. It writes rules that suit your trade, such as safety lines for gas and power, or never giving legal advice.
+
+- Your business isn't listed: the guided setup with Other, or the Receptionist template plus Build with AI. Then add your prices and FAQs in the instructions or a knowledge base.
+
+- You only want messages taken at night: the After hours template, put on a number After hours.
+
+Every way makes a draft. Callers hear nothing until you test it, publish it and put it on a number. More about the AI agent on callforges.com/ai-agent.
+
+---
+
+URL: https://callforges.com/help/articles/set-up-an-ai-receptionist
+
+# Set up an AI receptionist by answering a few questions
+
+Click Set up an AI receptionist on AI agents and answer six short steps. The setup writes the agent's role, its call flow instructions, its urgent hand-offs, the questions it answers after each call, and picks a voice. It takes about 2 minutes, and your answers save as you go.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Your industry
 
 - On AI agents, click Set up an AI receptionist.
 
-- Pick your industry, such as Plumbing, Electrical, Real estate agent or Law firm, or Other to say it in your own words. Click Continue.
+- Under What does your business do?, pick one: Plumbing, Heating and cooling, Electrical, Roofing, Real estate agent, Property management, Law firm, Insurance agency, Auto repair, or Other.
 
-- Fill in your business: a website address with Read my website to fill in the rest, or type your Business name, the area you serve and your services.
+- With Other, type what you do, like "a dental practice" or "a dog groomer". The setup builds on the Receptionist template and uses your words.
 
-- Choose your opening hours, and what the agent does when you're closed: Take a message or Urgent calls only.
+- Click Continue.
 
-- Say what counts as urgent and who takes urgent calls: a user, a team or an outside number.
+The industry decides the rules the agent follows, its urgent cases and its questions. If your workspace has no country set, the step also asks Where is your business?: United States, United Kingdom or Australia. The country changes the wording, the voice and the emergency number the agent tells callers to ring.
 
-- Check your answers on Review and click Create agent.
+Your industry: pick the kind of business (1), then Continue (2).
 
-It takes about 2 minutes. Your answers save as you go, so you can close it and come back. The new agent opens as a draft: nothing changes for callers until you publish it.
+## Your work
 
-Set up your AI receptionist: pick your industry (1), then Continue (2).
+This step shows only for industries with choices. Trades ask Who do you work for?: Homes, Businesses, or Homes and businesses. Businesses adds a question for the business's name and who to ask for on site. Law firms, real estate, property management, insurance and auto repair ask which kinds of work you do, as boxes to tick. Each one you tick adds its own questions and urgent cases.
 
-## Start from a template
+Your work: who you work for (1), then Continue (2).
 
-- On AI agents, click New agent. The editor opens on Setup.
+## Your business
 
-- Under Type, keep Inbound: it answers calls to your numbers.
+- Type your Website address and click Read my website. The setup fills in your area, description, services, opening hours and urgent calls, and marks each one Read. Check them.
 
-- Under Start from, pick a template. General has Receptionist, Lead intake, After hours and Start from scratch. By industry has nine kinds of business, such as plumbing, roofing, real estate and auto repair.
+- Check Business name. It starts as your workspace's name.
 
-- Or click Start setup to answer the guided setup's questions instead.
+- Add the Area you serve, like "Austin and Travis County", and one or two lines About your business. The agent tells callers these.
 
-You can pick another template until the agent is published. It replaces what you wrote in every step, so the editor asks first.
+- Under What callers ask you about, untick what you don't do, and use Add your own for up to 10 more.
 
-Setup: the templates (1) and Start setup for the guided setup (2).
+The website is optional: you can type everything yourself. You can read up to 10 websites an hour.
 
-## Write it with Build with AI
+Your business: the website and Read my website (1), the name, area and description (2), and what callers ask about (3).
 
-- On Setup, once a template is picked, click Describe your agent.
+## Opening hours
 
-- Describe what the agent does in plain words, such as "Answer calls for Summit Solar, a solar panel installer. Book free site surveys and pass urgent faults to the on-call engineer."
+- Pick your hours: Mon to Fri, 9 to 5, Mon to Sat, 8 to 6, Open 24 hours, Custom hours day by day, or No set hours.
 
-- Click Build. It writes the first message, the role and personality, the call flow instructions and up to 4 fields to fill in after each call.
+- Under When you are closed, pick Take a message (it takes the details and says you'll call back when you open) or Urgent calls only (urgent calls go to a person, everything else is a message).
 
-- Read them, then click Use this, or Cancel to keep what you had.
+The agent tells callers if you're closed and when you open next. The hours don't decide when the agent answers: that's set where you put it on a number (Always, After hours or When nobody answers).
 
-Build with AI is free. With Improve, it shares a limit of 30 requests an hour for the whole workspace. It doesn't write hand-offs: you add those yourself, because each one needs a real person, team or number.
+Your opening hours (1) and what the agent does when you are closed (2).
 
-Build with AI: describe what the agent does (1), then Build (2).
+## Urgent calls
 
-## The agent's name
+- Under What counts as urgent, keep the cases that need a person now, and add up to 5 of your own, like "a burst pipe".
 
-The name at the top of the editor is the name the agent says on calls, such as Ava. Click it to rename the agent. A new agent is named after its voice.
+- Under Who takes urgent calls, pick a user, a team, the number's owner or an outside number. If you pick nobody, the number's owner takes them.
 
-The editor saves your draft as you go, and "Draft saved" shows in the header. There is no Save button.
+The setup makes an urgent hand-off from these, and an Asks for a person hand-off for callers who want someone. Both ring your pick for 25 seconds, then go to voicemail, and you get an e-mail marked urgent. You can change who rings and what happens when nobody answers on Hand-offs.
+
+What counts as urgent (1) and who takes urgent calls (2).
+
+## Review and create
+
+- Read each row. Change takes you back to that step.
+
+- Click Show beside Questions to see what the agent will answer after each call, at most 8 chosen for your industry.
+
+- Under Voice and greeting, click Play to hear the voice and read how calls open.
+
+- Click Create agent.
+
+The setup now writes the agent. It rewrites the role and your description in natural words; if that's busy, it keeps the text built from your answers. The card Add a knowledge base for better answers is for long documents such as a price list or FAQs.
+
+Review: Change (1) goes back to a step, Show (2) lists the questions, the voice and greeting (3), then Create agent (4).
+
+## What your answers fill in
+
+Your answer | Where it goes in the agent
+
+Industry and country | The first message, the role, the rules, the urgent cases and the questions
+
+Your work | Extra questions to ask callers ("Questions to ask"), extra rules and urgent cases
+
+Business name, area, about | "What we do" in the call flow instructions: who you are, where you work, and what to say if a caller is outside your area
+
+What callers ask about | "Our services": the jobs you do, and to take details for anything else
+
+Opening hours and when closed | "Opening hours": when you're open, and whether to put calls through or take a message when closed
+
+Urgent cases and who takes them | An urgent hand-off and "Asks for a person", both ringing your pick
+
+Questions | After the call: Qualified and up to 8 fields, such as Job type and Job address
+
+Every agent also gets rules such as only giving facts written in it, never quoting a price that isn't written, and never promising a time slot but offering a callback.
+
+## What the finished agent says
+
+Every call opens with a notice the agent always says first, then your first message. For an electrical business named Summit Solar with the voice Myra:
+
+Hi, you've reached Summit Solar. This is Myra, an AI assistant, and this call is recorded. What electrical work do you need help with?
+
+The notice uses your workspace's name, not the business name you typed in the setup. The agent's name is its voice's name; you can rename it in the editor's title.
+
+A plumbing business serving Austin, open Monday to Friday, gets call flow instructions like these:
+
+We're Summit Plumbing. Answer questions about us only from what is written here. For anything else, offer to have the team call back. We serve Austin and Travis County. We handle leaks, clogged drains, water heaters, toilets, faucets and new installs. We're open Monday to Friday, 9 AM to 5 PM. When we're closed, only put a call through if it is urgent. For anything else, take a message and say the team will call back when we open. Never quote a price unless it is written here. Never promise a time slot; offer a callback to book. If anyone may be in danger, tell them to hang up and call nine one one first.
+
+## After Create agent
+
+The agent opens on Review & publish as a draft. Nothing changes for callers yet.
+
+- Click Test to call it from your browser.
+
+- Change anything in the editor's steps, such as the greeting and instructions or the hand-offs.
+
+- Click Publish, then put it on a number.
+
+The new agent: Ready to publish (1). Test (2) calls it from your browser, Publish (3) makes it live.
+
+Closed the setup halfway? Click Set up an AI receptionist again: it opens where you left off. Start over deletes your answers. For what each industry handles and asks, see every template. More about the AI agent on callforges.com/ai-agent.
+
+---
+
+URL: https://callforges.com/help/articles/start-an-ai-agent-from-a-template
+
+# Start an AI agent from a template
+
+On AI agents, click New agent and pick a template under Start from. A general template fills every step with text you can edit. An industry template opens the guided setup with your industry already picked, so you answer a few questions and get a complete agent. Either way, change the services, urgent cases and questions to match your business before you publish.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Pick a template
+
+- In the sidebar, click AI agents, then New agent. The editor opens on Setup.
+
+- Under Type, keep Inbound.
+
+- Under Start from, type your trade in Search templates, such as "plumber" or "law firm", or look through General and By industry.
+
+- Click a template. A general template fills every step. An industry template opens the guided setup with that industry picked. On a draft the setup doesn't offer, the industry template fills the editor with its usual answers.
+
+Templates follow your workspace's country. UK and Australian workspaces get their own wording, like "Blocked drains" or "Tyres".
+
+Start from: search templates (1) or pick a General template (2). The industry templates come after them.
+
+## Every template
+
+Template | What it handles | What it says first | Change after picking
+
+Receptionist | Answers questions, takes messages and callback requests. Passes on a caller who asks for a person, and urgent calls. | "How can I help you today?" | Your facts in the call flow instructions, and who takes each hand-off
+
+Lead intake | Finds out what the caller needs, where and by when, and whether they qualify. Asks for name, number and email. | "What can we help you with today?" | The services and area you cover, and When is a caller qualified?
+
+After hours | Takes a message while you're closed, and puts an urgent caller through to someone. | "We're closed right now, but I can take a message for the team." | Who takes urgent calls at night. Put it on a number for After hours.
+
+Start from scratch | Nothing yet: you write every step. | "How can I help you today?" | Everything
+
+Plumbing | Leaks, clogged drains, water heaters, toilets, faucets and new installs. Urgent: a burst pipe, a leak they can't stop, sewage coming back up, no water. | "What's going on with your plumbing?" | Your services and area, and who takes emergencies
+
+Heating and cooling | Heating and air conditioning repairs, maintenance and new systems. Urgent: no heat in freezing weather, no cooling in extreme heat with someone vulnerable at home, a carbon monoxide alarm. | "Is this about your heating or your air conditioning?" | Your services and area, and who takes emergencies
+
+Electrical | Repairs, troubleshooting, rewiring, lighting, panels and new circuits. Urgent: the whole home without power when there's no outage, exposed wires. | "What electrical work do you need help with?" | Your services and area, and who takes emergencies
+
+Roofing | Leak repairs, storm damage, inspections and new roofs. Urgent: water coming in now, a roof left open by a storm. Never says whether insurance will pay. | "What's happening with your roof?" | Whether you do storm and insurance work, and who takes urgent calls
+
+Real estate agent | Buyer, seller and renter calls, and finds the callers ready to move. Never gives a price opinion or promises a showing. | "Are you looking to buy, sell, or asking about a property?" | The kinds of property work you do, and who takes a caller ready to move now
+
+Property management | Tenant repair requests, emergencies and rental questions. Never promises repair timing or gives out door codes. | "Are you a tenant with a repair, or asking about a rental?" | The kinds of property you manage, and who takes emergencies
+
+Law firm | Calls from new clients. Asks who else is involved before the caller's story, and never gives legal advice or says whether they have a case. | "Can I start with your name, please?" | Your practice areas, and who takes an urgent legal matter
+
+Insurance agency | Quote requests, claims and policy questions. Never says what a policy covers or takes card or bank numbers. | "Are you calling about a quote, a claim, or your policy?" | The kinds of insurance you sell, and who takes urgent matters
+
+Auto repair | Calls for a repair shop. Takes the vehicle details and never says what's wrong, what it costs or whether it's safe to drive. | "What's going on with your vehicle?" | The kind of shop you are, and who takes a caller broken down now
+
+Unless you turn off Say first, the agent opens with a notice before the first message, with your workspace's name and its own: "Hi, you've reached Summit Solar. This is Harper, an AI assistant, and this call is recorded." Every template can also take a message and end the call on its own.
+
+## Make it yours
+
+- On Behaviour, add your services, area, hours and the prices you're happy to say to the call flow instructions. See Write the AI agent's greeting and instructions.
+
+- On What it says, add a knowledge base for long price lists or FAQs.
+
+- On Hand-offs, set who each hand-off rings under Transfer to. See Hand callers from the AI agent to your team.
+
+- On After the call, keep the questions you'll use. See Choose what the AI agent finds out.
+
+- Test it, publish, and put it on a number.
+
+## Switch to another template
+
+- On Setup, click another template.
+
+- If you've changed any text, the editor asks first: "This replaces what you wrote in every step with the template's starting point." Click Switch, or Cancel to keep your work.
+
+Templates can be changed only before the agent is published. After that, its type and template are fixed.
+
+Switching templates on an agent you've changed.
+
+Next: rewrite the texts from your own description with Build with AI. More about the AI agent on callforges.com/ai-agent.
+
+---
+
+URL: https://callforges.com/help/articles/build-an-ai-agent-with-ai
+
+# Build an AI agent with AI, and improve its texts
+
+On Setup, click Describe your agent, say in a few sentences what your business does and what the agent should do with callers, then click Build. It writes the first message, the role and personality, the call flow instructions and new questions for after the call. Nothing changes until you click Use this. It's free.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Describe your agent
+
+- Open the agent on Setup and pick a template first, such as Receptionist. The Build with AI card appears.
+
+- Click Describe your agent.
+
+- Under Describe what this agent does, write 10 to 2,000 characters: who you are, what callers want, what the agent should find out, and who takes which calls.
+
+- Click Build.
+
+Build with AI: your description (1), then Build (2).
+
+## Good and bad descriptions
+
+Too thin | Better
+
+Answer my phone. | Answer calls for Summit Solar, a solar installer in Austin. Answer questions about panels, batteries and EV chargers, take the details for a free quote, and pass anyone whose system has stopped working to our service team.
+
+Be a receptionist for my grooming salon and book appointments. | Answer calls for a dog grooming salon in Denver. Take the caller's name, number, and their dog's breed and size. Pass a caller picking up a dog today to the front desk. Say the team calls back to find a time.
+
+A good description says:
+
+- Who you are and where: the business name, what you do, the area you serve.
+
+- What callers ask for: the two or three reasons people call.
+
+- What the agent finds out: the details you need to call back, such as an address or a vehicle.
+
+- What goes to a person: emergencies, angry callers, a caller ready to buy.
+
+Leave out what the agent can't do. It can't book into a calendar or take payments, so ask it to take the details and say the team will call back.
+
+## Read what it wrote
+
+- Read the First message, Agent role and personality and Call flow instructions.
+
+- Read the Data fields: new questions answered after each call. Ones with a name the agent already has are left out.
+
+- Click Use this, or Cancel to keep what you had.
+
+Use this replaces the first message, the role and the instructions; the editor warns you first if you wrote your own. It adds the new fields, up to 20 in all. It doesn't write hand-offs, the voice or any setting: add hand-offs yourself, because each one needs a real person, team or number.
+
+What Build with AI wrote: the call flow instructions (1), the new data fields (2), then Use this (3).
+
+## Rewrite one box with Improve
+
+Improve sits on the first message, the role and personality, and the call flow instructions. It rewrites only that box.
+
+- Click Improve beside the box. It's greyed out while the box is empty.
+
+- Under What to change (optional), say what you want, like "Make it shorter" or "Make it friendlier".
+
+- Click Improve, read the new text, then click Use this or Keep mine.
+
+Improve on Call flow instructions (1) shows the rewrite (2). Use this (3) puts it in the box.
+
+## Limits
+
+Build with AI and Improve are free. Together they allow 30 requests an hour for the whole workspace; after that, "You've used AI writing a lot this hour. Try again later." If it says "AI writing is busy", try again in a moment.
+
+Next: read the result against Write the AI agent's greeting and instructions, then test it. More about the AI agent on callforges.com/ai-agent.
 
 ---
 
