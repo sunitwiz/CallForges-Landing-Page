@@ -86,13 +86,41 @@ async function tabShot(a, page, p, view) {
   if (view === 'activity') await page.setViewport({ ...page.viewport(), width: 1220 })
 }
 
+const KEY = {
+  activecampaign: { url: 'https://summitsolar.api-us1.com', field: 'API URL', hint: 'In ActiveCampaign, open Settings' },
+  freshsales: { url: 'summitsolar.myfreshworks.com', field: 'Freshsales address', hint: 'In Freshsales, click your profile' },
+}
+
+// The Connect dialog with the account address and a key typed, from a disconnected integration.
+async function keyShot(a, page, p) {
+  await a.nav(`/integrations/${p}`, 2500)
+  await a.click({ t: 'Disconnect', sel: 'main button' }, 1200)
+  await a.click({ t: 'Disconnect', sel: '[role=dialog] button,[role=alertdialog] button' }, 1500)
+  await a.click({ t: 'Connect', sel: 'main button' }, 1500)
+  await a.type({ css: '#crm-account-url' }, KEY[p].url, 300)
+  await a.type({ css: '#crm-access-token' }, 'ac7f19e2b04d58c3a1', 600)
+  await page.evaluate(() => {
+    for (const e of document.querySelectorAll('[data-slot=dialog-overlay]')) Object.assign(e.style, { background: 'rgb(244, 244, 247)', backdropFilter: 'none' })
+  })
+  await snapShot(a, page, a.out(`${p}-key`), {
+    bound: DLG, boundPad: { t: 16, r: 16, b: 16, l: 16 }, fillX: true, fillY: true, pad: 0,
+    marks: [
+      { n: 3, spec: [{ t: KEY[p].field, sel: '[role=dialog] label' }, { t: KEY[p].hint, has: true, sel: '[role=dialog] p' }] },
+      { n: 4, spec: { t: 'Connect with key', sel: '[role=dialog] button' } },
+    ],
+  })
+}
+
 const shots = (views) => Object.keys(NAME).flatMap((p) => views.map((view) => ({
   name: view === 'contacts' && p === 'clio' ? 'clio-contacts-tab' : `${p}-${view}`,
   async run(a, page) { await tabShot(a, page, p, view) },
 })))
 
 export const sessions = [
-  { opts: { width: 1100, height: 1300 }, shots: shots(['connection', 'map-users']) },
+  { opts: { width: 1100, height: 1300 }, shots: [
+    ...shots(['connection', 'map-users']),
+    ...Object.keys(KEY).map((p) => ({ name: `${p}-key`, async run(a, page) { await keyShot(a, page, p) } })),
+  ] },
   { opts: { width: 1220, height: 1500 }, shots: [
     ...shots(['contacts', 'activity']),
     { name: 'highlevel-confirm', async run(a, page) {
