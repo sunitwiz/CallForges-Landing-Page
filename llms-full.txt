@@ -328,6 +328,8 @@ No. A parallel dialer rings a set number of leads for one rep who is already on 
 
 - Help center: Start, pause, resume or stop a campaign
 
+- Help center: Contacts and lists
+
 ## Talk to the ones who answer.
 
 Start a 14-day free trial with no card. The parallel dialer starts with your plan, from $15 per user a month, billed annually.
@@ -429,6 +431,8 @@ Use the power dialer when every lead should reach a ready rep, such as warm lead
 - Help center: Start, pause, resume or stop a campaign
 
 - Help center: Place a call from the dialer
+
+- Help center: Contacts and lists
 
 ## Hang up. It's ringing.
 
@@ -6784,6 +6788,532 @@ On Starter, the switch names the plan that includes it (1).
 - The transcript a score is made from is billed on its own, per transcribed minute.
 
 In the free trial, scored calls are paid from your credits the same way.
+
+---
+
+URL: https://callforges.com/help/articles/add-and-edit-a-contact
+
+# Add and edit a contact
+
+Add a contact from Contacts with New contact. Only the first name is required, and the primary phone is the number CallForges dials. To change a contact later, open its page and click Edit, or click any detail under Properties and type the new value.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Adding and editing contacts needs a role that can create and edit contacts. If you don't see New contact or Edit, ask an owner or admin.
+
+- To add many contacts at once, import a CSV file instead. See Import contacts from a CSV or Excel file.
+
+## Add a contact
+
+- Open Contacts and click New contact.
+
+- Pick the Type: Contact or Lead. It shows as a tag on the contact and is a filter on Contacts.
+
+- Type the First name (required) and the Last name.
+
+- Add the Company, Role, Lead status and Email if you have them.
+
+- Enter the Primary phone. Pick the country first; a number pasted in is formatted for you. Click Add another number under Additional phones for a second or third number.
+
+- Fill in anything else you keep: LinkedIn URL, Personal email, Company phone, Company HQ location, Address, Description, Tags, Custom fields and Timezone.
+
+- Click Create contact. You see Contact created.
+
+New contact: Type (1), First name and Last name (2), and Primary phone (3).
+
+- Lead status starts at New. The other steps are Contact Attempted, Contacted, In Progress, Meeting Booked, Qualified and Unqualified.
+
+- Leave Timezone empty and CallForges fills it from a US number that sits in one time zone. Campaigns use it to call each lead inside your calling hours.
+
+- Two contacts can't share a primary phone. If the number is taken, you see Could not create the contact: a contact with that primary phone number already exists. Search for the number on Contacts to find that contact.
+
+## Edit a contact
+
+Click a contact's name on Contacts to open its page. Then either:
+
+- Click Edit under the name. The same form opens as Edit contact. Change what you need and click Save changes.
+
+- Click a detail under Properties, such as Company, and type the new value. Press Enter or click away to save it, or press Esc to cancel. Lead status opens a menu instead.
+
+Under Properties, a detail you click turns into a box you can type in (1).
+
+Changing a contact's number doesn't change your Do Not Call list. See The Do Not Call list.
+
+---
+
+URL: https://callforges.com/help/articles/import-contacts-from-a-csv-file
+
+# Import contacts from a CSV or Excel file
+
+You import contacts with Upload leads when you create a campaign. Pick a CSV file, check which column holds the phone number, choose the list the contacts go into, and choose whether contacts you already have are updated. Existing contacts are matched by phone number, then by email, so an import never makes duplicates.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Importing needs a role that can import contacts. If Upload leads is missing, ask an owner or admin.
+
+- The file must be a.csv file with headers on the first row and a phone number column. It can have up to 10,000 rows.
+
+- Working in Excel? Use Save As and pick CSV. Files saved by Excel on Windows or a Mac read correctly, including ones that use semicolons or tabs between columns.
+
+- Not sure how to lay the file out? Click Download sample CSV in the upload window. Its headers are First Name, Last Name, Phone, Email, Company and Job Title.
+
+## Upload the file
+
+- Open Campaigns and click Create campaign.
+
+- Under Audience, click Upload leads.
+
+- Drag your CSV into the window, or click to browse for it. CallForges reads the headers and matches the columns for you.
+
+Under Audience, click Upload leads (1).
+
+## Match the columns and choose the list
+
+Upload leads from CSV shows each field with the column it took from your file:
+
+- Check Phone, the only required field. Any format works. A number without a country code is read as a US number (+1).
+
+- Check the others: Full name, or First name and Last name, then Email, Company and Title. Pick Not mapped for a field your file doesn't have.
+
+- Look over the preview of the first rows and the count under it, such as 7 valid rows · 1 skipped (missing phone). Rows with no phone number are skipped.
+
+- Under Add to, choose New list and name it (it starts with the file's name), or Existing list and pick one.
+
+- Under Existing contacts, choose what happens to people you already have (see below).
+
+- Click Import N contacts.
+
+Upload leads from CSV: the Phone column (1), the row count (2), Add to (3) and Existing contacts (4).
+
+## What happens to contacts you already have
+
+A row is matched to an existing contact by phone number, then by email. A matched row never becomes a second contact. You choose what it does:
+
+- Update with CSV values: the contact takes the values in your file. A blank cell never erases what the contact already has.
+
+- Keep as-is, only add to list: the contact is left unchanged and only added to the list.
+
+A contact is in a list once. Importing the same people into the same list again doesn't add them twice.
+
+## Read the result
+
+Import complete shows how many contacts went into the list:
+
+- New contacts: people who weren't in CallForges yet.
+
+- Existing matched: people you already had.
+
+- Skipped: rows that couldn't be imported. Skipped rows lists each one by its row number in your file and the reason, such as a missing or invalid phone number. Fix those rows and import the file again.
+
+Import complete: the counts (1) and the rows that were skipped (2).
+
+Click Done. The list becomes the campaign's audience. The contacts and the list are saved as soon as the import finishes, so they stay in Contacts and Lists even if you leave without creating the campaign. To finish the campaign, see Create a campaign.
+
+---
+
+URL: https://callforges.com/help/articles/the-contact-page
+
+# The contact page: calls, notes, activity and lists
+
+Click a contact's name on Contacts to open their page. The left side holds their details and the buttons to call, edit, delete or log a call. The middle shows their calls, the notes from those calls and a history of everything that changed. The right side shows how often you've reached them, and their lists and campaigns.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Call, edit or delete
+
+A contact's page: Call, Edit, Delete and Log a call (1), Properties (2), the Calls, Notes and Activity tabs (3), and Engagement, Lists, Campaigns and What the AI agent knows (4).
+
+- Call opens the dialer with the contact's number filled in. See Place a call from the dialer.
+
+- Edit opens the contact's form. See Add and edit a contact.
+
+- The bin button deletes the contact after you confirm. See Delete a contact.
+
+- Log a call records a call you made from another phone. See Log a call made outside CallForges.
+
+Under the name, a tag shows whether this is a Lead or a Contact, and another shows where it came from: CallForges, or the CRM it was imported from.
+
+## Properties
+
+Properties lists the contact's details: email, phone numbers, company, current role, lead status, timezone with their local time now, and tags. Click a detail to change it in place. Click the copy button beside an email or a number to copy it.
+
+The Do Not Call switch at the bottom puts the contact's numbers on your Do Not Call list. See The Do Not Call list.
+
+## Calls and notes
+
+- Calls lists every call with this contact, newest first: incoming or outgoing, its status, how long it lasted and the number it went through. Click Add under Disposition to set how a call went.
+
+- Notes shows the notes saved with this contact's calls.
+
+Texts aren't on the contact page. They're in the Inbox. See Send and receive SMS.
+
+## Activity
+
+Activity is the contact's history: calls, when the contact was created or imported, edits to their details, dispositions, notes, when they joined or left a list, when they were added to a campaign, and when they went on or off the Do Not Call list.
+
+- Type in Filter events… to find an event by its words.
+
+- Open All types to show only Calls, Edits, Lists & campaigns or Dispositions.
+
+The Activity tab: the search box and the type filter (1), and an event with who did it and when (2).
+
+## Engagement, lists and campaigns
+
+- Engagement: how many calls you've had with this contact, how many connected, the total talk time and when the last call was.
+
+- Lists: the lists the contact is in. Click + Add to put them in another list, or to create one. See Create a list and add contacts.
+
+- Campaigns: the campaigns that have dialed this contact.
+
+- What the AI agent knows: what your AI agents are told about this person, built from their past calls. Click View details to read it. Under Notes from your team you can write a note for the AI agent, up to 500 characters. A contact with no calls yet shows Add a note for the AI agent instead.
+
+---
+
+URL: https://callforges.com/help/articles/log-a-call-made-outside-callforges
+
+# Log a call made outside CallForges
+
+Called someone from your mobile? Click Log a call on their contact page and fill in when it was, how it went and how long it lasted. The call shows in Call History and on the contact, and goes to your connected CRMs. It is left out of your stats, and nothing is charged for it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Logging calls needs a role that can log calls. If you don't see Log a call, ask an owner or admin.
+
+- You log a call from the contact's page. If the person isn't a contact yet, add them first. See Add and edit a contact.
+
+## Log a call
+
+- Open the contact's page and click Log a call.
+
+- The Contact and Phone number are filled in for you. Change the number if you called another one.
+
+- Pick the Direction: Outgoing or Incoming.
+
+- Pick the Outcome. An outgoing call is Connected, No answer, Busy or Left voicemail. An incoming call is Answered or Missed.
+
+- Set the Date and time the call started. It can be any time in the last year, but not in the future.
+
+- For a call that connected, was answered or left a voicemail, enter the Duration in minutes and seconds. A call can be up to 24 hours long.
+
+- Add a Disposition and Notes if you like. Notes can be up to 5,000 characters.
+
+- Click Log call. You see Call logged.
+
+On the contact's page, click Log a call (1).
+
+Log a call: Direction and Outcome (1), Duration (2) and Notes (3).
+
+## Where the call shows
+
+- On the contact's page, under Calls and Activity.
+
+- In Call History (Call Logs in the menu). Its details show the call type Manual log. A logged call has no recording, transcript or charge.
+
+- In each CRM you've connected, like any other call.
+
+It's left out of your stats, because CallForges didn't place the call.
+
+## Change a logged call
+
+- Open the call in Call History and click Edit.
+
+- Change what you need in Edit logged call and click Save changes.
+
+You can change a call you logged. Someone with a higher role than yours can change it too.
+
+---
+
+URL: https://callforges.com/help/articles/search-and-filter-contacts
+
+# Search and filter your contacts
+
+On Contacts, type in the search box to find someone by name, company, email or phone number. The filters beside it narrow the list by type, source, who created the contact, their last disposition and when they were last called. The count on the right says how many contacts match.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Search
+
+- Open Contacts.
+
+- Click Search by name, company, or number…, or press / anywhere on the page.
+
+- Type part of a name, a company, an email address or a phone number. The list updates as you type.
+
+Contacts: the search box (1), the filters (2), and the Do Not Call tag on a contact who is on the list (3).
+
+## Filters
+
+- Type: contacts, leads, or both.
+
+- Source: where the contact came from, CallForges or a CRM you connected.
+
+- Created by: the users who added the contact.
+
+- Last disposition: the disposition set on their last call, such as Interested.
+
+- Last called: when they were last called (see below).
+
+Filters add up: a contact must match every one you set. Click Clear filters to show everyone again.
+
+## Find contacts by when they were last called
+
+- Click Last called: any time.
+
+- Pick a range: Called today, Called yesterday, Called in the last 7 days, Called in the last 30 days, Called in the last 90 days, Called this month or Called last month.
+
+- Or pick Custom range, choose the first and last day on the calendar or type them under From and To, and click Apply. A custom range can span up to 1 year.
+
+The Last called filter: the ranges (1), and a custom range with From, To and Apply (2).
+
+## Read and sort the table
+
+- Click a contact's name to open their page. See The contact page.
+
+- Click Last called in the header to sort by the most or least recent call.
+
+- The green phone button at the end of a row calls the contact.
+
+- A contact whose number is on your Do Not Call list shows a Do Not Call tag and a faded row.
+
+- The table shows 25 contacts a page. Change it to 10, 50 or 100 at the bottom.
+
+- Tick the boxes on the left to act on several contacts at once: add them to or remove them from the Do Not Call list, or delete them.
+
+Users whose role can't view everyone's contacts see only the contacts they created, and don't get the Created by filter.
+
+---
+
+URL: https://callforges.com/help/articles/create-a-list-and-add-contacts
+
+# Create a list and add contacts
+
+A list is a group of contacts a campaign can dial. Create one on Lists with New list, then open it and click Add contacts. You can also put a contact in a list from their own page, or fill a list from a CSV file.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Creating, changing and deleting lists needs a role that can manage lists. Without it you can open lists but not change them.
+
+- A contact is in a list once. Adding someone who's already there changes nothing.
+
+## Create a list
+
+- Open Lists and click New list.
+
+- Type a Name and, if you like, a Description.
+
+- Turn on Private if only you should see and dial this list. Leave it off to share it with your workspace.
+
+- Click Create list. You see List created.
+
+New list: the Name (1) and the Private switch (2).
+
+## Add contacts to a list
+
+- Open the list from Lists.
+
+- Click Add contacts.
+
+- Type in Add contacts… to search by name, company or number. Click Contacts or Leads to show only that type.
+
+- Tick the people to add, then click Add N contacts. You see how many were added.
+
+Add contacts: search for people to add (1). Under In this list, the cross on a row takes that contact out of the list (2).
+
+The list's page shows its Contacts, Visibility, who created it and when it was updated. Use Search contacts… to find someone in it.
+
+A list's page: Edit, Add contacts and the more menu (1), and Search contacts (2).
+
+## Other ways to add contacts
+
+- From a contact's page: under Lists, click + Add and pick a list. A tick marks the lists they're already in. Click Create new list to make one and add them to it.
+
+- From a CSV file: import the file into a new or existing list. See Import contacts from a CSV or Excel file.
+
+On a contact's page: + Add under Lists (1), and Create new list (2).
+
+## Remove contacts, rename or delete a list
+
+- Remove a contact: in Add contacts, click the cross beside them under In this list. They stay in Contacts.
+
+- Rename a list or make it private: click Edit on the list's page, or Edit list in its menu on Lists.
+
+- Delete a list: choose Delete list in the more menu on the list's page, or Delete in the row's menu on Lists. Its contacts aren't deleted, and campaigns keep their call history.
+
+---
+
+URL: https://callforges.com/help/articles/use-a-list-in-a-campaign
+
+# Use a list as a campaign's audience
+
+When you create a campaign, choose Select a list under Audience and pick the list to dial. The campaign takes the list's contacts as its leads at that moment. Contacts you add to the list later don't join the campaign on their own: add them from the campaign's Edit.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Pick a list for a new campaign
+
+- Open Campaigns and click Create campaign.
+
+- Under Audience, click Select a list.
+
+- Open List and pick one. Each list shows how many contacts it holds. Type in Search lists… to find one by name.
+
+- No list yet? Click Create new list, or choose Upload leads instead to import a CSV into a new list.
+
+- Finish the rest of the form and click Create Campaign.
+
+Select a list (1), then pick a list or click Create new list (2).
+
+For every other setting on the form, see Create a campaign.
+
+## Add more leads later
+
+The campaign keeps its own copy of the audience. Changing the list afterwards, adding or removing people, doesn't change the campaign. To add leads to a campaign:
+
+- Open the campaign and click Edit.
+
+- Click Add a list, pick the list under Choose a list… and click Add list. Or click Pick contacts to add people one by one.
+
+- Drag the leads into the order you want them dialed, top to bottom, and click Save. Leads you add or remove are saved right away.
+
+Edit campaign: Add a list and Pick contacts (1), then the chosen list and Add list (2).
+
+A contact who's already in the campaign isn't added twice.
+
+## People on the Do Not Call list
+
+With Respect Do-Not-Call (DNC) lists on, the campaign skips every lead whose primary phone number is on your Do Not Call list, and their status reads Do not call. You can change it later under Skip Do-Not-Call contacts in the campaign's Settings. See The Do Not Call list.
+
+## Private lists and deleted lists
+
+- A Private list is seen and dialed only by the user who made it. A shared list can be picked by anyone who creates campaigns.
+
+- Deleting a list doesn't delete its contacts, and the campaigns that used it keep their call history.
+
+---
+
+URL: https://callforges.com/help/articles/the-do-not-call-list
+
+# The Do Not Call list
+
+Your Do Not Call list holds the numbers your workspace must never call. A manual call to a listed number is refused, and campaigns that follow the list skip it. Add numbers in Settings under Do Not Call list, with the Do Not Call switch on a contact, or for several contacts at once from Contacts.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Everyone who can view contacts can see the list. Adding and removing numbers needs a role that can create and edit contacts.
+
+- The list is your workspace's own. CallForges doesn't check national Do Not Call registries for you.
+
+## See the list
+
+- Open Settings and, under Call settings, click Do Not Call list.
+
+- Each row shows the Number, the Contact it belongs to (a count shows when it belongs to several), who added it and when.
+
+- Type in Search by number or contact… to find a number.
+
+Do Not Call list: Upload CSV and Add number (1), the search box (2), and a number's menu (3).
+
+## Add one number
+
+- Click Add number.
+
+- Pick the country and type the Phone number.
+
+- Click Add number. You see Added to the Do Not Call list. A number that's already listed reads That number is already on the Do Not Call list.
+
+Add number to Do Not Call list.
+
+## Upload a CSV of numbers
+
+- Click Upload CSV and drop your file, or click to pick it. A file can hold up to 100,000 rows.
+
+- Under Phone column, pick the column that holds the numbers. Other columns are ignored. Numbers without a country code are read as US numbers.
+
+- Click Add numbers. When it finishes you see a line such as 120 added · 4 already on the list · 1 invalid, with each invalid row listed by its row number.
+
+Upload numbers to Do Not Call list: your file (1) and the Phone column (2).
+
+## Mark contacts
+
+- On a contact's page: turn on Do Not Call under Properties. All of the contact's numbers go on the list, and each one shows On DNC list. Turning the switch off takes only the primary number off; another number listed on its own stays listed.
+
+- Several contacts at once: on Contacts, tick their rows and click Add to DNC or Remove from DNC, then confirm.
+
+- After a call: tick Add to Do Not Call list on the post-call form when someone asks not to be called again.
+
+On a contact's page: the On DNC list tag beside the number (1) and the Do Not Call switch (2).
+
+On Contacts: tick the contacts (1), then Add to DNC or Remove from DNC (2).
+
+A contact whose primary number is listed shows a Do Not Call tag on Contacts.
+
+## What the list blocks
+
+- Manual calls: calling a listed number is refused with This number is on your Do Not Call list. Remove it from the list to call it. Nothing is dialed.
+
+- Campaigns: a campaign with Respect Do-Not-Call (DNC) lists on (Skip Do-Not-Call contacts in its settings) skips each lead whose primary number is listed, and shows them as Do not call. A change to the list reaches waiting leads straight away: a number you add is skipped, and a number you remove can be dialed again.
+
+- Not blocked: incoming calls from a listed number, and texts. Someone who replies STOP to a text is opted out of texts separately. See SMS opt-outs: STOP and START.
+
+## Take a number off the list
+
+- In Settings, under Do Not Call list, open the number's menu and click Remove.
+
+- Confirm. Manual calls to it are allowed again, and campaigns that follow the list will dial it.
+
+You can also turn off a contact's Do Not Call switch, or tick contacts on Contacts and click Remove from DNC.
+
+---
+
+URL: https://callforges.com/help/articles/delete-a-contact
+
+# Delete a contact
+
+Delete one contact with the bin button on their page, or several at once by ticking them on Contacts and clicking Delete. A deleted contact disappears from your workspace. There's no undo in the app: to get one back, contact support.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Deleting contacts needs a role that can delete contacts. If you don't see the bin button or Delete, ask an owner or admin.
+
+- Want to stop calling someone but keep their history? Put them on the Do Not Call list instead. See The Do Not Call list.
+
+## Delete one contact
+
+- Open the contact's page.
+
+- Click the bin button beside Edit.
+
+- Click Delete in Delete contact?. You see Contact deleted.
+
+## Delete several contacts
+
+- Open Contacts. Use the search and filters to find the people first if you like. See Search and filter your contacts.
+
+- Tick the box at the start of each row. The bar above the table shows how many are selected.
+
+- Click Delete.
+
+- Click Delete again to confirm.
+
+On Contacts: tick the contacts (1), then click Delete (2).
+
+Confirm the delete.
+
+## Get a deleted contact back
+
+Deleting hides a contact rather than erasing it, so support can bring it back. Click Talk to a person in the help panel and tell us the contact's name or number.
 
 ---
 

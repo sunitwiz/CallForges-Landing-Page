@@ -35,6 +35,7 @@
   <url><loc>https://callforges.com/help/collections/ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/recordings-transcripts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/call-scoring</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/contacts-lists</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/analytics</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/billing</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
@@ -103,6 +104,15 @@
   <url><loc>https://callforges.com/help/articles/score-calls-automatically-with-rules</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/fill-in-a-scorecard-on-a-call</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/call-scoring-plans-and-price</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/add-and-edit-a-contact</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/import-contacts-from-a-csv-file</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/the-contact-page</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/log-a-call-made-outside-callforges</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/search-and-filter-contacts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/create-a-list-and-add-contacts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/use-a-list-in-a-campaign</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/the-do-not-call-list</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/delete-a-contact</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/invite-users</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/user-roles-and-permissions</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/create-a-custom-role</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>

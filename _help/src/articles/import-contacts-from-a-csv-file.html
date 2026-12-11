@@ -1,0 +1,55 @@
+<!--
+collection: contacts-lists
+title: Import contacts from a CSV or Excel file
+desc: Upload a CSV of leads, match its columns, choose the list they go into and what happens to contacts you already have.
+order: 2
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">You import contacts with <strong>Upload leads</strong> when you create a campaign. Pick a CSV file, check which column holds the phone number, choose the list the contacts go into, and choose whether contacts you already have are updated. Existing contacts are matched by phone number, then by email, so an import never makes duplicates.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Importing needs a role that can import contacts. If <strong>Upload leads</strong> is missing, ask an owner or admin.</li>
+  <li>The file must be a .csv file with headers on the first row and a phone number column. It can have up to 10,000 rows.</li>
+  <li>Working in Excel? Use <strong>Save As</strong> and pick CSV. Files saved by Excel on Windows or a Mac read correctly, including ones that use semicolons or tabs between columns.</li>
+  <li>Not sure how to lay the file out? Click <strong>Download sample CSV</strong> in the upload window. Its headers are First Name, Last Name, Phone, Email, Company and Job Title.</li>
+</ul>
+
+<h2 id="upload">Upload the file</h2>
+<ol>
+  <li>Open <strong>Campaigns</strong> and click <strong>Create campaign</strong>.</li>
+  <li>Under <strong>Audience</strong>, click <strong>Upload leads</strong>.</li>
+  <li>Drag your CSV into the window, or click to browse for it. CallForges reads the headers and matches the columns for you.</li>
+</ol>
+<figure data-shot="import-contacts-from-a-csv-file-upload.png">Under Audience, click Upload leads (1).</figure>
+
+<h2 id="map">Match the columns and choose the list</h2>
+<p><strong>Upload leads from CSV</strong> shows each field with the column it took from your file:</p>
+<ol>
+  <li>Check <strong>Phone</strong>, the only required field. Any format works. A number without a country code is read as a US number (+1).</li>
+  <li>Check the others: <strong>Full name</strong>, or <strong>First name</strong> and <strong>Last name</strong>, then <strong>Email</strong>, <strong>Company</strong> and <strong>Title</strong>. Pick <strong>Not mapped</strong> for a field your file doesn't have.</li>
+  <li>Look over the preview of the first rows and the count under it, such as <strong>7 valid rows · 1 skipped (missing phone)</strong>. Rows with no phone number are skipped.</li>
+  <li>Under <strong>Add to</strong>, choose <strong>New list</strong> and name it (it starts with the file's name), or <strong>Existing list</strong> and pick one.</li>
+  <li>Under <strong>Existing contacts</strong>, choose what happens to people you already have (see below).</li>
+  <li>Click <strong>Import N contacts</strong>.</li>
+</ol>
+<figure data-shot="import-contacts-from-a-csv-file-map.png">Upload leads from CSV: the Phone column (1), the row count (2), Add to (3) and Existing contacts (4).</figure>
+
+<h2 id="duplicates">What happens to contacts you already have</h2>
+<p>A row is matched to an existing contact by phone number, then by email. A matched row never becomes a second contact. You choose what it does:</p>
+<ul>
+  <li><strong>Update with CSV values</strong>: the contact takes the values in your file. A blank cell never erases what the contact already has.</li>
+  <li><strong>Keep as-is, only add to list</strong>: the contact is left unchanged and only added to the list.</li>
+</ul>
+<p>A contact is in a list once. Importing the same people into the same list again doesn't add them twice.</p>
+
+<h2 id="result">Read the result</h2>
+<p><strong>Import complete</strong> shows how many contacts went into the list:</p>
+<ul>
+  <li><strong>New contacts</strong>: people who weren't in CallForges yet.</li>
+  <li><strong>Existing matched</strong>: people you already had.</li>
+  <li><strong>Skipped</strong>: rows that couldn't be imported. <strong>Skipped rows</strong> lists each one by its row number in your file and the reason, such as a missing or invalid phone number. Fix those rows and import the file again.</li>
+</ul>
+<figure data-shot="import-contacts-from-a-csv-file-done.png">Import complete: the counts (1) and the rows that were skipped (2).</figure>
+<p>Click <strong>Done</strong>. The list becomes the campaign's audience. The contacts and the list are saved as soon as the import finishes, so they stay in <strong>Contacts</strong> and <strong>Lists</strong> even if you leave without creating the campaign. To finish the campaign, see <a href="/help/articles/create-a-campaign">Create a campaign</a>.</p>

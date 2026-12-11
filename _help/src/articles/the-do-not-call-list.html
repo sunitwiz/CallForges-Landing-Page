@@ -1,0 +1,63 @@
+<!--
+collection: contacts-lists
+title: The Do Not Call list
+desc: Keep the numbers you must never call: add one, upload a CSV, mark contacts, and see what the list blocks.
+order: 8
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Your Do Not Call list holds the numbers your workspace must never call. A manual call to a listed number is refused, and campaigns that follow the list skip it. Add numbers in <strong>Settings</strong> under <strong>Do Not Call list</strong>, with the <strong>Do Not Call</strong> switch on a contact, or for several contacts at once from <strong>Contacts</strong>.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Everyone who can view contacts can see the list. Adding and removing numbers needs a role that can create and edit contacts.</li>
+  <li>The list is your workspace's own. CallForges doesn't check national Do Not Call registries for you.</li>
+</ul>
+
+<h2 id="settings">See the list</h2>
+<ol>
+  <li>Open <strong>Settings</strong> and, under <strong>Call settings</strong>, click <strong>Do Not Call list</strong>.</li>
+  <li>Each row shows the <strong>Number</strong>, the <strong>Contact</strong> it belongs to (a count shows when it belongs to several), who added it and when.</li>
+  <li>Type in <strong>Search by number or contact…</strong> to find a number.</li>
+</ol>
+<figure data-shot="the-do-not-call-list-settings.png">Do Not Call list: Upload CSV and Add number (1), the search box (2), and a number's menu (3).</figure>
+
+<h2 id="add">Add one number</h2>
+<ol>
+  <li>Click <strong>Add number</strong>.</li>
+  <li>Pick the country and type the <strong>Phone number</strong>.</li>
+  <li>Click <strong>Add number</strong>. You see <strong>Added to the Do Not Call list</strong>. A number that's already listed reads <strong>That number is already on the Do Not Call list.</strong></li>
+</ol>
+<figure data-shot="the-do-not-call-list-add.png">Add number to Do Not Call list.</figure>
+
+<h2 id="upload">Upload a CSV of numbers</h2>
+<ol>
+  <li>Click <strong>Upload CSV</strong> and drop your file, or click to pick it. A file can hold up to 100,000 rows.</li>
+  <li>Under <strong>Phone column</strong>, pick the column that holds the numbers. Other columns are ignored. Numbers without a country code are read as US numbers.</li>
+  <li>Click <strong>Add numbers</strong>. When it finishes you see a line such as <strong>120 added · 4 already on the list · 1 invalid</strong>, with each invalid row listed by its row number.</li>
+</ol>
+<figure data-shot="the-do-not-call-list-upload.png">Upload numbers to Do Not Call list: your file (1) and the Phone column (2).</figure>
+
+<h2 id="contacts">Mark contacts</h2>
+<ul>
+  <li><strong>On a contact's page</strong>: turn on <strong>Do Not Call</strong> under <strong>Properties</strong>. All of the contact's numbers go on the list, and each one shows <strong>On DNC list</strong>. Turning the switch off takes only the primary number off; another number listed on its own stays listed.</li>
+  <li><strong>Several contacts at once</strong>: on <strong>Contacts</strong>, tick their rows and click <strong>Add to DNC</strong> or <strong>Remove from DNC</strong>, then confirm.</li>
+  <li><strong>After a call</strong>: tick <strong>Add to Do Not Call list</strong> on the post-call form when someone asks not to be called again.</li>
+</ul>
+<figure data-shot="the-do-not-call-list-contact.png">On a contact's page: the On DNC list tag beside the number (1) and the Do Not Call switch (2).</figure>
+<figure data-shot="the-do-not-call-list-bulk.png">On Contacts: tick the contacts (1), then Add to DNC or Remove from DNC (2).</figure>
+<p>A contact whose primary number is listed shows a <strong>Do Not Call</strong> tag on <strong>Contacts</strong>.</p>
+
+<h2 id="effect">What the list blocks</h2>
+<ul>
+  <li><strong>Manual calls</strong>: calling a listed number is refused with <strong>This number is on your Do Not Call list. Remove it from the list to call it.</strong> Nothing is dialed.</li>
+  <li><strong>Campaigns</strong>: a campaign with <strong>Respect Do-Not-Call (DNC) lists</strong> on (<strong>Skip Do-Not-Call contacts</strong> in its settings) skips each lead whose primary number is listed, and shows them as <strong>Do not call</strong>. A change to the list reaches waiting leads straight away: a number you add is skipped, and a number you remove can be dialed again.</li>
+  <li><strong>Not blocked</strong>: incoming calls from a listed number, and texts. Someone who replies STOP to a text is opted out of texts separately. See <a href="/help/articles/sms-opt-outs-stop-and-start">SMS opt-outs: STOP and START</a>.</li>
+</ul>
+
+<h2 id="remove">Take a number off the list</h2>
+<ol>
+  <li>In <strong>Settings</strong>, under <strong>Do Not Call list</strong>, open the number's menu and click <strong>Remove</strong>.</li>
+  <li>Confirm. Manual calls to it are allowed again, and campaigns that follow the list will dial it.</li>
+</ol>
+<p>You can also turn off a contact's <strong>Do Not Call</strong> switch, or tick contacts on <strong>Contacts</strong> and click <strong>Remove from DNC</strong>.</p>

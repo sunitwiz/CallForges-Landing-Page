@@ -77,7 +77,7 @@ COLLECTIONS = [
     {'slug': 'call-scoring', 'title': 'Call scoring and coaching', 'icon': ico('M12 14l4-4M3.3 19a10 10 0 1 1 17.4 0'),
      'desc': 'Turn on AI call scoring, read a call\'s score and coaching, build scorecards from templates, and fill them in with rules or Analyze call.'},
     {'slug': 'contacts-lists', 'title': 'Contacts and lists', 'icon': ico('M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M20 8v6M23 11h-6'),
-     'desc': 'Add and import contacts, build lists and keep a Do Not Call list.'},
+     'desc': 'Add, import, search and delete contacts, read a contact\'s page, log outside calls, build lists for campaigns and keep a Do Not Call list.'},
     {'slug': 'team', 'title': 'Team and permissions', 'icon': ico('M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'),
      'desc': 'Invite and remove users, choose what each role can do, build custom roles and teams, transfer ownership and switch workspace.'},
     {'slug': 'analytics', 'title': 'Dashboard, analytics and Live', 'icon': ico('M4 20V10M10 20V4M16 20v-7M22 20H2'),
