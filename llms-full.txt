@@ -728,6 +728,8 @@ Each number has its own recording and transcript switches, its own call routing 
 
 - For US numbers, submit your Business profile in the Compliance center, then register a caller ID name, and click Register numbers under Phone number reputation. Registering numbers for phone number reputation.
 
+Every step, with screenshots, is in the help center's Phone numbers and Compliance center guides.
+
 ## Questions
 
 ### How do I get a business phone number?
@@ -4471,15 +4473,13 @@ Written by CallForges Support · Updated 31 October 2026
 
 - Pick a Number type: Local number, Mobile number or Toll-free number. Only the types sold in that country are shown.
 
-- Narrow it down if you like: a State or province and an Area code, or a Toll-free prefix for a toll-free number.
+- Narrow it down if you like under Region (optional): a state or province, then an area code. A toll-free number has a Toll-free prefix instead.
 
-- To find specific digits, type them in Search for a specific number and choose Contains, Starts with or Ends with.
-
-- Check the Suggested number and its price. Click shuffle for another suggestion, or Choose a different number to browse the list.
+- Check the Suggested number and its price. Click shuffle for another suggestion, or Choose a different number to see the list and search it by at least 2 of the number's digits.
 
 - Click Save & Next.
 
-Number details: pick a Country (step 2) and a Number type (step 3), check the Suggested number (step 6), then click Save & Next (step 7).
+Number details: Country (2), Number type (3), Region (4), the Suggested number (5), and Save & Next (6).
 
 ## Name it and choose who uses it
 
@@ -4512,6 +4512,8 @@ Some countries ask who a number belongs to before it can be sold. For those, Con
 - Click Confirm & Purchase for a free number. For a paid one, click Continue to payment, check Amount due today and Next charged on, then click Confirm and pay. Your saved card is charged at once; with no card saved, the payment page opens.
 
 - You see Number purchased, and the number appears on Phone Numbers.
+
+A paid number: its Pricing line (1) and Continue to payment (2).
 
 A paid number is charged its full monthly price when you buy it. Your next invoice skips it, and from the invoice after that it's charged with your plan. Nothing comes out of your credits.
 
@@ -4567,6 +4569,8 @@ Open Phone Numbers and click Port number. The steps are listed on the left. Save
 
 - Confirm details: check each step, tick I’m authorized to move these numbers and the details match my carrier account. and click Submit request. The port fee is charged to your saved card and the request is sent. If the card is declined, the request says Awaiting payment and nothing is sent to your provider: update your card in Billing and it is charged again at once, or pay the open invoice in Billing → Invoices. If Confirm details says "The porting fee couldn’t be loaded, so the request can’t be submitted yet.", the fee couldn't be read just then: Submit request stays off and nothing is charged until you click Try again and the fee shows.
 
+Number details: the Country and Number type (1).
+
 The authorized representative receives an e-mail with the authorization to sign. It comes from our carrier partner, so ask them to look out for it. The port can't go ahead until it is signed.
 
 ## Port other numbers on request
@@ -4581,7 +4585,7 @@ For any other country, or a US toll-free number, the Number details step says po
 
 - Click Submit request. Our porting team will reach out to move these numbers for you.
 
-Request a port: list the Numbers to port (step 2), check the Contact email and attach any files (step 3), then click Submit request (step 4).
+Request a port: the Country and the Numbers to port (2), the Contact email and any files (3), and Submit request (4).
 
 ## Track your request
 
@@ -4604,6 +4608,220 @@ Phone Numbers → Porting (1): click Continue on a draft (2), or View to open a 
 - From then on it is billed like any other number on your workspace. See pricing.
 
 - A ported number is your own number. Deleting it releases it for good.
+
+---
+
+URL: https://callforges.com/help/articles/share-a-phone-number
+
+# Rename a phone number and share it with your team
+
+Each number has a name, an owner, and the users and teams who can call from it. You change all of them on the number's General page, then click Save changes.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- You need a role that can assign and configure numbers, such as Owner or Admin.
+
+- The owner, the users it is shared with and the members of its teams can all call from the number on the dialer.
+
+## Change the name, owner and sharing
+
+- Open Phone Numbers and click the number. Its General page opens.
+
+- Name: what the number is called across the app, such as Boston Main.
+
+- Owner: a workflow that rings the number owner rings this user, and the owner can always call from the number.
+
+- Share with users (optional): these users can call from the number. Incoming calls still follow its call routing.
+
+- Shared teams (optional): up to 10 teams. Their members can call from the number.
+
+- Click Save changes at the top right.
+
+A number's General page: Name (2), Owner (3), Share with users (4) and Shared teams (5).
+
+## Good to know
+
+- A number on Direct line, the System default, rings its owner and its shared teams, then goes to voicemail. To ring anyone else, give it a workflow: see Build a call workflow.
+
+- Campaigns call from the number picked on the campaign, whoever the number is shared with.
+
+- If you leave the page with edits not saved yet, it asks Discard changes?: Save changes saves them and goes on, Discard drops them, and Cancel keeps you on the page.
+
+---
+
+URL: https://callforges.com/help/articles/phone-number-call-settings
+
+# Change a number's caller ID and call preferences
+
+Each number has its own call preferences: the caller ID people see when you call from it, how long it rings, what callers hear while they wait, whether callers' names are looked up, and who its missed calls go to. They are under Call preferences on the number's General page.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set the call preferences
+
+Open Phone Numbers, click the number and scroll to Call preferences on its General page.
+
+- Ring incoming calls for: how long the number rings before the call moves on, such as 25 seconds. A number that follows a workflow reads Not used here, because the workflow's Ring steps set their own ring time.
+
+- Incoming call ringtone type: the ringing sound callers hear while they wait for an answer. Pick a country to use its ring pattern, or leave Default (automatic) to let the carrier choose.
+
+- Outbound caller ID: the number people you call see on calls from this number. Default (this number) shows the number itself. You can pick another number in your workspace or a verified caller ID instead, and Add New Caller ID adds a number you have elsewhere, such as your mobile: we call that phone, and you enter the 6-digit code shown on screen to verify it.
+
+- Mask incoming caller ID: users don't see the caller's number or name while the call rings or is live. Call History keeps them.
+
+- Look up caller names: when a caller isn't in your contacts, the carrier looks up their name and shows it while the call rings and in Call History. It works for US callers only, and each lookup costs the price shown beside the switch.
+
+- Assign missed calls to: the user the number's missed calls are filed under. Use default number settings leaves them with the user the call was for, usually the number's owner.
+
+Click Save changes at the top right.
+
+Call preferences: Ring incoming calls for (1), Incoming call ringtone type (2), Outbound caller ID (3), Mask incoming caller ID (4), Look up caller names (5) and Assign missed calls to (6).
+
+## Caller name lookup
+
+- It is off until you turn it on, for each number.
+
+- A saved contact, a hidden number or a caller from outside the US is never looked up. Your own contact's name, and a connected CRM's, always come first.
+
+- The ring never waits for it: the name appears on the ring card a moment later, in grey with a Caller ID tag.
+
+- The price is added to that call's cost, even when the carrier has no name for the number. A lookup the carrier couldn't answer is free.
+
+- It comes with a paid plan. On the free trial the switch reads Not included in the trial. Upgrade to use it.
+
+---
+
+URL: https://callforges.com/help/articles/pending-phone-numbers
+
+# Pending phone numbers waiting for verification
+
+A number you pick in a country that asks for verification waits on the Pending tab of Phone Numbers until its verification is approved. Then CallForges buys it for you and e-mails the person who picked it, and the number moves to the Active tab.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Check a pending number
+
+- Open Phone Numbers and click the Pending tab.
+
+- Read the number's Status. Each one is explained below.
+
+- Click a Draft or Rejected row, or its pencil (Edit), to finish or fix its verification in Buy number. Other rows open read-only, with the eye (View).
+
+Phone Numbers → Pending (1): a number's status (2), and Edit to finish its verification (3).
+
+The tab updates by itself when a status changes. Numbers aren't held by the carrier while they wait, and nothing is charged until the number is bought.
+
+## What each status means
+
+- Draft: the verification isn't sent yet. Open it and finish it.
+
+- In review: the reviewer has it, usually for up to 3 business days.
+
+- Rejected: the reviewer's reason shows under it, and the number keeps waiting. Open it, fix what the reviewer names and submit it again.
+
+- Verification expired: the approval ran out before the number was bought. Click Verify again, or delete it.
+
+- Buying: the verification is approved and the number is being bought now.
+
+- Charging your card: its first month is being charged to your saved card. It is bought once the payment goes through.
+
+- Payment due: the first month couldn't be charged to your saved card. Pay now opens its invoice, and the number is bought right after you pay. Only a user who manages billing sees Pay now.
+
+- Number no longer available: the carrier can't sell this number any more. Choose another picks a number of the same country and type.
+
+- Could not buy, with the reason: click Retry, or Choose another.
+
+The first month is charged to your saved card when the number is bought, never from your credits. A number that is free under your plan costs nothing.
+
+## Delete a pending number
+
+- The red bin on a row deletes only the number: its verification stays as it is in the Compliance center, so you can pick another number under it.
+
+- On a draft with no number picked yet, the bin deletes the unfinished verification itself.
+
+- To verify a number for another country from the start, see Verify a number for another country.
+
+---
+
+URL: https://callforges.com/help/articles/phone-numbers-list
+
+# Your Phone Numbers list: tabs, filters, columns and capabilities
+
+Phone Numbers lists every number in your workspace, with what each one can do, who owns it, how it routes calls and where it stands with US carriers. Click a number to open its settings.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Find a number
+
+- Pick a tab: Active for the numbers you use, Pending for numbers waiting for their verification, Deleted for numbers you released, and Porting for numbers on their way from another provider.
+
+- Filter by type (Local, Toll-free, Mobile), Owner or Team. Clear filters shows them all again.
+
+- Read the columns, starting with Capabilities. Each one is explained below.
+
+Phone Numbers: the tabs (1), the filters (2), and the Capabilities column (3).
+
+## Capabilities: Call, SMS and MMS
+
+- Call: every number can call.
+
+- SMS and MMS show for numbers that can text. A US local number texts once it is registered for texting. A number in another country texts with no registration where the carrier allows it, such as a UK mobile number. Toll-free numbers, and most landline numbers outside the US, show Call only.
+
+- The chip's colour is the number's texting status. Indigo: registered. Grey with a clock: carriers are reviewing it. Grey with an alert: not registered, so US carriers block its texts. Red: carriers rejected it. Click a grey or red chip to see why and how to fix it.
+
+- Calls work as usual, whatever the chips say.
+
+## The other columns
+
+- Owner, Shared teams and Shared users: who can call from the number. See Rename a phone number and share it with your team.
+
+- Type: Local, Mobile or Toll-free.
+
+- Calls: how many calls the number has made and taken, with the share that connected.
+
+- Routing: the workflow the number runs, or Direct line · System default, which rings the number's owner and teams, then goes to voicemail.
+
+- Recording: whether its calls are recorded and transcribed, or Off.
+
+- Monthly: its monthly price, or Included in your plan.
+
+- Caller verification (SHAKEN/STIR), Caller ID name (CNAM) and Phone number reputation: where the number stands with US carriers. A dash marks a toll-free or non-US number, which can't be registered. See What the Compliance center does.
+
+- The ⋯ at the end of a row has Statistics and Delete.
+
+---
+
+URL: https://callforges.com/help/articles/delete-a-phone-number
+
+# Delete a phone number you no longer need
+
+Deleting a number releases it back to the carrier at once. Calls and texts to it stop working, and it can't be undone, so check the campaigns that use it first.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- You need a role that can buy and release numbers, such as Owner or Admin.
+
+- A number you ported in from another provider is released for good too.
+
+## Delete a number
+
+- Open Phone Numbers, click ⋯ at the end of the number's row and choose Delete. On the number's own page, the ⋯ menu at the top right has Delete number.
+
+- Read Delete this number?. If campaigns call from it, they are listed: attach another number to each one before you start it again. Open campaign opens it.
+
+- Click Delete.
+
+Delete this number?: the campaigns that lose the number (2), and Delete (3).
+
+## After you delete it
+
+- The number moves to the Deleted tab of Phone Numbers. The list is read-only and shows the Last owner, Deleted on and Deleted by.
+
+- To give up a number that is still waiting for its verification, delete it on the Pending tab instead: see Pending phone numbers.
 
 ---
 
@@ -7702,6 +7920,314 @@ A red banner says "Your credits are at 0 — recharge to keep calling." Then:
 - New calls aren't transcribed, except calls on your trial minutes. The call shows "Not transcribed — your credits were at 0." After you add credits, open the call and click Generate transcript.
 
 When your credits reach 0, a red banner appears at the top of every page. Click Add credits (1) on it to top up.
+
+---
+
+URL: https://callforges.com/help/articles/compliance-center-overview
+
+# What the Compliance center does
+
+The Compliance center, in the sidebar, holds what regulators and carriers ask of your numbers. It has two parts: Number verification for countries that check who uses a number, and Carrier registrations for your US numbers. None of it is needed to make calls.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The two parts
+
+Click Compliance center in the sidebar.
+
+- Number verification: some countries verify who a number belongs to before they will sell you one. You verify while you buy the number, once per country and number type. The United States and Canada never ask. See Verify a number for another country.
+
+- Carrier registrations: US carriers trust calls and texts from registered businesses more. Start with the Business profile: the other registrations build on it.
+
+The Compliance center: Number verification (1) and Carrier registrations (2).
+
+## What's under Carrier registrations
+
+- Business profile: your business, registered with US carriers once. See Register your business profile.
+
+- Caller verification (SHAKEN/STIR): signs your US calls at the highest level. It starts by itself once the Business profile is approved. See Caller verification (SHAKEN/STIR).
+
+- Caller ID name (CNAM): your business name on outgoing calls. See Register a caller ID name.
+
+- Phone number reputation: makes your outbound calls less likely to be labelled as spam. See Register your numbers for phone number reputation.
+
+- Text messaging (A2P 10DLC): registers your US numbers for texting. See Register for SMS in the US.
+
+## Good to know
+
+- Calls work without any of it. Outbound calls to US phones connect without a Business profile, including on the free trial. Registering changes how your calls are trusted and shown, not whether they connect.
+
+- Registering is free: the Business profile, caller verification, caller ID name and phone number reputation, and fixing and resubmitting after a rejection. Texting registration is the exception: its fees are shown before you submit. See pricing.
+
+- Only roles that can buy and release numbers, such as Owner or Admin, can start, edit or submit one. Everyone else with access sees the statuses.
+
+- The icon beside the Compliance center title opens How registrations work: a flow chart of every step, with a Calls tab and a Messaging tab.
+
+- The ⓘ beside a section's title opens Ask AI with questions about that section.
+
+- When carriers approve or reject a registration, the workspace owner gets an e-mail. Statuses also update on the page by themselves.
+
+---
+
+URL: https://callforges.com/help/articles/verify-a-number-for-another-country
+
+# Verify a number for another country, such as the UK or Germany
+
+Some countries, such as the United Kingdom and Germany, ask who will use a number before one can be sold. You verify while you buy the number, once per country and number type, and the verification covers every number of that type you buy there afterwards. The United States and Canada never ask.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- On Buy number, a country that asks reads verification required in the country picker.
+
+- You verify as a business or as an individual, with a few details, an address and a proof-of-identity document.
+
+- Each country and number type needs its own verification: a UK mobile one doesn't cover UK local numbers.
+
+- Nothing is charged to start, fill in or submit a verification. Only the number is paid for, when it is bought.
+
+## Find your verifications
+
+- Open Compliance center and click + Add number under Number verification to start one. Buy number opens. You can also start from Phone Numbers → Add Number.
+
+- Read each verification's Status on its row.
+
+- Click ⋯ on a row: Continue finishes a draft, Fix and resubmit opens a rejected one, and View details opens one in review or approved.
+
+Number verification: + Add number (1), a verification's status (2), and its ⋯ menu (3).
+
+## Fill in the steps
+
+- Pick the number on Number details. The steps on the left then add Who will use it, End user, Address, Documents and Review.
+
+- On Who will use it, choose Registered as: Business or Individual.
+
+- Click Continue, and fill in the steps that follow: End user: the business's or the person's details. A phone number goes in international format, such as +44 20 7946 0018.
+
+- Address: the address and its country. The postal code must fit that country. Some numbers take an address in any country, others only one in the number's own country or area, and the step says so.
+
+- Documents: choose the document type, fill in its fields and choose the file. It uploads by itself. PDF, JPG or PNG, up to 5 MB each.
+
+- On Review, check each step, click Submit for review, then Submit.
+
+Buy number: the steps (1), Registered as on Who will use it (2), and Continue (3).
+
+Closing Buy number halfway saves everything as a draft. Open it again from the Pending tab of Phone Numbers or from the Number verification list, and it opens at its first unfinished step.
+
+## After you submit
+
+- Review usually takes up to 3 business days. Statuses update by themselves. A submission in review can't be changed until the reviewer answers.
+
+- The number waits on the Pending tab of Phone Numbers. It isn't bought, held or charged while it waits. Once the verification is approved, CallForges buys it and e-mails the person who picked it. See Pending phone numbers.
+
+- Draft: not sent yet. Submitted and In review: with the reviewer. Approved or Provisionally approved: you can buy numbers under it.
+
+- Rejected: open it and read its Reviewer notes. They name what was turned down, with a link to the step that fixes it. Fix it and submit again.
+
+- Expired: its date has passed, and no more numbers can be bought under it. Numbers already bought keep working. Verify again starts a new verification for the same country and number type.
+
+- To delete a verification, click the bin on its row.
+
+---
+
+URL: https://callforges.com/help/articles/register-your-business-profile
+
+# Register your business profile with US carriers
+
+The Business profile registers your business with US carriers once. Caller verification, caller ID name and phone number reputation all build on it. Registering is free, and your calls connect without it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Have your legal business name and address exactly as they appear on your registration documents, and your registration ID: an EIN or DUNS number, or your own country's ID, such as a UK company number.
+
+- A business outside the US can register: pick its country in the first step.
+
+- Caller ID name needs an EIN or DUNS number. Phone number reputation also needs a US address and a US phone number for the point of contact.
+
+- You need a role that can buy and release numbers, such as Owner or Admin.
+
+## Fill in the profile
+
+Open Compliance center and click Register now on Business profile, or Continue to finish a draft.
+
+- The steps are on the left: General information, Business information, Point of contact and Review.
+
+- General information: the Legal business name, Street address, Country, state or region, City and ZIP or postal code. The postal code must belong to the state you picked.
+
+- Click Next. It checks the step: a field that is empty or wrong turns red, with a line under it saying what to enter. Then fill in: Business information: the Business type, Industry, Registration ID type, Registration number, Regions of operation (optional) and Website.
+
+- Point of contact: the person carriers may contact to check your business, with their name, Job position, Business title, Business email and phone.
+
+- On Review, check each section (Edit goes back to it) and click Submit for review.
+
+Business profile: the steps (1), General information (2), and Next (3).
+
+The form saves itself as a draft while you fill it in and when you leave, so you can stop halfway and come back later.
+
+## What each status means
+
+- Not started: click Register now.
+
+- Draft: saved but not sent. Click Continue to finish it.
+
+- In review: carriers are reviewing it, usually for 24 to 48 hours. It can't be changed until they answer.
+
+- Approved: it can't be edited, because the other registrations build on it. To change anything, click Contact support on the Business profile.
+
+- Rejected: the carriers' reason shows in red, and the fields they named are outlined in red. Click Fix and resubmit, correct them and submit again.
+
+## After approval
+
+- Caller verification (SHAKEN/STIR) starts by itself within 15 minutes for your US local and mobile numbers, and for numbers you buy later. See Caller verification (SHAKEN/STIR).
+
+- Caller ID name and phone number reputation don't start by themselves: register each one. See Register a caller ID name and Register your numbers for phone number reputation.
+
+- The workspace owner gets an e-mail when carriers approve or reject the profile.
+
+---
+
+URL: https://callforges.com/help/articles/caller-verification-shaken-stir
+
+# Caller verification (SHAKEN/STIR) for your US numbers
+
+Caller verification (SHAKEN/STIR) is how US carriers sign each call to show who is calling. Once your Business profile is approved, it starts by itself for your US local and mobile numbers, and their calls are signed at level A, the highest. There is nothing to fill in, and it is free.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- It needs an approved Business profile. See Register your business profile.
+
+- It covers US local and mobile numbers. Toll-free numbers and numbers from other countries can't be registered, so they aren't listed.
+
+- Without your own Business profile, calls from your US numbers are already signed at level B.
+
+## Check your numbers
+
+Open Compliance center and scroll to Caller verification (SHAKEN/STIR) under Carrier registrations.
+
+- Automatic for every US number: Change in Settings opens Verify my numbers automatically in Settings → Dialer settings. Off, it stops adding numbers for the whole workspace. Numbers already verified stay verified.
+
+- Not verified shows only the numbers that need a look. All shows every one.
+
+- Turn off on a row takes that number off caller verification, and Turn on puts it back. Click a row to open the number's settings.
+
+Caller verification (SHAKEN/STIR) with Change in Settings (1), Not verified (2), and Turn off (3).
+
+## What each status means
+
+- Business profile not submitted: your Business profile isn't sent yet, or was rejected.
+
+- In review: your Business profile is with the carriers. The number is added by itself once it is approved.
+
+- Pending: the number is being added, or carriers are reviewing it, for about 72 hours.
+
+- Approved: verified, so its calls are signed at level A.
+
+- Off: you turned caller verification off for that number. It still makes and takes calls as usual.
+
+- Rejected: carriers refused it. Contact support so our team can look at it.
+
+- Not registered: Verify my numbers automatically is off. Turn it on with Change in Settings, and the number is added within 15 minutes.
+
+## Good to know
+
+- Numbers you buy later are added by themselves within 15 minutes.
+
+- A number you turned off is never added again by itself, whatever the workspace setting says.
+
+- Spam labels such as "Spam Likely" come from how a number is used, not from caller verification alone. To lower that risk, see Register your numbers for phone number reputation.
+
+- Each number's status also shows in the Caller verification (SHAKEN/STIR) column on Phone Numbers.
+
+---
+
+URL: https://callforges.com/help/articles/register-a-caller-id-name
+
+# Show your business name on calls: register a caller ID name (CNAM)
+
+A caller ID name (CNAM) shows your business name on your outgoing calls to US phones. Without one, the person you call sees your number, and usually its city and state.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- It needs an approved Business profile registered with an EIN or DUNS number: carriers check the name against US business records. See Register your business profile.
+
+- Only US local and mobile numbers can show a caller ID name. Toll-free and non-US numbers can't.
+
+- Registering is free.
+
+## Register a caller ID name
+
+- Open Compliance center and click Register caller ID name under Caller ID name (CNAM).
+
+- Display name: up to 15 characters, using letters, numbers, spaces, periods and commas, starting with a letter. A US state name can't be used.
+
+- Numbers: click Choose numbers and tick the numbers that should show the name. A number can be on only one caller ID name.
+
+- Click Submit for review, or Save draft to finish later.
+
+Register caller ID name: Display name (2), Numbers (3), and Submit for review (4).
+
+## After you submit
+
+- Carriers start showing the name 48 to 72 hours after approval, on landlines, and on mobiles where the called person's carrier offers it.
+
+- An approved name stays as it is. Edit numbers, in the ⋯ menu on its row, adds or removes the numbers that show it. While carriers review a name, its numbers can be removed but not added.
+
+- Numbers you buy later don't join a name by themselves: add them with Edit numbers.
+
+- A workspace can have up to 5 caller ID names, each with its own numbers. Click Register caller ID name again for another.
+
+- To delete a name, click the bin on its row. Its numbers stop showing it and are free to go on another name.
+
+---
+
+URL: https://callforges.com/help/articles/register-phone-number-reputation
+
+# Register your numbers for phone number reputation to avoid spam labels
+
+Phone number reputation registers your US numbers with the carriers, with your business and why you call, so your outbound calls are less likely to be labelled as spam. It lowers the risk, but it is not a guarantee.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- It needs an approved Business profile with a US address, an EIN or DUNS number, and a US phone number for the point of contact. Until then, Register numbers stays greyed and the section says what is missing. See Register your business profile.
+
+- Only US local and mobile numbers can be registered.
+
+- Registering is free.
+
+## Register numbers
+
+- Open Compliance center and click Register numbers under Phone number reputation. Register phone numbers opens.
+
+- Use case: why these numbers call, such as Outbound dialer or Customer support. There is one registration per use case.
+
+- Employees and Calls per business day: whole numbers above 0. Notes (optional) holds up to 500 characters.
+
+- Numbers: click Choose numbers and tick between 1 and 100 numbers on no other registration. Add them adds the numbers not registered yet.
+
+- Click Submit for review, or Save draft to finish later.
+
+Register phone numbers: Use case (2), Employees and Calls per business day (3), Numbers (4), and Submit for review (5).
+
+## After you submit
+
+- Approval may take 24 to 72 hours after submission.
+
+- View unregistered numbers lists the US numbers not registered yet.
+
+- Numbers you buy later don't join by themselves: add them with Add numbers in the ⋯ menu on a registration's row.
+
+- To take a number off, click the registration's numbers (such as "3 numbers") and click Remove beside it.
+
+- Caller verification (SHAKEN/STIR) proves a call comes from your business. Phone number reputation tells carriers why you call. They help in different ways, and you can have both. See Caller verification (SHAKEN/STIR).
 
 ---
 

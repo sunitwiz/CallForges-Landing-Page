@@ -30,7 +30,7 @@
   <url><loc>https://callforges.com/help/collections/power-dialer</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/parallel-dialer</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/incoming-calls</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
-  <url><loc>https://callforges.com/help/collections/phone-numbers</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/phone-numbers</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/messaging</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/ai-agents</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/recordings-transcripts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
@@ -38,6 +38,7 @@
   <url><loc>https://callforges.com/help/collections/team</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/analytics</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/billing</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/compliance</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/crm-integrations</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/start-your-free-trial</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/make-your-first-call</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
@@ -57,6 +58,11 @@
   <url><loc>https://callforges.com/help/articles/missed-calls-and-voicemail-alerts</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/buy-a-phone-number</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/port-your-number</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/share-a-phone-number</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/phone-number-call-settings</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/pending-phone-numbers</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/phone-numbers-list</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/delete-a-phone-number</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/get-started-with-sms</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/register-for-sms-in-the-us</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/send-and-receive-sms</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
@@ -118,6 +124,12 @@
   <url><loc>https://callforges.com/help/articles/weekly-digest-email</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/plans-and-seats</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/add-credits</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/compliance-center-overview</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/verify-a-number-for-another-country</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/register-your-business-profile</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/caller-verification-shaken-stir</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/register-a-caller-id-name</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/register-phone-number-reputation</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/attio-integration</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/hubspot-integration</loc><lastmod>2026-10-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/pipedrive-integration</loc><lastmod>2026-10-22</lastmod><priority>0.5</priority></url>
