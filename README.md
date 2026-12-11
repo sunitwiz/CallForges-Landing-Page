@@ -105,6 +105,11 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
 7. **The AI chat lives inside the `/help` page**, under the question box. Never a pop-up on the website.
 8. **No `CNAME` file.** callforges.com reaches this repo through our own server, not through a Pages custom domain. A
    `CNAME` file breaks the site.
+9. **A marketplace listing is linked once it is public.** When a CRM's marketplace listing for CallForges is public and
+   its URL answers (a 200, opened while signed out), its card on `integrations.html` gets a "View in …" link
+   (`target="_blank" rel="noopener"`) and its help article gets one line in its Connect section plus the `listing`
+   entry in `_help/build.py`. Use the listing's shortest URL that answers. A listing still in review, or one that only a
+   signed-in user can open, gets nothing. Linked today: Attio, HighLevel and ActiveCampaign.
 
 ## Before each push
 

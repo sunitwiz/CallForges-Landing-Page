@@ -1,0 +1,131 @@
+<main id="main">
+<article class="wrap legal">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Close Integration</li></ol></nav>
+<span class="eyebrow">Integrations</span>
+<h1>Close Integration</h1>
+<p class="legal-meta">Last updated: 12 December 2026</p>
+<p>The Close integration logs every call you make or take in CallForges on the matching contact in your Close organization, as a call on the contact's lead or as a note. It also lets you browse your Close contacts inside CallForges and import them as contacts to call.</p>
+
+<nav class="toc" aria-label="On this page">
+  <a href="#before">1. Before you start</a><a href="#connect">2. Connect Close</a><a href="#map-users">3. Map users</a><a href="#logging">4. Call logging settings</a><a href="#caller-name">5. The caller's name when a call rings</a><a href="#unknown">6. Unknown numbers</a><a href="#contacts">7. Import contacts</a><a href="#past-calls">8. Log past calls</a><a href="#activity">9. Activity</a><a href="#disconnect">10. Disconnect</a><a href="#access">11. What CallForges can access</a><a href="#help">12. Help</a>
+</nav>
+
+<h2 id="before">1. Before you start</h2>
+<ul>
+  <li>You need a CallForges <strong>owner</strong> or <strong>admin</strong> role to connect, configure or disconnect Close. Other users don't see the integration settings, but their calls are logged once they are mapped.</li>
+  <li>Connect as a Close admin, a Close user with the <strong>Manage Organization</strong> permission. Close lets only such a user log calls for other users, so each call shows the Close user who made it.</li>
+  <li>In Close, a contact always belongs to a lead, the company. CallForges logs each call on the contact's lead, with the contact it reached.</li>
+  <li>One CallForges workspace connects to one Close organization, and a Close organization connects to one CallForges workspace.</li>
+</ul>
+
+<h2 id="connect">2. Connect Close</h2>
+<ol>
+  <li>In CallForges, open <a href="https://app.callforges.com/integrations/close">Integrations</a> and choose <strong>Close</strong>.</li>
+  <li>Click <strong>Connect</strong>.</li>
+  <li>Click <strong>Continue to Close</strong>. Close opens.</li>
+  <li>Sign in to Close if asked, choose the organization to connect and grant CallForges access.</li>
+  <li>You come back to the <strong>Connection</strong> tab, which shows the Close organization, who connected it and when.</li>
+</ol>
+<figure data-shot="close-not-connected.png">Close before it is connected: click Connect.</figure>
+<figure data-shot="close-oauth.png">Click Continue to Close, then choose the organization and grant access.</figure>
+<p>You never paste an API key: Close's own sign-in is the only way to connect.</p>
+<p>If the Close organization is already connected to another CallForges workspace, CallForges asks before moving it. That other workspace then stops logging calls to Close.</p>
+<p>If Close later stops accepting CallForges' access, for example after the app was removed in Close, the Connection tab shows <strong>Reconnect</strong>. Calls made in the meantime wait and are sent once you reconnect.</p>
+
+<h2 id="map-users">3. Map users</h2>
+<p>Calls are logged only for CallForges users who are matched to a Close user. Open the <strong>Map users</strong> tab:</p>
+<ol>
+  <li>Click <strong>Auto-map by e-mail</strong> to match every user whose e-mail address is the same in both products.</li>
+  <li>For anyone left, choose their Close user from the list, or leave them on <strong>Not mapped</strong>.</li>
+  <li>Click <strong>Save mappings</strong>.</li>
+</ol>
+<p>Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use <strong>Show unmapped only</strong> to find the users who still need a match. After you map them, you can send their skipped calls from Activity.</p>
+<p>The mapped Close user is the user on each of their calls in Close. The call's notes also name the CallForges user who took the call.</p>
+
+<h2 id="logging">4. Call logging settings</h2>
+<p>Open the <strong>Settings</strong> tab, change what you need and click <strong>Save changes</strong>.</p>
+<h3>Workflow: what each call becomes</h3>
+<p>Choose separately for <strong>outbound answered</strong> calls, <strong>outbound unanswered</strong> calls, <strong>inbound answered</strong> calls, <strong>missed</strong> calls and <strong>voicemails</strong>:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Option</th><th>What is written in Close</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Call activity</strong> (the default)</td><td>A call on the contact's lead, with its direction, the other party's number, when it happened, the length of an answered call, whether it was answered, busy or not answered, and the disposition and call notes. Close shows it as a call made outside Close.</td></tr>
+    <tr><td><strong>Note</strong></td><td>A note on the contact's lead with the same details.</td></tr>
+    <tr><td><strong>Don't log</strong></td><td>Nothing. The call is not written to Close.</td></tr>
+  </tbody>
+</table></div>
+<h3>What each call includes</h3>
+<ul>
+  <li><strong>Link to the recording</strong> adds a link to the call's page in CallForges, where the recording plays.</li>
+  <li><strong>Link to the transcript</strong> adds a link to the call's page in CallForges, where the transcript is read.</li>
+  <li><strong>AI summary</strong> adds the call's AI summary, when it has one.</li>
+</ul>
+<p>Recordings and transcripts stay in CallForges, so the recording isn't played inside Close. Only signed-in users of your CallForges workspace can open the links.</p>
+<h3>Connected numbers</h3>
+<p>Leave <strong>Log calls on all numbers</strong> on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.</p>
+<h3>When calls are logged</h3>
+<p>A call is written to Close within a few minutes of ending, so the disposition and notes the user adds after the call are included. A later change, such as a disposition added after the call, updates the same call in Close, and an answered call takes its new length. A call first logged as not answered keeps no length, because Close doesn't let a logged call's status change. A note is replaced with a new one.</p>
+
+<h2 id="caller-name">5. The caller's name when a call rings</h2>
+<p>When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Close while the call rings, and the name appears on the ring card a moment later.</p>
+<p>The ring never waits for the answer. If Close is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.</p>
+
+<h2 id="unknown">6. Unknown numbers</h2>
+<p>CallForges finds the Close contact that has the call's phone number. Close keeps numbers with their country code, so a contact is found however the number was typed in Close, with spaces, dashes or brackets, as long as it was typed with its country code. An extension saved after the number doesn't stop the match.</p>
+<p>Close saves a number typed without a country code in the country of the Close user who typed it. For example, <code>(415) 555-0123</code> typed by a user in India becomes an Indian number, and a call from +1 415 555 0123 doesn't find it. Save numbers in Close with their country code.</p>
+<ul>
+  <li>When several contacts share the number, the first one is used and Activity says so.</li>
+</ul>
+<p>In <strong>Settings → General</strong>:</p>
+<ul>
+  <li><strong>Create a Close contact if the number isn't found</strong>: when no contact in Close has the number, CallForges creates one so the call is still logged. Close puts the new contact on a new lead of its own, named after the contact, with the number and the caller's e-mail when CallForges has one. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.</li>
+  <li><strong>Use the phone number as the new contact's name</strong>: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.</li>
+  <li><strong>Add Close contacts to CallForges Contacts</strong>: when a call reaches someone who is in Close but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.</li>
+</ul>
+
+<h2 id="contacts">7. Import contacts</h2>
+<p>The <strong>Contacts</strong> tab lists the contacts in your Close organization who have a phone number, read live from Close. Each row shows the contact's lead as the company, whether they are already in CallForges, and a link to open the lead in Close.</p>
+<ol>
+  <li>Search by name, e-mail or phone number. Close's Smart Views aren't offered as lists, so <strong>All lists</strong> is the only choice.</li>
+  <li>Select contacts, or import everyone.</li>
+  <li>Click <strong>Import selected</strong> or <strong>Import all</strong>, and choose an existing CallForges list or name a new one.</li>
+</ol>
+<p>Imported contacts become CallForges contacts linked to their Close contacts, ready to call from a campaign or the dialer. Click <strong>Sync now</strong> to bring in later changes.</p>
+
+<h2 id="past-calls">8. Log past calls</h2>
+<p>Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use <strong>Settings → Log past calls</strong>:</p>
+<ol>
+  <li>Under <strong>How far back</strong>, pick a date range. It reaches back up to 1 year.</li>
+  <li>Click <strong>Log past calls</strong>. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.</li>
+  <li>Confirm. A progress bar shows the calls being sent.</li>
+</ol>
+<p>Past calls are sent in the background and never delay the logging of new calls. Only calls Close has no record of yet are sent. To stop a run, open Activity, go to the <strong>Queued</strong> tab and click <strong>Stop queued</strong>.</p>
+
+<h2 id="activity">9. Activity</h2>
+<p>The <strong>Activity</strong> tab lists every call and what happened to it in Close: logged (as a call or a note), queued, failed or skipped, with the reason. You can retry one call, or use <strong>Retry all</strong> for every failed or skipped call that matches your filters. <strong>Never logged</strong> lists calls that were never sent to Close.</p>
+<ul>
+  <li>Close limits how many requests an app can make. If Close asks CallForges to slow down, or Close can't be reached, the waiting calls are sent automatically once Close accepts requests again. Nothing is lost.</li>
+  <li>If the contact was deleted in Close after the call was matched, or the connected user may not see the contact's lead, the call fails with Close's own reason.</li>
+</ul>
+
+<h2 id="disconnect">10. Disconnect</h2>
+<ol>
+  <li>Open <strong>Integrations → Close</strong>.</li>
+  <li>Click <strong>Disconnect</strong> and confirm.</li>
+</ol>
+<p>Calls stop being logged to Close at once, the user mapping is cleared and CallForges ends its own access in Close, so it no longer has access to your Close organization. Calls and notes already logged stay in Close, and your logging settings are kept in case you reconnect.</p>
+
+<h2 id="access">11. What CallForges can access</h2>
+<p>Close gives every app it connects the same access to the organization you choose at sign-in. CallForges uses it only to:</p>
+<ul>
+  <li>read your Close users, for Map users and Auto-map by e-mail;</li>
+  <li>find contacts by phone number, and read contacts and their leads for the Contacts tab;</li>
+  <li>create a contact for an unknown number, when that setting is on;</li>
+  <li>write each call as a call or a note on the contact's lead, and update it when the call changes.</li>
+</ul>
+<p>CallForges never edits your existing leads or contacts, your opportunities or your Close settings. Your Close access is stored encrypted and used only for the features above. See our <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2 id="help">12. Help</h2>
+<p>Questions or problems with the Close integration: <a href="mailto:hello@callforges.com">hello@callforges.com</a></p>
+</article>
+</main>

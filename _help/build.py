@@ -87,7 +87,7 @@ COLLECTIONS = [
     {'slug': 'compliance', 'title': 'Compliance center', 'icon': ico('M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'),
      'desc': 'Verify a number where a country asks, and register your business, caller ID name and numbers with US carriers.'},
     {'slug': 'crm-integrations', 'title': 'CRM integrations', 'icon': ICON_CRM,
-     'desc': 'Connect Attio, HubSpot, Pipedrive, HighLevel, Clio, Freshsales, Instantly, ActiveCampaign or Capsule to log every call on the right record.'},
+     'desc': 'Connect Attio, HubSpot, Pipedrive, HighLevel, Clio, Freshsales, Instantly, ActiveCampaign, Capsule, Close, Jobber or lemlist to log every call on the right record, and Slack to post calls and texts to your team\'s channels.'},
     {'slug': 'ai-tools', 'title': 'Use CallForges from AI tools (MCP)', 'icon': ico('M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9zM19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z'),
      'desc': 'See what AI tools can do, connect Claude or ChatGPT, use an MCP key in Cursor, VS Code, Claude Code or n8n, send SMS from an AI tool, see what it changed, and who can use it.'},
     {'slug': 'account-settings', 'title': 'Account and settings', 'icon': ico('M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4.6 9a8 8 0 0 1 1.8-3.1M9 4.4a8 8 0 0 1 6 0M17.6 5.9A8 8 0 0 1 19.4 9M20 12v0M19.4 15a8 8 0 0 1-1.8 3.1M15 19.6a8 8 0 0 1-6 0M6.4 18.1A8 8 0 0 1 4.6 15M4 12v0'),
@@ -103,8 +103,8 @@ ARTICLES = [
     {'p': 'pipedrive', 'name': 'Pipedrive', 'slug': 'pipedrive-integration', 'collection': 'crm-integrations',
      'desc': 'Connect Pipedrive, map users, log calls as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.'},
     {'p': 'highlevel', 'name': 'HighLevel', 'slug': 'highlevel-integration', 'collection': 'crm-integrations',
-     'updated': '22 November 2026', 'iso': '2026-11-22',
-     'listing': ('Listed in the HighLevel Marketplace', 'Install CallForges straight from HighLevel.', 'https://marketplace.gohighlevel.com/integration/6aee33ea48e8c98116e6f4e6/versions/6aee33ea48e8c98116e6f4e6'),
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'listing': ('Listed in the HighLevel Marketplace', 'Install CallForges straight from HighLevel.', 'https://marketplace.gohighlevel.com/integration/6aee33ea48e8c98116e6f4e6'),
      'desc': 'Connect a HighLevel sub-account, map users, log calls in conversations or as notes, tag dispositions, import contacts, log past calls and disconnect.'},
     {'p': 'clio', 'name': 'Clio', 'slug': 'clio-integration', 'collection': 'crm-integrations',
      'updated': '7 November 2026', 'iso': '2026-11-07',
@@ -116,11 +116,24 @@ ARTICLES = [
      'updated': '5 December 2026', 'iso': '2026-12-05',
      'desc': "Connect Instantly with an API key, map users, save each call as the lead's last call, import leads who replied, log past calls and disconnect."},
     {'p': 'activecampaign', 'name': 'ActiveCampaign', 'slug': 'activecampaign-integration', 'collection': 'crm-integrations',
-     'updated': '5 December 2026', 'iso': '2026-12-05',
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'listing': ('Listed in the ActiveCampaign app marketplace', "See CallForges in ActiveCampaign's app marketplace.", 'https://www.activecampaign.com/apps/callforges-integration'),
      'desc': 'Connect ActiveCampaign with its API URL and key, map users, log calls as contact notes, import contacts, log past calls and disconnect.'},
     {'p': 'capsule', 'name': 'Capsule', 'slug': 'capsule-integration', 'collection': 'crm-integrations',
      'updated': '5 December 2026', 'iso': '2026-12-05',
      'desc': 'Connect Capsule, map users, log calls in History as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.'},
+    {'p': 'close', 'name': 'Close', 'slug': 'close-integration', 'collection': 'crm-integrations',
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'desc': "Connect Close, map users, log calls as calls or notes on the contact's lead, create contacts for unknown numbers, import contacts, log past calls and disconnect."},
+    {'p': 'jobber', 'name': 'Jobber', 'slug': 'jobber-integration', 'collection': 'crm-integrations',
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'desc': 'Connect Jobber, map users, log calls as notes on clients, create clients for unknown numbers, import leads and clients, log past calls and disconnect.'},
+    {'p': 'lemlist', 'name': 'lemlist', 'slug': 'lemlist-integration', 'collection': 'crm-integrations',
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'desc': 'Connect lemlist with an API key, map users, log calls as lemlist calls on contacts, import contacts from lists and campaigns, log past calls and disconnect.'},
+    {'p': 'slack', 'name': 'Slack', 'slug': 'slack-integration', 'collection': 'crm-integrations',
+     'updated': '12 December 2026', 'iso': '2026-12-12',
+     'desc': 'Connect Slack, add rules that post missed calls, voicemails, texts, call summaries and AI agent calls to your channels, fix a rule that stopped posting and disconnect.'},
 ]
 for i, a in enumerate(ARTICLES):
     a.update(kind='crm', title=f'{a["name"]} integration', order=i + 1)
@@ -168,9 +181,11 @@ SHOT_FOR_SECTION = {
     'disconnect': [('disconnect', 'The Disconnect confirmation.')],
 }
 MEMBER = {'attio': 'member', 'hubspot': 'owner', 'pipedrive': 'user', 'highlevel': 'user', 'clio': 'user',
-          'freshsales': 'user', 'instantly': 'member', 'activecampaign': 'user', 'capsule': 'user'}
+          'freshsales': 'user', 'instantly': 'member', 'activecampaign': 'user', 'capsule': 'user',
+          'close': 'user', 'jobber': 'user', 'lemlist': 'user'}
 RECORDS = {'attio': 'people', 'hubspot': 'contacts', 'pipedrive': 'people', 'highlevel': 'contacts', 'clio': 'contacts',
-           'freshsales': 'contacts', 'instantly': 'leads', 'activecampaign': 'contacts', 'capsule': 'people'}
+           'freshsales': 'contacts', 'instantly': 'leads', 'activecampaign': 'contacts', 'capsule': 'people',
+           'close': 'contacts', 'jobber': 'leads and clients', 'lemlist': 'contacts'}
 
 
 def png_size(path):

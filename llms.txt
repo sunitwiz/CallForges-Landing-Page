@@ -21,7 +21,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Auto Dialer Cost Calculator: Cost per Month](https://callforges.com/auto-dialer-cost-calculator): Auto dialer pricing in the US: CallForges from $15 a user a month with power and parallel dialers, no seat minimum. Enter reps and dials to see your cost.
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 - [Calling and texting glossary](https://callforges.com/glossary): Plain-English definitions of 34 calling and texting terms: power and parallel dialers, connect rate, STIR/SHAKEN, CNAM, A2P 10DLC, IVR and more.
-- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly, and posts calls and texts to Slack.
+- [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist, and posts calls and texts to Slack.
 
 ## For AI agents
 
@@ -164,6 +164,10 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Instantly integration](https://callforges.com/help/articles/instantly-integration): Connect Instantly with an API key, map users, save each call as the lead's last call, import leads who replied, log past calls and disconnect.
 - [ActiveCampaign integration](https://callforges.com/help/articles/activecampaign-integration): Connect ActiveCampaign with its API URL and key, map users, log calls as contact notes, import contacts, log past calls and disconnect.
 - [Capsule integration](https://callforges.com/help/articles/capsule-integration): Connect Capsule, map users, log calls in History as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.
+- [Close integration](https://callforges.com/help/articles/close-integration): Connect Close, map users, log calls as calls or notes on the contact's lead, create contacts for unknown numbers, import contacts, log past calls and disconnect.
+- [Jobber integration](https://callforges.com/help/articles/jobber-integration): Connect Jobber, map users, log calls as notes on clients, create clients for unknown numbers, import leads and clients, log past calls and disconnect.
+- [lemlist integration](https://callforges.com/help/articles/lemlist-integration): Connect lemlist with an API key, map users, log calls as lemlist calls on contacts, import contacts from lists and campaigns, log past calls and disconnect.
+- [Slack integration](https://callforges.com/help/articles/slack-integration): Connect Slack, add rules that post missed calls, voicemails, texts, call summaries and AI agent calls to your channels, fix a rule that stopped posting and disconnect.
 - [What AI tools can do in CallForges (MCP)](https://callforges.com/help/articles/what-ai-tools-can-do-in-callforges): How MCP access works: the two ways to connect, what Claude, ChatGPT and other AI tools can read and change, and what only the app does.
 - [Connect Claude to CallForges](https://callforges.com/help/articles/connect-claude-to-callforges): Add CallForges to Claude as a custom connector with the Server URL, approve it for your workspace, and disconnect it.
 - [Connect ChatGPT to CallForges](https://callforges.com/help/articles/connect-chatgpt-to-callforges): Add CallForges to ChatGPT as a custom MCP server, sign in, pick the workspace it works in, and disconnect it.

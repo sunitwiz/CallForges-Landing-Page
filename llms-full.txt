@@ -262,7 +262,7 @@ Calling hours | Each lead is called only on the days and between the hours you s
 
 Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
 
-CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel and Clio, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
+CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
 
 Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
 
@@ -366,7 +366,7 @@ Calling hours | Each lead is called only on the days and between the hours you s
 
 Do Not Call | Leads on your own Do Not Call list are skipped when the campaign respects it.
 
-CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel and Clio, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
+CRM call logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist, on Business and Scale. Slack, Zapier and Google Workspace on every plan.
 
 Minutes | Calls to and from the US, UK, Canada and Australia use your plan's free minutes (100, 500 or 1,000 per user a month), then per minute.
 
@@ -1412,7 +1412,7 @@ Billed annually. $39 billed monthly.
 
 - IVR and routing by country or language
 
-- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly
+- HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber, lemlist
 
 - 30 AI voice agent minutes per user, pooled, then about $0.10 a minute, more with the Most human voices
 
@@ -1506,7 +1506,7 @@ AI tools through the MCP server (Claude, ChatGPT, Cursor and others) | Included 
 
 Slack, Zapier, Google Workspace | Included | Included | Included
 
-HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly | – | Included | Included
+HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber, lemlist | – | Included | Included
 
 Admin & security
 
@@ -2228,11 +2228,11 @@ URL: https://callforges.com/integrations
 
 # CallForges integrations
 
-CallForges works with nine CRMs and sales tools: HubSpot, Pipedrive, HighLevel (GoHighLevel), Attio, Clio, ActiveCampaign, Freshsales, Capsule and Instantly. Each one logs the calls your team makes and takes on the matching record, and every one but Clio lets you import contacts into a list your power or parallel dialer can call. Slack, on every plan, posts missed calls, voicemails, texts and call summaries to your team's channels.
+CallForges works with twelve CRMs and sales tools: HubSpot, Pipedrive, HighLevel (GoHighLevel), Attio, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist. Each one logs the calls your team makes and takes on the matching record, and every one but Clio lets you import contacts into a list your power or parallel dialer can call. Slack, on every plan, posts missed calls, voicemails, texts and call summaries to your team's channels.
 
 ## The CRMs you can connect
 
-Six connect when you sign in to the CRM. ActiveCampaign, Freshsales and Instantly connect with an API key you paste once, which CallForges stores encrypted. CRM integrations come with the Business and Scale plans (pricing).
+Eight connect when you sign in to the CRM. ActiveCampaign, Freshsales, Instantly and lemlist connect with an API key you paste once, which CallForges stores encrypted. CRM integrations come with the Business and Scale plans (pricing).
 
 ### HubSpot
 
@@ -2256,7 +2256,7 @@ Adds each call to the contact's conversation with a note, and tags the contact w
 
 Connect: Sign in and pick a sub-account, or install from the HighLevel Marketplace.
 
-Setup guide · Read: GoHighLevel power dialer
+Setup guide · Read: GoHighLevel power dialer · View in the HighLevel Marketplace
 
 ### Attio
 
@@ -2264,7 +2264,7 @@ Logs each call as a note on the person, or as a record in a Calls object. Import
 
 Connect: Sign in to Attio and allow the app, or install it from Attio's app marketplace.
 
-Setup guide · Read: Attio calling
+Setup guide · Read: Attio calling · View in Attio's app marketplace
 
 ### Clio
 
@@ -2280,7 +2280,7 @@ Logs each call as a note on the contact. Import contacts from an ActiveCampaign 
 
 Connect: Paste your API URL and API key.
 
-Setup guide
+Setup guide · View in the ActiveCampaign app marketplace
 
 ### Freshsales
 
@@ -2306,6 +2306,30 @@ Connect: Paste an API key from a paid Instantly plan.
 
 Setup guide · Read: Instantly cold calling
 
+### Close
+
+Logs each call as a call on the lead of the contact it reached, or as a note. Import Close contacts to dial.
+
+Connect: Sign in to Close and choose your organization.
+
+Setup guide
+
+### Jobber
+
+Logs each call as a note on the client it reached. Import your Jobber leads or clients to dial.
+
+Connect: Sign in to Jobber and allow access.
+
+Setup guide
+
+### lemlist
+
+Logs each call as a lemlist call on the contact, by the user who made it. Import contacts from a lemlist list or campaign to dial.
+
+Connect: Paste an API key from lemlist's Settings, Integrations.
+
+Setup guide
+
 ## Team chat
 
 ### Slack
@@ -2314,9 +2338,9 @@ Posts missed calls, voicemails with their transcript, texts, call summaries and 
 
 Connect: Sign in to Slack, click Allow, then add a rule.
 
-Read: Send missed calls, voicemails and texts to Slack
+Setup guide · Read: Send missed calls, voicemails and texts to Slack
 
-Coming soon: Salesforce, Zoho, Zapier and Google Workspace.
+Coming soon: Salesforce, Zoho CRM, Bigin, Copper, Zendesk, AgencyZoom, Zapier and Google Workspace.
 
 ## What every integration does
 
@@ -2444,7 +2468,7 @@ Yes, keep your contacts in order. Search, add and edit contacts, see each contac
 
 ### CRM
 
-Yes, work with your CRM. Log calls to HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel or Clio, past calls included, retry any call that failed to log, and import your CRM contacts into a list. CRMs come with Business and Scale; Slack, Zapier and Google Workspace with every plan.
+Yes, work with your CRM. Log calls to HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber or lemlist, past calls included, retry any call that failed to log, and import your CRM contacts into a list. CRMs come with Business and Scale; Slack, Zapier and Google Workspace with every plan.
 
 ### Analytics
 
@@ -10953,7 +10977,7 @@ URL: https://callforges.com/help/articles/highlevel-integration
 
 The HighLevel integration logs every call you make or take in CallForges on the matching contact in a HighLevel sub-account. The call goes into the contact's conversation with a note holding its details, or is written as a note alone. It also lets you browse your HighLevel contacts inside CallForges and import them as contacts to call.
 
-Written by CallForges Support · Updated 22 November 2026
+Written by CallForges Support · Updated 12 December 2026
 
 ## Before you start
 
@@ -11829,7 +11853,7 @@ URL: https://callforges.com/help/articles/activecampaign-integration
 
 The ActiveCampaign integration logs every call you make or take in CallForges as a note on the matching ActiveCampaign contact. It also lets you browse your ActiveCampaign contacts inside CallForges and import them as contacts to call.
 
-Written by CallForges Support · Updated 5 December 2026
+Written by CallForges Support · Updated 12 December 2026
 
 ## Before you start
 
@@ -11840,6 +11864,8 @@ Written by CallForges Support · Updated 5 December 2026
 - One CallForges workspace connects to one ActiveCampaign account.
 
 ## Connect ActiveCampaign
+
+Connect from CallForges with the steps below. CallForges is also listed in ActiveCampaign's app marketplace: CallForges in the ActiveCampaign app marketplace.
 
 First, in ActiveCampaign, open Settings, then Developer. That page holds the two things you need: your API URL (an https address that starts with your account's name) and your API key.
 
@@ -12190,6 +12216,692 @@ Permission | Why
 `write` | Write each call as an entry in History, and create a person for an unknown number when that setting is on.
 
 CallForges never asks to change your Capsule preferences. Your Capsule access is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/close-integration
+
+# Close integration
+
+The Close integration logs every call you make or take in CallForges on the matching contact in your Close organization, as a call on the contact's lead or as a note. It also lets you browse your Close contacts inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 12 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect Close. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- Connect as a Close admin, a Close user with the Manage Organization permission. Close lets only such a user log calls for other users, so each call shows the Close user who made it.
+
+- In Close, a contact always belongs to a lead, the company. CallForges logs each call on the contact's lead, with the contact it reached.
+
+- One CallForges workspace connects to one Close organization, and a Close organization connects to one CallForges workspace.
+
+## Connect Close
+
+- In CallForges, open Integrations and choose Close.
+
+- Click Connect.
+
+- Click Continue to Close. Close opens.
+
+- Sign in to Close if asked, choose the organization to connect and grant CallForges access.
+
+- You come back to the Connection tab, which shows the Close organization, who connected it and when.
+
+Close before it is connected: click Connect.
+
+Click Continue to Close, then choose the organization and grant access.
+
+You never paste an API key: Close's own sign-in is the only way to connect.
+
+If the Close organization is already connected to another CallForges workspace, CallForges asks before moving it. That other workspace then stops logging calls to Close.
+
+If Close later stops accepting CallForges' access, for example after the app was removed in Close, the Connection tab shows Reconnect. Calls made in the meantime wait and are sent once you reconnect.
+
+The Connection tab after connecting Close.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to a Close user. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their Close user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+The mapped Close user is the user on each of their calls in Close. The call's notes also name the CallForges user who took the call.
+
+Map users: match each CallForges user to their Close user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in Close
+
+Call activity (the default) | A call on the contact's lead, with its direction, the other party's number, when it happened, the length of an answered call, whether it was answered, busy or not answered, and the disposition and call notes. Close shows it as a call made outside Close.
+
+Note | A note on the contact's lead with the same details.
+
+Don't log | Nothing. The call is not written to Close.
+
+### What each call includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges, so the recording isn't played inside Close. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to Close within a few minutes of ending, so the disposition and notes the user adds after the call are included. A later change, such as a disposition added after the call, updates the same call in Close, and an answered call takes its new length. A call first logged as not answered keeps no length, because Close doesn't let a logged call's status change. A note is replaced with a new one.
+
+Settings → Workflow: choose what each kind of call becomes in Close.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Close while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If Close is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the Close contact that has the call's phone number. Close keeps numbers with their country code, so a contact is found however the number was typed in Close, with spaces, dashes or brackets, as long as it was typed with its country code. An extension saved after the number doesn't stop the match.
+
+Close saves a number typed without a country code in the country of the Close user who typed it. For example, `(415) 555-0123` typed by a user in India becomes an Indian number, and a call from +1 415 555 0123 doesn't find it. Save numbers in Close with their country code.
+
+- When several contacts share the number, the first one is used and Activity says so.
+
+In Settings → General:
+
+- Create a Close contact if the number isn't found: when no contact in Close has the number, CallForges creates one so the call is still logged. Close puts the new contact on a new lead of its own, named after the contact, with the number and the caller's e-mail when CallForges has one. This is on by default. When it is off, the call isn't logged and Activity shows that no matching contact was found.
+
+- Use the phone number as the new contact's name: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.
+
+- Add Close contacts to CallForges Contacts: when a call reaches someone who is in Close but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import contacts
+
+The Contacts tab lists the contacts in your Close organization who have a phone number, read live from Close. Each row shows the contact's lead as the company, whether they are already in CallForges, and a link to open the lead in Close.
+
+- Search by name, e-mail or phone number. Close's Smart Views aren't offered as lists, so All lists is the only choice.
+
+- Select contacts, or import everyone.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported contacts become CallForges contacts linked to their Close contacts, ready to call from a campaign or the dialer. Click Sync now to bring in later changes.
+
+The Contacts tab: your Close contacts with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Past calls are sent in the background and never delay the logging of new calls. Only calls Close has no record of yet are sent. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in Close: logged (as a call or a note), queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to Close.
+
+- Close limits how many requests an app can make. If Close asks CallForges to slow down, or Close can't be reached, the waiting calls are sent automatically once Close accepts requests again. Nothing is lost.
+
+- If the contact was deleted in Close after the call was matched, or the connected user may not see the contact's lead, the call fails with Close's own reason.
+
+Activity: what happened to each call in Close.
+
+## Disconnect
+
+- Open Integrations → Close.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to Close at once, the user mapping is cleared and CallForges ends its own access in Close, so it no longer has access to your Close organization. Calls and notes already logged stay in Close, and your logging settings are kept in case you reconnect.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+Close gives every app it connects the same access to the organization you choose at sign-in. CallForges uses it only to:
+
+- read your Close users, for Map users and Auto-map by e-mail;
+
+- find contacts by phone number, and read contacts and their leads for the Contacts tab;
+
+- create a contact for an unknown number, when that setting is on;
+
+- write each call as a call or a note on the contact's lead, and update it when the call changes.
+
+CallForges never edits your existing leads or contacts, your opportunities or your Close settings. Your Close access is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/jobber-integration
+
+# Jobber integration
+
+The Jobber integration logs every call you make or take in CallForges as a note on the matching client in your Jobber account. It also lets you browse your Jobber leads and clients inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 12 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect Jobber. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- Connect with a Jobber login that may connect apps to your Jobber account, normally its owner or an admin.
+
+- Jobber writes every note as the Jobber user who connected, so each note also names the CallForges user who took the call.
+
+- One CallForges workspace connects to one Jobber account.
+
+## Connect Jobber
+
+- In CallForges, open Integrations and choose Jobber.
+
+- Click Connect.
+
+- Click Continue to Jobber. Jobber opens.
+
+- Sign in to Jobber if asked and allow CallForges' access.
+
+- You come back to the Connection tab, which shows the Jobber account, who connected it and when.
+
+Jobber before it is connected: click Connect.
+
+Click Continue to Jobber, then sign in and allow access.
+
+You never paste an API key: Jobber's own sign-in is the only way to connect.
+
+If the Jobber account is already connected to another CallForges workspace, CallForges asks before moving it. That other workspace then stops logging calls to Jobber.
+
+If Jobber later stops accepting CallForges' access, the Connection tab shows Reconnect. Calls made in the meantime wait and are sent once you reconnect.
+
+The Connection tab after connecting Jobber.
+
+## Map users
+
+Calls are logged only for CallForges users who are matched to a Jobber user. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their Jobber user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+The mapping decides whose calls are logged. Jobber doesn't let an app choose who wrote a note, so the note's author in Jobber is the user who connected, and the note text names the CallForges user who took the call.
+
+Map users: match each CallForges user to their Jobber user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in Jobber
+
+Note (the default) | A note on the client, with the call's direction, when it happened, its length, the outcome, the disposition and the call notes, each on its own line.
+
+Don't log | Nothing. The call is not written to Jobber.
+
+Jobber keeps notes on clients, so a note is the only way a call is logged there.
+
+### What each note includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to Jobber within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call changes later, such as a disposition added after the call, CallForges replaces its note with a new one instead of adding a second.
+
+Settings → Workflow: choose what each kind of call becomes in Jobber.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Jobber while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If Jobber is slow or busy, or several clients share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the Jobber client one of whose phone numbers is the call's number. A client who has the number only in their name or notes isn't matched. Archived clients and leads are matched like any client, so a returning customer stays the same client.
+
+- When several clients share the number, the first one is used and Activity says so.
+
+In Settings → General:
+
+- Create a Jobber client if the number isn't found: when no client in Jobber has the number, CallForges creates one so the call is still logged. The new client has the caller's name, the number as its main phone and the caller's e-mail when CallForges has one. Jobber shows them as a Lead, with CallForges as the lead source. This is on by default. When it is off, the call isn't logged and Activity shows that no matching client was found.
+
+- Use the phone number as the new client's name: used when CallForges has no name for the caller. When this is off, the new client is named "Unknown caller". This applies only while creating clients is on.
+
+- Add Jobber clients to CallForges Contacts: when a call reaches someone who is in Jobber but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import leads and clients
+
+The Contacts tab lists the people in your Jobber account who have a phone number, read live from Jobber. Each row shows the person's company, whether they are already in CallForges, and a link to open the client in Jobber.
+
+- Under All lists, pick Leads or Clients to see only those people, or search by name or number. Archived clients aren't listed.
+
+- Select people, or import everyone.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported people become CallForges contacts linked to their Jobber clients, ready to call from a campaign or the dialer. Click Sync now to bring in later changes.
+
+The Contacts tab: your Jobber leads and clients with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Past calls are sent in the background and never delay the logging of new calls. Only calls Jobber has no record of yet are sent. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in Jobber: logged, queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to Jobber.
+
+- Jobber limits how many requests an app can make. If Jobber asks CallForges to slow down, or Jobber can't be reached, the waiting calls are sent automatically once Jobber accepts requests again. Nothing is lost.
+
+- If Jobber refuses a note, for example because the connected user may not see that client, the call fails with Jobber's own reason and the other calls keep going.
+
+Activity: what happened to each call in Jobber.
+
+## Disconnect
+
+- Open Integrations → Jobber.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to Jobber at once, the user mapping is cleared and CallForges removes itself from your Jobber account. Notes already written stay in Jobber, and your logging settings are kept in case you reconnect.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+When you connect, CallForges asks Jobber for only this access:
+
+Permission | Why
+
+Read clients | Find clients by phone number, and read leads and clients for the Contacts tab.
+
+Write clients | Write each call as a note on the client, replace that note when the call changes, and create a client for an unknown number when that setting is on.
+
+Read users | Read your Jobber users, for Map users and Auto-map by e-mail.
+
+CallForges never changes your jobs, quotes, invoices or Jobber settings. Your Jobber access is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/lemlist-integration
+
+# lemlist integration
+
+The lemlist integration logs every call you make or take in CallForges on the matching lemlist contact, as a lemlist call by the user who made it, with its outcome and your notes. It also lets you browse your lemlist contacts, contact lists and campaigns inside CallForges and import them as contacts to call.
+
+Written by CallForges Support · Updated 12 December 2026
+
+## Before you start
+
+- You need a CallForges owner or admin role to connect, configure or disconnect lemlist. Other users don't see the integration settings, but their calls are logged once they are mapped.
+
+- lemlist connects with an API key, not a sign-in page. A key belongs to the lemlist team member who created it and carries their access.
+
+- One CallForges workspace connects to one lemlist team.
+
+## Connect lemlist
+
+First, in lemlist, open Settings, then Integrations, and generate an API key. lemlist shows the key only once, so copy it straight away.
+
+Then, in CallForges:
+
+- Open Integrations and choose lemlist.
+
+- Click Connect.
+
+- Paste the key under API key.
+
+- Click Connect with key. You come back to the Connection tab, which names the lemlist team, who connected it and when.
+
+The key is stored encrypted and never shown again.
+
+- If the key is wrong, or its user is blocked in lemlist, CallForges says so and connects nothing.
+
+- If the lemlist team is already connected to another CallForges workspace, CallForges asks before moving it. That other workspace then stops logging calls to lemlist.
+
+If you delete the key in lemlist later, the Connection tab offers Reconnect. Calls made in the meantime wait and are sent once you connect with a new key.
+
+The Connection tab after connecting lemlist.
+
+## Map users
+
+lemlist logs every call as a call by one user of your lemlist team, so calls are logged only for CallForges users who are matched to a lemlist user. Open the Map users tab:
+
+- Click Auto-map by e-mail to match every user whose e-mail address is the same in both products.
+
+- For anyone left, choose their lemlist user from the list, or leave them on Not mapped.
+
+- Click Save mappings.
+
+Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use Show unmapped only to find the users who still need a match. After you map them, you can send their skipped calls from Activity.
+
+Map users: match each CallForges user to their lemlist user.
+
+## Call logging settings
+
+Open the Settings tab, change what you need and click Save changes.
+
+### Workflow: what each call becomes
+
+Choose separately for outbound answered calls, outbound unanswered calls, inbound answered calls, missed calls and voicemails:
+
+Option | What is written in lemlist
+
+Call activity (the default) | A lemlist call on the contact, by the mapped user, with when it started, its length, its direction, the numbers, and a note with the outcome, the disposition and the call notes.
+
+Don't log | Nothing. The call is not written to lemlist.
+
+Note isn't offered for lemlist, because the lemlist call already carries the notes.
+
+For a call that connected, went unanswered, was busy or reached voicemail, CallForges also sets lemlist's matching call status: Connected, No answer, Busy or Left voicemail. If your team has turned on an automation for that status in lemlist, such as marking the lead interested, CallForges leaves the status for you to set.
+
+### What each call includes
+
+- Link to the recording adds a link to the call's page in CallForges, where the recording plays.
+
+- Link to the transcript adds a link to the call's page in CallForges, where the transcript is read.
+
+- AI summary adds the call's AI summary, when it has one.
+
+Recordings and transcripts stay in CallForges. Only signed-in users of your CallForges workspace can open the links.
+
+### Connected numbers
+
+Leave Log calls on all numbers on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.
+
+### When calls are logged
+
+A call is written to lemlist within a few minutes of ending, so the disposition and notes the user adds after the call are included. A later change, such as a disposition added after the call, updates the same lemlist call instead of adding a second.
+
+Settings → Workflow: choose what each kind of call becomes in lemlist.
+
+## The caller's name when a call rings
+
+When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in lemlist while the call rings, and the name appears on the ring card a moment later.
+
+The ring never waits for the answer. If lemlist is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.
+
+## Unknown numbers
+
+CallForges finds the lemlist contact by phone number. lemlist saves numbers without their spaces, brackets or dashes, so CallForges searches the number with its plus sign, without it, and without the country code, and keeps only a contact whose phone really is that number. A contact you imported into CallForges is found by its link.
+
+- When several contacts have the number, the one contacted most recently is used and Activity says several matched.
+
+In Settings → General:
+
+- Create a lemlist contact if the number isn't found: off by default. lemlist needs an e-mail address for every new contact, so while it is on, a caller whose CallForges contact has an e-mail address becomes a new lemlist contact, and a caller CallForges knows only by number isn't logged: Activity lists the call as failed, saying lemlist needs an email to create a contact. Add the number to a contact in lemlist, then retry the call from Activity. While it is off, a call to a number that is on no contact is skipped and shown in Activity with the reason.
+
+- Use the phone number as the new contact's name: used when CallForges has no name for the caller. When this is off, the new contact is named "Unknown caller". This applies only while creating contacts is on.
+
+- Add lemlist contacts to CallForges Contacts: when a call reaches someone who is in lemlist but not in your CallForges Contacts, CallForges adds them to Contacts and links the two. Off by default.
+
+Settings → General: unknown numbers, Contacts and what each entry includes.
+
+## Import contacts
+
+The Contacts tab lists your lemlist contacts who have a phone number, read live from lemlist, and whether they are already in CallForges. Contacts with no phone aren't shown, and a number saved without its country code, other than a US or Canadian one, is left out, because it can't be dialled.
+
+- Under All lists, pick one of your lemlist contact lists or one campaign to see only its contacts, or search.
+
+- Select contacts, or import everyone in the chosen list.
+
+- Click Import selected or Import all, and choose an existing CallForges list or name a new one.
+
+Imported contacts become CallForges contacts linked to their lemlist contacts, ready to call from a campaign or the dialer, and their calls are then logged on the same lemlist contact. Click Sync now to bring in later changes. lemlist offers no link to a single contact, so rows don't open in lemlist.
+
+The Contacts tab: your lemlist contacts with a phone number, ready to import.
+
+## Log past calls
+
+Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use Settings → Log past calls:
+
+- Under How far back, pick a date range. It reaches back up to 1 year.
+
+- Click Log past calls. CallForges counts the calls first and shows how many would be logged, and which users' calls would be skipped because they aren't mapped.
+
+- Confirm. A progress bar shows the calls being sent.
+
+Past calls are sent in the background and never delay the logging of new calls. Only calls lemlist has no record of yet are sent. To stop a run, open Activity, go to the Queued tab and click Stop queued.
+
+Log past calls: pick how far back, then confirm.
+
+## Activity
+
+The Activity tab lists every call and what happened to it in lemlist: logged, queued, failed or skipped, with the reason. You can retry one call, or use Retry all for every failed or skipped call that matches your filters. Never logged lists calls that were never sent to lemlist.
+
+- lemlist limits how many requests an app can make. If lemlist asks CallForges to slow down, the waiting calls go out on their own a few seconds later. Nothing is lost.
+
+- If the mapped user left your lemlist team, or the contact was deleted in lemlist after the call was matched, the call fails with lemlist's reason. Map the user again, or retry once the contact is back.
+
+- If the key was deleted, or its user is blocked, the Connection tab offers Reconnect.
+
+Activity: what happened to each call in lemlist.
+
+## Disconnect
+
+- Open Integrations → lemlist.
+
+- Click Disconnect and confirm.
+
+Calls stop being logged to lemlist at once, the user mapping is cleared and CallForges no longer uses the key. Calls already logged stay in lemlist, and your logging settings are kept in case you reconnect.
+
+lemlist gives other apps no way to delete a key, so the key stays valid until you delete it in lemlist. After you disconnect, CallForges shows Disconnected here, but lemlist did not confirm it as a reminder. To stop the key working anywhere, delete it in lemlist under Settings → Integrations.
+
+The Disconnect confirmation.
+
+## What CallForges can access
+
+An API key carries the same access as the lemlist team member who created it. CallForges uses it only to:
+
+- read your team's name and users, for the Connection tab, Map users and Auto-map by e-mail;
+
+- find contacts by phone number, and read contacts, contact lists and campaigns for the Contacts tab;
+
+- create a contact for an unknown number, when that setting is on and the caller has an e-mail address;
+
+- write each call as a lemlist call on the contact, and update it when the call changes.
+
+The key is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/slack-integration
+
+# Slack integration
+
+The Slack integration posts what happens on your phone numbers into the Slack channels you choose: missed calls, voicemails with their transcript, texts, call summaries and AI agent calls. Your team hears about them without opening CallForges.
+
+Written by CallForges Support · Updated 12 December 2026
+
+## Before you start
+
+- Slack is set up once for the whole workspace, not per user. You need a CallForges owner or admin role to connect Slack or change its rules. A role that may see integrations but not manage them can open the Slack page and see its rules, but can't change anything.
+
+- Slack is included in every plan and in the free trial, at no extra cost.
+
+- One CallForges workspace connects to one Slack workspace.
+
+- Slack only receives posts. You can't reply to a text or call back from inside Slack: each message has an Open in CallForges button for that.
+
+## Connect Slack
+
+- In CallForges, open Integrations and choose Slack, under Team chat.
+
+- Click Connect Slack.
+
+- Slack asks you to allow CallForges in your Slack workspace. Click Allow.
+
+- You come back to the Slack page, which shows your Slack workspace as Connected.
+
+Slack before it is connected: the events it can post, and Connect Slack.
+
+Nothing is posted until you add a rule.
+
+- If you come back to "The link expired, was already used or was opened in another browser", click Connect Slack again, in the same browser you use for CallForges.
+
+- If you clicked Cancel in Slack, nothing was connected. Connect again when you are ready.
+
+## Add a rule
+
+A rule says which Slack channel gets which events from which of your phone numbers. On the Slack page, click Add rule:
+
+- Under Channel, pick the Slack channel. You can search it by name.
+
+- Under Numbers, choose All numbers (every number of the workspace, and any number added later) or Chosen numbers.
+
+- Under Events, tick what to post: Missed calls, Voicemails, Texts, Call summaries or AI agent calls.
+
+- Click Save.
+
+Add rule: pick the channel, the numbers and the events, then click Save.
+
+A public channel works as soon as you pick it. A private channel appears in the list only after you invite CallForges to it: in that channel in Slack, type `/invite @CallForges`, then open the rule again.
+
+Once a rule is saved, open it with the pencil and click Send test message to post a sample to its channel and check it arrives. If it isn't sent, the reason appears in the rule's window.
+
+The rules on the Slack page: add another rule, or switch one off without deleting it.
+
+- You can add up to 20 rules, so different numbers and events can go to different channels: missed sales calls to one channel and support voicemails to another, for example.
+
+- Each rule has a switch to turn it off without deleting it. Switching a rule off drops what was still waiting to post. Switching it back on posts from that moment.
+
+- A rule only posts what happens after you create it, switch it back on, or add events or numbers to it. It never posts older calls.
+
+- Use the pencil to edit a rule and the bin to delete it.
+
+## What each event posts
+
+Event | What is posted
+
+Missed calls | An incoming call that nobody answered. A call one user missed but another answered isn't a missed call.
+
+Voicemails | A caller left a voicemail. The message includes the transcript when the number has transcription on. One unanswered call is one message, never a missed call and a voicemail both.
+
+Texts | A new incoming text on the number.
+
+Call summaries | The AI summary of a finished incoming call or a call dialed by hand. Campaign calls aren't posted.
+
+AI agent calls | A call your AI agent answered, with how it ended and its summary.
+
+## What a message holds and when it arrives
+
+Each message starts with what happened: Missed call, Voicemail, New text, Call summary or AI agent call. Then:
+
+- Who: the contact's name when the number is saved as a contact, and the number. A caller who hid their number appears as Private caller.
+
+- Line: which of your numbers it came in on, with the number's label.
+
+- For a call: when, how long, who answered or who was rung, and whether the caller left a voicemail.
+
+- Then the voicemail transcript, the text, the call summary or the AI agent's summary. A very long one is cut short: open it in CallForges to read it all.
+
+- An AI agent call gives the agent's name and how the call ended: Resolved, Handed off, Took a message, Did not finish or Caller hung up.
+
+- An Open in CallForges button opens the call, or the text conversation.
+
+When it arrives: a missed call about a minute after the call ends; a voicemail once its transcript is ready, at most 10 minutes after the call; a text as it comes in; a summary when it is ready. A message that couldn't be posted within 24 hours is never posted late.
+
+## When messages stop arriving
+
+Open Integrations → Slack. A rule that can't post shows why, in red under the rule:
+
+A problem shows under its rule, with what to do.
+
+The rule says | What to do
+
+This channel no longer exists in Slack, or This channel is archived in Slack | Edit the rule and pick another channel.
+
+CallForges is not in this private channel | Type `/invite @CallForges` in that channel, then open the rule and click Send test message.
+
+This channel is read only in Slack, takes replies in threads only, or only Slack admins can post in it | Edit the rule and pick another channel.
+
+Your Slack settings do not let CallForges post in this channel, or your Slack admins have turned off posting for now | Ask a Slack admin, or edit the rule and pick another channel.
+
+Slack is no longer connected | Someone removed CallForges from your Slack workspace. Click Reconnect. Your rules are kept.
+
+A channel problem stays on the rule until you pick another channel, a test message gets through, or you switch the rule off and on again. Saving other changes to the rule doesn't clear it.
+
+- A rule that is switched off, or that covers no numbers, posts nothing.
+
+- If the rule window says Slack sent only part of your channels, Slack was busy or your Slack has a very large number of channels. Close the window and open it again a minute later.
+
+- If your Slack workspace is over its Slack plan's message limit, Slack stops taking messages. CallForges waits an hour and tries again, and a message still not posted 24 hours after the call or text is dropped.
+
+## Reconnect or disconnect
+
+If CallForges was removed from your Slack workspace, the Slack page shows Needs reconnect. Click Reconnect and allow CallForges again: your rules are kept. Until you reconnect, you can't add or edit a rule, but you can still switch a rule off or delete it.
+
+To stop everything, click Disconnect on the Slack page. That removes the connection and its rules: connecting again starts with no rules. Messages already posted stay in Slack.
+
+## What CallForges can access
+
+When you connect, CallForges asks Slack for only this access:
+
+Permission | Why
+
+Post messages | Post to the channels your rules name, including a public channel CallForges hasn't joined.
+
+See channels | List your public channels, and the private channels CallForges was invited to, for the rule's channel list.
+
+CallForges never reads the messages in your channels. Your Slack access is stored encrypted and used only for the features above. See our Privacy Policy.
 
 ---
 

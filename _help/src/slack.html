@@ -1,0 +1,116 @@
+<main id="main">
+<article class="wrap legal">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Slack Integration</li></ol></nav>
+<span class="eyebrow">Integrations</span>
+<h1>Slack Integration</h1>
+<p class="legal-meta">Last updated: 12 December 2026</p>
+<p>The Slack integration posts what happens on your phone numbers into the Slack channels you choose: missed calls, voicemails with their transcript, texts, call summaries and AI agent calls. Your team hears about them without opening CallForges.</p>
+
+<nav class="toc" aria-label="On this page">
+  <a href="#before">1. Before you start</a><a href="#connect">2. Connect Slack</a><a href="#rules">3. Add a rule</a><a href="#events">4. What each event posts</a><a href="#messages">5. What a message holds and when it arrives</a><a href="#problems">6. When messages stop arriving</a><a href="#disconnect">7. Reconnect or disconnect</a><a href="#access">8. What CallForges can access</a><a href="#help">9. Help</a>
+</nav>
+
+<h2 id="before">1. Before you start</h2>
+<ul>
+  <li>Slack is set up once for the whole workspace, not per user. You need a CallForges <strong>owner</strong> or <strong>admin</strong> role to connect Slack or change its rules. A role that may see integrations but not manage them can open the Slack page and see its rules, but can't change anything.</li>
+  <li>Slack is included in every plan and in the free trial, at no extra cost.</li>
+  <li>One CallForges workspace connects to one Slack workspace.</li>
+  <li>Slack only receives posts. You can't reply to a text or call back from inside Slack: each message has an <strong>Open in CallForges</strong> button for that.</li>
+</ul>
+
+<h2 id="connect">2. Connect Slack</h2>
+<ol>
+  <li>In CallForges, open <a href="https://app.callforges.com/integrations/slack">Integrations</a> and choose <strong>Slack</strong>, under <strong>Team chat</strong>.</li>
+  <li>Click <strong>Connect Slack</strong>.</li>
+  <li>Slack asks you to allow CallForges in your Slack workspace. Click <strong>Allow</strong>.</li>
+  <li>You come back to the Slack page, which shows your Slack workspace as <strong>Connected</strong>.</li>
+</ol>
+<figure data-shot="slack-not-connected.png">Slack before it is connected: the events it can post, and Connect Slack.</figure>
+<p>Nothing is posted until you add a rule.</p>
+<ul>
+  <li>If you come back to "The link expired, was already used or was opened in another browser", click <strong>Connect Slack</strong> again, in the same browser you use for CallForges.</li>
+  <li>If you clicked <strong>Cancel</strong> in Slack, nothing was connected. Connect again when you are ready.</li>
+</ul>
+
+<h2 id="rules">3. Add a rule</h2>
+<p>A rule says which Slack channel gets which events from which of your phone numbers. On the Slack page, click <strong>Add rule</strong>:</p>
+<ol>
+  <li>Under <strong>Channel</strong>, pick the Slack channel. You can search it by name.</li>
+  <li>Under <strong>Numbers</strong>, choose <strong>All numbers</strong> (every number of the workspace, and any number added later) or <strong>Chosen numbers</strong>.</li>
+  <li>Under <strong>Events</strong>, tick what to post: <strong>Missed calls</strong>, <strong>Voicemails</strong>, <strong>Texts</strong>, <strong>Call summaries</strong> or <strong>AI agent calls</strong>.</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+<figure data-shot="slack-rule-dialog.png">Add rule: pick the channel, the numbers and the events, then click Save.</figure>
+<p>A public channel works as soon as you pick it. A private channel appears in the list only after you invite CallForges to it: in that channel in Slack, type <code>/invite @CallForges</code>, then open the rule again.</p>
+<p>Once a rule is saved, open it with the pencil and click <strong>Send test message</strong> to post a sample to its channel and check it arrives. If it isn't sent, the reason appears in the rule's window.</p>
+<figure data-shot="slack-rules.png">The rules on the Slack page: add another rule, or switch one off without deleting it.</figure>
+<ul>
+  <li>You can add up to 20 rules, so different numbers and events can go to different channels: missed sales calls to one channel and support voicemails to another, for example.</li>
+  <li>Each rule has a switch to turn it off without deleting it. Switching a rule off drops what was still waiting to post. Switching it back on posts from that moment.</li>
+  <li>A rule only posts what happens after you create it, switch it back on, or add events or numbers to it. It never posts older calls.</li>
+  <li>Use the pencil to edit a rule and the bin to delete it.</li>
+</ul>
+
+<h2 id="events">4. What each event posts</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Event</th><th>What is posted</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Missed calls</strong></td><td>An incoming call that nobody answered. A call one user missed but another answered isn't a missed call.</td></tr>
+    <tr><td><strong>Voicemails</strong></td><td>A caller left a voicemail. The message includes the transcript when the number has transcription on. One unanswered call is one message, never a missed call and a voicemail both.</td></tr>
+    <tr><td><strong>Texts</strong></td><td>A new incoming text on the number.</td></tr>
+    <tr><td><strong>Call summaries</strong></td><td>The AI summary of a finished incoming call or a call dialed by hand. Campaign calls aren't posted.</td></tr>
+    <tr><td><strong>AI agent calls</strong></td><td>A call your AI agent answered, with how it ended and its summary.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="messages">5. What a message holds and when it arrives</h2>
+<p>Each message starts with what happened: <strong>Missed call</strong>, <strong>Voicemail</strong>, <strong>New text</strong>, <strong>Call summary</strong> or <strong>AI agent call</strong>. Then:</p>
+<ul>
+  <li><strong>Who</strong>: the contact's name when the number is saved as a contact, and the number. A caller who hid their number appears as Private caller.</li>
+  <li><strong>Line</strong>: which of your numbers it came in on, with the number's label.</li>
+  <li>For a call: when, how long, who answered or who was rung, and whether the caller left a voicemail.</li>
+  <li>Then the voicemail transcript, the text, the call summary or the AI agent's summary. A very long one is cut short: open it in CallForges to read it all.</li>
+  <li>An AI agent call gives the agent's name and how the call ended: Resolved, Handed off, Took a message, Did not finish or Caller hung up.</li>
+  <li>An <strong>Open in CallForges</strong> button opens the call, or the text conversation.</li>
+</ul>
+<p>When it arrives: a missed call about a minute after the call ends; a voicemail once its transcript is ready, at most 10 minutes after the call; a text as it comes in; a summary when it is ready. A message that couldn't be posted within 24 hours is never posted late.</p>
+
+<h2 id="problems">6. When messages stop arriving</h2>
+<p>Open <strong>Integrations → Slack</strong>. A rule that can't post shows why, in red under the rule:</p>
+<figure data-shot="slack-problems.png">A problem shows under its rule, with what to do.</figure>
+<div class="tbl"><table>
+  <thead><tr><th>The rule says</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>This channel no longer exists in Slack, or This channel is archived in Slack</td><td>Edit the rule and pick another channel.</td></tr>
+    <tr><td>CallForges is not in this private channel</td><td>Type <code>/invite @CallForges</code> in that channel, then open the rule and click <strong>Send test message</strong>.</td></tr>
+    <tr><td>This channel is read only in Slack, takes replies in threads only, or only Slack admins can post in it</td><td>Edit the rule and pick another channel.</td></tr>
+    <tr><td>Your Slack settings do not let CallForges post in this channel, or your Slack admins have turned off posting for now</td><td>Ask a Slack admin, or edit the rule and pick another channel.</td></tr>
+    <tr><td>Slack is no longer connected</td><td>Someone removed CallForges from your Slack workspace. Click <strong>Reconnect</strong>. Your rules are kept.</td></tr>
+  </tbody>
+</table></div>
+<p>A channel problem stays on the rule until you pick another channel, a test message gets through, or you switch the rule off and on again. Saving other changes to the rule doesn't clear it.</p>
+<ul>
+  <li>A rule that is switched off, or that covers no numbers, posts nothing.</li>
+  <li>If the rule window says Slack sent only part of your channels, Slack was busy or your Slack has a very large number of channels. Close the window and open it again a minute later.</li>
+  <li>If your Slack workspace is over its Slack plan's message limit, Slack stops taking messages. CallForges waits an hour and tries again, and a message still not posted 24 hours after the call or text is dropped.</li>
+</ul>
+
+<h2 id="disconnect">7. Reconnect or disconnect</h2>
+<p>If CallForges was removed from your Slack workspace, the Slack page shows <strong>Needs reconnect</strong>. Click <strong>Reconnect</strong> and allow CallForges again: your rules are kept. Until you reconnect, you can't add or edit a rule, but you can still switch a rule off or delete it.</p>
+<p>To stop everything, click <strong>Disconnect</strong> on the Slack page. That removes the connection and its rules: connecting again starts with no rules. Messages already posted stay in Slack.</p>
+
+<h2 id="access">8. What CallForges can access</h2>
+<p>When you connect, CallForges asks Slack for only this access:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Post messages</td><td>Post to the channels your rules name, including a public channel CallForges hasn't joined.</td></tr>
+    <tr><td>See channels</td><td>List your public channels, and the private channels CallForges was invited to, for the rule's channel list.</td></tr>
+  </tbody>
+</table></div>
+<p>CallForges never reads the messages in your channels. Your Slack access is stored encrypted and used only for the features above. See our <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2 id="help">9. Help</h2>
+<p>Questions or problems with the Slack integration: <a href="mailto:hello@callforges.com">hello@callforges.com</a></p>
+</article>
+</main>
