@@ -510,9 +510,51 @@ const MORE = [
   } },
 ]
 
+// A business that fits each industry: its name, area, description, opening hours and who takes urgent calls.
+const BIZ = {
+  roofing: { name: 'Brightline Roofing' },
+  real_estate: { name: 'Oakridge Realty' },
+  plumbing: { name: 'Brightline Plumbing', area: 'Austin and Travis County', about: 'Leaks, drains, water heaters and new installs for homes and small businesses.', hours: 'six_days' },
+  auto_repair: { name: 'Foster Auto Repair', area: 'Columbus and Franklin County', about: 'Servicing, brakes, diagnostics and repairs on most makes, with a free courtesy check.', hours: 'six_days', urgent: 'Michael Bennett' },
+  law_firm: { name: 'Morgan & Hayes Law', area: 'Denver and the Front Range', about: 'A general practice firm for family, estate, real estate and small business matters.', hours: 'weekdays', urgent: 'Sarah Mitchell' },
+  property_management: { name: 'Oakridge Realty', area: 'Phoenix and Scottsdale', about: 'Home sales, rentals and property management for owners and tenants.', hours: 'weekdays', urgent: 'James Walker' },
+  insurance_agency: { name: 'Pinecrest Insurance', area: 'Raleigh and the Triangle', about: 'An independent agency for home, auto, life and business insurance.', hours: 'weekdays', urgent: 'Emily Carter' },
+}
+
+// From Your work through Your business, Opening hours and Urgent calls, with the industry's own business.
+async function fillBusiness(a, page, key) {
+  const biz = BIZ[key]
+  await cont(a)
+  await waitText(a, page, 'What callers ask you about')
+  await fill(a, page, '#ai-agent-setup-businessName', biz.name)
+  await fill(a, page, '#ai-agent-setup-area', biz.area)
+  await fill(a, page, '#ai-agent-setup-description', biz.about)
+  await page.evaluate(() => document.activeElement?.blur())
+  await cont(a)
+  await a.click({ css: `#setup-hours-${biz.hours}` }, 700)
+  await cont(a)
+  await waitText(a, page, 'What counts as urgent')
+  if (!biz.urgent) return
+  await a.click({ t: 'Pick a user, a team or a number', has: true, sel: '[role=dialog] button,[role=dialog] [role=combobox]' }, 900)
+  await a.click({ t: biz.urgent, has: true, sel: '[role=option],[cmdk-item],button' }, 900)
+  if (await page.evaluate(() => !!document.querySelector('[role=listbox],[cmdk-root]'))) await page.mouse.click(700, 140)
+  await a.sleep(400)
+}
+
+// The greeting names the workspace, so each industry's workspace takes its business's name first (Settings → Company).
+async function nameWorkspace(a, page, name) {
+  await a.load('/settings?section=company', 2500)
+  await fill(a, page, '#workspace-name', name)
+  await a.click({ t: 'Save changes', sel: 'button' }, 1200)
+  await waitText(a, page, 'Company details saved')
+  await a.key('Escape')
+  await a.sleep(500)
+}
+
 // One industry through the guided setup: its own "Your work" step, then the Review's urgent calls and questions.
 function industry(key, slug, workShot, reviewShot) {
   const shots = [{ name: `${slug}-${workShot ? 'work' : 'open'}`, async run(a, page) {
+    await nameWorkspace(a, page, BIZ[key].name)
     await a.nav(`/ai-agents?setup=1&industry=${key}`, 1500)
     await waitText(a, page, 'What does your business do')
     await cont(a)
@@ -523,10 +565,8 @@ function industry(key, slug, workShot, reviewShot) {
     await snapShot(a, page, a.out(`${slug}-work`), { ...MODAL, parts: [TOP], marks: [] })
   } }]
   if (reviewShot) shots.push({ name: `${slug}-${reviewShot}`, async run(a, page) {
-    for (let i = 0; i < 4 && !(await page.evaluate(() => /Check each part/.test(document.body.innerText))); i++) {
-      if (reviewShot === 'urgent' && (await page.evaluate(() => /What counts as urgent/.test(document.body.innerText)))) break
-      await cont(a)
-    }
+    await fillBusiness(a, page, key)
+    if (reviewShot === 'review') { await cont(a); await waitText(a, page, 'Check each part') }
     await a.sleep(1300); await waitText(a, page, 'Draft saved').catch(() => {})
     await topDialog(page)
     await unclip(page)
@@ -534,7 +574,7 @@ function industry(key, slug, workShot, reviewShot) {
       await page.evaluate(() => [...document.querySelectorAll('[data-h3=top] button')].find((b) => b.innerText.trim() === 'Show').setAttribute('data-h3', 'qtoggle'))
       await a.click(T('qtoggle'), 800)
       await unclip(page)
-      await tagFn(page, 'urg', ['Urgent calls', 'Change'], ['Industry', 'Questions'], '[data-h3=top]')
+      await tagFn(page, 'urg', ['Urgent calls', 'kinds', 'Change'], ['Industry', 'Opening hours', 'Questions'], '[data-h3=top]')
       await tagFn(page, 'qs', ['Questions', 'You can change them in the editor'], ['Urgent calls', 'Voice and greeting'], '[data-h3=top]')
       await snapShot(a, page, a.out(`${slug}-review`), { ...MODAL, parts: [TOP], marks: [M(1, T('urg')), M(2, T('qs'))] })
     } else {
