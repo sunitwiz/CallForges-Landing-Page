@@ -84,11 +84,11 @@
   <li>Paste your address under <strong>Freshsales address</strong> and your key under <strong>API key</strong>.</li>
   <li>Click <strong>Connect with key</strong>. You come back to the <strong>Connection</strong> tab, which shows the Freshsales account, who connected it and when.</li>
 </ol>
-<figure><img src="/help/img/freshsales-not-connected.png" alt="Freshsales before it is connected: click Connect." width="1600" height="728" loading="lazy" decoding="async"><figcaption>Freshsales before it is connected: click Connect.</figcaption></figure>
-<figure><img src="/help/img/freshsales-key.png" alt="Paste your Freshsales address and API key, then click Connect with key." width="1068" height="724" loading="lazy" decoding="async"><figcaption>Paste your Freshsales address and API key, then click Connect with key.</figcaption></figure>
+<figure><a href="/help/img/freshsales-not-connected.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-not-connected.png" alt="Freshsales before it is connected: click Connect." width="1600" height="728" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Freshsales before it is connected: click Connect.</figcaption></figure>
+<figure><a href="/help/img/freshsales-key.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-key.png" alt="Paste your Freshsales address and API key, then click Connect with key." width="1068" height="724" style="max-width:534px" loading="lazy" decoding="async"></a><figcaption>Paste your Freshsales address and API key, then click Connect with key.</figcaption></figure>
 <p>CallForges checks the key by reading your Freshsales users. If the address isn't a Freshsales address, CallForges says so and never sends the key. If Freshsales refuses the key, check that you copied all of it. The key is stored encrypted and never shown again.</p>
 <p>If Freshsales later stops accepting the key, for example because it was reset or its user was removed, the Connection tab shows <strong>Reconnect</strong>. Calls made in the meantime wait and are sent once you connect again.</p>
-<figure><img src="/help/img/freshsales-connection.png" alt="The Connection tab after connecting Freshsales." width="1600" height="989" loading="lazy" decoding="async"><figcaption>The Connection tab after connecting Freshsales.</figcaption></figure>
+<figure><a href="/help/img/freshsales-connection.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-connection.png" alt="The Connection tab after connecting Freshsales." width="1600" height="989" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>The Connection tab after connecting Freshsales.</figcaption></figure>
 <h2 id="map-users">Map users</h2>
 <p>Calls are logged only for CallForges users who are matched to a Freshsales user. The list shows the active users of your Freshsales account. Open the <strong>Map users</strong> tab:</p>
 <ol>
@@ -98,7 +98,7 @@
 </ol>
 <p>Calls by an unmapped user are skipped, and each skip shows up in Activity with the reason. Use <strong>Show unmapped only</strong> to find the users who still need a match. After you map them, you can send their skipped calls from Activity.</p>
 <p>The mapping decides whose calls are logged. Freshsales has no author field for a note, so every note is written as the user whose API key connected Freshsales.</p>
-<figure><img src="/help/img/freshsales-map-users.png" alt="Map users: match each CallForges user to their Freshsales user." width="1520" height="1442" loading="lazy" decoding="async"><figcaption>Map users: match each CallForges user to their Freshsales user.</figcaption></figure>
+<figure><a href="/help/img/freshsales-map-users.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-map-users.png" alt="Map users: match each CallForges user to their Freshsales user." width="1520" height="1442" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Map users: match each CallForges user to their Freshsales user.</figcaption></figure>
 <h2 id="logging">Call logging settings</h2>
 <p>Open the <strong>Settings</strong> tab, change what you need and click <strong>Save changes</strong>.</p>
 <h3>Workflow: what each call becomes</h3>
@@ -122,7 +122,7 @@
 <p>Leave <strong>Log calls on all numbers</strong> on to log calls on every number your workspace owns, including numbers bought later. Turn it off to pick the numbers to log. Calls on numbers that aren't picked are skipped.</p>
 <h3>When calls are logged</h3>
 <p>A call is written to Freshsales within a few minutes of ending, so the disposition and notes the user adds after the call are included. If the call is changed later, for example a new disposition, notes or the AI summary, CallForges replaces its note, so the contact keeps one note per call.</p>
-<figure><img src="/help/img/freshsales-settings-workflow.png" alt="Settings → Workflow: choose what each kind of call becomes in Freshsales." width="1600" height="693" loading="lazy" decoding="async"><figcaption>Settings → Workflow: choose what each kind of call becomes in Freshsales.</figcaption></figure>
+<figure><a href="/help/img/freshsales-settings-workflow.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-settings-workflow.png" alt="Settings → Workflow: choose what each kind of call becomes in Freshsales." width="1600" height="693" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Settings → Workflow: choose what each kind of call becomes in Freshsales.</figcaption></figure>
 <h2 id="caller-name">The caller's name when a call rings</h2>
 <p>When someone who isn't in your CallForges Contacts calls one of your numbers, CallForges looks the number up in Freshsales while the call rings, and the name appears on the ring card a moment later.</p>
 <p>The ring never waits for the answer. If Freshsales is slow or busy, or several contacts share the number, the card shows the number alone. A contact saved in CallForges always comes first.</p>
@@ -135,7 +135,7 @@
 </ul>
 <p>Freshsales needs an e-mail address for every new contact, even when the Email field isn't marked required in your Freshsales settings. A caller CallForges knows only by number can't be added, so that call shows as failed in Activity. Add the number to a contact in Freshsales, then press <strong>Retry</strong> on the call in Activity.</p>
 <p>Freshsales allows only one contact per e-mail address. If the contact CallForges would create has an e-mail address another Freshsales contact already holds, the call is logged on that contact instead.</p>
-<figure><img src="/help/img/freshsales-settings-general.png" alt="Settings → General: unknown numbers, Contacts and what each entry includes." width="1600" height="1105" loading="lazy" decoding="async"><figcaption>Settings → General: unknown numbers, Contacts and what each entry includes.</figcaption></figure>
+<figure><a href="/help/img/freshsales-settings-general.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-settings-general.png" alt="Settings → General: unknown numbers, Contacts and what each entry includes." width="1600" height="1105" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Settings → General: unknown numbers, Contacts and what each entry includes.</figcaption></figure>
 <h2 id="contacts">Import contacts</h2>
 <p>The <strong>Contacts</strong> tab lists the contacts in your Freshsales account who have a phone number, read live from Freshsales. Each row shows the contact's company, whether they are already in CallForges, and a link to open them in Freshsales.</p>
 <ol>
@@ -144,7 +144,7 @@
   <li>Click <strong>Import selected</strong> or <strong>Import all</strong>, and choose an existing CallForges list or name a new one.</li>
 </ol>
 <p>Imported contacts become CallForges contacts linked to their Freshsales records, ready to call from a campaign or the dialer. Click <strong>Sync now</strong> to bring in later changes. CallForges reads Freshsales only when you open the tab, import or sync.</p>
-<figure><img src="/help/img/freshsales-contacts.png" alt="The Contacts tab: your Freshsales contacts with a phone number, ready to import." width="1480" height="1297" loading="lazy" decoding="async"><figcaption>The Contacts tab: your Freshsales contacts with a phone number, ready to import.</figcaption></figure>
+<figure><a href="/help/img/freshsales-contacts.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-contacts.png" alt="The Contacts tab: your Freshsales contacts with a phone number, ready to import." width="1480" height="1297" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>The Contacts tab: your Freshsales contacts with a phone number, ready to import.</figcaption></figure>
 <h2 id="past-calls">Log past calls</h2>
 <p>Connecting logs the calls that happen from then on. To send calls your workspace made before you connected, use <strong>Settings → Log past calls</strong>:</p>
 <ol>
@@ -153,11 +153,11 @@
   <li>Confirm. A progress bar shows the calls being sent.</li>
 </ol>
 <p>Only finished calls are sent, and a call already in Freshsales is never written again. Past calls are sent in the background and never delay the logging of new calls. To stop a run, open Activity, go to the <strong>Queued</strong> tab and click <strong>Stop queued</strong>.</p>
-<figure><img src="/help/img/freshsales-log-past-calls.png" alt="Log past calls: pick how far back, then confirm." width="1600" height="404" loading="lazy" decoding="async"><figcaption>Log past calls: pick how far back, then confirm.</figcaption></figure>
+<figure><a href="/help/img/freshsales-log-past-calls.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-log-past-calls.png" alt="Log past calls: pick how far back, then confirm." width="1600" height="404" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Log past calls: pick how far back, then confirm.</figcaption></figure>
 <h2 id="activity">Activity</h2>
 <p>The <strong>Activity</strong> tab lists every call and what happened to it in Freshsales: logged, queued, failed or skipped, with the reason. You can retry one call, or use <strong>Retry all</strong> for every failed or skipped call that matches your filters. <strong>Never logged</strong> lists calls that were never sent to Freshsales.</p>
 <p>Freshsales allows each account a limited number of requests an hour. After a burst of calls, some may appear in Freshsales a little late, and a caller's name may reach the ring card late too. If the limit is reached or Freshsales can't be reached, CallForges waits and sends the waiting calls once Freshsales accepts requests again. Nothing is lost.</p>
-<figure><img src="/help/img/freshsales-activity.png" alt="Activity: what happened to each call in Freshsales." width="1600" height="1262" loading="lazy" decoding="async"><figcaption>Activity: what happened to each call in Freshsales.</figcaption></figure>
+<figure><a href="/help/img/freshsales-activity.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-activity.png" alt="Activity: what happened to each call in Freshsales." width="1600" height="1262" style="max-width:680px" loading="lazy" decoding="async"></a><figcaption>Activity: what happened to each call in Freshsales.</figcaption></figure>
 <h2 id="disconnect">Disconnect</h2>
 <ol>
   <li>Open <strong>Integrations → Freshsales</strong>.</li>
@@ -165,7 +165,7 @@
 </ol>
 <p>Calls stop being logged to Freshsales and the user mapping is cleared. Notes already written stay in Freshsales, and your logging settings are kept in case you reconnect.</p>
 <p>Freshsales has no way for CallForges to cancel an API key, so the key stays valid until you reset it in Freshsales. After you disconnect, CallForges shows <strong>Disconnected here, but Freshsales did not confirm it</strong> as a reminder. To cut off the key itself, reset it in Freshsales under <strong>Profile settings → API settings</strong>.</p>
-<figure><img src="/help/img/freshsales-disconnect.png" alt="The Disconnect confirmation." width="816" height="462" loading="lazy" decoding="async"><figcaption>The Disconnect confirmation.</figcaption></figure>
+<figure><a href="/help/img/freshsales-disconnect.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/freshsales-disconnect.png" alt="The Disconnect confirmation." width="816" height="462" style="max-width:408px" loading="lazy" decoding="async"></a><figcaption>The Disconnect confirmation.</figcaption></figure>
 <h2 id="access">What CallForges can access</h2>
 <p>An API key carries the same access as the Freshsales user it belongs to. CallForges uses it only to:</p>
 <ul>

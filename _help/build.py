@@ -181,7 +181,7 @@ def png_size(path):
 
 def figure(name, text):
     w, h = png_size(os.path.join(SHOTS, name))
-    return f'<figure><img src="/help/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption>{html.escape(text)}</figcaption></figure>'
+    return f'<figure><a href="/help/img/{name}" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/{name}" alt="{html.escape(text)}" width="{w}" height="{h}" style="max-width:{min(int(w) // 2, 680)}px" loading="lazy" decoding="async"></a><figcaption>{html.escape(text)}</figcaption></figure>'
 
 
 def shot_figures(sec, slug):
