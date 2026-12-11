@@ -1,0 +1,50 @@
+<!--
+collection: ai-agents
+title: Personalize what the AI agent says with variables
+desc: Use variables such as {{agent_name}} or your own {{caller_name}} in the first message, the role and the instructions. Where each one's value comes from, the fallback, and how to test them.
+order: 14
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">A variable is a word in double braces, like <code>{{caller_name}}</code>, that the agent replaces with a value on each call. Two are built in: <code>{{agent_name}}</code> and <code>{{workspace_name}}</code>. You can add up to 20 of your own, filled from the caller's contact when their number matches one, with a fallback said when it doesn't.</p>
+
+<h2 id="add">Add your own variable</h2>
+<ol>
+  <li>Open the agent on <strong>Behaviour</strong> and click <strong>Manage variables</strong>.</li>
+  <li>Under <strong>Your variables</strong>, click <strong>Add variable</strong>.</li>
+  <li>Type a name: up to 40 lowercase letters, numbers or underscores, starting with a letter, like <code>caller_name</code>.</li>
+  <li>Under <strong>Comes from</strong>, pick where the value comes from: the contact's <strong>First name</strong>, <strong>Last name</strong>, <strong>Full name</strong> or <strong>Company</strong>, a <strong>Custom field</strong> on the contact, or <strong>Fallback only</strong>.</li>
+  <li>Type a <strong>Fallback</strong>: what the agent says when the call has no value, like "there".</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+<p>A value from the contact is said to anyone who calls from that contact's number, so don't use a field you wouldn't read out to them.</p>
+<figure data-shot="personalize-an-ai-agent-with-variables-manage.png">Manage variables: the name (1), where its value comes from (2), the fallback (3), then Save (4).</figure>
+
+<h2 id="insert">Put a variable in a text</h2>
+<ol>
+  <li>Click in the first message, the role and personality, or the call flow instructions.</li>
+  <li>Click <strong>Personalize</strong> beside the box and pick the variable. You can also type it in braces.</li>
+</ol>
+<p>For example, the first message "Hi {{caller_name}}, how can I help you today?" greets a known caller by name and says "Hi there" to everyone else.</p>
+<figure data-shot="personalize-an-ai-agent-with-variables-menu.png">Personalize (1) lists the built-in variables and yours (2).</figure>
+
+<h2 id="built-in">The built-in variables</h2>
+<table>
+  <thead><tr><th>Variable</th><th>What it says</th></tr></thead>
+  <tbody>
+    <tr><td><code>{{agent_name}}</code></td><td>The agent's name on calls, the name in the editor's title</td></tr>
+    <tr><td><code>{{workspace_name}}</code></td><td>Your workspace's name</td></tr>
+  </tbody>
+</table>
+<p>These names are taken: your own variables need other names.</p>
+
+<h2 id="rules">Rules and errors</h2>
+<ul>
+  <li>Each variable counts as 2 more characters toward a box's limit.</li>
+  <li>A stray brace is flagged with "Fix the variable near ..." until you fix it.</li>
+  <li>"Two variables have this name. Give each its own." means two rows share a name.</li>
+  <li>With <strong>Custom field</strong>, type the field's name as it appears on the contact, such as "Plan tier".</li>
+</ul>
+
+<h2 id="test">Test with values</h2>
+<p>A <a href="/help/articles/test-your-ai-agent">test call</a> shows a <strong>Test values</strong> box for each variable. Type a value to hear it, or leave it blank to hear the fallback.</p>

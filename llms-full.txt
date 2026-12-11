@@ -1126,7 +1126,7 @@ The CallForges AI receptionist is an AI answering service built into your busine
 
 About $0.10 a minute on Starter · 30 minutes per user on Business · 60 on Scale 14-day free trial with 10 AI minutes, no card to start
 
-Updated 10 December 2026
+Updated 11 December 2026
 
 Your AI agents, with the workflows and numbers each one answers.
 
@@ -1174,7 +1174,7 @@ Your texts, files, Q&A pairs and website, and nothing else.
 
 ### It hands off with the reason
 
-Your screen shows why they're calling: “AI agent Ava: Asks for a person. Wants a quote for 40 seats”.
+Your screen shows why they're calling: “AI agent Harper: Asks for a person. Wants a quote for 40 seats”.
 
 ### It takes a message
 
@@ -1194,7 +1194,7 @@ After a call: what happened and the fields the agent filled in.
 
 ### Pick a template
 
-One of nine industries, or Receptionist, Lead intake, After hours or start from scratch. Guided setup asks a few questions and writes the agent for you.
+One of nine industries, or Receptionist, Lead intake, After hours or start from scratch. Set up an AI receptionist asks a few questions and writes the agent for you, or start from a template.
 
 ### Describe your business
 
@@ -1210,7 +1210,7 @@ Call the draft with Test and read the live transcript as you talk.
 
 ### Publish on your number
 
-Choose Always, After hours or When nobody answers, and publish.
+Publish it, then choose Always, After hours or When nobody answers on your number.
 
 Step 1. Pick your industry, and the guided setup writes the agent.
 
@@ -1220,7 +1220,7 @@ Step 3. Add texts, links, files and Q&A pairs with Add source.
 
 Step 4. Call the draft with Test and read the live transcript.
 
-Step 5. Choose when it answers, then publish.
+Step 5. Choose when it answers on your number.
 
 Step by step, with screenshots: the AI voice agents help collection.
 
@@ -1308,7 +1308,7 @@ Yes. Pick one of three on the agent's Use on a number card. Always: the agent ta
 
 ### What happens when a caller asks for a person?
 
-The agent passes the call to the user, team, number's owner or outside number you chose, and the incoming call card shows why they're calling, for example "AI agent Ava: Asks for a person. Wants a quote for 40 seats". It rings for the time you set, 5 to 60 seconds, then goes to voicemail or ends the call, as you chose.
+The agent passes the call to the user, team, number's owner or outside number you chose, and the incoming call card shows why they're calling, for example "AI agent Harper: Asks for a person. Wants a quote for 40 seats". It rings for the time you set, 5 to 60 seconds, then goes to voicemail or ends the call, as you chose.
 
 ### What if it doesn't know the answer?
 
@@ -1332,7 +1332,7 @@ Yes. Test, beside Publish, starts a call in your browser with a live transcript,
 
 ### Can it keep card numbers out of recordings?
 
-Yes, on Business and Scale. Personal data removal takes personal data such as card numbers out of transcripts and recordings, for $0.012 a minute. The removed parts are bleeped in the recording.
+Yes, on Business and Scale. Personal data removal takes personal data such as card numbers out of transcripts and recordings, for a small added price a minute. The removed parts are bleeped in the recording.
 
 ### Can Claude or ChatGPT read my AI agent's calls?
 
@@ -6111,15 +6111,17 @@ After the included minutes, AI calls cost about $0.10 a minute, more with the Mo
 
 ## Live in five steps
 
-- Create the agent from a template, a few answers or a sentence.
+- Create the agent: from a few answers, from a template or from your own words.
 
-- Write its greeting and instructions.
+- Check its greeting and instructions.
 
 - Add your help docs if the instructions aren't enough.
 
-- Test it from your browser.
+- Test it from your browser, then review and publish it.
 
-- Publish it and put it on a number.
+- Put it on a number.
+
+Once it's taking calls, improve it from what callers said. Something not working? See Troubleshoot an AI agent.
 
 ## Who can change AI agents
 
@@ -6391,6 +6393,270 @@ Next: rewrite the texts from your own description with Build with AI. More about
 
 ---
 
+URL: https://callforges.com/help/articles/ai-receptionist-for-home-services
+
+# AI receptionist for plumbing, heating and cooling, electrical and roofing
+
+Pick Plumbing, Heating and cooling, Electrical or Roofing in the guided setup. The agent asks what the job is and where, passes emergencies to a person straight away, tells anyone in danger to call 911 first, and never says what is wrong or what it costs.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set it up
+
+- On AI agents, click Set up an AI receptionist and pick your trade. Click Continue.
+
+- Under Who do you work for?, pick Homes, Businesses or Homes and businesses. Business customers add questions such as the business's name and who to ask for on site.
+
+- Roofing also asks Do you do storm damage and insurance work?. Yes adds storm damage to your services, asks callers about a recent storm and an insurance claim, and adds the rule never to offer to cover their deductible.
+
+- Finish the other steps as in Set up an AI receptionist.
+
+Roofing's Your work step: who you work for, and storm damage and insurance work.
+
+## What each trade handles
+
+Trade | First question | Jobs it lists | Urgent: put through now | Answers after the call
+
+Plumbing | What's going on with your plumbing? | Leaks, clogged drains, water heaters, toilets, faucets, new installs | A burst pipe, a leak they can't stop, sewage coming back up, no water at all | Job type, Job address, Emergency, Existing customer, Best time to call back
+
+Heating and cooling | Is this about your heating or your air conditioning? | Heating repairs, air conditioning repairs, maintenance, new systems | No heat in freezing weather, no cooling in extreme heat with someone elderly, very young or unwell at home, a carbon monoxide alarm going off | Service, System, Job address, No heat or no cooling now, Existing customer
+
+Electrical | What electrical work do you need help with? | Repairs, troubleshooting, rewiring, lighting, electrical panels, new circuits | Power out to the whole home when there's no outage in the area, exposed wires | Job type, Job address, Power out now, Existing customer
+
+Roofing | What's happening with your roof? | Leak repairs, storm damage, inspections, new roofs | Water coming in now, storm damage that left the roof open | Job type, Property address, Leaking now, Insurance claim
+
+Every caller is also asked for their name, the best number to call back and the job address. In the UK and Australia the wording changes, such as "blocked drains", "taps" and "fuse boards", and the emergency number is 999 or triple zero.
+
+## The rules it follows
+
+- Only give facts written in the agent, and never quote a price that isn't written.
+
+- Never promise a time slot; offer a callback to book.
+
+- If anyone may be in danger, such as a gas smell, smoke, sparks or someone hurt, tell them to hang up and call 911 first.
+
+- If they smell gas: leave the building and call 911 or the gas company from outside.
+
+- A power cut: call the power company. A whole home without power when the street has it is urgent for an electrician.
+
+- Never say what is wrong or how to fix it. The team will tell them.
+
+Plumbing's urgent calls: the emergencies the agent puts through, and who takes them.
+
+## What to change after
+
+- On Behaviour, check Call flow instructions: your jobs under "Our services", your area, your hours.
+
+- On Hand-offs, check who the Emergency hand-off rings, for how long, and what happens if nobody answers. Put your on-call person or team here.
+
+- On After the call, keep the questions you'll use and add your own, such as "How they heard of us".
+
+- Put prices, call-out fees and service areas in the instructions, or a knowledge base if they're long.
+
+Most trades put the agent on their number with When nobody answers, so jobs aren't missed while the team is on a roof or under a sink, or After hours for nights and weekends. See Put an AI agent on a number and the AI agent overview.
+
+---
+
+URL: https://callforges.com/help/articles/ai-receptionist-for-auto-repair-shops
+
+# AI receptionist for auto repair shops
+
+Pick Auto repair in the guided setup. The agent asks what's going on with the vehicle, takes the make, the service needed and when they want it done, passes a caller who is broken down now to the shop, and never says what is wrong, what it costs or whether the car is safe to drive.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set it up
+
+- On AI agents, click Set up an AI receptionist, pick Auto repair and click Continue.
+
+- Under What kind of shop are you?, tick what you do: Auto repair, Collision and body repair, Tires or Dealership service. Each adds its own questions and urgent cases.
+
+- Finish the other steps as in Set up an AI receptionist.
+
+What kind of shop are you: tick the work you do.
+
+## What the agent does on a call
+
+- Opens with "What's going on with your vehicle?" after the notice every call starts with.
+
+- Takes the caller's name, number and vehicle, the service they want and when.
+
+- Puts a caller who is broken down now through to the shop with "Let me get someone from the shop for you now."
+
+- Never says what is wrong, what it will cost or how long it takes, and never agrees to work.
+
+- Never says a vehicle is safe to drive. If the caller isn't sure, it tells them not to drive it.
+
+- Gives no opinion on warranties or what an insurer will pay.
+
+After each call you get Qualified and the answers to Vehicle, Service, Safe to drive, When they want it done (Today, This week, Later) and Existing customer.
+
+The setup's Review: who takes urgent calls (1) and the questions answered after each call (2).
+
+## What to change after
+
+- On Behaviour, add your opening hours, the makes you work on and anything you don't do.
+
+- On Hand-offs, make the urgent hand-off ring whoever answers the shop phone.
+
+- Put prices for common jobs, such as an oil change, in the instructions only if you want the agent to say them.
+
+Then test it: call as a driver who is broken down, and as one who wants a quote.
+
+---
+
+URL: https://callforges.com/help/articles/ai-receptionist-for-law-firms
+
+# AI receptionist for law firms
+
+Pick Law firm in the guided setup. The agent takes calls from new clients, asks for the other party's name before the caller tells their story, so you can check for conflicts, asks about deadlines and court dates, and never gives legal advice or says whether they have a case.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set it up
+
+- On AI agents, click Set up an AI receptionist, pick Law firm and click Continue.
+
+- Under What kind of law do you practice?, tick your areas: Family law, Personal injury, Criminal defense, Immigration, Estate planning and probate, Employment law, Bankruptcy, Real estate law, Business law, Workers' compensation or General practice. Each adds its own questions and urgent cases.
+
+- With Employment law, also answer Who do you act for?: employees, employers or both.
+
+- Finish the other steps as in Set up an AI receptionist.
+
+In the UK the template says "solicitor" and asks whether you take legal aid cases; in Australia it says "lawyer".
+
+What kind of law do you practice: tick your practice areas.
+
+## What the agent does on a call
+
+- Opens with "Can I start with your name, please?" after the notice every call starts with.
+
+- Asks for the names of the other people involved before any details. If the caller starts telling their story first, it stops them politely.
+
+- Asks "Is there a court date or a deadline coming up?" and "Is it OK for the firm to leave a message on this number?".
+
+- Asks the questions for the practice area, one at a time.
+
+- Puts an urgent matter through to the firm with "I'm putting you through to someone from the firm now."
+
+The agent collects the other party's name; it doesn't check it against your clients. You run the conflict check before you call back.
+
+## The rules it follows
+
+- Never gives legal advice or says whether they have a case.
+
+- Never promises the firm will take the case, and says the call doesn't make them a client.
+
+- Never promises the call is confidential.
+
+- Never says who else is a client.
+
+- Says nothing about fees, or calls anyone a specialist or an expert, unless you wrote it in the agent.
+
+## What you get after each call
+
+Qualified, and the answers to Practice area, Other people involved, Deadline or court date soon, Existing client and How they heard of us. On the setup's Review, the other people question is marked "Asked before any details".
+
+The setup's Review: who takes urgent calls (1) and the questions answered after each call (2).
+
+## What to change after
+
+- On Hand-offs, make the urgent hand-off ring the attorney or team on call.
+
+- On Behaviour, add your office hours, the areas you don't take, and your consultation fee only if the agent may say it.
+
+- In Advanced settings, Safety and privacy can remove personal data from transcripts and recordings, on Business and Scale. See Advanced settings.
+
+---
+
+URL: https://callforges.com/help/articles/ai-receptionist-for-real-estate-and-property-management
+
+# AI receptionist for real estate agents and property managers
+
+Pick Real estate agent to answer buyers, sellers and renters and find the ones ready to move, or Property management to take tenant repair requests, pass emergencies to a person and answer people asking about a rental. Neither gives a price opinion or promises a showing or a repair time.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Real estate agent
+
+- In the guided setup, pick Real estate agent and click Continue.
+
+- Under Which kinds of property work do you do?, tick Home sales, Rentals and leasing or Commercial real estate.
+
+The agent opens with "Are you looking to buy, sell, or asking about a property?". A caller ready to move now is put through with "Great, let me put you through to the agent now." After each call you get Looking to (Buy, Sell, Rent, Other), Property address, Timeline, Price range, Pre-approved for a mortgage and Working with another agent. A caller is Qualified when they want to buy or sell in the next six months and aren't working with another agent.
+
+It never gives a price or value opinion, never describes a neighborhood's schools or safety, never promises a showing, never talks commission, and gives no legal, tax or mortgage advice. With rentals it also follows fair housing rules: it never asks about or comments on who the applicant is, never states applicant criteria, never takes bids above the advertised rent, and notes assistance animals without objection.
+
+Real estate agent: tick the kinds of property work you do.
+
+## Property management
+
+- In the guided setup, pick Property management and click Continue.
+
+- Under Which kinds of property do you manage?, tick Property management, HOA and condo management or Commercial property management.
+
+The agent opens with "Are you a tenant with a repair, or asking about a rental?" and asks for the address and unit. An emergency is put through to your team. After each call you get Caller is (Tenant, Looking to rent, Owner, Other), Property address and unit, Repair type, Emergency and OK to enter if no one is home.
+
+It tells anyone in danger to call 911 first, gives the gas and power cut lines, never says what is wrong, never promises when a repair happens or who pays, never tells a tenant to fix it themselves, never gives another tenant's details, and never gives door codes or keys.
+
+Property management on the setup's Review: who takes urgent calls (1) and the questions answered after each call (2).
+
+## What to change after
+
+- On Hand-offs, ring the listing agent or the on-call maintenance team.
+
+- Put listings, rents and policies in a knowledge base: the agent answers only from what it's given.
+
+- Put the agent on your number After hours so night-time repair calls still reach someone. See Put an AI agent on a number.
+
+---
+
+URL: https://callforges.com/help/articles/ai-receptionist-for-insurance-agencies
+
+# AI receptionist for insurance agencies
+
+Pick Insurance agency in the guided setup. The agent takes quote requests, claims and policy questions, passes urgent matters to your team, and never says what a policy covers, whether a claim will be paid, or that cover has started.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Set it up
+
+- On AI agents, click Set up an AI receptionist, pick Insurance agency and click Continue.
+
+- Under What kinds of insurance do you sell?, tick Auto and home, Life insurance, Health and Medicare or Commercial insurance. Each adds its own questions.
+
+- Finish the other steps as in Set up an AI receptionist.
+
+What kinds of insurance do you sell: tick the lines you write.
+
+## What the agent does on a call
+
+- Opens with "Are you calling about a quote, a claim, or your policy?" after the notice every call starts with.
+
+- Takes the details for a quote or a claim, and puts an urgent matter through to your team.
+
+- Never says what a policy covers, whether a claim is paid or that cover has started.
+
+- Gives no quote unless you wrote the price in the agent, and recommends no product.
+
+- Never takes card, bank or government ID numbers.
+
+- Is gentle and hands off to a person when a caller talks about a death, an illness, money trouble or abuse.
+
+After each call you get Reason (New quote, Claim, Policy change, Billing, Other), Insurance type, Existing client and Renewal date.
+
+The setup's Review: who takes urgent calls (1) and the questions answered after each call (2).
+
+## What to change after
+
+- On Hand-offs, ring the producer or claims team who should take urgent calls.
+
+- On Behaviour, add your office hours and the insurers you work with, if the agent may say them.
+
+- To keep personal data out of transcripts and recordings, turn on Remove personal data in Advanced settings (Business and Scale).
+
+---
+
 URL: https://callforges.com/help/articles/build-an-ai-agent-with-ai
 
 # Build an AI agent with AI, and improve its texts
@@ -6489,7 +6755,7 @@ The editor saves your draft as you go. Callers hear nothing new until you click 
 
 ## The greeting
 
-- Open the What it says step. Every call starts with locked words that name your workspace and the agent, and say it's an AI assistant and the call is recorded: "Hi, you've reached Summit Solar. This is Ava, an AI assistant, and this call is recorded."
+- Open the What it says step. Every call starts with locked words that name your workspace and the agent, and say it's an AI assistant and the call is recorded: "Hi, you've reached Summit Solar. This is Harper, an AI assistant, and this call is recorded."
 
 - Write your first message under them, up to 600 characters. It carries on from the locked words, so it doesn't need the names again: "How can I help you today?"
 
@@ -6505,21 +6771,21 @@ What it says: the first message (1), Say first (2) and Improve (3).
 
 - In Call flow instructions, write the steps it follows on a call, under the template's headings What we do and Rules. Anything the agent must find out from the caller goes under Rules.
 
-- Click Personalize to insert a variable, such as the agent's name or your workspace's name.
+- Click Personalize to insert a variable, such as the agent's name or your workspace's name. See Personalize an AI agent with variables.
 
 Short facts, such as your hours, prices and address, can go in the call flow instructions at no extra cost. For long documents and website pages, use a knowledge base.
 
+Behaviour: Agent role and personality (1), Call flow instructions (2) and Improve (3).
+
 ## Rewrite a text with Improve
 
-- Click Improve under the first message, the role and personality, or the call flow instructions.
+Click Improve under the first message, the role and personality, or the call flow instructions, add a short note such as "Make it friendlier", and pick Use this or Keep mine. It's free, keeps your variables and never repeats the opening notice. See Rewrite one box with Improve.
 
-- Under What to change (optional), add a short note, such as "Make it friendlier" or "Offer a free site survey".
+## Next
 
-- Click Improve, read the new text, then click Use this or Keep mine.
+- Tune how it sounds and listens in Advanced settings.
 
-Improve is free and greyed on an empty box. It keeps the variables you use and never repeats the opening notice.
-
-Behaviour: Agent role and personality (1), Call flow instructions (2) and the Improve box (3).
+- When it's ready, review and publish it.
 
 ---
 
@@ -6537,31 +6803,113 @@ Written by CallForges Support · Updated 11 December 2026
 
 - Click Play sample to hear it.
 
-- Click Change voice. Search by name, accent or gender, or use the Gender, Accent and Age filters. Press play on any voice to hear it, then click it to pick it.
+- Click Change voice. Select voice opens with the Recommended voices for the agent's language first. Search by name, accent or gender, or use the Gender, Accent and Age filters. Press play on any voice to hear it, then click it to pick it.
+
+- At the bottom, pick the Voice quality. A tier your plan doesn't have is greyed, with why.
 
 - Click Save. Cancel leaves the agent as it was.
 
-Adjust voice, beside Change voice, sets the Speed, the Volume and, for the voices that have it, Calm or emotional. Reset puts them back.
-
 Behaviour: Play sample (1), Change voice (2) and the language (3).
+
+## Adjust the speed and volume
+
+- On the Voice card, click Adjust voice.
+
+- Move Speed between Slower and Faster, and Volume between Quieter and Louder. Voices that support it also have Calm or emotional.
+
+- Click Done. Reset puts them back.
+
+Run a test call to hear the change before you publish.
+
+Adjust voice (1): Speed and Volume (2), then Done.
 
 ## The Most human voices
 
 The voices that sound most like a person have their own tab in Change voice, with their price a minute beside its name. Every other tab reads Included. They come with Business and Scale and cost more a minute. On the trial and Starter they stay in view, greyed, with the plan that has them.
 
-## Choose the language
+## Choose the languages
 
 - On Behaviour, open the Language list.
 
-- Pick the language the agent speaks and listens in: English (US, UK or Australia), Spanish (Spain or Latin America), French, German or Portuguese (Portugal or Brazil).
+- Tick the languages the agent speaks and listens in: English (US, UK or Australia), Spanish (Spain or Latin America), French, German or Portuguese (Portugal or Brazil). You can tick up to 5.
 
-- To answer callers in more than one, click Add a language (optional), up to 5 in all.
+- The first one you tick is the main language. To change it, untick the others and tick them again in the order you want.
 
-Changing the language picks a voice that fits it. The voices recommended in Change voice are the ones made for the agent's language.
+The voice must speak every language you tick. If it doesn't, the Voice card says so: pick another voice. The voices recommended in Change voice are the ones made for the agent's main language.
 
 ## The name it says
 
-The agent introduces itself with its name, the title at the top of the editor, such as "This is Ava". Click the name to change it.
+The agent introduces itself with its name, the title at the top of the editor, such as "This is Harper". A new agent takes the name of its voice. Click the name to change it.
+
+## The agent's model
+
+Under the voice and language, the agent's model card shows the AI it thinks and replies with on every call. Standard is included on every plan. Pro comes with Scale; on other plans it shows greyed with "Upgrade to Scale to use this."
+
+The agent's model: Standard is included (1). Pro needs Scale (2).
+
+More settings for how the agent listens and speaks, like Words to hear right, are in Advanced settings. Then review and publish the agent.
+
+---
+
+URL: https://callforges.com/help/articles/personalize-an-ai-agent-with-variables
+
+# Personalize what the AI agent says with variables
+
+A variable is a word in double braces, like `{{caller_name}}`, that the agent replaces with a value on each call. Two are built in: `{{agent_name}}` and `{{workspace_name}}`. You can add up to 20 of your own, filled from the caller's contact when their number matches one, with a fallback said when it doesn't.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Add your own variable
+
+- Open the agent on Behaviour and click Manage variables.
+
+- Under Your variables, click Add variable.
+
+- Type a name: up to 40 lowercase letters, numbers or underscores, starting with a letter, like `caller_name`.
+
+- Under Comes from, pick where the value comes from: the contact's First name, Last name, Full name or Company, a Custom field on the contact, or Fallback only.
+
+- Type a Fallback: what the agent says when the call has no value, like "there".
+
+- Click Save.
+
+A value from the contact is said to anyone who calls from that contact's number, so don't use a field you wouldn't read out to them.
+
+Manage variables: the name (1), where its value comes from (2), the fallback (3), then Save (4).
+
+## Put a variable in a text
+
+- Click in the first message, the role and personality, or the call flow instructions.
+
+- Click Personalize beside the box and pick the variable. You can also type it in braces.
+
+For example, the first message "Hi {{caller_name}}, how can I help you today?" greets a known caller by name and says "Hi there" to everyone else.
+
+Personalize (1) lists the built-in variables and yours (2).
+
+## The built-in variables
+
+Variable | What it says
+
+`{{agent_name}}` | The agent's name on calls, the name in the editor's title
+
+`{{workspace_name}}` | Your workspace's name
+
+These names are taken: your own variables need other names.
+
+## Rules and errors
+
+- Each variable counts as 2 more characters toward a box's limit.
+
+- A stray brace is flagged with "Fix the variable near..." until you fix it.
+
+- "Two variables have this name. Give each its own." means two rows share a name.
+
+- With Custom field, type the field's name as it appears on the contact, such as "Plan tier".
+
+## Test with values
+
+A test call shows a Test values box for each variable. Type a value to hear it, or leave it blank to hear the fallback.
 
 ---
 
@@ -6621,6 +6969,8 @@ What it says: Add or remove (1) and New knowledge base (2).
 
 - On the free trial, New knowledge base is greyed with the plan that includes it.
 
+If the agent gives a wrong answer on a call, add or fix the source and publish. See Improve an AI agent after it's live.
+
 ---
 
 URL: https://callforges.com/help/articles/ai-agent-hand-offs
@@ -6657,6 +7007,10 @@ Add hand-off: its Name (1), Transfer to (2), and Ring for with If no one answers
 
 You don't add these anywhere. If the agent can't take the call at all, the call rings the number's owner, then goes to voicemail.
 
+To change a hand-off, open its row menu (⋮) and click Edit, or Delete to remove it.
+
+Hand-offs: Hand to a person (1), Add hand-off (2) and what the agent can always do (3).
+
 ## Who rings and whose voicemail
 
 - A user rings alone. A hand-off to a user goes to that user's own voicemail.
@@ -6668,6 +7022,8 @@ You don't add these anywhere. If the agent can't take the call at all, the call 
 - Users who are busy, unavailable, offline or out of hours are skipped.
 
 When the call reaches your team, the incoming call card shows why the caller is calling and the name they gave the agent, before you answer.
+
+Try each hand-off with a test call before you publish. A hand-off that never fires usually needs its When it's used reworded: see Troubleshoot an AI agent.
 
 ---
 
@@ -6703,6 +7059,8 @@ After the call: When is a caller qualified? (1), your fields (2) and Add field (
 
 A field's type can't change once it's saved: add a new field instead. An agent has up to 20 fields, Qualification included. A removed field keeps its past answers.
 
+Each field's row menu (⋮) has Edit, Ask past calls, Move up and Move down, Turn off and Remove.
+
 New field: its Name (1), Type (2) and What to find out (3).
 
 ## Where the answers show
@@ -6714,6 +7072,110 @@ New field: its Name (1), Type (2) and What to find out (3).
 - In your CRM, on Business and Scale, with the call.
 
 An answer reads Not said when the caller never said it.
+
+## Ask a new field on earlier calls
+
+A field you add or reword only fills in on calls from then on. To fill it in on calls the agent already took:
+
+- Open the field's row menu (⋮) and click Ask past calls.
+
+- Read how many calls will be asked and the price, shown before you start. Each call asked is one charge; a call that can't be answered is free.
+
+- Under Which calls (optional), pick a From and To date, or leave both empty to ask every earlier call.
+
+- Click Ask. The row shows how many are done, and Stop ends it early.
+
+Calls whose transcript was erased, or whose answer someone edited, are left out. Test calls are never asked. You need credits above zero to start.
+
+Ask past calls: how many calls and the price, charged per call (1), Which calls (2), and Ask (3).
+
+---
+
+URL: https://callforges.com/help/articles/ai-agent-advanced-settings
+
+# AI agent advanced settings: listening, call length, caller history, safety and privacy
+
+On Behaviour, click Advanced settings to tune how the agent sounds, listens and handles a call. The defaults suit most businesses: a 15-minute call limit, a check-in after 10 seconds of silence, and caller history on. Paid options show their price per minute on a badge, and some need the Business or Scale plan.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Open Advanced settings
+
+- Open the agent and go to Behaviour.
+
+- Click Advanced settings. Five sections are on the left: Voice and speech, Listening, Call handling, Safety and privacy and Premium.
+
+- Change what you need and click Save. The change goes into the draft; calls use it once you publish.
+
+Advanced settings: the five sections (1), and Save (2).
+
+## Voice and speech
+
+- Background sound: a quiet sound behind the agent, like a call center or a coffee shop.
+
+- Match the caller's speaking speed.
+
+- Expressive voice: the feelings the agent may show, for voices that support it.
+
+- Say short words like 'mm-hm' while the caller talks, and how often.
+
+- Pronunciation: words the agent should say a set way, up to 50, such as a surname.
+
+- Backup voice if this voice's service is down.
+
+## Listening
+
+- Noise cancellation: remove noise, or noise and other voices.
+
+- Listening mode: Fast, or Accurate, which hears better but answers a little slower.
+
+- Medical words: better at medical terms, English only.
+
+- Words to hear right: names and terms to catch, like your business or a product. Up to 50.
+
+- Responsiveness and Interruption sensitivity: how quickly it answers and how easily a caller can cut in.
+
+## Call handling, call length and caller history
+
+- Pause before speaking.
+
+- Check in after silence: the agent asks if the caller is still there. Hang up after silence ends a silent call.
+
+- Maximum call duration: up to 120 minutes. New agents start at 15.
+
+- Callers can type numbers on the keypad, with the most digits and a finish key.
+
+- Time zone: for the dates and times the agent says, such as when you open next.
+
+- Remember conversation history: on for new agents. The agent is told what this caller's earlier calls with you were about, and your team's note on the contact. Callers never hear it read out.
+
+- Reply creativity and Knowledge reading depth: keep creativity low if the agent must stick to your words.
+
+Caller history uses that number's calls from the last 180 days, up to 7 of them. It's free. In a test call there is no history.
+
+Call handling: the maximum call duration (1) and Remember conversation history (2).
+
+## Safety and privacy
+
+- Topics the agent must never discuss: tick any, such as harassment, violence, "Legal, medical or financial advice", or callers trying to make the agent break its rules.
+
+- Remove personal data from transcripts and recordings: tick what to remove, such as card numbers, bank account numbers, dates of birth or addresses. Removed parts are bleeped in the recording.
+
+Safety and privacy: topics to never discuss (1) and personal data to remove (2).
+
+## Premium
+
+Paid options. Each one adds to the price per minute, shown on its badge.
+
+- Faster replies: only on the Pro AI model.
+
+- Backup AI if the main one is slow: both are charged.
+
+- Rewrite replies to sound more human: on for new agents and open on every plan. It can reword lines you need said exactly, so turn it off if wording matters.
+
+## Plans and prices
+
+A paid option shows its price per minute beside it, added to the agent's price for that call. Some options are greyed out with the plan that has them, like "Upgrade to Business to use this." Faster replies, Backup AI, removing other voices, blocked topics and removing personal data need Business or Scale. The Pro AI model needs Scale. An option you set before a plan change keeps working and is charged. See AI agent minutes and billing.
 
 ---
 
@@ -6749,7 +7211,95 @@ A test call: the Live transcript (1), Mute (2) and End call (3).
 
 A test call is charged per minute like any AI call, and shows on Billing. It never shows in Call History or in an agent's Calls column.
 
+A workspace can have 3 AI calls at once, and a test call takes one of them. End a test call when you're done so callers aren't kept from the agent.
+
 Only roles with Make test calls to AI agents can test. If your browser blocks the microphone, allow it for this site, then try again.
+
+Happy with what you heard? Review and publish the agent. If the test didn't go as expected, see Troubleshoot an AI agent.
+
+---
+
+URL: https://callforges.com/help/articles/review-and-publish-an-ai-agent
+
+# Review and publish an AI agent, and change a live one
+
+Every change you make saves to the agent's draft. Callers only ever hear the published version. On Review & publish, fix anything listed, test the draft, then click Publish: new calls use the new version from then on.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Check the agent on Review & publish
+
+- Open the agent and click Review & publish, the last step.
+
+- The Your agent card says Ready to publish, or how many things to fix. Each step has a row with Edit.
+
+- Each problem is listed under its step. Click Edit on that step, fix it, and come back.
+
+A draft with 1 thing to fix (1), listed under the step it belongs to (2).
+
+## What the problems mean
+
+Problem | What to do
+
+Pick a template. | On Setup, pick a template under Start from.
+
+Give the agent a name. | Click the name at the top and type one: letters, spaces, hyphens and apostrophes, up to 40.
+
+Write the call flow instructions. | On Behaviour, fill in Call flow instructions.
+
+Write the first message. | On What it says, fill in the first message.
+
+Pick a voice. / Pick at least one language. | On Behaviour, pick a voice and a language. The voice must speak the language.
+
+Keep it to... characters. | Shorten the text. Each variable counts as 2 more characters.
+
+Enter the number to transfer to. | On Hand-offs, give the hand-off a number in international format, like +14155550100.
+
+Keep it to 5 hand-offs. / Keep it to 20 fields. | Remove one.
+
+## Publish
+
+- Click Test or Test call first, and talk to the draft. Test calls always use the draft.
+
+- Click Publish. The banner says Agent published: "New calls use this version. Test it, or put it on a number."
+
+- Click Use on a number to choose which numbers it answers and when. Publishing alone doesn't send it any calls.
+
+Once an agent is published, its type and template are fixed.
+
+After Publish: Test call (1) and Use on a number (2).
+
+## Change a live agent
+
+- Open the agent and change what you need. It saves to the draft, and the agent shows Changes not published.
+
+- Calls keep using the last published version while you work.
+
+- Test the draft, then click Publish.
+
+A call already in progress keeps the version it started with; the next call uses the new one. If someone else changed the agent at the same time, the editor says "This agent was changed somewhere else. Reload to see the latest version."
+
+A live agent with Changes not published (1) and a problem to fix first (2). Publish (3) sends the changes to new calls.
+
+## What the status on AI agents means
+
+Status | Meaning
+
+Live | Published, and the published version matches the draft.
+
+Changes not published | Published, with draft changes callers don't hear yet.
+
+Draft | Never published. It can't take calls.
+
+Off | Turned off. Its calls ring the number's owner, then go to voicemail.
+
+## Turn off or delete an agent
+
+- On AI agents, open the agent's row menu and click Turn off. Turn on brings it back.
+
+- Delete removes its draft, versions and questions for good, after you confirm. Calls it already answered stay in Call Logs. An agent used in a workflow can't be deleted until you remove it from that workflow.
+
+Next: put it on a number. After the first calls, improve it from what callers said. More about the AI agent on callforges.com/ai-agent.
 
 ---
 
@@ -6803,6 +7353,8 @@ The AI agent step on the after-hours path (1), the agent it uses (2) and Publish
 
 If the agent is turned off, or can't take the call, the call rings the number's owner, then goes to voicemail, so no caller is lost.
 
+A number only sends calls to the published version. See Review and publish an AI agent. If calls don't reach the agent, see The agent didn't answer.
+
 ---
 
 URL: https://callforges.com/help/articles/ai-agent-calls-and-summaries
@@ -6839,7 +7391,7 @@ Call History: AI agent calls (1), the outcome tabs (2) and the AI agent filter (
 
 The results arrive a few seconds after the call ends. Until then the call reads "Making results…".
 
-A call Ava handed to the on-call team: the summary, exit and reason under AI conversation, and the Results.
+A call Harper handed to a person for an emergency: the summary, exit and reason under AI conversation, and the Results.
 
 ## Listen to the call
 
@@ -6850,6 +7402,168 @@ A call Ava handed to the on-call team: the summary, exit and reason under AI con
 ## Messages the agent took
 
 When the agent takes a message, the bell shows it as "Taken by AI agent", with the caller's name, number and message on the call.
+
+Calls show where the agent can do better. See Improve an AI agent after it's live, or Troubleshoot an AI agent if something went wrong.
+
+---
+
+URL: https://callforges.com/help/articles/improve-an-ai-agent-after-its-live
+
+# Improve an AI agent after it's live
+
+Once real calls come in, read them in Call History under AI agent calls. Find the calls that went wrong, change the agent's draft, test it, and publish: new calls use the new version. Do this after the first day, then every week or two.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Read what happened
+
+- Open Call History and switch to AI agent calls.
+
+- Use the tabs Resolved, Handed off, Message taken and Failed. Pick one agent under AI agent to see a column for each of its questions.
+
+- Click a call. What happened has the summary and how the call ended, Exit and Reason say what the agent chose and why, and AI transcript has every line.
+
+More on this page in Read your AI agent's calls.
+
+## Look for patterns
+
+- Failed calls, and calls whose Reason reads "Ended without an outcome".
+
+- Calls that should have gone to a person but show Message taken or Resolved. With one agent picked, the Exit filter finds them.
+
+- Qualified No on callers you wanted, or Yes on ones you didn't: the qualified rule needs rewording.
+
+- Answers that read Not said again and again: the agent isn't asking, or the question is unclear.
+
+- Sentiment Negative: read those transcripts first.
+
+## Change the draft, test, publish
+
+What you saw | Change this
+
+A wrong or made-up answer | Write the fact once in Call flow instructions, or add it to a knowledge base
+
+No hand-off when there should be | The hand-off's When it's used, in the words callers use
+
+A question never answered | Ask it in the instructions, and check its What to find out on After the call
+
+Names or products misheard | Words to hear right in Advanced settings
+
+Every change saves to the draft and the agent shows Changes not published. Calls keep the old version until you publish, so test first.
+
+## Fill a new question on earlier calls
+
+Added or reworded a question? Open its menu on After the call and click Ask past calls: the AI reads earlier calls again and answers it, for a small charge per call shown before you start. See Qualify callers and capture answers.
+
+## Fix one call's answer
+
+On the call, click the pencil beside an answer, pick or type the right one, and click Save. The call shows who edited it and what the AI answered. A person's edit always stays, even if the AI answers again.
+
+## Tell the agent about a caller
+
+- Open the contact. The card What the AI agent knows shows what the agent will be told when they call.
+
+- Click View details (or Add a note for the AI agent when there are no calls yet). You see their recent calls, who they are and anything still open.
+
+- Under Notes from your team, click Add a note, write what the agent should know, up to 500 characters, like "Prefers a call after 5 pm", and click Save.
+
+The agent gets the note and a summary of that number's calls from the last 180 days, if Remember conversation history is on in Advanced settings. Callers never hear it read out.
+
+What the AI agent knows about a caller: Recent calls (1) and Notes from your team, with Add a note (2).
+
+## Keep an eye on it
+
+- The Dashboard's Voice agents tab shows calls, outcomes and minutes over time.
+
+- With E-mail me when the AI agent takes a call on in Settings, Notifications, you get each call's summary by e-mail.
+
+- Something not working? See Troubleshoot an AI agent.
+
+---
+
+URL: https://callforges.com/help/articles/troubleshoot-an-ai-agent
+
+# Troubleshoot an AI agent
+
+Most problems come from three places: the agent isn't published and on a number, a hand-off's wording or target, or what the instructions say. Find the call in Call History, read What happened, Exit and Reason, then use the table for that problem below.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## The agent didn't answer
+
+The call is in Team calls but not in AI agent calls: it rang your team or went to voicemail.
+
+- On AI agents, check the status. Draft and Off agents take no calls, and Changes not published means calls still use the last published version.
+
+- Open the agent's Review & publish and look at Workflows and numbers. "Not used in a workflow yet" means no number sends it calls. A workflow marked Draft isn't running yet: open it and publish it. A workflow with "No numbers yet" needs Add numbers.
+
+- Check when it answers: After hours skips the agent during business hours, and When nobody answers rings your team first.
+
+- Check Billing: when your AI minutes are used up and your credits are at zero, the agent can't take calls.
+
+- A workspace can have 3 AI calls at once, test calls included. End any open test calls.
+
+Workflows and numbers on Review & publish: a workflow that only uses the agent When nobody answers (1), and one still a Draft (2).
+
+## The caller heard silence, or the call ended early
+
+The call's How it ended says why: "Nobody spoke, so the call ended.", "The call reached the longest length the agent allows." or "The call ended because of a problem."
+
+- In Advanced settings, Call handling: lower Pause before speaking, and check Check in after silence, Hang up after silence and Maximum call duration.
+
+- On What it says, make the first message a question, so the caller knows it's their turn.
+
+## It said the wrong thing
+
+- Read the AI transcript to find the line.
+
+- Write the right fact once in Call flow instructions, or in a knowledge base. Remove anything that says the opposite.
+
+- Add the rule "Answer only from what is written here", and keep Reply creativity low.
+
+- Test the draft, then publish: calls use the published version.
+
+## It didn't hand off
+
+The Exit isn't "Hand to a person", and What happened ends "No hand-off was taken." or "A message was taken." The Reason says why.
+
+- On Hand-offs, reword When it's used in the caller's words, like "Water is coming in now" rather than "Emergency".
+
+- Add a hand-off for the case if there isn't one, then publish.
+
+## The hand-off rang nobody
+
+The call shows in Team calls tagged From AI agent, missed or sent to voicemail.
+
+- Check the hand-off's Transfer to: a removed user or an empty team can't be rung.
+
+- Busy and offline users are skipped. Pick a team with Ring all users, or a longer Ring for.
+
+- Set If no one answers to Voicemail, so the caller can leave a message.
+
+## The answers after the call are empty
+
+- Making results...: wait. Results are retried for up to about 40 minutes.
+
+- Not made: click Try again. It needs credits above zero.
+
+- Dashes on a call where nobody spoke are expected. Test calls never get results.
+
+- No question columns in the list: pick one agent under AI agent. Text answers show only on the call.
+
+## No e-mail arrived
+
+- In Settings, Notifications, turn on E-mail me when the AI agent takes a call.
+
+- You get e-mails for numbers you own, are shared with, or whose team you're in.
+
+## It sounds robotic, or speaks the wrong language
+
+- On Business and Scale, try one of the Most human voices and a higher Voice quality. See Voice and language.
+
+- The first language listed is the one the agent starts in. Pick a voice that speaks it.
+
+Still stuck? Ask in the app's help panel, or talk to a person from there.
 
 ---
 
@@ -6896,6 +7610,8 @@ Usage balance: the AI agent minutes left this period (1).
 ## Knowledge bases
 
 Your first knowledge base is free on every paid plan. Each one after that is $10 a month. See Add your help docs as a knowledge base.
+
+A test call is charged like any AI call. See Test your AI agent. If the agent stops taking calls, check your minutes and credits: The agent didn't answer.
 
 ---
 

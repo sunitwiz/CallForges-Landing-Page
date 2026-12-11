@@ -1,0 +1,71 @@
+<!--
+collection: ai-agents
+title: Troubleshoot an AI agent
+desc: What to check when the AI agent didn't answer, went silent, said the wrong thing, didn't hand off, rang nobody, left its answers empty or sent no e-mail.
+order: 24
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Most problems come from three places: the agent isn't published and on a number, a hand-off's wording or target, or what the instructions say. Find the call in <strong>Call History</strong>, read <strong>What happened</strong>, <strong>Exit</strong> and <strong>Reason</strong>, then use the table for that problem below.</p>
+
+<h2 id="didnt-answer">The agent didn't answer</h2>
+<p>The call is in <strong>Team calls</strong> but not in <strong>AI agent calls</strong>: it rang your team or went to voicemail.</p>
+<ol>
+  <li>On <strong>AI agents</strong>, check the status. <strong>Draft</strong> and <strong>Off</strong> agents take no calls, and <strong>Changes not published</strong> means calls still use the last published version.</li>
+  <li>Open the agent's <strong>Review &amp; publish</strong> and look at <strong>Workflows and numbers</strong>. "Not used in a workflow yet" means no number sends it calls. A workflow marked <strong>Draft</strong> isn't running yet: open it and publish it. A workflow with "No numbers yet" needs <strong>Add numbers</strong>.</li>
+  <li>Check when it answers: <strong>After hours</strong> skips the agent during business hours, and <strong>When nobody answers</strong> rings your team first.</li>
+  <li>Check Billing: when your AI minutes are used up and your credits are at zero, the agent can't take calls.</li>
+  <li>A workspace can have 3 AI calls at once, test calls included. End any open test calls.</li>
+</ol>
+<figure data-shot="troubleshoot-an-ai-agent-workflows.png">Workflows and numbers on Review &amp; publish: a workflow that only uses the agent When nobody answers (1), and one still a Draft (2).</figure>
+
+<h2 id="silence">The caller heard silence, or the call ended early</h2>
+<p>The call's <strong>How it ended</strong> says why: "Nobody spoke, so the call ended.", "The call reached the longest length the agent allows." or "The call ended because of a problem."</p>
+<ul>
+  <li>In <a href="/help/articles/ai-agent-advanced-settings">Advanced settings</a>, <strong>Call handling</strong>: lower <strong>Pause before speaking</strong>, and check <strong>Check in after silence</strong>, <strong>Hang up after silence</strong> and <strong>Maximum call duration</strong>.</li>
+  <li>On <strong>What it says</strong>, make the first message a question, so the caller knows it's their turn.</li>
+</ul>
+
+<h2 id="wrong-thing">It said the wrong thing</h2>
+<ul>
+  <li>Read the <strong>AI transcript</strong> to find the line.</li>
+  <li>Write the right fact once in <strong>Call flow instructions</strong>, or in a knowledge base. Remove anything that says the opposite.</li>
+  <li>Add the rule "Answer only from what is written here", and keep <strong>Reply creativity</strong> low.</li>
+  <li>Test the draft, then publish: calls use the published version.</li>
+</ul>
+
+<h2 id="no-hand-off">It didn't hand off</h2>
+<p>The <strong>Exit</strong> isn't "Hand to a person", and <strong>What happened</strong> ends "No hand-off was taken." or "A message was taken." The <strong>Reason</strong> says why.</p>
+<ul>
+  <li>On <a href="/help/articles/ai-agent-hand-offs">Hand-offs</a>, reword <strong>When it's used</strong> in the caller's words, like "Water is coming in now" rather than "Emergency".</li>
+  <li>Add a hand-off for the case if there isn't one, then publish.</li>
+</ul>
+
+<h2 id="rang-nobody">The hand-off rang nobody</h2>
+<p>The call shows in Team calls tagged <strong>From AI agent</strong>, missed or sent to voicemail.</p>
+<ul>
+  <li>Check the hand-off's <strong>Transfer to</strong>: a removed user or an empty team can't be rung.</li>
+  <li>Busy and offline users are skipped. Pick a team with <strong>Ring all users</strong>, or a longer <strong>Ring for</strong>.</li>
+  <li>Set <strong>If no one answers</strong> to Voicemail, so the caller can leave a message.</li>
+</ul>
+
+<h2 id="no-results">The answers after the call are empty</h2>
+<ul>
+  <li><strong>Making results...</strong>: wait. Results are retried for up to about 40 minutes.</li>
+  <li><strong>Not made</strong>: click <strong>Try again</strong>. It needs credits above zero.</li>
+  <li>Dashes on a call where nobody spoke are expected. Test calls never get results.</li>
+  <li>No question columns in the list: pick one agent under <strong>AI agent</strong>. Text answers show only on the call.</li>
+</ul>
+
+<h2 id="no-email">No e-mail arrived</h2>
+<ul>
+  <li>In Settings, Notifications, turn on <strong>E-mail me when the AI agent takes a call</strong>.</li>
+  <li>You get e-mails for numbers you own, are shared with, or whose team you're in.</li>
+</ul>
+
+<h2 id="sound">It sounds robotic, or speaks the wrong language</h2>
+<ul>
+  <li>On Business and Scale, try one of the Most human voices and a higher <strong>Voice quality</strong>. See <a href="/help/articles/ai-agent-voice-and-language">Voice and language</a>.</li>
+  <li>The first language listed is the one the agent starts in. Pick a voice that speaks it.</li>
+</ul>
+<p>Still stuck? Ask in the app's help panel, or talk to a person from there.</p>

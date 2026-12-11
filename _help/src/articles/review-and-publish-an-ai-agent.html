@@ -1,0 +1,68 @@
+<!--
+collection: ai-agents
+title: Review and publish an AI agent, and change a live one
+desc: The Review & publish step and what each problem means, what Publish does, how the draft and the published version differ, and how to change, turn off or delete a live agent.
+order: 20
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Every change you make saves to the agent's draft. Callers only ever hear the published version. On <strong>Review &amp; publish</strong>, fix anything listed, test the draft, then click <strong>Publish</strong>: new calls use the new version from then on.</p>
+
+<h2 id="review">Check the agent on Review &amp; publish</h2>
+<ol>
+  <li>Open the agent and click <strong>Review &amp; publish</strong>, the last step.</li>
+  <li>The <strong>Your agent</strong> card says <strong>Ready to publish</strong>, or how many things to fix. Each step has a row with <strong>Edit</strong>.</li>
+  <li>Each problem is listed under its step. Click <strong>Edit</strong> on that step, fix it, and come back.</li>
+</ol>
+<figure data-shot="review-and-publish-an-ai-agent-problems.png">A draft with 1 thing to fix (1), listed under the step it belongs to (2).</figure>
+
+<h2 id="problems">What the problems mean</h2>
+<table>
+  <thead><tr><th>Problem</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>Pick a template.</td><td>On Setup, pick a template under Start from.</td></tr>
+    <tr><td>Give the agent a name.</td><td>Click the name at the top and type one: letters, spaces, hyphens and apostrophes, up to 40.</td></tr>
+    <tr><td>Write the call flow instructions.</td><td>On Behaviour, fill in Call flow instructions.</td></tr>
+    <tr><td>Write the first message.</td><td>On What it says, fill in the first message.</td></tr>
+    <tr><td>Pick a voice. / Pick at least one language.</td><td>On Behaviour, pick a voice and a language. The voice must speak the language.</td></tr>
+    <tr><td>Keep it to ... characters.</td><td>Shorten the text. Each variable counts as 2 more characters.</td></tr>
+    <tr><td>Enter the number to transfer to.</td><td>On Hand-offs, give the hand-off a number in international format, like +14155550100.</td></tr>
+    <tr><td>Keep it to 5 hand-offs. / Keep it to 20 fields.</td><td>Remove one.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="publish">Publish</h2>
+<ol>
+  <li>Click <strong>Test</strong> or <strong>Test call</strong> first, and <a href="/help/articles/test-your-ai-agent">talk to the draft</a>. Test calls always use the draft.</li>
+  <li>Click <strong>Publish</strong>. The banner says <strong>Agent published</strong>: "New calls use this version. Test it, or put it on a number."</li>
+  <li>Click <strong>Use on a number</strong> to <a href="/help/articles/put-an-ai-agent-on-a-number">choose which numbers it answers and when</a>. Publishing alone doesn't send it any calls.</li>
+</ol>
+<p>Once an agent is published, its type and template are fixed.</p>
+<figure data-shot="review-and-publish-an-ai-agent-published.png">After Publish: Test call (1) and Use on a number (2).</figure>
+
+<h2 id="change">Change a live agent</h2>
+<ol>
+  <li>Open the agent and change what you need. It saves to the draft, and the agent shows <strong>Changes not published</strong>.</li>
+  <li>Calls keep using the last published version while you work.</li>
+  <li>Test the draft, then click <strong>Publish</strong>.</li>
+</ol>
+<p>A call already in progress keeps the version it started with; the next call uses the new one. If someone else changed the agent at the same time, the editor says "This agent was changed somewhere else. Reload to see the latest version."</p>
+<figure data-shot="review-and-publish-an-ai-agent-changes.png">A live agent with Changes not published (1) and a problem to fix first (2). Publish (3) sends the changes to new calls.</figure>
+
+<h2 id="status">What the status on AI agents means</h2>
+<table>
+  <thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+  <tbody>
+    <tr><td>Live</td><td>Published, and the published version matches the draft.</td></tr>
+    <tr><td>Changes not published</td><td>Published, with draft changes callers don't hear yet.</td></tr>
+    <tr><td>Draft</td><td>Never published. It can't take calls.</td></tr>
+    <tr><td>Off</td><td>Turned off. Its calls ring the number's owner, then go to voicemail.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="off-delete">Turn off or delete an agent</h2>
+<ul>
+  <li>On <strong>AI agents</strong>, open the agent's row menu and click <strong>Turn off</strong>. <strong>Turn on</strong> brings it back.</li>
+  <li><strong>Delete</strong> removes its draft, versions and questions for good, after you confirm. Calls it already answered stay in Call Logs. An agent used in a workflow can't be deleted until you remove it from that workflow.</li>
+</ul>
+<p>Next: <a href="/help/articles/put-an-ai-agent-on-a-number">put it on a number</a>. After the first calls, <a href="/help/articles/improve-an-ai-agent-after-its-live">improve it from what callers said</a>. More about the AI agent on <a href="/ai-agent">callforges.com/ai-agent</a>.</p>

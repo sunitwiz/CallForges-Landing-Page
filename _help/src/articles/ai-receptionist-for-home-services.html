@@ -1,0 +1,50 @@
+<!--
+collection: ai-agents
+title: AI receptionist for plumbing, heating and cooling, electrical and roofing
+desc: What the home services templates do: the jobs they list, the emergencies they pass to a person, the safety lines they say, the questions they answer after each call, and what to change.
+order: 5
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Pick <strong>Plumbing</strong>, <strong>Heating and cooling</strong>, <strong>Electrical</strong> or <strong>Roofing</strong> in the guided setup. The agent asks what the job is and where, passes emergencies to a person straight away, tells anyone in danger to call 911 first, and never says what is wrong or what it costs.</p>
+
+<h2 id="set-up">Set it up</h2>
+<ol>
+  <li>On <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong> and pick your trade. Click <strong>Continue</strong>.</li>
+  <li>Under <strong>Who do you work for?</strong>, pick <strong>Homes</strong>, <strong>Businesses</strong> or <strong>Homes and businesses</strong>. Business customers add questions such as the business's name and who to ask for on site.</li>
+  <li>Roofing also asks <strong>Do you do storm damage and insurance work?</strong>. Yes adds storm damage to your services, asks callers about a recent storm and an insurance claim, and adds the rule never to offer to cover their deductible.</li>
+  <li>Finish the other steps as in <a href="/help/articles/set-up-an-ai-receptionist">Set up an AI receptionist</a>.</li>
+</ol>
+<figure data-shot="ai-receptionist-for-home-services-work.png">Roofing's Your work step: who you work for, and storm damage and insurance work.</figure>
+
+<h2 id="trades">What each trade handles</h2>
+<table>
+  <thead><tr><th>Trade</th><th>First question</th><th>Jobs it lists</th><th>Urgent: put through now</th><th>Answers after the call</th></tr></thead>
+  <tbody>
+    <tr><td>Plumbing</td><td>What's going on with your plumbing?</td><td>Leaks, clogged drains, water heaters, toilets, faucets, new installs</td><td>A burst pipe, a leak they can't stop, sewage coming back up, no water at all</td><td>Job type, Job address, Emergency, Existing customer, Best time to call back</td></tr>
+    <tr><td>Heating and cooling</td><td>Is this about your heating or your air conditioning?</td><td>Heating repairs, air conditioning repairs, maintenance, new systems</td><td>No heat in freezing weather, no cooling in extreme heat with someone elderly, very young or unwell at home, a carbon monoxide alarm going off</td><td>Service, System, Job address, No heat or no cooling now, Existing customer</td></tr>
+    <tr><td>Electrical</td><td>What electrical work do you need help with?</td><td>Repairs, troubleshooting, rewiring, lighting, electrical panels, new circuits</td><td>Power out to the whole home when there's no outage in the area, exposed wires</td><td>Job type, Job address, Power out now, Existing customer</td></tr>
+    <tr><td>Roofing</td><td>What's happening with your roof?</td><td>Leak repairs, storm damage, inspections, new roofs</td><td>Water coming in now, storm damage that left the roof open</td><td>Job type, Property address, Leaking now, Insurance claim</td></tr>
+  </tbody>
+</table>
+<p>Every caller is also asked for their name, the best number to call back and the job address. In the UK and Australia the wording changes, such as "blocked drains", "taps" and "fuse boards", and the emergency number is 999 or triple zero.</p>
+
+<h2 id="safety">The rules it follows</h2>
+<ul>
+  <li>Only give facts written in the agent, and never quote a price that isn't written.</li>
+  <li>Never promise a time slot; offer a callback to book.</li>
+  <li>If anyone may be in danger, such as a gas smell, smoke, sparks or someone hurt, tell them to hang up and call 911 first.</li>
+  <li>If they smell gas: leave the building and call 911 or the gas company from outside.</li>
+  <li>A power cut: call the power company. A whole home without power when the street has it is urgent for an electrician.</li>
+  <li>Never say what is wrong or how to fix it. The team will tell them.</li>
+</ul>
+<figure data-shot="ai-receptionist-for-home-services-urgent.png">Plumbing's urgent calls: the emergencies the agent puts through, and who takes them.</figure>
+
+<h2 id="change">What to change after</h2>
+<ol>
+  <li>On <strong>Behaviour</strong>, check <strong>Call flow instructions</strong>: your jobs under "Our services", your area, your hours.</li>
+  <li>On <strong>Hand-offs</strong>, check who the <strong>Emergency</strong> hand-off rings, for how long, and what happens if nobody answers. Put your on-call person or team here.</li>
+  <li>On <strong>After the call</strong>, keep the questions you'll use and add your own, such as "How they heard of us".</li>
+  <li>Put prices, call-out fees and service areas in the instructions, or a <a href="/help/articles/ai-agent-knowledge-base">knowledge base</a> if they're long.</li>
+</ol>
+<p>Most trades put the agent on their number with <strong>When nobody answers</strong>, so jobs aren't missed while the team is on a roof or under a sink, or <strong>After hours</strong> for nights and weekends. See <a href="/help/articles/put-an-ai-agent-on-a-number">Put an AI agent on a number</a> and the <a href="/ai-agent">AI agent overview</a>.</p>

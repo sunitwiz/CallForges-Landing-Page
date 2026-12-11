@@ -1,6 +1,5 @@
 const D = { css: '[role=dialog]' }
 const POP = { css: '[data-radix-popper-content-wrapper]' }
-const DESCRIBE = 'Answer calls for Summit Solar, a solar panel installer. Book free site surveys and pass urgent faults to the on-call engineer.'
 
 async function waitFor(a, page, re, ms = 20000) {
   const t0 = Date.now()
@@ -29,42 +28,6 @@ export const sessions = [{ opts: { width: 1280 }, shots: [
       ],
     })
   } },
-  { name: 'create-an-ai-agent-guided-setup', async run(a, page) {
-    await go(a, page, '/ai-agents', 'Set up an AI receptionist')
-    await a.click({ t: 'Set up an AI receptionist', has: true, sel: 'button' }, 2000)
-    await a.click({ t: 'Electrical', has: true }, 800)
-    await a.shot(a.out('create-an-ai-agent-guided-setup'), {
-      crop: D, scrollTo: false, pad: 36, minCssW: 0,
-      marks: [
-        { n: 1, spec: { t: 'Electrical', has: true } },
-        { n: 2, spec: { t: 'Continue', sel: 'button', within: D } },
-      ],
-    })
-    await a.key('Escape', 800)
-  } },
-  { name: 'create-an-ai-agent-template', async run(a) {
-    await a.nav('/ai-agents/new', 2500)
-    await a.shot(a.out('create-an-ai-agent-template'), {
-      crop: { t: 'Setup', sel: 'h1,h2' }, extra: [{ t: 'Start from scratch' }], maxCss: 760, padB: 6,
-      marks: [
-        { n: 1, spec: [{ t: 'Receptionist' }, { t: 'Start from scratch' }] },
-        { n: 2, spec: { t: 'Start setup', sel: 'button' } },
-      ],
-    })
-  } },
-  { name: 'create-an-ai-agent-build-with-ai', async run(a) {
-    await a.nav('/ai-agents/1', 2500)
-    await a.click({ t: 'Describe your agent', sel: 'button' }, 1200)
-    await a.type({ css: '[role=dialog] textarea' }, DESCRIBE, 600)
-    await a.shot(a.out('create-an-ai-agent-build-with-ai'), {
-      crop: D, scrollTo: false, pad: 36, minCssW: 0,
-      marks: [
-        { n: 1, spec: { css: '[role=dialog] textarea' } },
-        { n: 2, spec: { t: 'Build', sel: 'button', within: D } },
-      ],
-    })
-    await a.key('Escape', 800)
-  } },
   { name: 'ai-agent-greeting-and-instructions-greeting', async run(a) {
     await a.nav('/ai-agents/1/what-it-says', 2500)
     await a.shot(a.out('ai-agent-greeting-and-instructions-greeting'), {
@@ -89,17 +52,14 @@ export const sessions = [{ opts: { width: 1280 }, shots: [
 ]}, { opts: { width: 1280, height: 1500 }, shots: [
   { name: 'ai-agent-greeting-and-instructions-instructions', async run(a, page) {
     await go(a, page, '/ai-agents/1/behaviour', 'Call flow instructions')
-    await a.click({ t: 'Improve', has: true, sel: 'main button', nth: 1 }, 1000)
-    await a.type({ css: '[data-radix-popper-content-wrapper] input' }, 'Offer a free site survey', 400)
     await a.shot(a.out('ai-agent-greeting-and-instructions-instructions'), {
-      crop: { card: 'Agent role and personality' }, extra: [{ card: 'Call flow instructions' }, POP], scrollTo: false,
+      crop: { card: 'Agent role and personality' }, extra: [{ card: 'Call flow instructions' }],
       marks: [
         { n: 1, spec: { css: 'main textarea', nth: 0 } },
         { n: 2, spec: { css: 'main textarea', nth: 1 } },
-        { n: 3, spec: POP },
+        { n: 3, spec: { t: 'Improve', has: true, sel: 'main button', nth: 1 } },
       ],
     })
-    await a.key('Escape', 600)
   } },
   { name: 'ai-agent-voice-and-language-voice', async run(a) {
     await a.nav('/ai-agents/1/behaviour', 2500)
@@ -232,6 +192,7 @@ export const sessions = [{ opts: { width: 1280 }, shots: [
 ]}, { opts: { width: 1440, height: 1000 }, shots: [
   { name: 'ai-agent-calls-and-summaries-list', async run(a, page) {
     await go(a, page, '/call-logs?view=voiceagent&range=any', 'Handed off: Emergency')
+    await page.evaluate(() => { for (const r of document.querySelectorAll('main tbody tr')) if (/\(\d{3}\) (?!555)\d{3}-\d{4}/.test(r.innerText)) r.remove() })
     await a.shot(a.out('ai-agent-calls-and-summaries-list'), {
       crop: { t: 'Call History', sel: 'h1' }, extra: [{ t: 'Handed off: Emergency', has: true, sel: 'span,div' }, { t: 'Dial', has: true, sel: 'button' }],
       marks: [
@@ -242,11 +203,19 @@ export const sessions = [{ opts: { width: 1280 }, shots: [
     })
   } },
   { name: 'ai-agent-calls-and-summaries-call', async run(a, page) {
+    const vp = page.viewport()
+    await page.setViewport({ ...vp, height: 1800 })
     await go(a, page, '/call-logs?view=voiceagent&range=any', 'Handed off: Emergency')
     await a.click({ t: 'Handed off: Emergency', has: true }, 3000)
     await a.peekTo('aiq-call')
+    await page.evaluate(() => {
+      const h = [...document.querySelectorAll('[role=dialog] *')].find((e) => e.children.length === 0 && e.textContent.trim() === 'Sentiment')
+      for (let e = h; e && e !== document.body; e = e.parentElement) { e.style.overflow = 'visible'; e.style.maxHeight = 'none' }
+    })
+    await a.sleep(400)
     await a.shot(a.out('ai-agent-calls-and-summaries-call'), { crop: { card: 'AI conversation' }, extra: [{ card: 'Results' }] })
     await a.key('Escape', 800)
+    await page.setViewport(vp)
   } },
   { name: 'put-an-ai-agent-on-a-number-workflow-step', async run(a, page) {
     await go(a, page, '/workflows/1', 'At any other time', 1500)
@@ -257,7 +226,7 @@ export const sessions = [{ opts: { width: 1280 }, shots: [
     await a.click({ t: 'View more blocks', has: true }, 1200)
     await a.click({ t: 'AI agent Let one of your AI agents', starts: true }, 1500)
     await a.click({ label: 'AI agent', ctrl: true }, 900)
-    await a.click({ t: 'Ava', has: true, sel: '[role=option]' }, 900)
+    await a.click({ t: 'Harper', has: true, sel: '[role=option]' }, 900)
     await a.click({ t: 'Fit workflow to screen', sel: 'button' }, 1200)
     await a.peekTo('aiq-wf')
     const node = { t: 'CALLFORGES AI', starts: true, sel: 'div' }

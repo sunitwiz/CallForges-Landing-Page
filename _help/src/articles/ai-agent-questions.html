@@ -1,7 +1,7 @@
 <!--
 collection: ai-agents
 title: Choose what the AI agent finds out from each call
-desc: Qualification and your own fields on After the call, the field types, what the agent asks during the call, and where the answers show.
+desc: Qualification and your own fields on After the call, the field types, where the answers show, and asking a new field on earlier calls.
 order: 17
 updated: 11 December 2026
 iso: 2026-12-11
@@ -25,6 +25,7 @@ iso: 2026-12-11
   <li>In <strong>What to find out (optional)</strong>, say what to look for. Left blank, it goes by the name. Click <strong>Add field</strong>.</li>
 </ol>
 <p>A field's type can't change once it's saved: add a new field instead. An agent has up to 20 fields, Qualification included. A removed field keeps its past answers.</p>
+<p>Each field's row menu (⋮) has <strong>Edit</strong>, <strong>Ask past calls</strong>, <strong>Move up</strong> and <strong>Move down</strong>, <strong>Turn off</strong> and <strong>Remove</strong>.</p>
 <figure data-shot="ai-agent-questions-add-field.png">New field: its Name (1), Type (2) and What to find out (3).</figure>
 
 <h2 id="answers">Where the answers show</h2>
@@ -34,3 +35,14 @@ iso: 2026-12-11
   <li>In your CRM, on Business and Scale, with the call.</li>
 </ul>
 <p>An answer reads <strong>Not said</strong> when the caller never said it.</p>
+
+<h2 id="ask-past-calls">Ask a new field on earlier calls</h2>
+<p>A field you add or reword only fills in on calls from then on. To fill it in on calls the agent already took:</p>
+<ol>
+  <li>Open the field's row menu (⋮) and click <strong>Ask past calls</strong>.</li>
+  <li>Read how many calls will be asked and the price, shown before you start. Each call asked is one charge; a call that can't be answered is free.</li>
+  <li>Under <strong>Which calls (optional)</strong>, pick a <strong>From</strong> and <strong>To</strong> date, or leave both empty to ask every earlier call.</li>
+  <li>Click <strong>Ask</strong>. The row shows how many are done, and <strong>Stop</strong> ends it early.</li>
+</ol>
+<p>Calls whose transcript was erased, or whose answer someone edited, are left out. Test calls are never asked. You need credits above zero to start.</p>
+<figure data-shot="ai-agent-questions-ask-past-calls.png">Ask past calls: how many calls and the price, charged per call (1), Which calls (2), and Ask (3).</figure>

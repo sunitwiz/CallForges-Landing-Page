@@ -1,0 +1,60 @@
+<!--
+collection: ai-agents
+title: Improve an AI agent after it's live
+desc: Read the agent's calls, find the ones that went wrong, change the draft, test and publish. Fill a new question on earlier calls, fix an answer by hand, and give the agent a note about a caller.
+order: 23
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Once real calls come in, read them in <strong>Call History</strong> under <strong>AI agent calls</strong>. Find the calls that went wrong, change the agent's draft, test it, and publish: new calls use the new version. Do this after the first day, then every week or two.</p>
+
+<h2 id="read">Read what happened</h2>
+<ol>
+  <li>Open <strong>Call History</strong> and switch to <strong>AI agent calls</strong>.</li>
+  <li>Use the tabs <strong>Resolved</strong>, <strong>Handed off</strong>, <strong>Message taken</strong> and <strong>Failed</strong>. Pick one agent under <strong>AI agent</strong> to see a column for each of its questions.</li>
+  <li>Click a call. <strong>What happened</strong> has the summary and how the call ended, <strong>Exit</strong> and <strong>Reason</strong> say what the agent chose and why, and <strong>AI transcript</strong> has every line.</li>
+</ol>
+<p>More on this page in <a href="/help/articles/ai-agent-calls-and-summaries">Read your AI agent's calls</a>.</p>
+
+<h2 id="patterns">Look for patterns</h2>
+<ul>
+  <li><strong>Failed</strong> calls, and calls whose Reason reads "Ended without an outcome".</li>
+  <li>Calls that should have gone to a person but show <strong>Message taken</strong> or <strong>Resolved</strong>. With one agent picked, the <strong>Exit</strong> filter finds them.</li>
+  <li><strong>Qualified</strong> No on callers you wanted, or Yes on ones you didn't: the qualified rule needs rewording.</li>
+  <li>Answers that read <strong>Not said</strong> again and again: the agent isn't asking, or the question is unclear.</li>
+  <li><strong>Sentiment</strong> Negative: read those transcripts first.</li>
+</ul>
+
+<h2 id="fix">Change the draft, test, publish</h2>
+<table>
+  <thead><tr><th>What you saw</th><th>Change this</th></tr></thead>
+  <tbody>
+    <tr><td>A wrong or made-up answer</td><td>Write the fact once in <strong>Call flow instructions</strong>, or add it to a <a href="/help/articles/ai-agent-knowledge-base">knowledge base</a></td></tr>
+    <tr><td>No hand-off when there should be</td><td>The hand-off's <strong>When it's used</strong>, in the words callers use</td></tr>
+    <tr><td>A question never answered</td><td>Ask it in the instructions, and check its <strong>What to find out</strong> on After the call</td></tr>
+    <tr><td>Names or products misheard</td><td><strong>Words to hear right</strong> in <a href="/help/articles/ai-agent-advanced-settings">Advanced settings</a></td></tr>
+  </tbody>
+</table>
+<p>Every change saves to the draft and the agent shows <strong>Changes not published</strong>. Calls keep the old version until you <a href="/help/articles/review-and-publish-an-ai-agent">publish</a>, so <a href="/help/articles/test-your-ai-agent">test</a> first.</p>
+
+<h2 id="past-calls">Fill a new question on earlier calls</h2>
+<p>Added or reworded a question? Open its menu on <strong>After the call</strong> and click <strong>Ask past calls</strong>: the AI reads earlier calls again and answers it, for a small charge per call shown before you start. See <a href="/help/articles/ai-agent-questions">Qualify callers and capture answers</a>.</p>
+
+<h2 id="edit-answer">Fix one call's answer</h2>
+<p>On the call, click the pencil beside an answer, pick or type the right one, and click <strong>Save</strong>. The call shows who edited it and what the AI answered. A person's edit always stays, even if the AI answers again.</p>
+
+<h2 id="note">Tell the agent about a caller</h2>
+<ol>
+  <li>Open the contact. The card <strong>What the AI agent knows</strong> shows what the agent will be told when they call.</li>
+  <li>Click <strong>View details</strong> (or <strong>Add a note for the AI agent</strong> when there are no calls yet). You see their recent calls, who they are and anything still open.</li>
+  <li>Under <strong>Notes from your team</strong>, click <strong>Add a note</strong>, write what the agent should know, up to 500 characters, like "Prefers a call after 5 pm", and click <strong>Save</strong>.</li>
+</ol>
+<p>The agent gets the note and a summary of that number's calls from the last 180 days, if <strong>Remember conversation history</strong> is on in Advanced settings. Callers never hear it read out.</p>
+<figure data-shot="improve-an-ai-agent-after-its-live-note.png">What the AI agent knows about a caller: Recent calls (1) and Notes from your team, with Add a note (2).</figure>
+
+<h2 id="watch">Keep an eye on it</h2>
+<ul>
+  <li>The Dashboard's <strong>Voice agents</strong> tab shows calls, outcomes and minutes over time.</li>
+  <li>With <strong>E-mail me when the AI agent takes a call</strong> on in Settings, Notifications, you get each call's summary by e-mail.</li>
+  <li>Something not working? See <a href="/help/articles/troubleshoot-an-ai-agent">Troubleshoot an AI agent</a>.</li>
+</ul>

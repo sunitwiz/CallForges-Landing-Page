@@ -1,0 +1,49 @@
+<!--
+collection: ai-agents
+title: AI receptionist for law firms
+desc: What the Law firm template does: the practice areas, the other party's name asked before the story, deadlines and court dates, the rules that keep it from giving legal advice, and what to change.
+order: 7
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Pick <strong>Law firm</strong> in the guided setup. The agent takes calls from new clients, asks for the other party's name before the caller tells their story, so you can check for conflicts, asks about deadlines and court dates, and never gives legal advice or says whether they have a case.</p>
+
+<h2 id="set-up">Set it up</h2>
+<ol>
+  <li>On <strong>AI agents</strong>, click <strong>Set up an AI receptionist</strong>, pick <strong>Law firm</strong> and click <strong>Continue</strong>.</li>
+  <li>Under <strong>What kind of law do you practice?</strong>, tick your areas: Family law, Personal injury, Criminal defense, Immigration, Estate planning and probate, Employment law, Bankruptcy, Real estate law, Business law, Workers' compensation or General practice. Each adds its own questions and urgent cases.</li>
+  <li>With <strong>Employment law</strong>, also answer <strong>Who do you act for?</strong>: employees, employers or both.</li>
+  <li>Finish the other steps as in <a href="/help/articles/set-up-an-ai-receptionist">Set up an AI receptionist</a>.</li>
+</ol>
+<p>In the UK the template says "solicitor" and asks whether you take legal aid cases; in Australia it says "lawyer".</p>
+<figure data-shot="ai-receptionist-for-law-firms-work.png">What kind of law do you practice: tick your practice areas.</figure>
+
+<h2 id="call">What the agent does on a call</h2>
+<ol>
+  <li>Opens with "Can I start with your name, please?" after the notice every call starts with.</li>
+  <li>Asks for the names of the other people involved before any details. If the caller starts telling their story first, it stops them politely.</li>
+  <li>Asks "Is there a court date or a deadline coming up?" and "Is it OK for the firm to leave a message on this number?".</li>
+  <li>Asks the questions for the practice area, one at a time.</li>
+  <li>Puts an urgent matter through to the firm with "I'm putting you through to someone from the firm now."</li>
+</ol>
+<p>The agent collects the other party's name; it doesn't check it against your clients. You run the conflict check before you call back.</p>
+
+<h2 id="rules">The rules it follows</h2>
+<ul>
+  <li>Never gives legal advice or says whether they have a case.</li>
+  <li>Never promises the firm will take the case, and says the call doesn't make them a client.</li>
+  <li>Never promises the call is confidential.</li>
+  <li>Never says who else is a client.</li>
+  <li>Says nothing about fees, or calls anyone a specialist or an expert, unless you wrote it in the agent.</li>
+</ul>
+
+<h2 id="after-the-call">What you get after each call</h2>
+<p>Qualified, and the answers to <strong>Practice area</strong>, <strong>Other people involved</strong>, <strong>Deadline or court date soon</strong>, <strong>Existing client</strong> and <strong>How they heard of us</strong>. On the setup's Review, the other people question is marked "Asked before any details".</p>
+<figure data-shot="ai-receptionist-for-law-firms-review.png">The setup's Review: who takes urgent calls (1) and the questions answered after each call (2).</figure>
+
+<h2 id="change">What to change after</h2>
+<ol>
+  <li>On <strong>Hand-offs</strong>, make the urgent hand-off ring the attorney or team on call.</li>
+  <li>On <strong>Behaviour</strong>, add your office hours, the areas you don't take, and your consultation fee only if the agent may say it.</li>
+  <li>In <strong>Advanced settings</strong>, <strong>Safety and privacy</strong> can remove personal data from transcripts and recordings, on Business and Scale. See <a href="/help/articles/ai-agent-advanced-settings">Advanced settings</a>.</li>
+</ol>
