@@ -7217,7 +7217,7 @@ Written by CallForges Support · Updated 11 December 2026
 
 - Open Settings and, under Call settings, click Do Not Call list.
 
-- Each row shows the Number, the Contact it belongs to (a count shows when it belongs to several), who added it and when.
+- Each row shows the Number, the Contact it belongs to (a dash when no contact has that number, a count when several do), who added it and when.
 
 - Type in Search by number or contact… to find a number.
 

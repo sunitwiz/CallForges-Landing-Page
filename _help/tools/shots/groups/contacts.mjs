@@ -92,6 +92,8 @@ async function tickTwo(a, page) {
     let p = [...document.querySelectorAll('main button')].find((b) => b.innerText.trim() === 'Add to DNC')
     while (p && !/2 selected/.test(p.innerText)) p = p.parentElement
     p.setAttribute('data-h3', 'bulk')
+    while (p && !p.querySelector('table')) p = p.parentElement
+    p.setAttribute('data-h3', 'card')
   })
 }
 
@@ -221,8 +223,8 @@ const LIST = [
     await tagText(page, 'Type', 'f1', { scope: 'main button' })
     await snapShot(a, page, a.out('search-and-filter-contacts-toolbar'), {
       bound: MAIN, fillX: true, pad: 16,
-      parts: [{ t: 'Contacts', sel: 'main h1' }, { css: 'main tbody tr[data-h3r="8"]' }],
-      stopAt: { spec: { css: 'main tbody tr[data-h3r="9"]' }, gap: 0 },
+      parts: [{ t: 'Contacts', sel: 'main h1' }, { css: 'main tbody tr[data-h3r="5"]' }],
+      stopAt: { spec: { css: 'main tbody tr[data-h3r="6"]' }, gap: 0 },
       marks: [
         tl(1, { css: 'main input[placeholder^="Search by name"]' }),
         tl(2, [{ t: 'Type', sel: 'main button' }, { t: 'Last called: any time', has: true, sel: 'main button' }]),
@@ -254,6 +256,8 @@ const LIST = [
     await snapShot(a, page, a.out('the-do-not-call-list-bulk'), {
       bound: MAIN, fillX: true, pad: 14,
       parts: [T('bulk'), { css: 'main tbody tr[data-h3r="4"]' }],
+      startAt: { spec: T('bulk'), gap: 20 }, stopAt: { spec: { css: 'main tbody tr[data-h3r="5"]' }, gap: 0 },
+      keep: T('card'), keepPad: 0, blankColor: PAGE_BG,
       marks: [tl(1, [{ css: 'main tbody tr[data-h3r="2"] [role=checkbox]' }, { css: 'main tbody tr[data-h3r="3"] [role=checkbox]' }]), tl(2, [{ t: 'Add to DNC', sel: 'main button' }, { t: 'Remove from DNC', sel: 'main button' }])],
     })
   } },
@@ -262,6 +266,8 @@ const LIST = [
     await snapShot(a, page, a.out('delete-a-contact-bulk'), {
       bound: MAIN, fillX: true, pad: 14,
       parts: [T('bulk'), { css: 'main tbody tr[data-h3r="4"]' }],
+      startAt: { spec: T('bulk'), gap: 20 }, stopAt: { spec: { css: 'main tbody tr[data-h3r="5"]' }, gap: 0 },
+      keep: T('card'), keepPad: 0, blankColor: PAGE_BG,
       marks: [tl(1, [{ css: 'main tbody tr[data-h3r="2"] [role=checkbox]' }, { css: 'main tbody tr[data-h3r="3"] [role=checkbox]' }]), tl(2, { t: 'Delete', sel: 'main button' })],
     })
   } },
@@ -394,22 +400,18 @@ const DNC = [
     await dncSettings(a, page)
     await topDialog(page)
     await page.evaluate(() => {
-      const seen = new Set()
-      let shown = 0
-      for (const r of document.querySelectorAll('[data-h3=top] tbody tr')) {
-        const name = r.querySelectorAll('td')[1]?.innerText.trim()
-        if (seen.has(name) || shown >= 5) { r.style.display = 'none'; continue }
-        seen.add(name)
-        shown++
-        r.setAttribute('data-h3r', String(shown))
-      }
+      const rows = [...document.querySelectorAll('[data-h3=top] tbody tr')]
+      rows.forEach((r, i) => r.setAttribute('data-h3r', String(i + 1)))
+      rows[rows.length - 1].setAttribute('data-h3r', 'last')
+      const pager = [...document.querySelectorAll('[data-h3=top] *')].find((e) => e.children.length === 0 && /^1 to \d+ of \d+$/.test((e.textContent ?? '').trim()))
+      pager.setAttribute('data-h3', 'pager')
       const more = document.querySelector('[data-h3=top] tbody tr[data-h3r="1"] td:last-child button')
       more?.setAttribute('data-h3', 'more')
     })
     await snapShot(a, page, a.out('the-do-not-call-list-settings'), {
       bound: TOP, pad: 18,
-      parts: [{ t: 'Do Not Call list', sel: '[data-h3=top] h2,[data-h3=top] h3' }, { css: '[data-h3=top] tbody tr[data-h3r="5"]' }, { t: 'Add number', sel: '[data-h3=top] button' }],
-      stopAt: { spec: { t: '1 to 10 of 10', sel: '[data-h3=top] *' }, gap: 6 },
+      parts: [{ t: 'Do Not Call list', sel: '[data-h3=top] h2,[data-h3=top] h3' }, { css: '[data-h3=top] tbody tr[data-h3r="last"]' }, { t: 'Add number', sel: '[data-h3=top] button' }],
+      stopAt: { spec: T('pager'), gap: 6 },
       marks: [tl(1, [{ t: 'Upload CSV', sel: '[data-h3=top] button' }, { t: 'Add number', sel: '[data-h3=top] button' }], 3), tl(2, { css: '[data-h3=top] input[placeholder^="Search by number"]' }), tl(3, T('more'), 3)],
     })
   } },
@@ -440,7 +442,7 @@ const DNC = [
     await tagText(page, 'Phone numbers', 'phones', { up: 1 })
     await tagText(page, 'Do Not Call', 'dncrow', { up: 2, nth: 1 })
     await snapShot(a, page, a.out('the-do-not-call-list-contact'), {
-      bound: MAIN, pad: 18, startAt: { spec: T('phones'), gap: 0 },
+      bound: MAIN, pad: 18, startAt: { spec: T('phones'), gap: 10 },
       parts: [T('phones'), T('dncrow')],
       marks: [tl(1, { t: 'On DNC list', has: true, sel: 'main span' }, 3), tl(2, T('dncrow'), 3)],
     })
@@ -490,6 +492,12 @@ const IMPORT = [
   } },
 ]
 
+const ALL = [...CONTACT, ...LIST, ...LISTS, ...DNC, ...IMPORT]
+const WIDE = new Set(['search-and-filter-contacts-toolbar', 'the-do-not-call-list-bulk', 'delete-a-contact-bulk'])
+const ONE_COLUMN = new Set(['the-do-not-call-list-contact'])
+
 export const sessions = [
-  { opts: { width: 1440, height: 1100 }, shots: [...CONTACT, ...LIST, ...LISTS, ...DNC, ...IMPORT] },
+  { opts: { width: 1440, height: 1100 }, shots: ALL.filter((s) => !WIDE.has(s.name) && !ONE_COLUMN.has(s.name)) },
+  { opts: { width: 1900, height: 1100 }, shots: ALL.filter((s) => WIDE.has(s.name)) },
+  { opts: { width: 1000, height: 1100 }, shots: ALL.filter((s) => ONE_COLUMN.has(s.name)) },
 ]
