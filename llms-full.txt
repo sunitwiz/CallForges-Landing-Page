@@ -2100,7 +2100,7 @@ Read more: Call attestation levels A, B and C: how to get level A
 
 ### CNAM
 
-CNAM, short for caller name, is the business name that shows next to your number when you call, such as ACME INC. The call doesn't carry it: the called person's carrier looks your number up in a CNAM database, so the name has to be registered there to show.
+CNAM, short for caller name, is the business name that shows next to your number when you call, such as SUMMIT SOLAR. The call doesn't carry it: the called person's carrier looks your number up in a CNAM database, so the name has to be registered there to show.
 
 Read more: What is CNAM caller ID? Databases, delivery and providers
 
@@ -2534,7 +2534,7 @@ You stay in charge of every change the assistant makes.
 
 Type them as they are, with your own names and numbers.
 
-- Calls “Call Dana Lee at Northside Roofing.” The CallForges dialer opens in a new window, and you dial from your business number.
+- Calls “Call Ryan Foster at Brightline Roofing.” The CallForges dialer opens in a new window, and you dial from your business number.
 
 - Calls “Who called us yesterday that we missed, and what did they want?” It finds the missed calls and voicemails and reads their transcripts.
 
