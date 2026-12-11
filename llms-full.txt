@@ -2592,6 +2592,8 @@ AI tools cost nothing extra: they're included on every CallForges plan, Starter 
 
 - For AI agents: URLs, keys and code samples
 
+- Help center: Use CallForges from AI tools (MCP)
+
 ## Your phone system, one message away.
 
 Start a 14-day free trial with no card. AI tools come with your plan, from $15 per user a month, billed annually.
@@ -10518,3 +10520,439 @@ Permission | Why
 `write` | Write each call as an entry in History, and create a person for an unknown number when that setting is on.
 
 CallForges never asks to change your Capsule preferences. Your Capsule access is stored encrypted and used only for the features above. See our Privacy Policy.
+
+---
+
+URL: https://callforges.com/help/articles/what-ai-tools-can-do-in-callforges
+
+# What AI tools can do in CallForges (MCP)
+
+MCP access lets an AI tool such as Claude, ChatGPT or Cursor work in your CallForges workspace as you. It can read your calls, contacts, campaigns and more, and with Read & write access it can also make changes. It can only do what your role allows, and it never places a call or starts a campaign. You set it up in Settings under MCP access.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Two ways to connect
+
+- Apps that sign in: Claude (on the web and in the Claude desktop app) and ChatGPT use the Server URL, `https://api.callforges.com/mcp`. You sign in with CallForges, pick a workspace and click Approve. No key is needed. See Connect Claude and Connect ChatGPT.
+
+- Tools that use a key: Claude Code, Cursor, VS Code and n8n use the Key URL, `https://api.callforges.com/mcp/key`, with a personal MCP key you create in Settings. See Create and revoke an MCP key.
+
+Either way, the tool works in one workspace, as you. Apps you signed in show under Connected apps, and your keys under MCP keys.
+
+MCP access: the Server URL and Key URL (1), your MCP keys (2), and the apps you connected (3).
+
+## What an AI tool can read
+
+Almost everything you can see in the app: calls and their transcripts, contacts and their history, lists, campaigns and their results, phone numbers, workflows, dispositions, SMS conversations, billing, your connected CRMs and Activity.
+
+It sees the same rows you do. If your role shows you only your own calls, the tool sees only your own calls too.
+
+## What it can change
+
+With Read & write access, and only where your role allows it:
+
+- Contacts: create and edit them.
+
+- Lists: create and rename them, and add or remove contacts.
+
+- Campaigns: create one, edit it while it isn't running, and add leads.
+
+- Workflows: create them, save drafts and publish. It asks you before it publishes.
+
+- SMS: send or schedule an SMS after you say yes to its preview, assign conversations, and close, reopen or archive them. See Send an SMS from an AI tool.
+
+- Connected CRMs: log past calls, retry failed logging and import contacts. It shows you what it will do and waits for your yes.
+
+- AI agents and knowledge bases: build and edit them. It asks you before it publishes an agent, turns one on or off, deletes one, or buys a knowledge base.
+
+Every change is recorded in Settings under Activity, marked MCP. See See what an AI tool changed.
+
+## What only the app does
+
+No AI tool can do these. It tells you where to do them in CallForges instead:
+
+- Place, answer, transfer or end a call, or save a call's outcome, note or rating.
+
+- Start, pause, resume or stop a campaign.
+
+- Delete contacts, lists, campaigns or calls, or edit or cancel a scheduled SMS.
+
+- Buy, release, port or set up a phone number.
+
+- Change your plan, seats, cards or credits.
+
+- Invite or remove users, or change roles and teams.
+
+- Change workspace, dialer, number or SMS settings, the Do Not Call list, CSV imports, or a CRM connection.
+
+## Your role decides, on every request
+
+- Each request is checked as it arrives: your role, the Connect AI tools (MCP) permission and your place in the workspace. If your role changes, the tool's access changes with it.
+
+- If you are removed from the workspace, your keys and connected apps stop working for good.
+
+- Read only access lets a tool look but never change anything, whatever your role.
+
+See Who can use AI tools (MCP).
+
+---
+
+URL: https://callforges.com/help/articles/connect-claude-to-callforges
+
+# Connect Claude to CallForges
+
+Claude connects to CallForges by signing in, so it needs no key. Add a custom connector in Claude with the Server URL, then approve it on the CallForges page that opens. It works in Claude on the web and in the Claude desktop app.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Your role needs the Connect AI tools (MCP) permission. Owners and admins have it. See Who can use AI tools (MCP).
+
+- Your Claude plan must allow custom connectors. On Claude's Team and Enterprise plans, an Owner adds the connector for the organization and each person then connects it.
+
+## Copy the Server URL
+
+- In CallForges, open Settings and, under Profile settings, click MCP access.
+
+- Under Server, click the copy button next to the Server URL, `https://api.callforges.com/mcp`. Use this one, not the Key URL under it.
+
+The Server URL and its copy button (1).
+
+## Add the connector in Claude
+
+- In Claude, open Customize, then Connectors. Click + Add, then Add custom connector.
+
+- Name it CallForges, paste the Server URL and click Continue.
+
+- Under Authentication, pick Sign in now, then click Add. A CallForges page opens.
+
+These are Claude's labels on 3 December 2026 and can change. The CallForges steps stay the same.
+
+## Approve it in CallForges
+
+- Sign in to CallForges if you're asked.
+
+- Check the page: it names Claude, says It will send you back to claude.ai., and shows the access Claude asks for, Read only or Read & write. Either way, it can only do what your role allows.
+
+- Under Workspace, pick the workspace Claude should work in. Only workspaces where your role can connect AI tools are listed.
+
+- Click Approve. You're sent back to Claude, which can now use CallForges. Click Deny instead to cancel.
+
+The access Claude asks for (1), the workspace it will work in (2), and Approve (3).
+
+Try it with a question such as "How many of my calls yesterday went to voicemail?"
+
+## See it and disconnect it
+
+- In Settings, under MCP access, Claude shows under Connected apps with its access, when it connected, when it was last used and when its sign-in expires.
+
+- To cut it off, click Disconnect and confirm. It loses access to the workspace at once. To use it again, connect it from Claude.
+
+Connected apps: Disconnect for Claude (1).
+
+---
+
+URL: https://callforges.com/help/articles/connect-chatgpt-to-callforges
+
+# Connect ChatGPT to CallForges
+
+ChatGPT connects to CallForges by signing in, so it needs no key. Add CallForges in ChatGPT as a custom MCP server with the Server URL, sign in with CallForges, pick your workspace and click Approve.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Your role needs the Connect AI tools (MCP) permission. Owners and admins have it. See Who can use AI tools (MCP).
+
+- For changes, not only reading, ChatGPT needs a plan with full MCP access. The ChatGPT help center listed Business and Enterprise/Edu on 3 December 2026.
+
+## Add CallForges in ChatGPT
+
+- In CallForges, open Settings, click MCP access and copy the Server URL, `https://api.callforges.com/mcp`.
+
+- In ChatGPT, open Plugins, click the plus button and choose Add custom MCP server. If you don't see it, ask whoever runs your ChatGPT workspace.
+
+- Name it CallForges and paste the Server URL under Connection.
+
+- Choose OAuth, accept the warning with I understand and want to continue, then click Create as a plugin and install it. A CallForges page opens.
+
+These are ChatGPT's labels on 3 December 2026 and can change. By default ChatGPT asks you to confirm each change before it runs it.
+
+## Pick the workspace
+
+- Sign in to CallForges if you're asked. The page names ChatGPT, says It will send you back to chatgpt.com., and shows the access it asks for.
+
+- Open Workspace and pick the workspace ChatGPT should work in. You can type to search. It works in that workspace only.
+
+- Click Approve. You're sent back to ChatGPT.
+
+The access ChatGPT asks for (1) and your workspaces to pick from (2).
+
+- Only workspaces where your role can connect AI tools are listed. If none can, the page reads None of your workspaces lets you connect AI tools. Ask an owner or admin for Connect AI tools (MCP).
+
+- A workspace where AI tools are turned off is greyed and reads Contact support to enable this.
+
+## Disconnect ChatGPT
+
+- In Settings, under MCP access, find ChatGPT under Connected apps and click Disconnect.
+
+- Click Disconnect to confirm. It loses access to the workspace at once. To use it again, connect it from ChatGPT.
+
+Disconnect ChatGPT? Confirm with Disconnect (1).
+
+---
+
+URL: https://callforges.com/help/articles/create-and-revoke-an-mcp-key
+
+# Create and revoke an MCP key
+
+An MCP key lets a tool that doesn't sign in, such as Claude Code, Cursor, VS Code or n8n, work in your CallForges workspace as you. Create one in Settings under MCP access. The key is shown only once, so copy it straight away.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Your role needs the Connect AI tools (MCP) permission. See Who can use AI tools (MCP).
+
+- A key is yours and works only in the workspace you made it in. Anyone who has it acts as you, so keep it private.
+
+- A workspace holds up to 25 keys. Past that you see You have 25 keys in this workspace. Revoke one first.
+
+- Claude and ChatGPT don't need a key: they sign in. See Connect Claude.
+
+## Create a key
+
+- Open Settings and, under Profile settings, click MCP access. Next to MCP keys, click Create key.
+
+- Under Name, type something that tells you where the key is used, such as the computer or the tool.
+
+- Under Access, choose Read only to let the tool look, or Read & write to let it also create and edit contacts, lists, campaigns and workflow drafts, send SMS, and build AI agents and knowledge bases. Either way, the key can only do what your role allows.
+
+- Under Expires, pick 30 days, 90 days (the default), 1 year or Never.
+
+- Click Create key.
+
+Create an MCP key: the name (1), the access (2) and when it expires (3).
+
+## Copy it now
+
+- The next window shows your whole key, starting with `cfk_`. Click Copy next to it.
+
+- Paste it into your tool, or use the snippet for Claude Code, Cursor or VS Code below it. See Use an MCP key in Cursor, VS Code, Claude Code or n8n.
+
+- Click Done. The key isn't shown again. If you lose it, revoke it and create a new one.
+
+Your new key with Copy (1), and the ready-made snippets for Claude Code, Cursor and VS Code (2).
+
+## See your keys
+
+The MCP keys table lists each key's Name, the first characters of the Key, its Access, when it was Created and Last used, and when it Expires. A key past its date shows Expired and no longer works.
+
+## Revoke a key
+
+- Click Revoke on the key's row.
+
+- Click Revoke key to confirm. Any AI tool using that key stops working at once. This can't be undone.
+
+Revoke key: confirm with Revoke key (1).
+
+Your keys also stop working for good if you're removed from the workspace.
+
+---
+
+URL: https://callforges.com/help/articles/use-an-mcp-key-in-cursor-vs-code-or-n8n
+
+# Use an MCP key in Cursor, VS Code, Claude Code or n8n
+
+Tools that use a key all connect the same way: the Key URL, `https://api.callforges.com/mcp/key`, with your key sent as a bearer token. When you create a key, CallForges shows a snippet for Cursor, VS Code and Claude Code with your key already in it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- Create a key in Settings under MCP access and keep its window open. The snippets show only there, once. See Create and revoke an MCP key.
+
+- A snippet holds your key, so don't share it or commit it to a shared code repository.
+
+## Cursor
+
+- In the key's window, click the Cursor tab.
+
+- Copy the snippet and add it to `~/.cursor/mcp.json`. If the file already lists other servers, add the `callforges` entry next to them.
+
+The Cursor tab (1) and its snippet, with your key in it (2).
+
+## VS Code
+
+- Click the VS Code tab.
+
+- Copy the snippet and add it to `.vscode/mcp.json` in your project.
+
+The VS Code tab (1) and its snippet (2).
+
+## Claude Code
+
+- Click the Claude Code tab.
+
+- Copy the command and run it in a terminal. It adds a server named callforges with your key.
+
+## n8n or another tool
+
+Any tool that connects to an MCP server over HTTP needs two things:
+
+- The server address: the Key URL, `https://api.callforges.com/mcp/key`.
+
+- Bearer authentication with your key, which sends the header `Authorization` with the value `Bearer` followed by a space and your key.
+
+In n8n, set these in the node that connects to an MCP server. n8n's own labels can change, so follow its docs for where each one goes.
+
+## If it doesn't connect
+
+- Check you used the Key URL, ending in `/mcp/key`, not the Server URL.
+
+- Check the key hasn't expired or been revoked in MCP access.
+
+- Check your role still has Connect AI tools (MCP).
+
+---
+
+URL: https://callforges.com/help/articles/send-an-sms-from-an-ai-tool
+
+# Send an SMS from an AI tool
+
+With Read & write access, an AI tool can send or schedule an SMS from your CallForges numbers. It always shows you a preview first and sends only after you say yes. The SMS appears in the Inbox under your name, marked with the tool that sent it.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Before you start
+
+- The tool needs Read & write access, and your role must be able to send SMS from that number.
+
+- The number must be able to send SMS. US numbers need an approved registration first. See Get started with SMS.
+
+- Each SMS is charged from your credits, the same as one you send in the app.
+
+## Ask, check the preview, say yes
+
+- Ask the tool, for example "Text Matthew Collins that Friday at 9am works."
+
+- It finds the conversation or the contact and shows a preview: the number it sends from, who it goes to, the exact SMS with your signature added, and how many SMS it counts as.
+
+- Say yes to send it. If you change the wording, it previews again.
+
+- To schedule it, give a time at least 2 minutes and at most a year ahead. A scheduled SMS can be edited or cancelled only in the app.
+
+It sends one SMS to one contact at a time, never the same SMS to many contacts. A contact who replied STOP can't be texted until they reply START.
+
+## How it shows in the Inbox
+
+- The SMS sits in the conversation as sent by you. Under it, after the time and status, an MCP tag reads Sent through and the tool's label, such as Sent through claude-code · key ‘Laptop’ for a key named Laptop, or Sent through Claude · connected app for an app that signed in.
+
+- A scheduled one reads Scheduled through instead.
+
+- The send is also recorded in Settings under Activity. See See what an AI tool changed.
+
+An SMS an AI tool sent, with the MCP tag and the key that sent it (1).
+
+## If it isn't sent
+
+- If the carrier refuses the SMS straight away, the tool tells you the reason and nothing goes out.
+
+- A failed SMS can be sent again exactly as it was. Ask the tool, or click Try again under it in the Inbox.
+
+---
+
+URL: https://callforges.com/help/articles/see-what-an-ai-tool-changed
+
+# See what an AI tool changed
+
+Every change an AI tool makes in your workspace is recorded in Settings under Activity, marked MCP with the key or app that made it. Click the MCP tab to see only those changes.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Open the MCP tab
+
+- Open Settings and click Activity.
+
+- Click MCP. The list shows only changes made through AI tools, newest first.
+
+Activity: the MCP tab (1), and a change with its MCP tag and the key that made it (2).
+
+Everyone whose role can view the workspace can open Activity.
+
+## Read a row
+
+- The first line says what changed, such as Text sent or 3 contacts added to list “Q4 leads”.
+
+- by names the person the tool acted as.
+
+- The MCP tag and its label name the connection: claude-code · key ‘Laptop’ is the key named Laptop, used from Claude Code, and Claude · connected app is an app that signed in.
+
+- A change to a contact lists only the fields that changed, such as email, primary phone, never the contact's details. Open the contact to see them.
+
+## What is recorded
+
+- Contacts created or edited.
+
+- Lists created or renamed, and contacts added or removed.
+
+- Campaigns created, and leads added.
+
+- Workflows created, saved and published.
+
+- SMS sent or scheduled, and conversations assigned, closed, reopened or archived.
+
+- CRM logging of past calls, retries and contact imports started.
+
+- AI agents and knowledge bases built, changed, published, turned on or off, or deleted.
+
+Creating or revoking a key and connecting or disconnecting an app are made in CallForges itself, so they show under All, such as MCP key “Laptop” created or Claude connected.
+
+---
+
+URL: https://callforges.com/help/articles/who-can-use-ai-tools-mcp
+
+# Who can use AI tools (MCP)
+
+To connect an AI tool to CallForges, your role needs the Connect AI tools (MCP) permission. Owners and admins have it. Members don't, unless the owner gives it to them through a custom role. AI tools work in the free trial and on every plan.
+
+Written by CallForges Support · Updated 11 December 2026
+
+## Which roles have it
+
+Role | Connect AI tools (MCP)
+
+Owner | Yes
+
+Admin | Yes
+
+Member | No
+
+Custom role | When the owner ticks it
+
+Without it, MCP access doesn't show in Settings, and the workspace isn't offered when you sign in from Claude or ChatGPT.
+
+## Give it to a custom role
+
+- Open Settings and click Roles & permissions. Click Create role, or edit a custom role.
+
+- Under Permissions, type AI in Filter categories… and click AI tools (MCP).
+
+- Tick Connect AI tools (MCP), then click Save role.
+
+The AI tools (MCP) category (1) and the Connect AI tools (MCP) permission (2).
+
+The permission only opens the door. What a connected tool can then see and change is the rest of the role: a role that can't edit campaigns gives a tool no way to edit them either. See What AI tools can do in CallForges.
+
+## Plans
+
+- AI tools work in the 14-day free trial and on the Starter, Business and Scale plans. See pricing.
+
+- If AI tools are turned off for your workspace, MCP access reads Contact support to enable this. Your keys and connected apps stop working, but you can still revoke keys and disconnect apps.
+
+## When access ends
+
+- If your role loses the permission, your AI tools stop working at their next request. They work again if it's given back.
+
+- If you're removed from the workspace or your account is blocked, your keys and connected apps stop working for good.

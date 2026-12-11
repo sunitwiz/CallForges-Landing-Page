@@ -1,0 +1,39 @@
+<!--
+collection: ai-tools
+title: Send an SMS from an AI tool
+desc: Ask Claude, ChatGPT or another AI tool to text a contact: it previews the SMS, sends only after your yes, and the Inbox shows which tool sent it.
+order: 6
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">With Read &amp; write access, an AI tool can send or schedule an SMS from your CallForges numbers. It always shows you a preview first and sends only after you say yes. The SMS appears in the Inbox under your name, marked with the tool that sent it.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>The tool needs <strong>Read &amp; write</strong> access, and your role must be able to send SMS from that number.</li>
+  <li>The number must be able to send SMS. US numbers need an approved registration first. See <a href="/help/articles/get-started-with-sms">Get started with SMS</a>.</li>
+  <li>Each SMS is charged from your credits, the same as one you send in the app.</li>
+</ul>
+
+<h2 id="send">Ask, check the preview, say yes</h2>
+<ol>
+  <li>Ask the tool, for example "Text Matthew Collins that Friday at 9am works."</li>
+  <li>It finds the conversation or the contact and shows a preview: the number it sends from, who it goes to, the exact SMS with your signature added, and how many SMS it counts as.</li>
+  <li>Say yes to send it. If you change the wording, it previews again.</li>
+  <li>To schedule it, give a time at least 2 minutes and at most a year ahead. A scheduled SMS can be edited or cancelled only in the app.</li>
+</ol>
+<p>It sends one SMS to one contact at a time, never the same SMS to many contacts. A contact who replied STOP can't be texted until they reply START.</p>
+
+<h2 id="inbox">How it shows in the Inbox</h2>
+<ul>
+  <li>The SMS sits in the conversation as sent by you. Under it, after the time and status, an <strong>MCP</strong> tag reads <strong>Sent through</strong> and the tool's label, such as <strong>Sent through claude-code · key ‘Laptop’</strong> for a key named Laptop, or <strong>Sent through Claude · connected app</strong> for an app that signed in.</li>
+  <li>A scheduled one reads <strong>Scheduled through</strong> instead.</li>
+  <li>The send is also recorded in <strong>Settings</strong> under <strong>Activity</strong>. See <a href="/help/articles/see-what-an-ai-tool-changed">See what an AI tool changed</a>.</li>
+</ul>
+<figure data-shot="send-an-sms-from-an-ai-tool-inbox.png">An SMS an AI tool sent, with the MCP tag and the key that sent it (1).</figure>
+
+<h2 id="failed">If it isn't sent</h2>
+<ul>
+  <li>If the carrier refuses the SMS straight away, the tool tells you the reason and nothing goes out.</li>
+  <li>A failed SMS can be sent again exactly as it was. Ask the tool, or click <strong>Try again</strong> under it in the Inbox.</li>
+</ul>

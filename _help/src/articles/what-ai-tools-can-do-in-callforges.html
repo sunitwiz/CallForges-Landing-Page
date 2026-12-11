@@ -1,0 +1,54 @@
+<!--
+collection: ai-tools
+title: What AI tools can do in CallForges (MCP)
+desc: How MCP access works: the two ways to connect, what Claude, ChatGPT and other AI tools can read and change, and what only the app does.
+order: 1
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">MCP access lets an AI tool such as Claude, ChatGPT or Cursor work in your CallForges workspace as you. It can read your calls, contacts, campaigns and more, and with Read &amp; write access it can also make changes. It can only do what your role allows, and it never places a call or starts a campaign. You set it up in <strong>Settings</strong> under <strong>MCP access</strong>.</p>
+
+<h2 id="ways">Two ways to connect</h2>
+<ul>
+  <li><strong>Apps that sign in</strong>: Claude (on the web and in the Claude desktop app) and ChatGPT use the <strong>Server URL</strong>, <code>https://api.callforges.com/mcp</code>. You sign in with CallForges, pick a workspace and click <strong>Approve</strong>. No key is needed. See <a href="/help/articles/connect-claude-to-callforges">Connect Claude</a> and <a href="/help/articles/connect-chatgpt-to-callforges">Connect ChatGPT</a>.</li>
+  <li><strong>Tools that use a key</strong>: Claude Code, Cursor, VS Code and n8n use the <strong>Key URL</strong>, <code>https://api.callforges.com/mcp/key</code>, with a personal MCP key you create in Settings. See <a href="/help/articles/create-and-revoke-an-mcp-key">Create and revoke an MCP key</a>.</li>
+</ul>
+<p>Either way, the tool works in one workspace, as you. Apps you signed in show under <strong>Connected apps</strong>, and your keys under <strong>MCP keys</strong>.</p>
+<figure data-shot="what-ai-tools-can-do-in-callforges-mcp-access.png">MCP access: the Server URL and Key URL (1), your MCP keys (2), and the apps you connected (3).</figure>
+
+<h2 id="read">What an AI tool can read</h2>
+<p>Almost everything you can see in the app: calls and their transcripts, contacts and their history, lists, campaigns and their results, phone numbers, workflows, dispositions, SMS conversations, billing, your connected CRMs and Activity.</p>
+<p>It sees the same rows you do. If your role shows you only your own calls, the tool sees only your own calls too.</p>
+
+<h2 id="change">What it can change</h2>
+<p>With <strong>Read &amp; write</strong> access, and only where your role allows it:</p>
+<ul>
+  <li><strong>Contacts</strong>: create and edit them.</li>
+  <li><strong>Lists</strong>: create and rename them, and add or remove contacts.</li>
+  <li><strong>Campaigns</strong>: create one, edit it while it isn't running, and add leads.</li>
+  <li><strong>Workflows</strong>: create them, save drafts and publish. It asks you before it publishes.</li>
+  <li><strong>SMS</strong>: send or schedule an SMS after you say yes to its preview, assign conversations, and close, reopen or archive them. See <a href="/help/articles/send-an-sms-from-an-ai-tool">Send an SMS from an AI tool</a>.</li>
+  <li><strong>Connected CRMs</strong>: log past calls, retry failed logging and import contacts. It shows you what it will do and waits for your yes.</li>
+  <li><strong>AI agents and knowledge bases</strong>: build and edit them. It asks you before it publishes an agent, turns one on or off, deletes one, or buys a knowledge base.</li>
+</ul>
+<p>Every change is recorded in <strong>Settings</strong> under <strong>Activity</strong>, marked <strong>MCP</strong>. See <a href="/help/articles/see-what-an-ai-tool-changed">See what an AI tool changed</a>.</p>
+
+<h2 id="app-only">What only the app does</h2>
+<p>No AI tool can do these. It tells you where to do them in CallForges instead:</p>
+<ul>
+  <li>Place, answer, transfer or end a call, or save a call's outcome, note or rating.</li>
+  <li>Start, pause, resume or stop a campaign.</li>
+  <li>Delete contacts, lists, campaigns or calls, or edit or cancel a scheduled SMS.</li>
+  <li>Buy, release, port or set up a phone number.</li>
+  <li>Change your plan, seats, cards or credits.</li>
+  <li>Invite or remove users, or change roles and teams.</li>
+  <li>Change workspace, dialer, number or SMS settings, the Do Not Call list, CSV imports, or a CRM connection.</li>
+</ul>
+
+<h2 id="role">Your role decides, on every request</h2>
+<ul>
+  <li>Each request is checked as it arrives: your role, the <strong>Connect AI tools (MCP)</strong> permission and your place in the workspace. If your role changes, the tool's access changes with it.</li>
+  <li>If you are removed from the workspace, your keys and connected apps stop working for good.</li>
+  <li><strong>Read only</strong> access lets a tool look but never change anything, whatever your role.</li>
+</ul>
+<p>See <a href="/help/articles/who-can-use-ai-tools-mcp">Who can use AI tools (MCP)</a>.</p>

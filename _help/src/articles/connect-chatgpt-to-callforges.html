@@ -1,0 +1,43 @@
+<!--
+collection: ai-tools
+title: Connect ChatGPT to CallForges
+desc: Add CallForges to ChatGPT as a custom MCP server, sign in, pick the workspace it works in, and disconnect it.
+order: 3
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">ChatGPT connects to CallForges by signing in, so it needs no key. Add CallForges in ChatGPT as a custom MCP server with the Server URL, sign in with CallForges, pick your workspace and click <strong>Approve</strong>.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Your role needs the <strong>Connect AI tools (MCP)</strong> permission. Owners and admins have it. See <a href="/help/articles/who-can-use-ai-tools-mcp">Who can use AI tools (MCP)</a>.</li>
+  <li>For changes, not only reading, ChatGPT needs a plan with full MCP access. The ChatGPT help center listed Business and Enterprise/Edu on 3 December 2026.</li>
+</ul>
+
+<h2 id="add">Add CallForges in ChatGPT</h2>
+<ol>
+  <li>In CallForges, open <strong>Settings</strong>, click <strong>MCP access</strong> and copy the <strong>Server URL</strong>, <code>https://api.callforges.com/mcp</code>.</li>
+  <li>In ChatGPT, open <strong>Plugins</strong>, click the plus button and choose <strong>Add custom MCP server</strong>. If you don't see it, ask whoever runs your ChatGPT workspace.</li>
+  <li>Name it CallForges and paste the Server URL under <strong>Connection</strong>.</li>
+  <li>Choose <strong>OAuth</strong>, accept the warning with <strong>I understand and want to continue</strong>, then click <strong>Create as a plugin</strong> and install it. A CallForges page opens.</li>
+</ol>
+<p>These are ChatGPT's labels on 3 December 2026 and can change. By default ChatGPT asks you to confirm each change before it runs it.</p>
+
+<h2 id="workspace">Pick the workspace</h2>
+<ol>
+  <li>Sign in to CallForges if you're asked. The page names ChatGPT, says <strong>It will send you back to chatgpt.com.</strong>, and shows the access it asks for.</li>
+  <li>Open <strong>Workspace</strong> and pick the workspace ChatGPT should work in. You can type to search. It works in that workspace only.</li>
+  <li>Click <strong>Approve</strong>. You're sent back to ChatGPT.</li>
+</ol>
+<figure data-shot="connect-chatgpt-to-callforges-workspace.png">The access ChatGPT asks for (1) and your workspaces to pick from (2).</figure>
+<ul>
+  <li>Only workspaces where your role can connect AI tools are listed. If none can, the page reads <strong>None of your workspaces lets you connect AI tools. Ask an owner or admin for Connect AI tools (MCP).</strong></li>
+  <li>A workspace where AI tools are turned off is greyed and reads <strong>Contact support to enable this.</strong></li>
+</ul>
+
+<h2 id="disconnect">Disconnect ChatGPT</h2>
+<ol>
+  <li>In <strong>Settings</strong>, under <strong>MCP access</strong>, find ChatGPT under <strong>Connected apps</strong> and click <strong>Disconnect</strong>.</li>
+  <li>Click <strong>Disconnect</strong> to confirm. It loses access to the workspace at once. To use it again, connect it from ChatGPT.</li>
+</ol>
+<figure data-shot="connect-chatgpt-to-callforges-disconnect.png">Disconnect ChatGPT? Confirm with Disconnect (1).</figure>

@@ -1,0 +1,50 @@
+<!--
+collection: ai-tools
+title: Use an MCP key in Cursor, VS Code, Claude Code or n8n
+desc: Paste your MCP key's ready-made snippet into Cursor, VS Code or Claude Code, or set up n8n with the Key URL and your key.
+order: 5
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Tools that use a key all connect the same way: the Key URL, <code>https://api.callforges.com/mcp/key</code>, with your key sent as a bearer token. When you create a key, CallForges shows a snippet for Cursor, VS Code and Claude Code with your key already in it.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Create a key in <strong>Settings</strong> under <strong>MCP access</strong> and keep its window open. The snippets show only there, once. See <a href="/help/articles/create-and-revoke-an-mcp-key">Create and revoke an MCP key</a>.</li>
+  <li>A snippet holds your key, so don't share it or commit it to a shared code repository.</li>
+</ul>
+
+<h2 id="cursor">Cursor</h2>
+<ol>
+  <li>In the key's window, click the <strong>Cursor</strong> tab.</li>
+  <li>Copy the snippet and add it to <code>~/.cursor/mcp.json</code>. If the file already lists other servers, add the <code>callforges</code> entry next to them.</li>
+</ol>
+<figure data-shot="use-an-mcp-key-in-cursor-vs-code-or-n8n-cursor.png">The Cursor tab (1) and its snippet, with your key in it (2).</figure>
+
+<h2 id="vscode">VS Code</h2>
+<ol>
+  <li>Click the <strong>VS Code</strong> tab.</li>
+  <li>Copy the snippet and add it to <code>.vscode/mcp.json</code> in your project.</li>
+</ol>
+<figure data-shot="use-an-mcp-key-in-cursor-vs-code-or-n8n-vs-code.png">The VS Code tab (1) and its snippet (2).</figure>
+
+<h2 id="claude-code">Claude Code</h2>
+<ol>
+  <li>Click the <strong>Claude Code</strong> tab.</li>
+  <li>Copy the command and run it in a terminal. It adds a server named callforges with your key.</li>
+</ol>
+
+<h2 id="n8n">n8n or another tool</h2>
+<p>Any tool that connects to an MCP server over HTTP needs two things:</p>
+<ul>
+  <li>The server address: the Key URL, <code>https://api.callforges.com/mcp/key</code>.</li>
+  <li>Bearer authentication with your key, which sends the header <code>Authorization</code> with the value <code>Bearer</code> followed by a space and your key.</li>
+</ul>
+<p>In n8n, set these in the node that connects to an MCP server. n8n's own labels can change, so follow its docs for where each one goes.</p>
+
+<h2 id="trouble">If it doesn't connect</h2>
+<ul>
+  <li>Check you used the Key URL, ending in <code>/mcp/key</code>, not the Server URL.</li>
+  <li>Check the key hasn't expired or been revoked in <strong>MCP access</strong>.</li>
+  <li>Check your role still has <strong>Connect AI tools (MCP)</strong>.</li>
+</ul>

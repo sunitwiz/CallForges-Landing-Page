@@ -1,0 +1,46 @@
+<!--
+collection: ai-tools
+title: Create and revoke an MCP key
+desc: Make a personal MCP key for Claude Code, Cursor, VS Code or n8n, choose its access and expiry, copy it once, and revoke it.
+order: 4
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">An MCP key lets a tool that doesn't sign in, such as Claude Code, Cursor, VS Code or n8n, work in your CallForges workspace as you. Create one in <strong>Settings</strong> under <strong>MCP access</strong>. The key is shown only once, so copy it straight away.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Your role needs the <strong>Connect AI tools (MCP)</strong> permission. See <a href="/help/articles/who-can-use-ai-tools-mcp">Who can use AI tools (MCP)</a>.</li>
+  <li>A key is yours and works only in the workspace you made it in. Anyone who has it acts as you, so keep it private.</li>
+  <li>A workspace holds up to 25 keys. Past that you see <strong>You have 25 keys in this workspace. Revoke one first.</strong></li>
+  <li>Claude and ChatGPT don't need a key: they sign in. See <a href="/help/articles/connect-claude-to-callforges">Connect Claude</a>.</li>
+</ul>
+
+<h2 id="create">Create a key</h2>
+<ol>
+  <li>Open <strong>Settings</strong> and, under <strong>Profile settings</strong>, click <strong>MCP access</strong>. Next to <strong>MCP keys</strong>, click <strong>Create key</strong>.</li>
+  <li>Under <strong>Name</strong>, type something that tells you where the key is used, such as the computer or the tool.</li>
+  <li>Under <strong>Access</strong>, choose <strong>Read only</strong> to let the tool look, or <strong>Read &amp; write</strong> to let it also create and edit contacts, lists, campaigns and workflow drafts, send SMS, and build AI agents and knowledge bases. Either way, the key can only do what your role allows.</li>
+  <li>Under <strong>Expires</strong>, pick <strong>30 days</strong>, <strong>90 days</strong> (the default), <strong>1 year</strong> or <strong>Never</strong>.</li>
+  <li>Click <strong>Create key</strong>.</li>
+</ol>
+<figure data-shot="create-and-revoke-an-mcp-key-create.png">Create an MCP key: the name (1), the access (2) and when it expires (3).</figure>
+
+<h2 id="copy">Copy it now</h2>
+<ol>
+  <li>The next window shows your whole key, starting with <code>cfk_</code>. Click <strong>Copy</strong> next to it.</li>
+  <li>Paste it into your tool, or use the snippet for Claude Code, Cursor or VS Code below it. See <a href="/help/articles/use-an-mcp-key-in-cursor-vs-code-or-n8n">Use an MCP key in Cursor, VS Code, Claude Code or n8n</a>.</li>
+  <li>Click <strong>Done</strong>. The key isn't shown again. If you lose it, revoke it and create a new one.</li>
+</ol>
+<figure data-shot="create-and-revoke-an-mcp-key-secret.png">Your new key with Copy (1), and the ready-made snippets for Claude Code, Cursor and VS Code (2).</figure>
+
+<h2 id="list">See your keys</h2>
+<p>The <strong>MCP keys</strong> table lists each key's <strong>Name</strong>, the first characters of the <strong>Key</strong>, its <strong>Access</strong>, when it was <strong>Created</strong> and <strong>Last used</strong>, and when it <strong>Expires</strong>. A key past its date shows <strong>Expired</strong> and no longer works.</p>
+
+<h2 id="revoke">Revoke a key</h2>
+<ol>
+  <li>Click <strong>Revoke</strong> on the key's row.</li>
+  <li>Click <strong>Revoke key</strong> to confirm. Any AI tool using that key stops working at once. This can't be undone.</li>
+</ol>
+<figure data-shot="create-and-revoke-an-mcp-key-revoke.png">Revoke key: confirm with Revoke key (1).</figure>
+<p>Your keys also stop working for good if you're removed from the workspace.</p>

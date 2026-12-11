@@ -1,0 +1,42 @@
+<!--
+collection: ai-tools
+title: Who can use AI tools (MCP)
+desc: The Connect AI tools (MCP) permission, which roles have it, how to add it to a custom role, and the plans that include AI tools.
+order: 8
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">To connect an AI tool to CallForges, your role needs the <strong>Connect AI tools (MCP)</strong> permission. Owners and admins have it. Members don't, unless the owner gives it to them through a custom role. AI tools work in the free trial and on every plan.</p>
+
+<h2 id="roles">Which roles have it</h2>
+<table>
+  <thead><tr><th>Role</th><th>Connect AI tools (MCP)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Owner</strong></td><td>Yes</td></tr>
+    <tr><td><strong>Admin</strong></td><td>Yes</td></tr>
+    <tr><td><strong>Member</strong></td><td>No</td></tr>
+    <tr><td><strong>Custom role</strong></td><td>When the owner ticks it</td></tr>
+  </tbody>
+</table>
+<p>Without it, <strong>MCP access</strong> doesn't show in Settings, and the workspace isn't offered when you sign in from Claude or ChatGPT.</p>
+
+<h2 id="custom">Give it to a custom role</h2>
+<ol>
+  <li>Open <strong>Settings</strong> and click <strong>Roles &amp; permissions</strong>. Click <strong>Create role</strong>, or edit a custom role.</li>
+  <li>Under <strong>Permissions</strong>, type AI in <strong>Filter categories…</strong> and click <strong>AI tools (MCP)</strong>.</li>
+  <li>Tick <strong>Connect AI tools (MCP)</strong>, then click <strong>Save role</strong>.</li>
+</ol>
+<figure data-shot="who-can-use-ai-tools-mcp-role.png">The AI tools (MCP) category (1) and the Connect AI tools (MCP) permission (2).</figure>
+<p>The permission only opens the door. What a connected tool can then see and change is the rest of the role: a role that can't edit campaigns gives a tool no way to edit them either. See <a href="/help/articles/what-ai-tools-can-do-in-callforges">What AI tools can do in CallForges</a>.</p>
+
+<h2 id="plans">Plans</h2>
+<ul>
+  <li>AI tools work in the 14-day free trial and on the Starter, Business and Scale plans. See <a href="/pricing">pricing</a>.</li>
+  <li>If AI tools are turned off for your workspace, <strong>MCP access</strong> reads <strong>Contact support to enable this.</strong> Your keys and connected apps stop working, but you can still revoke keys and disconnect apps.</li>
+</ul>
+
+<h2 id="ends">When access ends</h2>
+<ul>
+  <li>If your role loses the permission, your AI tools stop working at their next request. They work again if it's given back.</li>
+  <li>If you're removed from the workspace or your account is blocked, your keys and connected apps stop working for good.</li>
+</ul>

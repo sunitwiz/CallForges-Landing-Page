@@ -1,0 +1,47 @@
+<!--
+collection: ai-tools
+title: Connect Claude to CallForges
+desc: Add CallForges to Claude as a custom connector with the Server URL, approve it for your workspace, and disconnect it.
+order: 2
+updated: 11 December 2026
+iso: 2026-12-11
+-->
+<p class="lead">Claude connects to CallForges by signing in, so it needs no key. Add a custom connector in Claude with the Server URL, then approve it on the CallForges page that opens. It works in Claude on the web and in the Claude desktop app.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Your role needs the <strong>Connect AI tools (MCP)</strong> permission. Owners and admins have it. See <a href="/help/articles/who-can-use-ai-tools-mcp">Who can use AI tools (MCP)</a>.</li>
+  <li>Your Claude plan must allow custom connectors. On Claude's Team and Enterprise plans, an Owner adds the connector for the organization and each person then connects it.</li>
+</ul>
+
+<h2 id="url">Copy the Server URL</h2>
+<ol>
+  <li>In CallForges, open <strong>Settings</strong> and, under <strong>Profile settings</strong>, click <strong>MCP access</strong>.</li>
+  <li>Under <strong>Server</strong>, click the copy button next to the <strong>Server URL</strong>, <code>https://api.callforges.com/mcp</code>. Use this one, not the <strong>Key URL</strong> under it.</li>
+</ol>
+<figure data-shot="connect-claude-to-callforges-server-url.png">The Server URL and its copy button (1).</figure>
+
+<h2 id="claude">Add the connector in Claude</h2>
+<ol>
+  <li>In Claude, open <strong>Customize</strong>, then <strong>Connectors</strong>. Click <strong>+ Add</strong>, then <strong>Add custom connector</strong>.</li>
+  <li>Name it CallForges, paste the Server URL and click <strong>Continue</strong>.</li>
+  <li>Under <strong>Authentication</strong>, pick <strong>Sign in now</strong>, then click <strong>Add</strong>. A CallForges page opens.</li>
+</ol>
+<p>These are Claude's labels on 3 December 2026 and can change. The CallForges steps stay the same.</p>
+
+<h2 id="approve">Approve it in CallForges</h2>
+<ol>
+  <li>Sign in to CallForges if you're asked.</li>
+  <li>Check the page: it names Claude, says <strong>It will send you back to claude.ai.</strong>, and shows the access Claude asks for, <strong>Read only</strong> or <strong>Read &amp; write</strong>. Either way, it can only do what your role allows.</li>
+  <li>Under <strong>Workspace</strong>, pick the workspace Claude should work in. Only workspaces where your role can connect AI tools are listed.</li>
+  <li>Click <strong>Approve</strong>. You're sent back to Claude, which can now use CallForges. Click <strong>Deny</strong> instead to cancel.</li>
+</ol>
+<figure data-shot="connect-claude-to-callforges-consent.png">The access Claude asks for (1), the workspace it will work in (2), and Approve (3).</figure>
+<p>Try it with a question such as "How many of my calls yesterday went to voicemail?"</p>
+
+<h2 id="disconnect">See it and disconnect it</h2>
+<ol>
+  <li>In <strong>Settings</strong>, under <strong>MCP access</strong>, Claude shows under <strong>Connected apps</strong> with its access, when it connected, when it was last used and when its sign-in expires.</li>
+  <li>To cut it off, click <strong>Disconnect</strong> and confirm. It loses access to the workspace at once. To use it again, connect it from Claude.</li>
+</ol>
+<figure data-shot="connect-claude-to-callforges-connected-apps.png">Connected apps: Disconnect for Claude (1).</figure>

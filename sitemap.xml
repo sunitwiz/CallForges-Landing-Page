@@ -41,6 +41,7 @@
   <url><loc>https://callforges.com/help/collections/billing</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/compliance</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/collections/crm-integrations</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/collections/ai-tools</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/start-your-free-trial</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/make-your-first-call</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/place-a-call</loc><lastmod>2026-10-31</lastmod><priority>0.5</priority></url>
@@ -149,6 +150,14 @@
   <url><loc>https://callforges.com/help/articles/instantly-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/activecampaign-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/help/articles/capsule-integration</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/what-ai-tools-can-do-in-callforges</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/connect-claude-to-callforges</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/connect-chatgpt-to-callforges</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/create-and-revoke-an-mcp-key</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/use-an-mcp-key-in-cursor-vs-code-or-n8n</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/send-an-sms-from-an-ai-tool</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/see-what-an-ai-tool-changed</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://callforges.com/help/articles/who-can-use-ai-tools-mcp</loc><lastmod>2026-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://callforges.com/blog</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/dialers-and-calling</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://callforges.com/blog/topics/call-routing</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>

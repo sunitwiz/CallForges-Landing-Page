@@ -139,6 +139,14 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Instantly integration](https://callforges.com/help/articles/instantly-integration): Connect Instantly with an API key, map users, save each call as the lead's last call, import leads who replied, log past calls and disconnect.
 - [ActiveCampaign integration](https://callforges.com/help/articles/activecampaign-integration): Connect ActiveCampaign with its API URL and key, map users, log calls as contact notes, import contacts, log past calls and disconnect.
 - [Capsule integration](https://callforges.com/help/articles/capsule-integration): Connect Capsule, map users, log calls in History as Call activities or notes, create people for unknown numbers, import people, log past calls and disconnect.
+- [What AI tools can do in CallForges (MCP)](https://callforges.com/help/articles/what-ai-tools-can-do-in-callforges): How MCP access works: the two ways to connect, what Claude, ChatGPT and other AI tools can read and change, and what only the app does.
+- [Connect Claude to CallForges](https://callforges.com/help/articles/connect-claude-to-callforges): Add CallForges to Claude as a custom connector with the Server URL, approve it for your workspace, and disconnect it.
+- [Connect ChatGPT to CallForges](https://callforges.com/help/articles/connect-chatgpt-to-callforges): Add CallForges to ChatGPT as a custom MCP server, sign in, pick the workspace it works in, and disconnect it.
+- [Create and revoke an MCP key](https://callforges.com/help/articles/create-and-revoke-an-mcp-key): Make a personal MCP key for Claude Code, Cursor, VS Code or n8n, choose its access and expiry, copy it once, and revoke it.
+- [Use an MCP key in Cursor, VS Code, Claude Code or n8n](https://callforges.com/help/articles/use-an-mcp-key-in-cursor-vs-code-or-n8n): Paste your MCP key's ready-made snippet into Cursor, VS Code or Claude Code, or set up n8n with the Key URL and your key.
+- [Send an SMS from an AI tool](https://callforges.com/help/articles/send-an-sms-from-an-ai-tool): Ask Claude, ChatGPT or another AI tool to text a contact: it previews the SMS, sends only after your yes, and the Inbox shows which tool sent it.
+- [See what an AI tool changed](https://callforges.com/help/articles/see-what-an-ai-tool-changed): Find every change Claude, ChatGPT or another AI tool made in Settings, Activity: the MCP tab, the MCP tag and the label that names the key or app.
+- [Who can use AI tools (MCP)](https://callforges.com/help/articles/who-can-use-ai-tools-mcp): The Connect AI tools (MCP) permission, which roles have it, how to add it to a custom role, and the plans that include AI tools.
 
 ## Blog
 
