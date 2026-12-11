@@ -908,7 +908,7 @@ A scored call: 86 out of 100, with coaching for the rep beside it.
 
 Which calls get a score | A call a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words.
 
-The score | 0 to 100, from five points. 70 and above reads Strong, 50 to 69 Could improve, under 50 Needs attention.
+The score | 0 to 100, from the five sales points and the customer experience. 70 and above reads Strong, 50 to 69 Could improve, under 50 Needs attention.
 
 Coaching | Up to 2 things that went well and up to 3 things to try next time.
 
@@ -922,11 +922,11 @@ Usage | Each scored call, and each scorecard the AI fills in, is a small charge 
 
 ## What the score looks at
 
-Every scored call is judged on the same five sales points: Strong opening, Discovery, Active listening, Handling concerns and Clear next step. Each gets 1 to 5 with one sentence saying why, or Not applicable when the call never got that far. The overall score is the average of the points that applied, times 20.
+Every scored call is judged on the same five sales points: Strong opening, Discovery, Active listening, Handling concerns and Clear next step. Each gets 1 to 5 with one sentence saying why, or Not applicable when the call never got that far.
 
-Beside the score you get a customer experience section (empathy, politeness, and whether the customer sounded positive, neutral or negative) and a delivery section: talk to listen ratio, longest monologue and speaking pace. Delivery never changes the score. Then the coaching: up to two things the rep did well and up to three to try on the next call.
+Beside them is a customer experience section: empathy, politeness, and whether the customer sounded positive, neutral or negative. The overall score is the average of every sales and customer experience point that applied, times 20. A delivery section shows talk to listen ratio, longest monologue and speaking pace. Delivery never changes the score. Then the coaching: up to two things the rep did well and up to three to try on the next call.
 
-The score shows on the call's Insights tab, above the AI summary, a few minutes after the transcript is ready. In Call History, Team calls has an AI score column, so you can open the calls that need attention first. Scores sit next to the recording and transcript of the same call.
+The score shows on the call's Insights tab, above the AI summary, a few minutes after the transcript is ready. In Call History, Team calls has an AI score column, so you can open the calls that need attention first, and the Customer sentiment filter shows only the calls where the customer sounded positive, neutral or negative. Scores sit next to the recording and transcript of the same call.
 
 The AI score column in Call History.
 
@@ -956,7 +956,7 @@ A scorecard the AI filled in on a call.
 
 - After each call, open it in Call History and read the score, the coaching and any scorecards on its Insights tab. The score and coaching on the call’s Insights tab.
 
-Want the numbers across the whole team, like answer rate and talk time? That is call analytics.
+On the Dashboard, the Overview tab has a Call score card with the average score for the period and how it moved, and the Team tab has an Avg score column for each user. For the other numbers across the team, like answer rate and talk time, see call analytics.
 
 Every step, with screenshots, is in the help center: Call scoring and coaching.
 
@@ -968,7 +968,7 @@ AI call scoring grades a recorded call from its transcript. In CallForges it giv
 
 ### Which calls does CallForges score?
 
-Calls a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words. Calls an AI agent answered are not scored. Each call is scored once, and only calls transcribed after call scoring was turned on.
+Calls a person handled, in English, with more than 60 seconds of talk and a transcript of more than 150 spoken words. Calls an AI agent answered are not scored. Each call is scored once. Calls are scored automatically when they are transcribed while call scoring is on, and an earlier call can be scored with Score this call.
 
 ### Can I score calls against my own sales method, like BANT or MEDDIC?
 
@@ -980,7 +980,7 @@ It is included in the 14-day free trial and on the Business and Scale plans. On 
 
 ### Can older calls be scored?
 
-No. A call is scored when its transcript is ready, if call scoring is on at that moment. Calls from before it was turned on are not scored later, and a new rule applies only to calls scored from then on.
+Yes, one call at a time. A call with a finished transcript and no score has a Score this call button on its Insights tab, and its score appears in about a minute. It costs the same as any scored call. The call must still be in English, with more than 60 seconds of talk and more than 150 spoken words. A new rule applies only to calls scored from then on.
 
 ### Does call scoring work in other languages?
 
@@ -7125,6 +7125,14 @@ Delivery is measured only on a call between two people. On a transferred or conf
 
 What went well lists up to 2 things the rep did well, and What to try next up to 3 things to do differently on the next call.
 
+## Scores across calls
+
+- Call History: the AI score column shows each call's score, and the Customer sentiment filter, beside Rating, shows only calls where the customer sounded Positive, Neutral or Negative.
+
+- Dashboard, Overview: the Call score card shows the average score for the period, how it moved against the period before, and a bar for each day.
+
+- Dashboard, Team: the Avg score column shows each user's average and how many scored calls it comes from, such as 82 · 14 calls.
+
 ## The same points on every call
 
 Every call is scored on the same points, whatever scorecards you have. To judge calls on your own questions, use a scorecard: see Create a scorecard.
@@ -7211,9 +7219,21 @@ A call is scored from its transcript, so a call without one says so:
 
 - Transcription failed for this call, so there is nothing to score.
 
-## Calls that are never scored
+## Calls that are not scored automatically
 
-The card reads "No score for this call" when the call was transcribed before Call scoring and coaching was turned on, while it was off, or while your plan didn't include it. Only calls transcribed while call scoring is on are scored, and a call is never scored later.
+The card reads "No score for this call. Only calls transcribed while call scoring is on, that a person handled, are scored." when the call was transcribed before Call scoring and coaching was turned on, while it was off, or while your plan didn't include it. A transcript you generated by hand is not scored automatically either.
+
+## Score this call
+
+A call that has a finished transcript and no score shows a Score this call button on the Call score card. Click it and the card reads "Scoring this call. This usually takes less than a minute."
+
+- Use it for a call from before call scoring was on, for a transcript you generated by hand, or for a call whose score failed.
+
+- It costs the same as an automatic score, charged once when the score is made. Nothing is charged if no score is made.
+
+- Call scoring and coaching must be on, and the call must still be in English, with more than 60 seconds of talk and more than 150 words.
+
+- A call that already has a score can't be scored again.
 
 ---
 
