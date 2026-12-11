@@ -1,6 +1,9 @@
+import { execFileSync } from 'node:child_process'
+import { readFileSync } from 'node:fs'
 import puppeteer from 'puppeteer-core'
 
 export const ORIGIN = process.env.SHOTS_ORIGIN || 'http://127.0.0.1:5191'
+const MAX_PX = 1600
 const WS_ORIGIN = ORIGIN.replace(/^http/, 'ws')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -278,6 +281,7 @@ export function api(page, guard) {
       if (/twilio/i.test(text)) console.log('WARNING: page text contains Twilio')
       const off = await page.evaluate(() => ({ x: window.visualViewport.pageLeft, y: window.visualViewport.pageTop }))
       await page.screenshot({ path: file, captureBeyondViewport: false, clip: { x: Math.round(x0) + off.x, y: Math.round(y0) + off.y, width: w, height: h, scale } })
+      if (readFileSync(file).readUInt32BE(16) > MAX_PX) execFileSync('sips', ['--resampleWidth', String(MAX_PX), file], { stdio: 'ignore' })
       console.log('SHOT', file.split('/').pop(), `${w}x${h}css scale=${scale.toFixed(2)}`, ms.map((m) => `${m.n}:${m.text}`).join(' | '))
       await page.evaluate(() => document.getElementById('__marks')?.remove())
     },
