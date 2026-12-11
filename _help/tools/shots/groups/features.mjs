@@ -107,18 +107,25 @@ const CALLS = [
     await a.shot(a.out('call-scoring-history'), { crop: BOX, pad: 0, scrollTo: false, minCssW: 300 })
   } },
   { name: 'call-recording-find', async run(a, page) {
+    await page.setViewport({ ...page.viewport(), width: 1420 })
     await a.nav('/call-logs', 2500)
     await scrollTableTo(page, 'Contact')
     await typeSlowly(a, page, { t: 'Search contact name…', sel: 'input' }, 'Megan', 2500)
     await scrollTableTo(page, 'Contact')
+    await page.evaluate(() => {
+      let e = [...document.querySelectorAll('main *')].find((x) => x.children.length === 0 && /per page/.test(x.innerText || ''))
+      while (e && !/\bof\b/.test(e.innerText)) e = e.parentElement
+      if (e) e.style.visibility = 'hidden'
+    })
     await a.shot(a.out('call-recording-find'), {
-      crop: { t: 'Team calls', sel: 'button,[role=tab]' }, extra: [{ css: 'tbody tr', nth: 1 }, { t: 'Clear filters', sel: 'button' }],
+      crop: { t: 'Team calls', sel: 'button,[role=tab]' }, extra: [{ css: 'tbody tr:last-child' }, { t: 'Clear filters', sel: 'button' }],
       scrollTo: false, padB: 0,
       marks: [
         { n: 3, spec: { t: 'Search contact name…', sel: 'input' } },
         { n: 3, spec: { css: 'tbody tr td', nth: 0 } },
       ],
     })
+    await page.setViewport({ ...page.viewport(), width: 1280 })
   } },
 ]
 
@@ -443,7 +450,7 @@ export const sessions = [
     })
   } },
   ] },
-  { opts: { width: 1280, height: 780 }, shots: SEND },
+  { opts: { width: 1280, height: 1000 }, shots: SEND },
   { opts: { width: 1280, height: 1100 }, shots: [
     { name: 'business-texting-settings', async run(a, page) {
       await a.nav('/settings?section=texting', 2500)

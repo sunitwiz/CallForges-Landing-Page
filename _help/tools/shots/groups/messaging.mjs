@@ -105,7 +105,7 @@ const INBOX = [
       marks: [
         { n: 1, spec: { css: 'main [role=group]' }, gap: 3 },
         { n: 2, spec: { css: '[data-h3=filters]' }, gap: 3 },
-        { n: 3, spec: [{ t: '+1 (702) 555-0144', sel: 'main span,main div' }, { t: 'Opted out', sel: 'main span,main div' }], gap: 4 },
+        { n: 3, spec: [{ t: '+1 (817) 555-0122', sel: 'main span,main div' }, { t: 'Opted out', sel: 'main span,main div' }], gap: 4 },
       ],
     })
   } },
@@ -221,6 +221,21 @@ const SETTINGS = [
         { n: 4, spec: [{ css: '[data-h3s=hours]' }, { t: 'Edit hours', sel: '[data-h3=setpane] button' }], gap: 1 },
       ],
     })
+  } },
+  { name: 'sms-opt-outs-stop-and-start-list', async run(a, page) {
+    await settings(a, page, 'texting', 'View list')
+    await a.click({ t: 'View list', sel: 'button' }, 1500)
+    await page.evaluate(() => {
+      const d = [...document.querySelectorAll('[role=dialog]')].find((e) => e.innerText.includes('Opted-out contacts'))
+      d.setAttribute('data-h3', 'optouts')
+    })
+    await page.mouse.move(4, 4)
+    await a.sleep(400)
+    await snapShot(a, page, a.out('sms-opt-outs-stop-and-start-list'), {
+      bound: { css: '[data-h3=optouts]' }, fillX: true, fillY: true, pad: 0,
+      marks: [{ n: 1, spec: { css: '[data-h3=optouts] tbody' }, gap: 4 }],
+    })
+    await a.key('Escape')
   } },
   { name: 'sms-signatures-and-saved-replies-signature', async run(a, page) {
     await settings(a, page, 'texting', 'Add signature')

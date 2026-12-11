@@ -64,6 +64,18 @@ async function fitActivity(a, page) {
   await a.sleep(900)
 }
 
+// Widens the window until the Contacts table scrolls no more, so the sticky last column hides no cell.
+async function fitContacts(a, page) {
+  const extra = await page.evaluate(() => {
+    let w = document.querySelector('main table').parentElement
+    while (w && getComputedStyle(w).overflowX === 'visible') w = w.parentElement
+    return w ? w.scrollWidth - w.clientWidth : 0
+  })
+  if (extra <= 0) return
+  await page.setViewport({ ...page.viewport(), width: page.viewport().width + extra + 8 })
+  await a.sleep(900)
+}
+
 async function tabShot(a, page, p, view) {
   await a.nav(`/integrations/${p}?tab=${TAB[view]}`, 2500)
   if (MARKED.has(p) && view === 'map-users') await mapOneUser(a, page)
@@ -74,6 +86,7 @@ async function tabShot(a, page, p, view) {
     pane.lastElementChild.setAttribute('data-h3', 'end')
   })
   if (view === 'activity') await fitActivity(a, page)
+  if (view === 'contacts') await fitContacts(a, page)
   await page.mouse.move(page.viewport().width - 10, 4)
   await a.sleep(300)
   const head = { t: NAME[p], sel: 'h2', closest: '.border-b' }
@@ -83,7 +96,7 @@ async function tabShot(a, page, p, view) {
     parts: [{ t: NAME[p], sel: 'h2' }, { css: '[data-h3=end]' }],
     marks: MARKED.has(p) ? MARKS[view] ?? [] : [],
   })
-  if (view === 'activity') await page.setViewport({ ...page.viewport(), width: 1220 })
+  if (view === 'activity' || view === 'contacts') await page.setViewport({ ...page.viewport(), width: 1220 })
 }
 
 const KEY = {

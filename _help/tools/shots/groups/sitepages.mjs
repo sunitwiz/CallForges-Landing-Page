@@ -208,7 +208,7 @@ const PARALLEL_CALL = [
       crop: BOX, scrollTo: false, pad: 0, padB: 16, maxCss: 1200,
       marks: [
         { n: 1, spec: { t: 'Log a call', sel: 'button', minW: 280 } },
-        { n: 2, spec: [{ t: 'DB', sel: 'div,span', within: WIDGET }, { t: 'Connected', has: true, sel: 'span,div,p', within: WIDGET, up: 1 }], gap: 4 },
+        { n: 2, spec: [{ t: 'RF', sel: 'div,span', within: WIDGET }, { t: 'Connected', has: true, sel: 'span,div,p', within: WIDGET, up: 1 }], gap: 2 },
       ],
     })
   } },
