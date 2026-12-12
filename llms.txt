@@ -22,6 +22,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [CallForges vs Aircall, JustCall, Quo & Dialpad](https://callforges.com/compare): Compare CallForges with Aircall, JustCall, Quo and Dialpad on price, seat minimums, auto dialer access, AI features, SMS and international calling.
 - [Calling and texting glossary](https://callforges.com/glossary): Plain-English definitions of 34 calling and texting terms: power and parallel dialers, connect rate, STIR/SHAKEN, CNAM, A2P 10DLC, IVR and more.
 - [CallForges integrations: HubSpot, Pipedrive, GoHighLevel and more](https://callforges.com/integrations): CallForges logs calls in HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist, and posts calls and texts to Slack.
+- [Click to Call Chrome Extension for Any Web Page](https://callforges.com/chrome-extension): The CallForges Chrome extension adds Call, Text and Copy to every phone number on a web page, and you stay on the page while you talk.
 
 ## For AI agents
 
@@ -35,6 +36,7 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 - [Make your first call](https://callforges.com/help/articles/make-your-first-call): Get your number, open the dialer, allow your microphone and place your first call from the browser, with what the trial allows.
 - [Place a call from the dialer](https://callforges.com/help/articles/place-a-call): Open the dialer from any page, choose the number you call from, dial a number or a contact, use the in-call controls and log the outcome.
 - [Transfer a call](https://callforges.com/help/articles/transfer-a-call): Send a live call to a teammate, a team or another number, either at once or after you talk to them first.
+- [Call and text from any web page with the Chrome extension](https://callforges.com/help/articles/chrome-extension): Add the CallForges Chrome extension, then call, text or copy any phone number on a web page and answer incoming calls without leaving it.
 - [Create a campaign](https://callforges.com/help/articles/create-a-campaign): Set up a power or parallel dialer campaign: the dialer type, the number you call from, your leads and the hours leads may be called.
 - [Start, pause, resume or stop a campaign](https://callforges.com/help/articles/start-pause-resume-stop): Run a campaign: start dialing, pause and resume, stop it for good, and read what each lead's status means.
 - [Change a campaign's settings](https://callforges.com/help/articles/change-campaign-settings): Rename a campaign, change its caller number, its ring, wrap-up and cooldown timers, recording, Do Not Call and its calling window.

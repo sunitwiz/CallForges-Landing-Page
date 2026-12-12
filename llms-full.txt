@@ -2426,6 +2426,128 @@ Start a 14-day free trial with no card. CRM logging comes with Business, from $2
 
 ---
 
+URL: https://callforges.com/chrome-extension
+
+# Click to call from any web page with the CallForges Chrome extension
+
+A click-to-call extension adds a Call button to the phone numbers you see in your browser, so you can call from your CRM, your inbox or any website without copying the number into a dialer. The CallForges Chrome extension underlines the phone numbers on every site. Click Call and the call starts in a small CallForges phone window, while you stay on the page you were reading.
+
+Rest the pointer on a number: Call, Text or Copy, with the contact's name and your last call.
+
+## At a glance
+
+Where it works | On every website, from the moment it's installed. Turn it off on any one site. It never shows on CallForges' own websites.
+
+Ways to call | The button beside a number, a number you select, a click on a phone link, the right-click menu, a keyboard shortcut (Alt+Shift+C, or Option+Shift+C on a Mac) and the toolbar button.
+
+Where the call runs | In the CallForges phone window, a small window beside your browser, with every check CallForges makes before any call. A bar on your page shows the call with Mute, End and Open CallForges.
+
+Your caller ID | The number you pick under Call from in the toolbar button, from the numbers you may call from in CallForges.
+
+Texts | Text opens a new text to that number in CallForges Messages.
+
+Incoming calls | An alert on every page you have open, in the toolbar button and as a browser notification, with Answer and Decline.
+
+Contact names | A number that belongs to one of your CallForges contacts shows their name, company and your last call. You can turn this off.
+
+Sign-in | None of its own. It works through CallForges signed in at app.callforges.com in the same browser.
+
+Privacy | Pages are read on your computer to find numbers. The extension sends nothing to us or anyone else and has no analytics.
+
+Browsers | Google Chrome, and browsers built on Chromium that add extensions from the Chrome Web Store. Not Firefox or Safari.
+
+Price | The extension is free. You need a CallForges account, and calls and texts cost what they cost in CallForges, on plans from $15 per user a month billed annually.
+
+## How it works
+
+- Add the extension from the Chrome Web Store and pin it to your toolbar. Sign in to CallForges at app.callforges.com in the same browser. There's nothing else to set up: phone numbers on every site now have a thin dotted underline.
+
+- Rest the pointer on a number, or select it, and the CallForges button shows Call, Text and Copy. It also names you and your workspace, the number your call goes out from, and, for one of your contacts, their name, company and last call. A click on a phone link shows the same button instead of opening another app. Select a number in an email, and the same button comes up.
+
+- Click Call. The CallForges phone window opens beside your browser, or comes forward, and the call starts there. The first time, your browser asks to use the microphone. Your page stays as it was, and a bar in its corner shows who you're talking to and the talk time, with Mute, End and Open CallForges. The call bar stays on the page you're working in.
+
+- When a call comes in and CallForges isn't the tab in front, every page you have open shows the call with Answer and Decline, and so do the toolbar button and a browser notification. Answer, and you stay where you are, with the call bar on the page. CallForges comes to the front only when your browser has to ask for the microphone. An incoming call shows on whatever page you're on.
+
+Every step, setting and message is in the help article Call and text from any web page with the Chrome extension.
+
+## The toolbar button
+
+Click the CallForges icon in your toolbar for everything else, without opening CallForges:
+
+- Your availability, with one switch, and your unread Notifications and Unread texts, which you can read and mark as read there.
+
+- A box to type or paste a number, the Call from list to choose your caller ID, and Open phone to bring up the CallForges phone window.
+
+- Numbers on this page: every phone number on the page you're looking at, each with Call, Text and Copy, and Copy all.
+
+- Recent: your last 10 calls from CallForges, each with Call and Text.
+
+- The Call buttons on this site switch, to turn the extension off on the site you're on.
+
+Your status, your caller ID, the numbers on the page and your last calls, one click away.
+
+## Private, and safe around a live call
+
+- Nothing leaves your computer. The extension reads a page on your computer to find phone numbers. It has no analytics and sends nothing to us or anyone else. The only thing that leaves the page is the number you click, handed to CallForges in the same browser.
+
+- No second sign-in. It holds no password, cookie or key. Names, counts and the call in progress come from your own signed-in CallForges, and the extension forgets them when the browser closes.
+
+- Nothing dials by itself. A call starts only when you click Call, and it goes through every check CallForges makes, such as your Do Not Call list and your credits. If CallForges refuses a call, the button shows the reason on the page.
+
+- A live call is never interrupted. While you're on a call, Call starts nothing and says "You're on a call. Try again when it ends." A call from a campaign shows Open CallForges only.
+
+The full details are in our privacy policy.
+
+## Who it suits
+
+Sales reps, account managers and support agents who work from a CRM, an inbox, a helpdesk or a directory and call one person at a time. A number on a page becomes a call in one click, and incoming calls reach you whichever tab you're in.
+
+Pick a dialer instead for a list of leads to work through. The extension calls one number per click; the CallForges power dialer calls a whole list one after another, and the parallel dialer rings up to 5 leads at once.
+
+## Questions
+
+### Is the CallForges Chrome extension free?
+
+Yes. The CallForges Chrome extension is free with every CallForges account. Calls and texts you make with it cost what they cost in CallForges, on plans from $15 per user a month billed annually. See pricing.
+
+### Which CRMs and websites does it work with?
+
+Any website that shows the phone number as text, including CRMs, webmail and directories. The extension reads the page in your browser, so a website needs no integration for its numbers to be called.
+
+### Are calls from the extension logged in my CRM?
+
+Yes, when your CRM is connected. A call from the extension is an ordinary CallForges call: it's in Call History, and on Business and Scale it's logged in the CRM you connect in Integrations.
+
+### Do I have to keep CallForges open?
+
+To place a call, no: Call opens the CallForges phone window, and asks you to sign in if you're signed out. To get incoming calls, keep CallForges open in a tab or in the phone window. The extension's Keep CallForges open setting opens it in a pinned tab when your browser starts.
+
+### Can I turn it off on some websites?
+
+Yes. Switch off Call buttons on this site in the toolbar button, or manage the list of sites in the extension's settings. The right-click menu and the toolbar button still work on a site you turned off.
+
+### Does it work in Edge, Firefox or Safari?
+
+The extension is built for Google Chrome. Browsers built on Chromium, such as Microsoft Edge and Brave, can add it from the Chrome Web Store. Firefox and Safari are not supported yet.
+
+## Learn more
+
+- Help center: Call and text from any web page with the Chrome extension
+
+- Privacy policy: the CallForges browser extension
+
+- Power dialer: call a whole list, one lead after another
+
+- Business texting: two-way SMS from your CallForges numbers
+
+- Integrations: log your calls in your CRM
+
+## Call the number where you see it.
+
+Start a 14-day free trial with no card, then add the Chrome extension and call from any page.
+
+---
+
 URL: https://callforges.com/mcp
 
 # Run your phone system from Claude and ChatGPT.
@@ -3658,6 +3780,138 @@ Nothing changes on the call and a message says why:
 - The carrier has not confirmed the call yet. Try again in a moment. The call has only just connected. Wait a second and try again.
 
 Every transfer shows on the call's page in Call Logs. For the controls on a live call, see Place a call from the dialer.
+
+---
+
+URL: https://callforges.com/help/articles/chrome-extension
+
+# Call and text from any web page with the Chrome extension
+
+The CallForges Chrome extension puts Call, Text and Copy on every phone number you see in your browser: in your CRM, your inbox or any website. The call runs in the CallForges phone window while you stay on the page, and incoming calls reach you in whichever tab you're in.
+
+Written by CallForges Support · Updated 31 October 2026
+
+## Add the extension
+
+- In Google Chrome, open the CallForges extension in the Chrome Web Store and click Add to Chrome. Chrome asks to let it read the sites you visit: that's how it finds phone numbers on every page.
+
+- Click the puzzle icon in Chrome's toolbar and pin CallForges, so its button stays in view.
+
+- Sign in to CallForges at app.callforges.com in the same browser. The extension has no sign-in of its own: it works through your CallForges.
+
+That's all. Phone numbers on every website now have a thin dotted underline. The extension never shows on CallForges' own websites.
+
+The extension reads pages on your computer to find phone numbers. It sends nothing to us or anyone else and has no analytics. The only thing that leaves a page is the number you click, handed to CallForges in the same browser. See section 12 of our privacy policy.
+
+## Call or text a number on a page
+
+Rest the pointer on an underlined number, or select a number, and the CallForges button comes up under it.
+
+Call, Text and Copy (step 1), and the number your call goes out from (step 2). For one of your contacts, the button also shows their name, company and your last call.
+
+- Call opens the CallForges phone window beside your browser, or brings it forward, and the call starts there. The first time, your browser asks to use the microphone: click Allow.
+
+- Text opens a new text to that number in CallForges Messages.
+
+- Copy copies the number.
+
+The button also names you and your workspace, such as Alexander Morgan · Summit Solar, and, when you have more than one number, the one your call goes out from, such as Call from Sales line. Change it under Call from in the toolbar button.
+
+Other ways to call or text a number:
+
+- A phone link: a click on it shows the same button instead of opening another app. Nothing is called until you click Call.
+
+- Right-click: select a number on any page, right-click it and choose Call … with CallForges or Text … with CallForges.
+
+- Keyboard: select a number and press Alt+Shift+C (Option+Shift+C on a Mac) to call it. Change the shortcut at chrome://extensions/shortcuts.
+
+- The toolbar button: type or paste a number, then click Call or Text.
+
+## During a call
+
+The page you called from stays as it was. A bar in its bottom right corner shows who you're talking to and the talk time.
+
+The call bar: Mute, End and Open CallForges (step 1).
+
+- Mute and Unmute mute your microphone, and End hangs up. They show for a call you placed or answered yourself.
+
+- Open CallForges brings the phone window forward, with all of CallForges' call controls.
+
+- A call from a campaign shows Open CallForges only: run the campaign from CallForges.
+
+The call bar shows on every page with call buttons, so it follows you as you move between tabs. When the call ends it reads "The call has ended" for a few seconds.
+
+## Answer incoming calls
+
+When a call comes in and CallForges isn't the tab in front, the call shows on every page you have open, in the toolbar button and as a browser notification.
+
+The caller's name, number and company, and the number they called. Decline or Answer (step 1).
+
+- Answer answers in CallForges and you stay where you are, with the call bar on your page. CallForges comes to the front only when your browser has to ask for the microphone.
+
+- Decline declines the call, as Decline does in CallForges.
+
+- A call that comes in while you're on another call offers Open CallForges only.
+
+Calls reach you only while CallForges is open in a tab or in the phone window. Turn on Keep CallForges open in the extension's settings to have it open in a pinned tab whenever your browser starts. For the browser notification, turn on notifications for Chrome in your computer's settings.
+
+## The toolbar button
+
+Click the CallForges icon in Chrome's toolbar. The top line says Signed in to CallForges when the extension can reach your CallForges.
+
+Your availability (step 1), the number box (step 2), Call from (step 3), Copy all for the numbers on the page (step 4), and the switch for this site (step 5).
+
+- Your name and availability: switch between Available and unavailable without opening CallForges.
+
+- Notifications and Unread texts: click either to see the 10 newest, mark them as read, or open one in CallForges.
+
+- Phone number: type or paste a number and click Call or Text. Open phone brings up the CallForges phone window.
+
+- Call from: the number your calls go out from, from the numbers you may call from in CallForges. Search by name or number. A choice here or in CallForges' own Call via is used for your next call.
+
+- Numbers on this page: every phone number on the page you're on, each with Call, Text and Copy, and Copy all to copy the whole list.
+
+- Recent: your last 10 calls from CallForges, each with Call and Text.
+
+- Call buttons on this site: turn the underline and the button off, or on again, for the site you're on.
+
+## Settings
+
+Click the gear in the toolbar button to open Extension settings.
+
+Default country (step 1), Show contact names on pages (step 2) and Keep CallForges open (step 3).
+
+- Default country: numbers written without a country code are read as this country. It starts as your CallForges workspace's default country.
+
+- Underline phone numbers: the thin line under each number on web pages.
+
+- Phone links show Call, Text and Copy: a click on a phone link shows the CallForges button instead of opening another app.
+
+- Show contact names on pages: the button shows the contact's name, company and last call for a number that's one of your CallForges contacts.
+
+- Keep CallForges open: opens CallForges in a pinned tab when the browser starts or its last CallForges tab closes, so calls always reach you. Off at first.
+
+- Sites: the sites you turned off, each with Turn on. The right-click menu and the toolbar button still work on a site you turned off.
+
+## If a call doesn't start
+
+You see | What to do
+
+You're on a call. Try again when it ends. | A call is already live in CallForges. The extension never interrupts it: end that call first.
+
+That is not a full phone number. | The number is missing digits, or it has no country code and doesn't fit your Default country. Type it in the toolbar button with its country.
+
+A reason from CallForges, such as being out of credits | CallForges ran its usual checks before the call and stopped it. Fix what the message says, then click Call again.
+
+Call not placed. Open CallForges to see why. | Open CallForges: it shows the reason.
+
+Sign in to CallForges to call and text. | Click Sign in in the toolbar button and sign in to CallForges in that tab.
+
+The phone window opens, but the call doesn't start | Your browser needs to ask for the microphone there. Allow it, then click Call in the phone window.
+
+No underline on a page | Check Call buttons on this site in the toolbar button. A number shown as a picture can't be read: use the toolbar button to type it.
+
+To call a whole list one lead after another, use a campaign instead: see Create a campaign. For calling from inside CallForges, see Place a call from the dialer.
 
 ---
 
