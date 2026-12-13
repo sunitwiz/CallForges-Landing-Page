@@ -115,7 +115,8 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    canonical tags, the sitemap, `llms.txt`, messages to the owner and posts. A new top-level page needs its clean address
    in both `@landingPage` routes of the app repo's `deploy/gcp/Caddyfile`. That Caddy change goes live (merged, file
    copied, Caddy reloaded) before the page is called live. Until `curl` gets a 200 from the clean address, the page is
-   not live, and you say so.
+   not live, and you say so. Add the new page's name to `PATHS` in `promo.js` too, so a browser that opened the address
+   before the route was live gets the page and not a saved redirect to the app.
 11. **A page heading (H1) takes at most 2 lines (owner, strict, 2026-12-13).** That holds at 1280 px and at 390 px, on
    every product page, hero page and help article. A long H1 at 64 px reads as a wall: the Chrome extension page's
    ran to 4 lines. Keep the H1 to the product's name plus a few words (about 35 characters on a product page, about 30
