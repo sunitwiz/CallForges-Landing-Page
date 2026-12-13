@@ -110,6 +110,12 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    (`target="_blank" rel="noopener"`) and its help article gets one line in its Connect section plus the `listing`
    entry in `_help/build.py`. Use the listing's shortest URL that answers. A listing still in review, or one that only a
    signed-in user can open, gets nothing. Linked today: Attio, HighLevel and ActiveCampaign.
+10. **No `.html` in any address, anywhere (owner, strict, 2026-12-13).** Every page is linked, listed and reported by its
+   clean address: `callforges.com/chrome-extension`, never `callforges.com/chrome-extension.html`. That covers links,
+   canonical tags, the sitemap, `llms.txt`, messages to the owner and posts. A new top-level page needs its clean address
+   in both `@landingPage` routes of the app repo's `deploy/gcp/Caddyfile`. That Caddy change goes live (merged, file
+   copied, Caddy reloaded) before the page is called live. Until `curl` gets a 200 from the clean address, the page is
+   not live, and you say so.
 
 ## Before each push
 
