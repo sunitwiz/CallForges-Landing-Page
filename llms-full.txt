@@ -446,7 +446,7 @@ Start a 14-day free trial with no card. The power dialer starts with your plan, 
 
 URL: https://callforges.com/call-routing
 
-# Call routing and IVR: every call to the right person
+# Call routing and IVR
 
 Call routing is the set of rules that decides where an incoming call goes: who rings, in what order, at what hours, and what happens when nobody answers. In CallForges you build those rules as a workflow, with business hours, holidays, a phone menu, ring orders for users and teams, a queue, voicemail and an AI agent, and put any of your numbers on it.
 
@@ -566,7 +566,7 @@ Start a 14-day free trial with no card. Workflows come with every plan, from $15
 
 URL: https://callforges.com/business-texting
 
-# Business texting: two-way SMS your whole team can answer
+# Two-way business texting
 
 Business texting is sending and receiving text messages with customers from a business phone number, through software the whole team shares. CallForges lets you text from the same numbers you call from, answer every conversation in one shared Inbox, and register your US numbers with the carriers from inside the app.
 
@@ -670,7 +670,7 @@ Start a 14-day free trial with no card. Two-way SMS and the shared Inbox come wi
 
 URL: https://callforges.com/phone-numbers
 
-# Business phone numbers: local numbers your team shares
+# Business phone numbers
 
 A business phone number is a number your team calls and texts from, apart from anyone's personal phone, so customers reach whoever is working. CallForges gives every user one free local number in the US, UK, Canada or Australia, sells local, mobile and toll-free numbers in 56 countries and territories, ports the numbers you already have, and registers your US numbers with the carriers for caller ID name and SHAKEN/STIR.
 
@@ -790,7 +790,7 @@ Start a 14-day free trial with no card. Your first local number is free, and por
 
 URL: https://callforges.com/call-recording
 
-# Call recording, transcripts and AI call summaries
+# Call recording and transcripts
 
 Business call recording saves the audio of your team's phone calls so you can replay, search and share what was said. CallForges records calls on the numbers and campaigns where you turn it on, writes a searchable transcript of each recorded call, and adds an AI summary to every transcribed English call.
 
@@ -898,7 +898,7 @@ Start a 14-day free trial with no card. Recording comes with every plan, from $1
 
 URL: https://callforges.com/call-scoring
 
-# AI call scoring: a score and coaching on your team's calls
+# AI call scoring and coaching
 
 AI call scoring reads the transcript of a call and grades how the rep handled it, so a manager can coach without listening to every recording. CallForges scores your team's transcribed English calls from 0 to 100 on five sales points, writes what went well and what to try next, and fills in your own scorecards on the calls you choose.
 
@@ -1010,7 +1010,7 @@ Start a 14-day free trial with no card. Call scoring is included in the trial, a
 
 URL: https://callforges.com/call-analytics
 
-# Call analytics: see how every call went, live and over time
+# Call analytics, live and over time
 
 Call analytics turns your team's calls into numbers you can act on: how many calls were made and answered, how long people talked, and which callers were missed. CallForges shows them on a Dashboard with Overview, Outbound, Inbound and Team tabs, shows the floor as it happens on Live and a TV wallboard, and e-mails the owner a weekly digest.
 
@@ -1120,7 +1120,7 @@ Start a 14-day free trial with no card. Call analytics come with every plan, fro
 
 URL: https://callforges.com/ai-agent
 
-# AI receptionist for small business. Every call answered.
+# AI receptionist. No missed calls.
 
 The CallForges AI receptionist is an AI answering service built into your business phone system. It answers your CallForges numbers always, after hours, or when nobody picks up. It answers from your docs and website, passes the call to the right person, and takes a message otherwise. Each call is recorded, summarized and logged.
 
@@ -2428,7 +2428,7 @@ Start a 14-day free trial with no card. CRM logging comes with Business, from $2
 
 URL: https://callforges.com/chrome-extension
 
-# Click to call from any web page with the CallForges Chrome extension
+# Click to call from any web page
 
 A click-to-call extension adds a Call button to the phone numbers you see in your browser, so you can call from your CRM, your inbox or any website without copying the number into a dialer. The CallForges Chrome extension underlines the phone numbers on every site. Click Call and the call starts in a small CallForges phone window, while you stay on the page you were reading.
 
@@ -2550,7 +2550,7 @@ Start a 14-day free trial with no card, then add the Chrome extension and call f
 
 URL: https://callforges.com/mcp
 
-# Run your phone system from Claude and ChatGPT.
+# Call from Claude & ChatGPT.
 
 With the CallForges MCP server you make calls, run power and parallel dialer campaigns, set up your AI voice agent, send texts, manage numbers and read every call from Claude, ChatGPT and other AI tools. MCP (Model Context Protocol) is the open standard AI tools use to connect to other software.
 

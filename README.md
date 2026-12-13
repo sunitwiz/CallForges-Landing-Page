@@ -116,6 +116,12 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    in both `@landingPage` routes of the app repo's `deploy/gcp/Caddyfile`. That Caddy change goes live (merged, file
    copied, Caddy reloaded) before the page is called live. Until `curl` gets a 200 from the clean address, the page is
    not live, and you say so.
+11. **A page heading (H1) takes at most 2 lines (owner, strict, 2026-12-13).** That holds at 1280 px and at 390 px, on
+   every product page, hero page and help article. A long H1 at 64 px reads as a wall: the Chrome extension page's
+   ran to 4 lines. Keep the H1 to the product's name plus a few words (about 35 characters on a product page, about 30
+   on a hero page with an accent line). The search phrase goes in `<title>` and the opening paragraph. Measure before
+   every push that adds or changes an H1: `node _help/tools/h1lines.mjs http://localhost:<port> /<page>.html` prints the
+   lines at both widths, and nothing may print more than 2 at 1280.
 
 ## Before each push
 
