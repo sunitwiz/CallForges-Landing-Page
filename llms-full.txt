@@ -3791,7 +3791,7 @@ The CallForges Chrome extension puts Call, Text and Copy on every phone number y
 
 Written by CallForges Support · Updated 31 October 2026
 
-## Add the extension
+## Install the extension
 
 - In Google Chrome, find CallForges in the Chrome Web Store and click Add to Chrome. Chrome asks to let it read the sites you visit: that's how it finds phone numbers on every page.
 
@@ -3799,11 +3799,11 @@ Written by CallForges Support · Updated 31 October 2026
 
 - Sign in to CallForges at app.callforges.com in the same browser. The extension has no sign-in of its own: it works through your CallForges.
 
-That's all. Phone numbers on every website now have a thin dotted underline. The extension never shows on CallForges' own websites.
+That's all. Phone numbers on every website now have a thin dotted underline. The extension stays off CallForges' own websites.
 
 The extension reads pages on your computer to find phone numbers. It sends nothing to us or anyone else and has no analytics. The only thing that leaves a page is the number you click, handed to CallForges in the same browser. See section 12 of our privacy policy.
 
-## Call or text a number on a page
+## Call or text a number on a website
 
 Rest the pointer on an underlined number, or select a number, and the CallForges button comes up under it.
 
@@ -3833,17 +3833,17 @@ The page you called from stays as it was. A bar in its bottom right corner shows
 
 The call bar: Mute, End and Open CallForges (step 1).
 
-- Mute and Unmute mute your microphone, and End hangs up. They show for a call you placed or answered yourself.
+- Mute and Unmute mute your microphone, and End hangs up. You get them on a call you placed or answered yourself.
 
 - Open CallForges brings the phone window forward, with all of CallForges' call controls.
 
-- A call from a campaign shows Open CallForges only: run the campaign from CallForges.
+- A call from a campaign has Open CallForges only: run the campaign from CallForges.
 
-The call bar shows on every page with call buttons, so it follows you as you move between tabs. When the call ends it reads "The call has ended" for a few seconds.
+The call bar is on every page with call buttons, so it follows you as you move between tabs. When the call ends it reads "The call has ended" for a few seconds.
 
 ## Answer incoming calls
 
-When a call comes in and CallForges isn't the tab in front, the call shows on every page you have open, in the toolbar button and as a browser notification.
+When a call comes in and CallForges isn't the tab in front, the call comes up on every page you have open, in the toolbar button and as a browser notification.
 
 The caller's name, number and company, and the number they called. Decline or Answer (step 1).
 
@@ -3885,15 +3885,15 @@ Default country (step 1), Show contact names on pages (step 2) and Keep CallForg
 
 - Underline phone numbers: the thin line under each number on web pages.
 
-- Phone links show Call, Text and Copy: a click on a phone link shows the CallForges button instead of opening another app.
+- Phone links show Call, Text and Copy: a click on a phone link opens the CallForges button instead of opening another app.
 
-- Show contact names on pages: the button shows the contact's name, company and last call for a number that's one of your CallForges contacts.
+- Show contact names on pages: the button gives the contact's name, company and last call for a number that's one of your CallForges contacts.
 
 - Keep CallForges open: opens CallForges in a pinned tab when the browser starts or its last CallForges tab closes, so calls always reach you. Off at first.
 
 - Sites: the sites you turned off, each with Turn on. The right-click menu and the toolbar button still work on a site you turned off.
 
-## If a call doesn't start
+## If a call doesn't start or numbers aren't underlined
 
 You see | What to do
 
@@ -3903,7 +3903,7 @@ That is not a full phone number. | The number is missing digits, or it has no co
 
 A reason from CallForges, such as being out of credits | CallForges ran its usual checks before the call and stopped it. Fix what the message says, then click Call again.
 
-Call not placed. Open CallForges to see why. | Open CallForges: it shows the reason.
+Call not placed. Open CallForges to see why. | Open CallForges to read the reason.
 
 Sign in to CallForges to call and text. | Click Sign in in the toolbar button and sign in to CallForges in that tab.
 
