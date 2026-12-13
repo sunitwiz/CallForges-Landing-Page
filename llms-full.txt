@@ -3287,7 +3287,7 @@ URL: https://callforges.com/privacy
 
 # Privacy Policy
 
-Last updated: 10 December 2026
+Last updated: 13 December 2026
 
 This Privacy Policy explains how CallForges ("we", "us") collects, uses and protects personal information when you visit our website, create an account, or use our cloud phone, auto dialer and AI services. It also explains the rights you have and how to use them.
 
@@ -3793,7 +3793,7 @@ Written by CallForges Support · Updated 31 October 2026
 
 ## Add the extension
 
-- In Google Chrome, open the CallForges extension in the Chrome Web Store and click Add to Chrome. Chrome asks to let it read the sites you visit: that's how it finds phone numbers on every page.
+- In Google Chrome, find CallForges in the Chrome Web Store and click Add to Chrome. Chrome asks to let it read the sites you visit: that's how it finds phone numbers on every page.
 
 - Click the puzzle icon in Chrome's toolbar and pin CallForges, so its button stays in view.
 
