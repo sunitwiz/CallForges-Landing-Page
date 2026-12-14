@@ -1,0 +1,62 @@
+<!--
+title: Capsule CRM calling: a dialer that logs to Capsule
+desc: Capsule has no phone of its own. Connect CallForges to call your Capsule people and log each call in their History, so Last contacted stays true.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">Capsule CRM calling works through a connected phone system, because Capsule doesn't place calls itself: connect CallForges and every call your team makes or takes is logged in the History of the matching Capsule person, as a Call activity that updates their Last contacted date. You can also import Capsule people and call them with a dialer. Picture the owner of a ten-person wholesale business who sorts Capsule by Last contacted every Friday, and finds a customer Michael spoke to on Tuesday still marked as untouched for three months.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Capsule has no phone of its own, so calls reach a person's History only if your phone system writes them there.</li>
+  <li>A call logged with Capsule's Call activity type updates the person's Last contacted date and counts in Capsule's activity reports.</li>
+  <li>Capsule writes every entry as the user who connected, so each call entry also names the CallForges user who took the call.</li>
+</ul></div>
+
+<h2 id="can-you-call">Can you make calls from Capsule CRM?</h2>
+<p>Yes, with a connected phone system. Capsule's pricing page lists no calling, dialer or phone numbers on any plan, from Free to Ultimate (<a href="https://capsulecrm.com/pricing/" target="_blank" rel="noopener">Capsule pricing, checked December 2026</a>). It's a CRM for keeping track of people, organisations and sales; the phone is somebody else's job.</p>
+<p>That split works well for small teams, as long as the two talk to each other. You want each call in the person's History without anyone typing it, the caller's name on screen when a customer rings, and a way to call a batch of Capsule people without exporting a spreadsheet.</p>
+
+<h2 id="last-contacted">Why Last contacted only works when calls are logged</h2>
+<p>Capsule's Last Contacted On filter selects "all Contacts you haven't been in touch with for some time" (<a href="https://capsulecrm.com/support/contact-management/frequently-created-reports/" target="_blank" rel="noopener">Capsule support, checked December 2026</a>). Pick 90 days and you have this week's follow-up list. That list is only right if every conversation moves the date.</p>
+<p>Calls are where it breaks. A rep calls a customer from a desk phone or a mobile, has a good conversation about next quarter's order, and Capsule never hears about it. Say you look after 200 accounts and a third of your conversations happen by phone: dozens of those accounts show as cold when they aren't, and somebody calls a customer who spoke to you last week to "check in".</p>
+<p>A call written into History with Capsule's own Call type moves that date as soon as it's logged, with nobody typing anything.</p>
+
+<h2 id="logged">What CallForges writes in Capsule</h2>
+<p>Each call becomes an entry in the person's History, a few minutes after it ends, so the disposition and notes your rep adds in wrap-up are in it. You choose what each kind of call becomes: outbound answered, outbound unanswered, inbound answered, missed and voicemail.</p>
+<table>
+  <thead><tr><th>Option</th><th>What Capsule gets</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Call activity</strong> (the default)</td><td>A History entry with Capsule's Call activity type, at the time the call happened, holding the direction, duration, outcome, disposition and call notes. It counts in Capsule's activity reports and updates Last contacted.</td></tr>
+    <tr><td><strong>Note</strong></td><td>A plain note in History with the same details.</td></tr>
+    <tr><td><strong>Don't log</strong></td><td>Nothing.</td></tr>
+  </tbody>
+</table>
+<p>Calls go on the person, never on an opportunity or a project. Capsule doesn't let an app choose who wrote an entry, so every entry shows the Capsule user who connected the integration, and the entry text names the CallForges user who took the call. When Emily and Michael both spoke to Ryan Foster this week, the History says which call was whose.</p>
+<p>With <strong>Link to the recording</strong>, <strong>Link to the transcript</strong> and <strong>AI summary</strong> on, the entry links to the call's page in CallForges and carries the summary. Recordings stay in CallForges, for signed-in users of your workspace.</p>
+<p>Inbound calls get two more things. While a call rings, CallForges looks the number up in Capsule and shows the person's name on the ring card a moment later. And when nobody in Capsule has the number, CallForges creates a person so the call is still logged, which you can switch off in <strong>Settings → General</strong>.</p>
+<p>Keep phone numbers in Capsule's own phone fields, with the country code. CallForges doesn't search custom fields, and a number saved without its country code can't be dialed from the import.</p>
+
+<h2 id="connect">How to connect Capsule to CallForges</h2>
+<p>Capsule connects through its own sign-in, and a CallForges owner or admin does it once (<a href="/help/articles/capsule-integration">Capsule integration guide</a>). Sign in as a Capsule user who can see every contact, because CallForges can't find people hidden from the user who connected.</p>
+<ol>
+  <li>In CallForges, open <strong>Integrations</strong>, choose <strong>Capsule</strong> and click <strong>Connect</strong>.</li>
+  <li>Click <strong>Continue to Capsule</strong>, sign in and allow access. You come back to the <strong>Connection</strong> tab.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, pick a Capsule user for anyone left and click <strong>Save mappings</strong>. Calls by a user who isn't mapped are skipped, and Activity says why.</li>
+  <li>On <strong>Settings</strong>, keep <strong>Call activity</strong> for the calls that should move Last contacted, and click <strong>Save changes</strong>.</li>
+</ol>
+<p>Calls before the connection can go in as well: <strong>Log past calls</strong> under Settings sends them from up to a year back, and counts them first.</p>
+
+<h2 id="dial">How to call your Capsule people with a dialer</h2>
+<p>The integration's <strong>Contacts</strong> tab lists the Capsule people who have a dialable phone number, read live from Capsule, with their organisation. Capsule has no contact lists for CallForges to filter by, so you search by name or number, select people or take everyone, and click <strong>Import selected</strong> or <strong>Import all</strong> into a CallForges list.</p>
+<p>A campaign on that list runs the power dialer, which rings one person after another, and every call lands back in the same person's History (<a href="/help/articles/create-a-campaign">Create a campaign</a>). For account check-ins we'd keep the lists small: the 30 customers you mean to call this week, in their own list, so the campaign's calling hours and retries apply to exactly them. <strong>Sync now</strong> brings in edits made in Capsule since the import.</p>
+<p>For a colder list where most calls ring out, choose the parallel dialer, which rings several people at once and connects the rep to the first who answers (<a href="/blog/power-dialer-vs-parallel-dialer">power dialer vs parallel dialer</a>).</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How much does Capsule CRM calling cost with CallForges?</h3>
+<p>The Capsule integration comes with the Business plan, $29 per user a month billed annually ($39 monthly) with 500 free minutes per user a month for calls to and from the US, UK, Canada and Australia, and with Scale at $45 ($59 monthly). Every user gets one free local number (<a href="/pricing">pricing</a>).</p>
+<h3>Can I remove CallForges from Capsule?</h3>
+<p>Yes. Disconnect in CallForges under Integrations, Capsule, and logging stops. You can also revoke CallForges in Capsule under My Preferences, then Authorized Applications. Entries already written stay in History.</p>
+
+<p>The free trial runs 14 days with no card, with a free local number and 50 inbound and 50 outbound minutes; campaigns start with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every CRM we connect to on our <a href="/integrations">integrations page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a> and <a href="/blog/close-crm-calling">Close CRM calling: log every call in Close</a>.</p>
