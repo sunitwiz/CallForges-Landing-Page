@@ -123,6 +123,13 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    on a hero page with an accent line). The search phrase goes in `<title>` and the opening paragraph. Measure before
    every push that adds or changes an H1: `node _help/tools/h1lines.mjs http://localhost:<port> /<page>.html` prints the
    lines at both widths, and nothing may print more than 2 at 1280.
+12. **Every page is served in full after a push (2026-12-14).** On 2026-12-13 two pushes three minutes apart ended in a
+   GitHub Pages publish that reported success but served 115 files empty: the sitemap, `llms.txt`, product pages, posts
+   and help articles. Google crawled blank pages for 15 hours and e-mailed the owner. So: push, wait for the "pages
+   build and deployment" run to finish before the next push, and after it run `python3 _help/tools/check_live.py`
+   (every served file, its size against the repo's). The **Live check** workflow runs it after every publish, asks
+   GitHub to publish again when a file is wrong, and fails so it is seen. To publish again by hand:
+   `gh api -X POST repos/sunitwiz/CallForges-Landing-Page/pages/builds`.
 
 ## Before each push
 
@@ -131,7 +138,8 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
 - Every local link and image opens.
 - At 1280 px and 390 px wide, `/`, `/help`, a collection, an article, `/blog`, a post and the 404 have no sideways
   scroll, and the flame logo shows.
-- After the push, the changed pages open on callforges.com.
+- After the push, the publish run finishes, `python3 _help/tools/check_live.py` prints `0 wrong` (rule 12), and the
+  changed pages open on callforges.com.
 
 ## What the website's security settings allow
 
