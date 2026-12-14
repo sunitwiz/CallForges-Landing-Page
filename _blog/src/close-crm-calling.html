@@ -1,0 +1,73 @@
+<!--
+title: Close CRM calling: log every call in Close
+desc: Calls made outside Close can still land in Close. CallForges logs each one on the contact's lead, as a call or a note, a few minutes after it ends.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">Close CRM calling doesn't have to mean Close's own phone: connect CallForges and every call your team makes or takes on its CallForges numbers is logged in Close, on the lead of the contact it reached, a few minutes after the call ends. Close shows it as a call made outside Close, with its length, the disposition and the rep's notes. Picture the Monday pipeline review: the manager opens a lead in Close, sees two emails and no calls, and the rep says they spoke to the buyer twice last week on the team's main line.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Close logs the calls placed in its own phone. Calls on your other numbers reach Close only if that phone system writes them back.</li>
+  <li>CallForges writes each call on the contact's lead in Close, as a call or as a note, under the Close user the rep is mapped to.</li>
+  <li>Close's Power Dialer comes with its Growth and Scale plans. The CallForges power and parallel dialers come with every plan.</li>
+</ul></div>
+
+<h2 id="missing">Why calls go missing from Close</h2>
+<p>Close's built-in phone logs what goes through it. Its pricing page describes calling as "Make and receive calls directly from Close, with activity logged automatically" (<a href="https://www.close.com/pricing" target="_blank" rel="noopener">Close pricing, checked December 2026</a>). A call on any other number never reaches it.</p>
+<p>In a typical team those are the inbound calls. A buyer rings the number on your website, a phone menu sends them to whoever is free, and the rep who picks up has the conversation of the quarter. If that number lives in a separate phone system, Close never hears about it, and the same goes for a call transferred from one rep to another.</p>
+<p>The call never counts toward the rep's numbers in Close, the next rep to touch the lead calls blind, and the manager in the pipeline review argues with the record instead of the rep. You need a phone system that writes each call back to the right contact, so nobody retypes it.</p>
+
+<h2 id="logged">What CallForges writes in Close</h2>
+<p>Each call becomes a call activity on the contact's lead, with the contact it reached. In Close a contact always belongs to a lead, the company, so the call shows in the lead's activity with the person's name on it. It carries the call's direction, the other party's number, when it happened, how long an answered call lasted, and the disposition and call notes. Close marks it as a call made outside Close, so nobody mistakes it for a call from Close's own dialer.</p>
+<p>You choose what happens for each kind of call: outbound answered, outbound unanswered, inbound answered, missed and voicemail. Each one can be <strong>Call activity</strong>, <strong>Note</strong> or <strong>Don't log</strong>. You might log answered calls as calls and set unanswered ones to Don't log, so the feed shows conversations and the dialer's ring-outs stay in CallForges.</p>
+<p>The details reps notice:</p>
+<ul>
+  <li><strong>Timing.</strong> The call goes in within a few minutes of ending, so the disposition and notes the rep adds in wrap-up are in it. If the rep fixes the disposition later, the same call in Close is updated.</li>
+  <li><strong>Recordings.</strong> With <strong>Link to the recording</strong> and <strong>Link to the transcript</strong> on, the call carries a link to its page in CallForges. The audio plays there, for signed-in users of your workspace. <strong>AI summary</strong> adds the summary itself.</li>
+  <li><strong>Unknown callers.</strong> When no Close contact has the number, CallForges creates one, and Close puts it on a new lead named after the contact. You can switch that off in <strong>Settings → General</strong>.</li>
+  <li><strong>Phone numbers.</strong> Save numbers in Close with the country code. Close files a number typed without one under the country of the user who typed it, so a call from +1 415 555 0123 may not find a contact saved as (415) 555-0123.</li>
+</ul>
+
+<h2 id="connect">How to connect Close to CallForges</h2>
+<p>Close connects through its own sign-in, so there is no API key to paste. A CallForges owner or admin does it once (<a href="/help/articles/close-integration">Close integration guide</a>).</p>
+<ol>
+  <li>In CallForges, open <strong>Integrations</strong>, choose <strong>Close</strong> and click <strong>Connect</strong>.</li>
+  <li>Click <strong>Continue to Close</strong>, sign in, choose the organization and grant access. You land back on the <strong>Connection</strong> tab.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, choose a Close user for anyone left and click <strong>Save mappings</strong>. Calls by a user who isn't mapped are skipped, and Activity says why.</li>
+  <li>On <strong>Settings</strong>, pick the target for each kind of call, tick the links you want and click <strong>Save changes</strong>.</li>
+</ol>
+<p>Sign in as a Close admin, a user with the Manage Organization permission. Close lets only such a user log calls for other users, and connecting as one is what lets each call show the rep who made it. The call's notes also name the CallForges user who took it.</p>
+<p><strong>Log past calls</strong> under Settings sends the calls from before you connected, up to a year back.</p>
+
+<h2 id="dial">How to call Close contacts with a dialer</h2>
+<p>The integration's <strong>Contacts</strong> tab lists your Close contacts who have a phone number, read live from Close. Close's Smart Views aren't offered as lists, so you search by name, e-mail or number, select contacts or take everyone, and click <strong>Import selected</strong> or <strong>Import all</strong> into a CallForges list.</p>
+<p>From there, a campaign on that list runs the power dialer, which rings one contact after another, or the parallel dialer, which rings several at once and puts the rep through to the first who answers (<a href="/help/articles/create-a-campaign">Create a campaign</a>). Imported contacts stay linked to their Close records, so every call logs on the same lead. <strong>Sync now</strong> on the Contacts tab picks up edits your team made in Close since the import.</p>
+<p>Without Smart Views, you pick contacts by search or take everyone. For a big organization we'd import one calling block at a time, say the 120 people from last month's demos, into a CallForges list of its own, so the campaign's retries and calling hours apply to the people you meant.</p>
+
+<h2 id="close-dialer">Does Close CRM have a power dialer?</h2>
+<p>Yes. Close's Power Dialer comes with its Growth and Scale plans, and its Predictive Dialer with Scale. Calling and numbers are billed on usage on every Close plan. The two set-ups side by side, from <a href="https://www.close.com/pricing" target="_blank" rel="noopener">Close's pricing page</a> and our <a href="/pricing">pricing page</a>, checked December 2026:</p>
+<table>
+  <thead>
+    <tr><th></th><th class="cf"><a href="/pricing">CallForges Business</a><span class="pick">Our pick</span></th><th>Close's own calling</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Price per user a month</td><td class="cf">$29 billed annually, $39 monthly, on top of your Close plan</td><td>Included in Close: Essentials $35, Growth $99, Scale $139, billed annually</td></tr>
+    <tr><td>Dialers</td><td class="cf">Power and parallel dialers with voicemail drop, on every plan</td><td>Power Dialer on Growth and Scale; Predictive Dialer on Scale</td></tr>
+    <tr><td>Minutes and numbers</td><td class="cf">500 free minutes per user a month to and from the US, UK, Canada and Australia; 1 free local number per user</td><td>Billed on usage: "around $0.02/minute" to most outbound destinations, numbers "from about $1/month"</td></tr>
+    <tr><td>Recordings kept</td><td class="cf">In CallForges, linked from each call in Close</td><td>30 days on Essentials, 90 on Growth, unlimited on Scale</td></tr>
+  </tbody>
+</table>
+<p><strong>How we compared:</strong> Close figures are those on its pricing page, in US dollars, per user a month billed annually. Close also has a one-user Solo plan with calling and no Power Dialer. CallForges figures come from our pricing page; CRM integrations come with the Business and Scale plans.</p>
+<p><strong>When Close's own calling fits better:</strong> if you're on Growth or Scale already and your team only makes outbound calls from Close, its dialers keep calling and the CRM in one tab, and a second system adds little. CallForges earns its place when you want a dialer on Essentials, a parallel dialer, free minutes in the seat price, or inbound numbers with call routing, texting and an AI agent in the same system that logs to Close.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How much does Close CRM calling cost with CallForges?</h3>
+<p>The Close integration comes with the Business plan, $29 per user a month billed annually ($39 monthly) with 500 free minutes per user a month, and with Scale at $45 ($59 monthly). The dialers come with every plan, and the integration has no separate fee (<a href="/pricing">pricing</a>).</p>
+<h3>Where do I listen to a call's recording?</h3>
+<p>In CallForges. With Link to the recording on, each call in Close links to the call's page, where the recording plays and the transcript can be read by signed-in users of your workspace. The audio itself isn't copied into Close.</p>
+<h3>What happens when I disconnect Close?</h3>
+<p>Logging stops at once, the user mapping is cleared and CallForges ends its own access in Close. Calls and notes already logged stay on your leads, and your settings are kept if you reconnect.</p>
+
+<p>The free trial runs 14 days with no card, with a free local number and 50 inbound and 50 outbound minutes; campaigns start with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every CRM we connect to on our <a href="/integrations">integrations page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a> and <a href="/blog/power-dialer-vs-parallel-dialer">Power dialer vs parallel dialer: which should you use?</a></p>
