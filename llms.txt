@@ -181,6 +181,10 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Call recording laws by state: one-party and all-party consent](https://callforges.com/blog/call-recording-laws-by-state): Which US states let one person on a call agree to a recording and which need everyone, state by state, each row checked against an official source.
+- [Can estate agents cold call? TPS, PECR and valuation calls](https://callforges.com/blog/can-estate-agents-cold-call): UK estate agents can make live calls to homeowners and landlords who aren't on the TPS, CTPS or their own do-not-call list. What PECR asks of valuation calls.
+- [Recording collection calls: consent and what to keep](https://callforges.com/blog/recording-collection-calls): Debt collectors don't have to record calls, but Regulation F says a recording you make is kept 3 years. Consent, the opening notice and who can listen.
+- [Someone asked me to stop calling: what does the law require?](https://callforges.com/blog/stop-calling-request-rules): When someone asks you to stop calling, US rules give you at most 10 business days and keep the request for 5 years. What counts and how to make it stick.
 - [ActiveCampaign calling: call contacts and log the call](https://callforges.com/blog/activecampaign-calling): ActiveCampaign has no phone. Connect CallForges to call an ActiveCampaign list with a dialer and log each call as a note on the contact.
 - [Capsule CRM calling: a dialer that logs to Capsule](https://callforges.com/blog/capsule-crm-calling): Capsule has no phone of its own. Connect CallForges to call your Capsule people and log each call in their History, so Last contacted stays true.
 - [Close CRM calling: log every call in Close](https://callforges.com/blog/close-crm-calling): Calls made outside Close can still land in Close. CallForges logs each one on the contact's lead, as a call or a note, a few minutes after it ends.
