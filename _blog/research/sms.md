@@ -72,7 +72,7 @@ pictures (pictures contacts send do arrive). Every row below sells only what is 
 - **The search budget ran out.** The session's shared WebSearch budget was used up after about 35 searches, against
   the 60 to 90 planned. The research stopped there instead of working around the limit. That is why phases 2 to 5 hold
   fewer than 20 rows, and the industries phase is the thinnest.
-- **Before writing a legal post,** check the FCC docket for the "revoke all" date (DA 26-12 set 31 January 2027).
+- **Before writing a legal post,** read the opt-out rule as it stands. Since 25 November 2026 (FCC rule, Federal Register 2026-21821): a sender may name one exclusive way to opt out (a key press on the call, reply words such as STOP, or a website or number) and must say so on the call or in the text; without one, any reasonable way counts; an opt-out from a marketing message covers all that sender's marketing calls and texts, one from an informational message only that kind; 10 business days to honor it. It replaced the "revoke all" rule DA 26-12 had put off to 31 January 2027.
   Link each state's statute in the post itself.
 
 ## Topics
