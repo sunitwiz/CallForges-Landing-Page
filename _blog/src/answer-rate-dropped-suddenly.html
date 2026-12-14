@@ -1,0 +1,70 @@
+<!--
+title: Answer rate dropped suddenly? How to find out why
+desc: When your answer rate falls overnight, split it by number, list, hour, rep and dialer before you touch the script. A step-by-step check, likeliest cause first.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">Two years on the phones at a steady 8%, and for the last two weeks you're averaging about 1%. A sudden drop in answer rate usually has one cause you can find: a number, a list, an hour, a rep or a change in how you dial. Split the drop by each of those until one slice explains it, and only then change anything.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Check the drop is real first: the same length of period, no holiday week, enough dials to judge.</li>
+  <li>One number falling while the rest hold points to a spam label. One list falling points to the data.</li>
+  <li>A parallel dialer counts every line it rings as a dial, so your rate per dial falls even when you talk to more people.</li>
+</ul></div>
+
+<h2 id="real">First, check the drop is real</h2>
+<p>Rule out a false alarm before you look for a cause. These three make an ordinary week look like a collapse:</p>
+<ul>
+  <li><strong>Too few dials.</strong> With 50 dials, two answers more or less move the rate by four points. Wait for a few hundred before you call it a trend.</li>
+  <li><strong>A different week.</strong> Compare the same length of period and the same weekdays. A week with a public holiday in it, or the last two weeks of December, can look like a collapse and come back on its own in January.</li>
+  <li><strong>A different way of dialing.</strong> A parallel dialer rings several leads per round, and each line counts as a dial. When one lead answers, the others are hung up before anyone could pick up. Move a list from a power dialer to a parallel one and the rate per dial falls, while conversations per hour can rise. Compare power with power.</li>
+</ul>
+<p>If the drop survives all three, it's real. The definitions behind each rate are in <a href="/blog/what-is-connect-rate">What is connect rate?</a>.</p>
+
+<h2 id="split">Split the drop five ways</h2>
+<p>A drop that sits in one slice of your calls names its own cause. Look at last week against the weeks before, one slice at a time.</p>
+<table>
+  <thead><tr><th>Split by</th><th>If the drop sits in one slice</th><th>Likely cause</th></tr></thead>
+  <tbody>
+    <tr><td>Number</td><td>One number fell, the others held</td><td>A spam label on that number</td></tr>
+    <tr><td>List or campaign</td><td>One list fell, the others held</td><td>The data, or a list worked down to its leftovers</td></tr>
+    <tr><td>Hour and weekday</td><td>Only some hours fell</td><td>Calls moved to hours when people don't answer, or a time zone setting changed</td></tr>
+    <tr><td>Rep</td><td>One rep fell</td><td>Their number, their hours or their list</td></tr>
+    <tr><td>Outcome</td><td>Failed or busy calls rose</td><td>Calls blocked or never placed, rather than ignored</td></tr>
+  </tbody>
+</table>
+<p>If every slice fell by about the same amount, look wider: a holiday, a change in how you dial, or one calling pattern getting several of your numbers labeled at once.</p>
+
+<h2 id="number">One number fell: check it for a spam label</h2>
+<p>The networks score each number by how it calls, and the person you call sees any label before deciding to pick up. So a labeled number loses answers while your other numbers, on similar lists, hold steady. We'd check this first whenever one number falls alone.</p>
+<p>Rest the number for outbound, keep it for callbacks, and test it from phones on each big US network. <a href="/blog/check-if-number-flagged-as-spam">How to check if your number is flagged as spam</a> walks through the test calls. Then fix the calling pattern that tripped it before you register and dispute (<a href="/blog/phone-number-reputation">Phone number reputation</a>). A fresh number dialed the same way ends up with the same label.</p>
+
+<h2 id="list">One list fell: new data or leftovers</h2>
+<p>A new list source is the usual suspect. A bought list full of switchboards and numbers that changed hands answers well below the list your team built by hand. Compare the same week's rate on each list before you blame anything else.</p>
+<p>The quieter cause is a list running down. The first pass through a campaign reaches everyone who answers easily. By the fourth pass you're calling only people who didn't pick up three times, so your rate per dial falls as the campaign ages. Say 500 leads and 10% answer the first call: the second pass goes to the 450 who didn't, and they answer less. That's normal. It tells you to add fresh leads, not to fix the old ones (<a href="/blog/campaign-retry-rules">when to stop calling a lead back</a>).</p>
+
+<h2 id="failed">Calls that never rang</h2>
+<p>When failed or busy calls rise, people didn't ignore you. The call never reached them. A network blocking calls from one number can show up this way, and so can a caller number that was removed from the campaign or a fault on the line. Open a few of those calls and read how each one ended before you change your list or your hours. If many calls on a healthy number never ring, send support a few examples.</p>
+
+<h2 id="callforges">Find the cause in CallForges</h2>
+<p>Work through the Dashboard in this order. Owners and admins see everyone's calls, and users see their own.</p>
+<ol>
+  <li>On <strong>Overview</strong>, read <strong>Answer rate</strong> and its change <strong>vs prev.</strong>, the period of the same length just before. Use <strong>Custom range</strong> to compare matching weeks.</li>
+  <li>Pick one number at a time in the <strong>Numbers</strong> filter. Owners and admins can open <strong>Outbound</strong> and read <strong>Number health</strong>, which marks a number <strong>May be labelled spam</strong> when its pick-up rate over the last 7 days fell to 60% or less of both its own rate in the 4 weeks before and your other numbers' rate.</li>
+  <li>In <strong>From dial to outcome</strong>, switch between <strong>Manual</strong>, <strong>Power</strong> and <strong>Parallel</strong> so you compare like with like. <strong>Where the dials ended</strong> shows calls such as <strong>Picked up, no user free (parallel)</strong>.</li>
+  <li>In <strong>Call outcomes</strong>, check whether <strong>Failed</strong> or <strong>Busy</strong> calls grew.</li>
+  <li>Read <strong>Best time to call</strong> for the hours that fell, and <strong>Call attempts</strong> for a list running down: each group of contacts, by how many times they were called, with its answer rate.</li>
+  <li>On <strong>Team</strong>, the leaderboard shows each user's <strong>Answer rate</strong>. A campaign's <strong>Analysis</strong> splits its calls <strong>By user</strong>.</li>
+  <li>Click a count to open those calls in <strong>Call History</strong>. A call's <strong>Insights</strong> tab says how it ended, such as "The call never started ringing."</li>
+</ol>
+<figure data-img="answer-rate-dropped-suddenly-funnel.png">From dial to outcome on the Outbound tab: pick how the calls were dialed (1), then read where the dials ended (2).</figure>
+<p>Owners and admins also get a Monday e-mail, the weekly digest, with the answer rate's change in points and every number at risk of a spam label. The full card-by-card guide is <a href="/help/articles/outbound-call-analytics">Outbound stats</a>, and <a href="/help/articles/number-health">Number health</a> explains the labels.</p>
+
+<h2 id="faq">Questions about a falling answer rate</h2>
+<h3>What is a normal answer rate for cold calls?</h3>
+<p>Your own rate on the same kind of list last month is the benchmark that counts. <a href="/blog/what-is-connect-rate">What is connect rate?</a> lists two published studies if you want an outside range.</p>
+<h3>Can a new script lower the answer rate?</h3>
+<p>Not before the call is answered. A script changes what happens after hello, so it shows up in conversations and positive outcomes, not in the share of calls that get picked up.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Campaigns on the power and parallel dialers start with a paid plan, from $15 per user a month billed annually (<a href="/pricing">see pricing</a>).</p>
+<p>Read next: <a href="/blog/what-is-connect-rate">What is connect rate? Connect rate vs answer rate</a>, <a href="/blog/check-if-number-flagged-as-spam">How to check if your number is flagged as spam</a>, <a href="/blog/nobody-picks-up-anymore">Nobody picks up the phone anymore: what still gets answers</a>, <a href="/blog/phone-number-reputation">Phone number reputation: how to check it and fix spam labels</a> and <a href="/blog/power-dialer-for-cold-calling">Power dialer for cold calling: a setup guide for SDR teams</a>.</p>
