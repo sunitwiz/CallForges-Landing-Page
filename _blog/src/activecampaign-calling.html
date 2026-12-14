@@ -1,0 +1,59 @@
+<!--
+title: ActiveCampaign calling: call contacts and log the call
+desc: ActiveCampaign has no phone. Connect CallForges to call an ActiveCampaign list with a dialer and log each call as a note on the contact.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">ActiveCampaign calling works through a connected phone system, since ActiveCampaign doesn't place calls itself: connect CallForges with your API URL and key, import an ActiveCampaign list, and call it with a power or parallel dialer. Each call is logged as a note on the ActiveCampaign contact a few minutes after it ends, with the outcome, the disposition and the rep's notes. Picture a marketing manager whose automations flag 40 hot contacts every week, handing the list to sales, and never finding out which of them anyone called.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>ActiveCampaign runs your emails, automations and lists. A phone system has to do the calling and write each call back to the contact.</li>
+  <li>CallForges imports contacts from an ActiveCampaign list, dials them, and logs every call as a note on the contact. Deals are never changed.</li>
+  <li>Every note is written as the ActiveCampaign user whose API key you paste, so choose that key with care.</li>
+</ul></div>
+
+<h2 id="can-you-call">Can you make phone calls from ActiveCampaign?</h2>
+<p>Yes, with a connected phone system. ActiveCampaign's pricing page lists email, automations, an SMS add-on and sales pipelines, and no calling (<a href="https://www.activecampaign.com/pricing" target="_blank" rel="noopener">ActiveCampaign pricing, checked December 2026</a>). Phone calls come from an app you connect, and CallForges is one of them, listed in <a href="https://www.activecampaign.com/apps/callforges-integration" target="_blank" rel="noopener">ActiveCampaign's app marketplace</a>.</p>
+<p>That matters most at the handoff. Your automations do the work of spotting who is interested: the people who clicked the pricing email, filled in a form or came back to the site twice this week. Then a person has to call them, and the call is where marketing loses sight of the lead. If the call never shows on the contact, nobody can tell a lead that went cold from one that nobody rang.</p>
+
+<h2 id="who-to-call">Turning an automation into a call list</h2>
+<p>Call the contacts your automations already single out, and call them soon. We'd ring them within a day or two; a list that waits for Friday's calling block cools while it waits (<a href="/blog/why-web-leads-go-cold">why web leads go cold</a>).</p>
+<p>The simplest way in is a list. CallForges reads your ActiveCampaign lists, so if an automation already adds engaged contacts to one, that list is your call list. Say it holds 40 people this week. A rep with the power dialer works through 40 warm contacts in a morning, leaving a voicemail drop where nobody answers, and every outcome lands back on the contact before lunch.</p>
+<p>For a bigger, colder list, such as everyone who downloaded a guide last quarter, use the parallel dialer. It rings several contacts at once and puts the rep through to the first who answers (<a href="/blog/power-dialer-vs-parallel-dialer">power dialer vs parallel dialer</a>).</p>
+
+<h2 id="connect">How to connect ActiveCampaign to CallForges</h2>
+<p>ActiveCampaign connects with two things from its Developer page: your API URL and an API key. A CallForges owner or admin does this once (<a href="/help/articles/activecampaign-integration">ActiveCampaign integration guide</a>).</p>
+<ol>
+  <li>In ActiveCampaign, open <strong>Settings</strong>, then <strong>Developer</strong>, and copy your API URL and your API key.</li>
+  <li>In CallForges, open <strong>Integrations</strong>, choose <strong>ActiveCampaign</strong> and click <strong>Connect</strong>.</li>
+  <li>Paste the address under <strong>API URL</strong> and the key under <strong>API key</strong>, then click <strong>Connect with key</strong>.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, choose an ActiveCampaign user for anyone left and click <strong>Save mappings</strong>.</li>
+  <li>On <strong>Settings</strong>, choose <strong>Note</strong> or <strong>Don't log</strong> for each kind of call, tick the links you want and click <strong>Save changes</strong>.</li>
+</ol>
+<p>Each ActiveCampaign user has their own key, and every note is written as the user whose key you paste. The mapping decides whose calls get logged; the key decides whose name the note carries. Pick the account owner's key, or another user who can see every contact you call. A key stops working when it's reset or its user is removed; the Connection tab then asks you to connect again, and calls made in the meantime wait.</p>
+
+<h2 id="dial">How to call an ActiveCampaign list</h2>
+<p>Open the integration's <strong>Contacts</strong> tab. It lists your ActiveCampaign contacts who have a phone number, read live from ActiveCampaign.</p>
+<ol>
+  <li>Under <strong>All lists</strong>, pick one of your ActiveCampaign lists, or search by name or e-mail.</li>
+  <li>Select contacts and click <strong>Import selected</strong>, or click <strong>Import all</strong> for the whole list. Choose an existing CallForges list or name a new one.</li>
+  <li>In <strong>Campaigns</strong>, click <strong>Create campaign</strong>, choose <strong>Power Dialer</strong> or <strong>Parallel Dialer</strong> under <strong>Dialer Type</strong>, and pick the imported list under <strong>Audience</strong> (<a href="/help/articles/create-a-campaign">Create a campaign</a>).</li>
+</ol>
+<p>Imported contacts stay linked to their ActiveCampaign records, so every call logs on the same contact. Because the list changes as your automations run, import again before each calling block; <strong>Sync now</strong> brings in edits made in ActiveCampaign since the last import.</p>
+
+<h2 id="logged">What ActiveCampaign gets after each call</h2>
+<p>Each call becomes a note on the contact, with its direction, time and duration, how it ended, the disposition and the call notes. It goes in within a few minutes of the call ending, so wrap-up notes make it in. If the rep changes the call later, say a corrected disposition, the old note is replaced with a new one, so each contact keeps one note per call.</p>
+<p>A note is the only way a call is logged in ActiveCampaign, because it offers other apps no call record of its own. CallForges never touches deals, so your pipeline stays as your team set it. With <strong>Link to the recording</strong>, <strong>Link to the transcript</strong> and <strong>AI summary</strong> on, the note links to the call's page in CallForges, where the recording plays for signed-in users of your workspace, and carries the summary.</p>
+<p>Calls your team takes are logged too. While a call rings, CallForges looks the number up in ActiveCampaign and shows the contact's name on the ring card. When no contact has the number, CallForges creates one so the call is still logged. ActiveCampaign may ask for an e-mail address on a new contact, depending on your account's settings; when a call can't be logged for that reason, Activity says so, and you can retry it once the person is in ActiveCampaign. Save phone numbers there with the country code, such as +1 415 555 0123, for the best match.</p>
+
+<h2 id="faq">Common questions</h2>
+<h3>How much does ActiveCampaign calling cost with CallForges?</h3>
+<p>The ActiveCampaign integration comes with the Business plan, $29 per user a month billed annually ($39 monthly) with 500 free minutes per user a month for calls to and from the US, UK, Canada and Australia, and with Scale at $45 ($59 monthly). The dialers and voicemail drop come with every plan (<a href="/pricing">pricing</a>).</p>
+<h3>Can I log calls from before I connected?</h3>
+<p>Yes. <strong>Log past calls</strong> under Settings sends finished calls from up to a year back. It counts them first and shows whose calls would be skipped because they aren't mapped, and a call already in ActiveCampaign is never written twice.</p>
+<h3>What happens to the key when I disconnect?</h3>
+<p>CallForges deletes its copy and stops logging. ActiveCampaign gives other apps no way to cancel a key, so it stays valid until you reset it under Settings, then Developer. Notes already written stay on your contacts.</p>
+
+<p>The free trial runs 14 days with no card, with a free local number and 50 inbound and 50 outbound minutes; campaigns start with your plan. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see every CRM we connect to on our <a href="/integrations">integrations page</a>.</p>
+
+<p>Read next: <a href="/blog/what-is-speed-to-lead">What is speed to lead, and why minutes matter</a> and <a href="/blog/lemlist-cold-calling">lemlist cold calling: call your lemlist leads</a>.</p>
