@@ -3,12 +3,16 @@ name: Live check
 # After every GitHub Pages publish, check that every page is served in full (_help/tools/check_live.py).
 # On 2026-12-13 a publish reported success but served 115 files empty, and Google crawled blank pages.
 # When files are wrong it asks GitHub to publish again (at most twice for one commit) and the run fails, so it is seen.
+# GitHub's own Pages workflow does not start workflow_run, so this starts on the push and waits for that publish.
 
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  push:
+    branches: [main]
   workflow_dispatch:
+
+concurrency:
+  group: live-check
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -17,25 +21,39 @@ permissions:
 
 jobs:
   check:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      SHA: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
-      - name: Skip when a newer commit is being published
-        id: current
+      - name: Wait for this commit's publish
         run: |
-          if [ "${{ github.event_name }}" = "workflow_run" ] && [ "$(git rev-parse HEAD)" != "${{ github.event.workflow_run.head_sha }}" ]; then
-            echo "A newer commit is on main; its own publish is checked."; echo "skip=1" >> "$GITHUB_OUTPUT"
-          fi
+          for i in $(seq 1 60); do
+            s=$(gh api "repos/$REPO/actions/runs?head_sha=$SHA" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0] | "\(.status) \(.conclusion)"')
+            echo "publish: $s"
+            case "$s" in "completed success") sleep 30; exit 0;; "completed "*) exit 1;; esac
+            sleep 15
+          done
+          exit 1
       - name: Every page served in full
-        if: steps.current.outputs.skip != '1'
         run: python3 _help/tools/check_live.py
       - name: Publish again when files are wrong
-        if: failure() && github.event_name == 'workflow_run'
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: failure()
         run: |
-          n=$(gh api "repos/${{ github.repository }}/actions/runs?head_sha=${{ github.event.workflow_run.head_sha }}" \
+          n=$(gh api "repos/$REPO/actions/runs?head_sha=$SHA" \
             --jq '[.workflow_runs[] | select(.name == "pages build and deployment")] | length')
-          if [ "$n" -lt 3 ]; then gh api -X POST "repos/${{ github.repository }}/pages/builds"; else echo "Published $n times already; fix by hand."; fi
+          if [ "$n" -ge 3 ]; then echo "Published $n times already; fix by hand."; exit 1; fi
+          gh api -X POST "repos/$REPO/pages/builds"
+          sleep 20
+          for i in $(seq 1 60); do
+            s=$(gh api "repos/$REPO/actions/runs?head_sha=$SHA" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0] | "\(.status) \(.conclusion)"')
+            case "$s" in "completed "*) break;; esac
+            sleep 15
+          done
+          sleep 30
+          python3 _help/tools/check_live.py && echo "Published again and every page is served in full now."

@@ -127,7 +127,7 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    GitHub Pages publish that reported success but served 115 files empty: the sitemap, `llms.txt`, product pages, posts
    and help articles. Google crawled blank pages for 15 hours and e-mailed the owner. So: push, wait for the "pages
    build and deployment" run to finish before the next push, and after it run `python3 _help/tools/check_live.py`
-   (every served file, its size against the repo's). The **Live check** workflow runs it after every publish, asks
+   (every served file, its size against the repo's). The **Live check** workflow runs it after every push once the publish is done, asks
    GitHub to publish again when a file is wrong, and fails so it is seen. To publish again by hand:
    `gh api -X POST repos/sunitwiz/CallForges-Landing-Page/pages/builds`.
 
