@@ -1,0 +1,64 @@
+<!--
+title: How to send after-hours calls to an AI agent
+desc: Route calls to an AI agent while you're closed: the quick After hours option, your own hours and holidays, night hand-offs, and what happens if it can't answer.
+date: 2026-12-14
+kicker: Voice agents
+-->
+<p class="lead">To send after-hours calls to an AI agent, publish the agent, then put it on the closed-hours path of your number's call routing. In CallForges that's one choice on the agent, After hours, or an AI agent step on the after-hours path of a workflow you already have. It's 6:20 on a Wednesday, the office shut at 6, and a caller wants to know whether you're open Saturday. Tonight voicemail takes that call. By tomorrow night the agent can.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>The agent only answers the calls your routing sends it, so your business hours decide its shift.</li>
+  <li>Holidays, early closes and lunch breaks need their own hours, or a caller rings an empty office.</li>
+  <li>Point the night hand-offs at a phone someone carries. If the agent can't answer at all, the call rings the number's owner, then voicemail.</li>
+</ul></div>
+
+<h2 id="before">Before you start: a published agent</h2>
+<p>A workflow can only use an agent that's published and answers incoming calls. Build it first: <a href="/blog/how-to-set-up-an-ai-receptionist">How to set up an AI receptionist</a> covers the sources, the greeting and the test calls. Then open the agent, go to <strong>Review &amp; publish</strong> and click <strong>Publish</strong>. The status beside its name turns <strong>Live</strong>.</p>
+<p>You also need a role that can edit and publish workflows, which owners and admins have. Every later change to the agent reaches callers when you publish it again, and a call already in progress keeps the version it started with.</p>
+
+<h2 id="quick-way">The quick way: After hours, on the agent</h2>
+<p>If your hours are roughly weekdays 9 to 5, the agent can write the routing for you.</p>
+<ol>
+  <li>On the agent's <strong>Review &amp; publish</strong> step, find the <strong>Workflows and numbers</strong> card.</li>
+  <li>Under <strong>New workflow</strong>, open <strong>Choose numbers</strong> and pick one number or several.</li>
+  <li>Choose <strong>After hours</strong>. Monday to Friday, 9:00 to 17:00 in your time zone, the call rings the number's owner and teams, then goes to voicemail. At any other time the agent answers.</li>
+  <li>Click <strong>Create workflow</strong>. You'll see <strong>Draft workflow created</strong>: nothing has changed for callers yet.</li>
+  <li>Click <strong>Publish</strong> beside the draft's numbers. From then on, calls outside those hours reach the agent.</li>
+</ol>
+<p>A number runs one workflow at a time. If yours already runs one, the card warns you, and the number moves to the new workflow when you publish it. Anything the old workflow did, such as a phone menu, stays behind, so check it before you move a busy number.</p>
+<p>The other two choices on the card fit other jobs. <strong>When nobody answers</strong> lets your team ring first at any hour and hands the agent whatever they miss. <strong>Always</strong> sends every call straight to the agent.</p>
+
+<h2 id="own-hours">Your own hours: the AI agent step</h2>
+<p>Your hours may not be 9 to 5. A body shop that opens at 7:30 and works Saturday mornings needs its own times, and so does an office that shuts at 4 on Fridays. Open the workflow, the draft the card made or the one your number runs now, and set the hours yourself (<a href="/help/articles/put-an-ai-agent-on-a-number">Put an AI agent on a number</a>):</p>
+<ol>
+  <li>Click the <strong>Time rule</strong>. Pick the <strong>Time zone</strong>, click the open days and set their hours. Use <strong>Add time slot</strong> for a second block on the same days, and <strong>Add new branch</strong> for days with different hours, such as Saturday 8:00 to 12:00.</li>
+  <li>On the <strong>At any other time</strong> path, click <strong>+</strong> and choose <strong>AI agent</strong>, under <strong>CallForges AI</strong>. If voicemail sits there now, delete that step first.</li>
+  <li>In the step's panel, pick the agent under <strong>AI agent</strong>. The list reads <strong>Only published inbound agents are listed</strong>. Below it you'll see the agent's hand-offs, read only, and <strong>Edit hand-offs on</strong> the agent if you need to change them.</li>
+  <li>Click <strong>Save draft</strong>, then <strong>Publish</strong>. If the workflow is new, click <strong>Numbers</strong>, pick your numbers and click <strong>Save numbers</strong>.</li>
+</ol>
+<figure data-img="send-after-hours-calls-to-ai-agent-workflow-step.png">The AI agent step on the At any other time path (1), the agent that answers (2) and Publish (3). In business hours the call rings the number's owner, then voicemail.</figure>
+<p>Nothing can come after the AI agent step: the agent passes the call on through its own hand-offs. Publish also stops you if the agent itself isn't published yet, and asks you to publish the agent first.</p>
+<p>Watch the lunch break. A rule set to 9:00 to 12:00 and 13:00 to 17:00 sends 12:15 calls down <strong>At any other time</strong>, so the agent takes lunch calls too. That's usually what you want. If you'd rather the team's phones ring through lunch, use one slot, 9:00 to 17:00.</p>
+
+<h2 id="holidays">Holidays and early closes</h2>
+<p>A time rule knows weekdays, not Thanksgiving. On the holiday it rings your team's phones as if it were a normal Thursday. Nobody's at their desk, so the call ends in voicemail and the agent never hears about it. A date rule fixes that.</p>
+<ol>
+  <li>Click <strong>+</strong> right under <strong>Incoming call</strong> and choose <strong>Date rule</strong>.</li>
+  <li>Under <strong>Special date</strong>, click <strong>New special date</strong>. Give it a <strong>Name</strong> and a <strong>Time zone</strong>, set the days under <strong>Dates</strong>, and click <strong>Save date</strong>. For an early close, turn off <strong>All day</strong> and set the hours, such as 15:00 to 18:00 on Christmas Eve. <strong>Add dates</strong> adds more days to the same date.</li>
+  <li>Put an <strong>AI agent</strong> step under the date's branch, and keep your usual steps under <strong>Business days</strong>.</li>
+  <li>Publish the workflow.</li>
+</ol>
+<p>If you add the date rule above steps you already have, those steps move under the date's branch and <strong>Business days</strong> starts empty, so rebuild it before you publish. Special dates are shared, so the same date works in every workflow. A change to one routes calls at once, with no Publish, and a date doesn't repeat next year by itself (<a href="/help/articles/route-calls-on-holidays">Route calls on holidays and special dates</a>).</p>
+
+<h2 id="night-hand-offs">Night hand-offs, and when the agent can't answer</h2>
+<p>Every call opens with words you can't change, along the lines of "Hi, you've reached Brightline Roofing. This is Harper, an AI assistant, and this call is recorded." The caller can then ask for a person at any point. A new inbound agent starts with two hand-offs, one for a caller who asks for a person and one for an emergency. Both ring the number's owner, then go to voicemail.</p>
+<p>That default suits the day. At night it can fail without anyone noticing, because a hand-off skips people who are busy, unavailable, offline or outside their working hours, just like a ring step does. At 2am the owner is outside their hours, so the emergency goes to voicemail. On the agent's <strong>Hand-offs</strong> step, set the emergency hand-off's <strong>Transfer to</strong> to an outside number, such as the on-call mobile in international format, and keep <strong>If no one answers</strong> on <strong>Voicemail</strong>. <a href="/blog/after-hours-answering">After-hours answering for small businesses</a> helps you decide what counts as an emergency.</p>
+<p>The agent also takes messages, with the caller's name, number and what they need, and you'll find each one on its call. If the agent is turned off, out of AI minutes and credits, or can't be reached, the caller isn't dropped: the call rings the number's owner, then goes to voicemail.</p>
+
+<h2 id="check">Check it tonight</h2>
+<p>Open the agent's <strong>Review &amp; publish</strong> again. The <strong>Workflows and numbers</strong> card lists each workflow that uses the agent, marked <strong>Draft</strong> or <strong>Published</strong> and with when it answers, such as <strong>After hours</strong>, plus its numbers. A number still waiting for a draft shows dashed.</p>
+<p>Then call your own number from your mobile at 10pm. Ask two questions from your sources and one they don't cover, then ask for a person. The next morning, open <strong>Call Logs</strong> and its <strong>AI agent calls</strong> view. Each call shows how it was routed in its <strong>Journey</strong>, and the Dashboard's <strong>Inbound</strong> tab counts the calls the agent answered.</p>
+<p>On cost, the agent bills by the minute it talks: about $0.10 a minute on Starter, with 30 minutes per user on Business and 60 on Scale, pooled, then about $0.10 a minute, more with the Most human voices. Say 40 calls come in after hours each month at 3 minutes each. That's 120 agent minutes, which a team of four on Business covers from its pool. After a hand-off to a person, the rest of the call uses normal calling minutes (<a href="/pricing">pricing</a>).</p>
+
+<p><a href="https://app.callforges.com/signup">Start your free trial</a>: 14 days, no card needed, with a free local US, UK, Canada or Australia number and 10 AI agent minutes for the workspace. Publish the agent, pick <strong>After hours</strong> and call your number tonight.</p>
+<p>Read next: <a href="/blog/after-hours-answering">After-hours answering for small businesses</a>, <a href="/blog/how-to-set-up-an-ai-receptionist">How to set up an AI receptionist, step by step</a>, <a href="/blog/call-routing-software-checklist">Call routing software: what to look for</a>, <a href="/blog/after-hours-answering-law-firms">After-hours answering service for lawyers and law firms</a>, <a href="/blog/ai-receptionist-with-human-backup">AI receptionist with human backup</a> and <a href="/blog/holiday-voicemail-greeting">Holiday voicemail greetings: 14 examples by holiday</a>.</p>
