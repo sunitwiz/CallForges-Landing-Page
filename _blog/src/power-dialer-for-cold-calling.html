@@ -1,0 +1,83 @@
+<!--
+title: Power dialer for cold calling: a setup guide for SDR teams
+desc: Set up a power dialer for an SDR team's cold calls: a campaign per rep, ring and wrap-up timers, required outcomes, voicemail drops and follow-up campaigns.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">Monday at 9: four SDRs, 600 new accounts, and a manager who wants 60 dials a rep before lunch. To set up a power dialer for cold calling, give each rep a campaign of their own, ring each lead for about 25 seconds, keep the wrap-up short, and make the call outcome required. Add two voicemail drops, call inside the leads' own hours, and build tomorrow's campaign from today's outcomes.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>One campaign per rep keeps each rep's list, number and results apart.</li>
+  <li>On cold lists, ring long enough for someone to reach the phone, and keep the gap between calls short.</li>
+  <li>Required outcomes turn today's calls into tomorrow's follow-up list.</li>
+</ul></div>
+
+<h2 id="before">Before the first call block</h2>
+<p>A power dialer calls one lead at a time and dials the next when you finish logging the last (<a href="/blog/what-is-a-power-dialer">What is a power dialer?</a>). Before your SDRs start, check five things in CallForges:</p>
+<ul>
+  <li><strong>A paid plan.</strong> Every plan has the power dialer, and campaigns start once you pick one.</li>
+  <li><strong>Roles.</strong> Reps need <strong>Create and edit campaigns</strong> and <strong>Run campaigns</strong>. Owners, admins and members have both.</li>
+  <li><strong>A number per rep.</strong> Every user gets one free local number in the US, UK, Canada or Australia. Call each country's leads from a number there (<a href="/blog/what-is-local-presence-dialing">local presence by country</a>).</li>
+  <li><strong>Registered US numbers.</strong> Submit the Business profile in the Compliance center on day one. It's free (<a href="/blog/register-business-with-carriers">how to register</a>).</li>
+  <li><strong>A headset and an open tab.</strong> Each rep allows the browser to use the microphone. Closing or reloading the tab pauses a running campaign.</li>
+</ul>
+
+<h2 id="lists">One campaign per rep, best leads first</h2>
+<p>Split the territory before anyone dials. We'd give each rep a campaign with their own list and number, so each rep's results sit on their own campaign page and nobody wonders who called a lead.</p>
+<ol>
+  <li>Open <strong>Campaigns</strong>, click <strong>Create campaign</strong>, and click the name to rename it, say "Emily: Ohio manufacturers".</li>
+  <li>Under <strong>Dialer Type</strong>, choose <strong>Power Dialer</strong>. You can't change it later.</li>
+  <li>Under <strong>Call Via</strong>, pick the rep's own number.</li>
+  <li>Under <strong>Audience</strong>, click <strong>Upload leads</strong> for a CSV file, check the column mapping, and under <strong>Add to</strong> choose <strong>New list</strong>. Or click <strong>Select a list</strong> for one you already have.</li>
+  <li>Turn on <strong>Respect Do-Not-Call (DNC) lists</strong> and <strong>Use the lead/contact's local time zone to call during their active hours</strong>, then set the <strong>Active Days</strong>, <strong>Start Time</strong> and <strong>End Time</strong> in the leads' local time.</li>
+  <li>Click <strong>Create Campaign</strong>. The campaign shows <strong>READY</strong>, and nothing dials until you start it.</li>
+</ol>
+<p>Leads are dialed top to bottom, so click <strong>Edit</strong> and drag your best-fit accounts to the top. A lead with no time zone is always called, and a US number takes its area code's time zone.</p>
+
+<h2 id="settings">Timers for cold calls</h2>
+<p>Open the campaign's <strong>Settings</strong> and find <strong>Dialing behavior</strong>. These are our starting points for a cold list, to adjust after a week of calls.</p>
+<table>
+  <thead><tr><th>Setting</th><th>Range</th><th>Where we'd start</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Ring timeout</strong></td><td>15 to 60 seconds</td><td>25 seconds</td><td>Time for someone to reach a phone across the room. Shorter rings hang up on people mid-reach</td></tr>
+    <tr><td><strong>Wrap-up time</strong></td><td>0 to 120 seconds</td><td>10 to 15 seconds</td><td>Enough for an outcome and one line of notes</td></tr>
+    <tr><td><strong>Cooldown between calls</strong></td><td>0 to 180 seconds</td><td>0 to 5 seconds</td><td>The wrap-up already gives the rep a breath</td></tr>
+    <tr><td><strong>Auto-advance</strong></td><td>On or off</td><td>On</td><td>The next lead dials when the countdown ends. Turn it off for named accounts a rep researches first</td></tr>
+    <tr><td><strong>Skip Do-Not-Call contacts</strong></td><td>On or off</td><td>On</td><td>Leads on your Do Not Call list aren't dialed</td></tr>
+  </tbody>
+</table>
+<figure data-img="power-dialer-for-cold-calling-settings.png">Dialing behavior in a campaign's settings: the three timers (1) and Auto-advance (2).</figure>
+<p><strong>Record calls</strong> records each connected call, which new SDRs learn a lot from. Check the consent rules where your leads are before you turn it on (<a href="/blog/sales-call-recording">Sales call recording</a>). Changes to a running campaign ask you to pause it first.</p>
+
+<h2 id="outcomes">Outcomes and voicemail drops</h2>
+<p>An owner or admin sets up outcomes once for the whole team. In <strong>Settings → Dialer settings</strong>, under <strong>Call experience</strong>, turn on <strong>Post-call details form</strong> and <strong>Make call disposition mandatory to log calls</strong>. Reps then pick an outcome after every connected call.</p>
+<p>Every workspace starts with Interested, Callback Requested, Not Interested, Wrong Number and Do Not Call. In <strong>Settings → Call dispositions</strong>, add the ones your SDRs say out loud, such as "Gatekeeper" and "Meeting booked", and turn on <strong>Positive outcome</strong> for the wins. Drag the most common to the top: on a campaign call, keys 1 to 9 pick the outcome in that position. When a lead asks not to be called again, the rep ticks <strong>Add to Do Not Call list</strong>.</p>
+<p>Cold lists reach a lot of voicemail, so record two messages, one for the first touch and one for the follow-up:</p>
+<ol>
+  <li>Open <strong>Settings → Voicemail drops</strong> and click <strong>Add voicemail drop</strong>.</li>
+  <li>Give it a <strong>Name</strong>, then <strong>Record</strong> it or <strong>Upload audio</strong> (an MP3 of up to 10 MB and 3 minutes), and click <strong>Save</strong>. Drops are shared by the whole workspace.</li>
+  <li>On a call that reaches a greeting, click <strong>Voicemail</strong>, pick the recording and click <strong>Drop voicemail</strong> after the beep. The rep's line frees up while it plays, and the lead shows <strong>Voicemail dropped</strong>.</li>
+</ol>
+<p>You don't need <strong>Auto machine detection</strong> to drop a voicemail. It's a workspace switch in <strong>Settings → Dialer settings</strong> that labels machine answers as Voicemail for you, and it's charged per call.</p>
+
+<h2 id="block">Run the call block</h2>
+<p>Start inside the leads' hours: a lead whose turn comes outside them shows <strong>Out of timezone</strong> and isn't called again in that campaign. We'd run blocks of 60 to 90 minutes with a break between.</p>
+<ol>
+  <li>Click <strong>Start Campaign</strong>. The strip reads <strong>Power Dialing…</strong>, then <strong>Connected</strong> when a lead picks up, and the lead's contact page opens.</li>
+  <li>After the call, the strip reads <strong>Wrapping up…</strong> with a countdown. Click it (<strong>Skip Cooldown</strong>) to dial now, <strong>+10s</strong> for more time, or <strong>Log outcome</strong>, which holds the next call until you log it.</li>
+  <li>For a break, click <strong>Pause</strong>: the current call finishes and nothing new dials. <strong>Resume</strong> picks up at the next lead.</li>
+</ol>
+<p>Use <strong>End session</strong> only when the campaign is finished. A call in progress is hung up, leads not called yet are marked <strong>Skipped</strong>, and an ended campaign can't be started again.</p>
+
+<h2 id="after">After the block: follow-ups and the numbers</h2>
+<p>Build tomorrow's campaign from today's outcomes. On the campaign page, filter the leads by status, such as <strong>No answer</strong> or <strong>Voicemail</strong>, or by <strong>Disposition</strong>, such as Callback Requested. Tick them and click <strong>Create campaign</strong>: the follow-up opens with the same settings. Run it on another day at another hour (<a href="/blog/campaign-retry-rules">Campaign retry rules</a>).</p>
+<p>Then read how the block went:</p>
+<ul>
+  <li>The campaign's <strong>Analysis</strong> shows <strong>Total calls</strong>, <strong>Connected</strong> and <strong>Talk time</strong>, <strong>Who dialled when</strong>, and each rep's calls <strong>By user</strong>.</li>
+  <li>On the Dashboard's <strong>Outbound</strong> tab, <strong>From dial to outcome</strong> set to <strong>Power</strong> runs from <strong>Dials</strong> to <strong>Answered</strong>, <strong>Conversations</strong> (over 60 seconds of talk) and <strong>Positive outcomes</strong>.</li>
+  <li>Owners and admins set daily goals for dials and conversations in <strong>Settings → Call settings → Analytics</strong>, and each rep sees their progress in <strong>My day</strong>.</li>
+</ul>
+<p>If fewer than one call in ten gets answered across a list, the power dialer leaves your reps listening to rings. Move that list to a parallel campaign, which rings several leads at once (<a href="/blog/parallel-dialer-setup">How to set up a parallel dialer</a>). The full steps for this guide are in <a href="/help/articles/create-a-campaign">Create a campaign</a> and <a href="/help/articles/start-pause-resume-stop">Start, pause, resume or stop a campaign</a>.</p>
+
+<p><a href="https://app.callforges.com/signup">Start a free trial</a>: 14 days, no card needed, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Campaigns start with a paid plan, from $15 per user a month billed annually, and every plan has the power dialer, the parallel dialer and voicemail drop (<a href="/pricing">see pricing</a>).</p>
+<p>Read next: <a href="/blog/cold-calling-vs-warm-calling">Cold calling vs warm calling: what's the difference?</a>, <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a>, <a href="/blog/nobody-picks-up-anymore">Nobody picks up the phone anymore: what still gets answers</a>, <a href="/blog/campaign-retry-rules">Campaign retry rules: when to call a lead back</a> and <a href="/blog/parallel-dialer-setup">How to set up a parallel dialer: lines, lists and pausing</a>.</p>
