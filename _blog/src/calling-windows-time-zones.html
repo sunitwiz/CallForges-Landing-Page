@@ -1,0 +1,62 @@
+<!--
+title: Calling windows: only call leads in their working hours
+desc: Set a calling window in each lead's own time zone, not yours: the hours the law allows, the window we'd pick, and how to set it up on a CallForges campaign.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">To call leads only in their working hours, set a calling window in each lead's own time zone, not your office's. A window of Monday to Friday, 9am to 8pm in the lead's time sits inside federal rules and the stricter state ones. Without it, a rep in New York who starts at 9am is ringing Los Angeles at 6am, and that lead remembers the company that woke them.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>The law measures calling hours where the lead is, so the window has to follow each lead's time zone.</li>
+  <li>Federal rules allow 8am to 9pm; Florida and Oklahoma end at 8pm, so 9am to 8pm is the window we'd use for the whole US.</li>
+  <li>A lead with no known time zone can be called at any hour, so fill it in for leads outside the US.</li>
+</ul></div>
+
+<h2 id="what-is-it">What is a calling window?</h2>
+<p>A calling window is the days and hours a campaign is allowed to dial, measured in each lead's local time. A lead in Chicago and a lead in Denver on the same list each get called only inside their own window, whatever time it is in your office.</p>
+<p>It does two jobs. It keeps sales calls inside the hours the law allows. And it stops your dialer spending its best minutes on people who are asleep, commuting or eating dinner.</p>
+
+<h2 id="legal-hours">Which hours does the law allow?</h2>
+<p>Federal rules allow sales calls to homes between 8am and 9pm, local time at the called person's location. Both the FCC (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200" target="_blank" rel="noopener">47 CFR 64.1200(c)(1)</a>) and the FTC (<a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4" target="_blank" rel="noopener">16 CFR 310.4(c)</a>) say so.</p>
+<p>Some states cut the evening short. Florida allows sales calls from 8am to 8pm in the called person's time zone (<a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0500-0599/0501/Sections/0501.616.html" target="_blank" rel="noopener">s. 501.616(6)</a>), and so does Oklahoma (<a href="https://oklegislature.gov/cf_pdf/2021-22%20ENR/hB/HB3168%20ENR.PDF" target="_blank" rel="noopener">15 O.S. 775C.4</a>). Both also cap you at three sales calls in 24 hours on the same subject. <a href="/blog/us-cold-calling-laws">US cold calling laws</a> covers the rest of those rules.</p>
+
+<h2 id="which-window">Which window should you set?</h2>
+<p>We'd set Monday to Friday, 9am to 8pm in the lead's time, for any list that spans the US. It stays inside the federal hours and the 8pm states, and nobody has to remember which lead lives where. You give up the 8am hour, the last federal hour and the weekend. For most B2B lists that costs almost nothing. A consumer list may answer better on a Saturday morning, and that's a call you can make once you've checked your leads' states.</p>
+<p>The harder part is your team's day. If everyone sits in one office in Eastern time, a 9am to 8pm lead-local window opens at different hours for each zone:</p>
+<table>
+  <thead><tr><th>Lead's time zone</th><th>Window in the lead's time</th><th>Same window in Eastern time</th></tr></thead>
+  <tbody>
+    <tr><td>Eastern</td><td>9am to 8pm</td><td>9am to 8pm</td></tr>
+    <tr><td>Central</td><td>9am to 8pm</td><td>10am to 9pm</td></tr>
+    <tr><td>Mountain</td><td>9am to 8pm</td><td>11am to 10pm</td></tr>
+    <tr><td>Pacific</td><td>9am to 8pm</td><td>noon to 11pm</td></tr>
+  </tbody>
+</table>
+<p>From noon to 8pm Eastern, every zone in the table is open. Before 10am Eastern only eastern leads are open, and after 10pm only Pacific leads are. A team in Eastern time can work the East Coast in the morning and save the West Coast for the afternoon, or run a national list only in the noon to 8pm overlap.</p>
+
+<h2 id="time-zones">Finding each lead's time zone</h2>
+<p>A phone number is a decent guess. A US area code tells you where the number was issued, so most landlines and many mobiles point to the right zone. The guess breaks in two cases. People keep their mobile number when they move, so a 212 number can belong to someone in Denver. And a few area codes span two time zones.</p>
+<p>The best source is a time zone you store on the contact, taken from an address, a form or the lead telling you. Save it on the lead for anyone outside the US, and for anyone whose number you know is from somewhere else.</p>
+
+<h2 id="callforges">Set up a calling window in CallForges</h2>
+<p>On a new campaign, open <strong>Campaigns</strong> and click <strong>Create campaign</strong>. Tick <strong>Use the lead/contact's local time zone to call during their active hours</strong>, then pick the <strong>Active Days</strong>, a <strong>Start Time</strong> and an <strong>End Time</strong>. These are the lead's own local hours. Click <strong>Create Campaign</strong>.</p>
+<p>On an existing campaign, click <strong>Settings</strong> on its page. If it's running, CallForges asks <strong>Pause campaign to edit?</strong>; click <strong>Pause and edit</strong>. Under <strong>Calling window</strong>, turn on <strong>Follow calling window</strong> and choose <strong>Active days</strong>, <strong>Start time</strong> and <strong>End time</strong>. The line under them sums it up, such as <strong>Calls allowed Mon to Fri, 9:00 AM to 8:00 PM lead-local time.</strong> Click <strong>Save changes</strong>.</p>
+<figure data-img="calling-windows-time-zones-window.png">The Calling window section of a campaign's settings in CallForges: Follow calling window turned on, Monday to Friday, 9:00 AM to 8:00 PM in each lead's local time.</figure>
+<p>How CallForges knows each lead's time zone:</p>
+<ul>
+  <li>A contact's <strong>Timezone</strong> field holds it. Leave it empty and CallForges fills it from a US number that sits in one time zone.</li>
+  <li>A lead with no time zone is always called, at any hour. Set <strong>Timezone</strong> by hand for leads outside the US.</li>
+  <li>The campaign's lead list shows each lead's <strong>Timezone</strong> and <strong>Local time</strong>, and you can filter it by <strong>Timezone</strong> to check before you start.</li>
+</ul>
+<p>When a lead's turn comes outside their hours, the lead is skipped and shows <strong>Out of timezone</strong>, and it isn't called again in that campaign. So start the campaign while your leads' hours are open: for a national list dialed from an Eastern office, that's the noon to 8pm overlap, or build a separate list for each time zone. Once the rest are done, the progress card reads <strong>All contacts settled</strong>. To try the skipped leads later, tick them in the list and click <strong>Create campaign</strong>, or use the <strong>···</strong> menu and <strong>Create campaign from leads…</strong>. The new campaign keeps the same settings.</p>
+<p>To tune the hours, open the Dashboard's <strong>Outbound</strong> tab. <strong>Best time to call</strong> shows the answer rate by weekday and hour, in the lead's local time. The steps are in <a href="/help/articles/create-a-campaign">Create a campaign</a>, <a href="/help/articles/change-campaign-settings">Change a campaign's settings</a> and <a href="/help/articles/outbound-call-analytics">Outbound stats</a>.</p>
+
+<h2 id="faq">Calling window questions</h2>
+<h3>Should the window follow my time zone or the lead's?</h3>
+<p>The lead's. The federal rules measure the hours at the called person's location, and Florida and Oklahoma use the called person's time zone.</p>
+<h3>Do I need a calling window for B2B calls?</h3>
+<p>The federal hours protect residential subscribers, and plenty of B2B lists are full of mobile numbers. A window costs a B2B team very little, so we'd keep it on.</p>
+<p class="note">This is general information, not legal advice.</p>
+
+<p><a href="https://app.callforges.com/signup">Start your free trial</a>: 14 days, no card needed to start, with a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Import a list and check each lead's time zone before your first campaign.</p>
+<p>Read next: <a href="/blog/tcpa-basics">TCPA basics for sales teams</a>, <a href="/blog/campaign-retry-rules">Campaign retry rules: when to call a lead back</a>, <a href="/blog/us-cold-calling-laws">US cold calling laws: a practical guide for sales teams</a> and <a href="/blog/tcpa-fines">TCPA fines: how much is a violation?</a>.</p>
