@@ -1,0 +1,82 @@
+<!--
+title: Click to call Chrome extension: call any number on a page
+desc: A click to call Chrome extension puts a Call button on every phone number you see in your browser. How one works, what to check, and how ours works.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">A click to call Chrome extension is a browser add-on that finds the phone numbers on the pages you read and gives each one a Call button, so one click starts the call. The extension doesn't carry the call: it hands the number to the app that does. Picture a rep with a supplier's email open, copying the number from the signature into a softphone, fixing the country code and pressing Call, forty times a day. With an extension she clicks the number in the signature and talks.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>A click to call extension reads the page, turns each phone number into a button and passes the number you click to a calling app.</li>
+  <li>The calling app behind it decides your caller ID, whether the call is recorded and where it gets logged, so check that app before the extension.</li>
+  <li>An extension places one call per click. For a list of leads, a power or parallel dialer is faster.</li>
+</ul></div>
+
+<h2 id="what">What is a click to call Chrome extension?</h2>
+<p>It's a small program you add to Chrome that turns phone numbers on web pages into something you can call with one click. It works the same on a CRM record, an email or a directory listing, because it reads the page instead of plugging into each website.</p>
+<p>It does three jobs. It reads the page in your browser and spots text that looks like a phone number. It writes that number out in full international form, adding the country code when the page left it out. When you click, it passes the number to the app that places calls: a softphone in a browser tab, a desktop app or your mobile.</p>
+<p>Most extensions also take over phone links, the links a website adds so a phone can dial with a tap. On a computer, a click on one of those opens whatever app the computer uses for calls, which is seldom your business line.</p>
+
+<h2 id="how">How click to call works, from the click to the call</h2>
+<ol>
+  <li>The page loads and the extension reads it on your computer, looking for numbers written as text. It can't read a number inside a picture.</li>
+  <li>It checks each one and writes it in E.164, the international format: a plus sign, the country code, then the number, such as +1 630 555 0155. A number with no country code gets the code of your default country.</li>
+  <li>You click Call. The extension hands the number to your calling app, which runs its own checks and places the call from your number.</li>
+  <li>The call runs in that app while your page stays as it was. Afterwards the call sits in the app's call history and, when the app is connected to your CRM, in the CRM too.</li>
+</ol>
+<p>Step 3 matters most. Two extensions can put the same button on every number and still give you different results, because the app behind the button decides which number your contact sees, whether the call is recorded and where the record ends up.</p>
+
+<h2 id="compare">Click to call vs copy and paste vs phone links</h2>
+<table>
+  <thead>
+    <tr><th>Way to call</th><th>What you do</th><th>What goes wrong</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Copy and paste into a dialer</td><td>Select the number, copy it, switch tabs, paste, check the country, press Call</td><td>A digit gets lost, the country code is missing, and it's slow</td></tr>
+    <tr><td>A phone link on the website</td><td>Click the link</td><td>Opens your computer's default calling app, and only where the site made a link</td></tr>
+    <tr><td>A click to call extension</td><td>Rest the pointer on the number and click Call</td><td>Needs the number written as text, and depends on the calling app behind it</td></tr>
+  </tbody>
+</table>
+<p>The time adds up. Say a rep makes 40 calls a day from records and emails, and each copy, switch and paste takes 15 seconds. That's 10 minutes a day, close to an hour a week, spent moving digits around, before you count the calls that went to a mistyped number.</p>
+
+<h2 id="checklist">What to check before you install one</h2>
+<p>Judge the extension and the calling app together:</p>
+<ul>
+  <li>To find numbers, an extension has to read the pages you visit. Check whether it reads them on your computer or sends them somewhere, and whether it carries analytics.</li>
+  <li>Check where the call runs: in the browser, in a desktop app or on your mobile. If calls land in different places, so does your call history.</li>
+  <li>Your contact should see your business number, and you need a way to pick one when you have several.</li>
+  <li>In most setups the calling app logs the call, so check its call history and its CRM connection.</li>
+  <li>Some extensions only dial out. If your team answers calls too, a ringing call should reach you in whatever tab you're in.</li>
+  <li>A stray click on another number shouldn't cut the conversation you're in.</li>
+</ul>
+
+<h2 id="callforges">How the CallForges Chrome extension works</h2>
+<p>The CallForges Chrome extension is free with any CallForges account. Setup takes three steps:</p>
+<ol>
+  <li>Open <a href="https://chromewebstore.google.com/detail/hidmicjfhapjojpagnmnlceojlpdpdah" target="_blank" rel="noopener">CallForges in the Chrome Web Store</a> and click <strong>Add to Chrome</strong>. Chrome asks to let it read the sites you visit, which is how it finds the numbers.</li>
+  <li>Click the puzzle icon in Chrome's toolbar and pin <strong>CallForges</strong>.</li>
+  <li>Sign in to CallForges at app.callforges.com in the same browser. The extension has no sign-in of its own.</li>
+</ol>
+<p>Phone numbers on every website now have a thin dotted underline. Rest the pointer on one, or select it, and a button comes up with <strong>Call</strong>, <strong>Text</strong> and <strong>Copy</strong>. It names you and your workspace, the number your call goes out from (<strong>Call from Sales line</strong>, say) and, for one of your CallForges contacts, their name, company and your last call. You change the outgoing number under <strong>Call from</strong> in the toolbar button.</p>
+<figure data-img="click-to-call-chrome-extension-button.png">The CallForges button on a number in a contact list: Call, Text and Copy, the user and workspace, the number the call goes out from, and the contact's company and last call.</figure>
+<p><strong>Call</strong> opens the CallForges phone window beside your browser, and the call starts there after the same checks as any CallForges call, such as your Do Not Call list and your credits. A bar in the corner of your page shows who you're talking to and the talk time, with <strong>Mute</strong>, <strong>End</strong> and <strong>Open CallForges</strong>. <strong>Text</strong> opens a new text to that number in CallForges Messages. You can also right-click a selected number, press Alt+Shift+C (Option+Shift+C on a Mac) or type a number into the toolbar button.</p>
+<p>On the rest of the checklist:</p>
+<ul>
+  <li>The extension reads pages on your computer. It has no analytics and sends nothing to us or anyone else: only the number you click leaves the page.</li>
+  <li>A Call click during a live call reads "You're on a call. Try again when it ends." and the call carries on.</li>
+  <li>Incoming calls come up on every page you have open, with <strong>Answer</strong> and <strong>Decline</strong>, while CallForges is open in a tab or the phone window. <strong>Keep CallForges open</strong> in the extension's settings opens it in a pinned tab when Chrome starts.</li>
+  <li>It runs in Chrome and in Chromium browsers that add extensions from the Chrome Web Store, such as Microsoft Edge and Brave. Firefox and Safari aren't supported yet.</li>
+</ul>
+<p>Every setting and message is in the help article <a href="/help/articles/chrome-extension">Call and text from any web page with the Chrome extension</a>, and the <a href="/chrome-extension">Chrome extension page</a> has the overview.</p>
+
+<h2 id="dialer">When a dialer fits better</h2>
+<p>An extension places one call per click, which suits reps who call one person at a time from a record, an inbox or a ticket. For a list of 200 leads you'd still click 200 times and sit through every ring. A <a href="/blog/what-is-a-power-dialer">power dialer</a> calls a list one contact after another, and a <a href="/parallel-dialer">parallel dialer</a> rings up to 5 leads at once and puts you through to the first who answers. Both come with every CallForges plan. Our rule of thumb: when numbers reach you one at a time, use the extension, and when they sit in a list, run a campaign.</p>
+
+<h2 id="faq">Questions about click to call extensions</h2>
+<h3>Is the CallForges Chrome extension free?</h3>
+<p>Yes, with every CallForges account. Calls and texts you make with it cost what they cost in CallForges, on plans from $15 per user a month, billed each year (<a href="/pricing">pricing</a>).</p>
+<h3>Are calls from the extension logged in my CRM?</h3>
+<p>Yes, when your CRM is connected. A call from the extension is an ordinary CallForges call: it lands in Call History, and on the Business and Scale plans it's logged in the CRM you connect in Integrations.</p>
+
+<p>Start a 14-day free trial with no card: you get a free local US, UK, Canada or Australia number and 50 inbound and 50 outbound minutes. Then add the extension and call the next number you see. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/what-is-a-power-dialer">What is a power dialer?</a> and <a href="/blog/power-dialer-vs-parallel-dialer">Power dialer vs parallel dialer: which should you use?</a></p>
