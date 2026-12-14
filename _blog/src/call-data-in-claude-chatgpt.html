@@ -1,0 +1,88 @@
+<!--
+title: AI call analytics: ask Claude or ChatGPT about your calls
+desc: Connect CallForges to Claude or ChatGPT and ask about calls, transcripts, answer rates, reps and costs in plain words. What it reads and how to check it.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">Connect CallForges to Claude or ChatGPT and you can ask about your calls in plain words: who called, how a call went, what was said, how many calls connected this week, how a campaign is going rep by rep and what calls cost this month. The assistant reads the same calls, transcripts and counts you can see in CallForges, and no more. It's Monday at 8:30 and a sales manager types "How many calls did each rep connect last week, and who had the most talk time?" The answer comes back in the chat, with no export and no spreadsheet.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>Claude, ChatGPT and other AI tools read your call history, transcripts, daily totals, campaign results by rep, per-number calls, texting stats and credit usage through the CallForges MCP server.</li>
+  <li>The assistant sees only what your role sees. A user who sees only their own calls gets answers about their own calls.</li>
+  <li>An assistant does its own sums, so name the dates and ask what it counted before you share a number.</li>
+</ul></div>
+
+<h2 id="what">What you can ask about your calls</h2>
+<p>The CallForges MCP server gives the assistant read tools for each part of your calling. MCP (Model Context Protocol) is the open standard AI tools use to connect to other software. Here's what each kind of question draws on:</p>
+<table>
+  <thead>
+    <tr><th>Ask about</th><th>Example</th><th>What the assistant reads</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>One call</td><td>"How did my call with Ryan Foster go?"</td><td>The call's outcome and notes, and its transcript when it was recorded</td></tr>
+    <tr><td>Finding calls</td><td>"Calls to the 512 number that ended in voicemail this week"</td><td>Call history, searched by person, number or outcome</td></tr>
+    <tr><td>Missed calls</td><td>"Who called yesterday that we missed, and what did they want?"</td><td>Missed calls, voicemails and their transcripts</td></tr>
+    <tr><td>Totals</td><td>"Connected calls and talk time per day last week"</td><td>Daily totals: connected calls, voicemails, no answers, busy, failed and talk time</td></tr>
+    <tr><td>A campaign</td><td>"How is Q4 renewals going, and who's left to call?"</td><td>Its status, its analysis by rep and outcome, and the leads still waiting</td></tr>
+    <tr><td>Numbers and texts</td><td>"Which of our numbers took the most calls this month?"</td><td>Calls per phone number, and your texting stats</td></tr>
+    <tr><td>Costs</td><td>"What did calls cost this month?"</td><td>Your credit usage, for a role that can see billing</td></tr>
+    <tr><td>AI agent calls</td><td>"What did the AI agent find out on today's calls?"</td><td>Each call's outcome, summary and the caller's answers</td></tr>
+  </tbody>
+</table>
+<p>The full list of what an AI tool can read is in the help article <a href="/help/articles/what-ai-tools-can-do-in-callforges">What AI tools can do in CallForges</a>.</p>
+
+<h2 id="ask">How to ask so the answer is right</h2>
+<p>The assistant answers from the rows it reads, so the question decides the answer. Four habits help:</p>
+<ul>
+  <li>Name the dates. "Last week" depends on where the week starts, so "Monday 1 December to Friday 5 December" leaves less to guess.</li>
+  <li>Name the person, number or campaign the way it appears in CallForges: "the Chicago line" works when a number carries that label.</li>
+  <li>Ask what it counted: "Show me how you got that number." A good answer names the dates, the calls included and the sum.</li>
+  <li>Ask for the calls behind a count: "List the 12 missed calls with times and numbers." Then you can open any of them in Call History.</li>
+</ul>
+<p>Prompts that work well on a Monday:</p>
+<ul>
+  <li>"Compare last week's connected calls and talk time with the week before, day by day."</li>
+  <li>"Which reps made the most calls in the Q4 renewals campaign, and how did those calls end?"</li>
+  <li>"Read yesterday's voicemails and tell me which ones need a call back today."</li>
+  <li>"Read this week's calls with Summit Solar and quote anything they said about price."</li>
+</ul>
+<p>The last one works only on calls with a transcript, which needs transcripts turned on for the number. Calls without one show up by their outcome and notes alone.</p>
+
+<h2 id="check">Check a number against the Dashboard</h2>
+<p>The CallForges Dashboard has fixed definitions. On its Overview tab, <strong>Answer rate</strong> is calls answered by a person divided by calls placed, and a call that reached voicemail isn't answered. <strong>Talk time</strong> is the time on answered calls, hold included. On the Team tab, a conversation is an answered call with over a minute of talk.</p>
+<figure data-img="call-data-in-claude-chatgpt-dashboard.png">The Dashboard's Overview for the last 7 days: Calls placed, Answer rate, Talk time and Voicemails, each against the period before.</figure>
+<p>An assistant that does its own sums may count another way unless you tell it how. Take the week above: 208 calls placed, 27 answered by a person and 16 that reached voicemail. Counted the Dashboard's way, the answer rate is 13%. Count the voicemails as answered and it becomes 21%, a number that looks better and means less.</p>
+<p>So before a number goes into a report, ask the assistant to use the Dashboard's definition, then open the same dates on the Dashboard and compare. Days on the Dashboard start and end in your own time zone, so name yours in the question too. The <a href="/help/articles/dashboard-overview">Calls placed, answer rate and talk time</a> article explains each count, and the <a href="/call-analytics">call analytics page</a> shows the rest of the Dashboard.</p>
+
+<h2 id="access">Who sees what</h2>
+<p>The assistant works as you, in one workspace, and sees the same rows you do. Your role is checked on every request, and if it changes, the tool's access changes with it.</p>
+<ul>
+  <li>Owners and admins see everyone's calls, so "How did the team do?" covers the whole team.</li>
+  <li>Other users see their own calls: the ones they placed, answered or were rung for. Asked about the team, the assistant answers for that user alone.</li>
+  <li>Connecting an AI tool needs the <strong>Connect AI tools (MCP)</strong> permission, which owners and admins have.</li>
+</ul>
+<p>For questions alone, <strong>Read only</strong> access is enough: the tool can look but never change anything. A transcript the assistant reads becomes part of your chat, so it falls under the AI tool's own terms for chat data. Check those before you ask about calls with sensitive details.</p>
+
+<h2 id="limits">What stays in the app</h2>
+<p>No AI tool can place, answer, transfer or end a call, or save a call's outcome, note or rating. It can't start, pause or stop a campaign either, or delete a call. When you ask, it tells you where to do it in CallForges. Ask for a call and the CallForges dialer opens in a new window, where you dial from your business number.</p>
+<p>In practice the assistant tells you which three voicemails need a call back and what each caller wanted, and you make the calls and save the outcomes, which then show in the next answer.</p>
+
+<h2 id="setup">Set it up</h2>
+<ol>
+  <li>In CallForges, open <strong>Settings → MCP access</strong> and copy the <strong>Server URL</strong>.</li>
+  <li>In Claude, add a custom connector with that address. In ChatGPT, add it as a custom MCP server.</li>
+  <li>Sign in to CallForges on the page that opens, pick your workspace under <strong>Workspace</strong> and click <strong>Approve</strong>.</li>
+  <li>Ask your first question: "How many calls did we make yesterday?"</li>
+</ol>
+<p><a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a> has every click, and Claude Code, Cursor, VS Code and n8n connect with a personal MCP key, as <a href="/for-agents">our page for AI agents</a> shows. The <a href="/mcp">MCP page</a> lists what else the assistant can do.</p>
+
+<h2 id="faq">Questions about asking AI about your calls</h2>
+<h3>Can ChatGPT read my call recordings?</h3>
+<p>It reads the transcript, the text of a recorded call with who said what. You listen to the recording itself in Call History.</p>
+<h3>Does it replace the Dashboard?</h3>
+<p>No. The Dashboard is where a count has one fixed meaning and every number opens the calls behind it. The chat is quicker for one-off questions, for reading transcripts in bulk and for comparisons the Dashboard doesn't lay out.</p>
+<h3>Does it cost extra?</h3>
+<p>No. AI tools are included on every plan, from $15 per user a month billed annually, and they work in the 14-day free trial. See <a href="/pricing">pricing</a>.</p>
+
+<p>Start a 14-day free trial with no card, make a few calls from your free number, then connect Claude or ChatGPT and ask how they went. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a>, <a href="/blog/send-texts-from-claude-chatgpt">Can Claude or ChatGPT send text messages for you?</a> and <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a>.</p>
