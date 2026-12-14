@@ -1,0 +1,77 @@
+<!--
+title: Click to call from any CRM with a Chrome extension
+desc: Call any number in your CRM with one click using the CallForges Chrome extension, and see what gets logged where, in a CRM we connect and one we don't.
+date: 2026-12-14
+kicker: Calling
+-->
+<p class="lead">To call from your CRM in one click, add the CallForges Chrome extension: every phone number on a CRM page gets a Call button, and the call runs in the CallForges phone window while the record stays open. Each call lands in CallForges Call History, and in the CRM only when you've connected that CRM in CallForges Integrations. Picture a rep working down 30 accounts in a saved view, opening each record, copying the number into a softphone, then typing the call up by hand. With the extension the rep clicks the number and talks, and a connected CRM takes the typing too.</p>
+
+<div class="takeaways"><strong>Key takeaways</strong><ul>
+  <li>The extension works on any CRM page that shows the number as text, whether or not CallForges connects to that CRM.</li>
+  <li>A call from the extension is an ordinary CallForges call. It's always in Call History, and in your CRM when the CRM is connected.</li>
+  <li>The extension never writes into the CRM page. The integration does the logging, on the Business and Scale plans.</li>
+</ul></div>
+
+<h2 id="set-up">Set it up once</h2>
+<p>Each rep does this once, in their own browser. The extension is free with every CallForges account.</p>
+<ol>
+  <li>Open <a href="https://chromewebstore.google.com/detail/hidmicjfhapjojpagnmnlceojlpdpdah" target="_blank" rel="noopener">CallForges in the Chrome Web Store</a> and click <strong>Add to Chrome</strong>. Chrome asks to let it read the sites you visit: that's how it finds numbers on your CRM's pages.</li>
+  <li>Click the puzzle icon in Chrome's toolbar and pin <strong>CallForges</strong>.</li>
+  <li>Sign in to CallForges at app.callforges.com in the same browser. The extension has no sign-in of its own.</li>
+  <li>Click the CallForges icon in the toolbar. The top line should read <strong>Signed in to CallForges</strong>. Under <strong>Call from</strong>, pick the number your contacts should see.</li>
+  <li>If your CRM stores numbers without a country code, click the gear and set <strong>Default country</strong> in <strong>Extension settings</strong>. It starts as your workspace's default country.</li>
+</ol>
+<p>Every step and message is in the help article <a href="/help/articles/chrome-extension">Call and text from any web page with the Chrome extension</a>.</p>
+
+<h2 id="call">Call a number from a CRM record</h2>
+<p>Open a record and the phone numbers on it have a thin dotted underline. Rest the pointer on one and the CallForges button comes up with <strong>Call</strong>, <strong>Text</strong> and <strong>Copy</strong>. For someone who's also one of your CallForges contacts, it shows their name, company and your last call.</p>
+<figure data-img="call-from-crm-chrome-extension-bar.png">The call bar on the page you called from: the contact, the talk time, and Mute, End and Open CallForges.</figure>
+<ul>
+  <li><strong>Call</strong> opens the CallForges phone window beside your browser and the call starts there, after the checks CallForges runs on every call, such as your Do Not Call list and your credits. The record stays open, with a bar in its corner showing the talk time, <strong>Mute</strong>, <strong>End</strong> and <strong>Open CallForges</strong>.</li>
+  <li>A phone link in the CRM shows the same button instead of opening another app.</li>
+  <li><strong>Numbers on this page</strong> in the toolbar button lists every number on the record, each with Call, Text and Copy.</li>
+  <li>An incoming call shows on the CRM page too, with <strong>Answer</strong> and <strong>Decline</strong>, as long as CallForges is open in a tab or the phone window.</li>
+</ul>
+<p>No underline on a number? The CRM may show it as a picture, which the extension can't read, or the call buttons may be off for that site. Check <strong>Call buttons on this site</strong> in the toolbar button, or type the number into its <strong>Phone number</strong> box.</p>
+
+<h2 id="logged">What gets logged where</h2>
+<p>The extension only finds the number and hands it to CallForges. It keeps no record of its own and never changes the page you called from. Each call ends up here:</p>
+<table>
+  <thead>
+    <tr><th>Where</th><th>What you'll find there</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>CallForges Call History</td><td>Every call from the extension, like any other call, with its recording and transcript when your number records and transcribes calls</td></tr>
+    <tr><td>The contact's page in CallForges</td><td>The call, when the number belongs to one of your CallForges contacts</td></tr>
+    <tr><td>A CRM connected in Integrations</td><td>The call on the matching record, as your settings say, within a few minutes of ending, with the outcome and notes added after the call</td></tr>
+    <tr><td>A CRM CallForges doesn't connect</td><td>Nothing. You log it there yourself, as you do today</td></tr>
+    <tr><td>Texts sent with Text</td><td>The CallForges Inbox. The CRM integrations log calls, not texts</td></tr>
+  </tbody>
+</table>
+<p>So the extension decides nothing about logging. Connect the CRM, and calls from the extension log there the same way calls from the dialer or a campaign do.</p>
+
+<h2 id="connected">When CallForges connects to your CRM</h2>
+<p>CallForges connects to twelve CRMs and sales tools: HubSpot, Pipedrive, HighLevel, Attio, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist. CRM integrations come with the Business and Scale plans. An owner or admin connects one:</p>
+<ol>
+  <li>In CallForges, open <strong>Integrations</strong>, choose the CRM and click <strong>Connect</strong>. Sign in to the CRM and allow access, or paste its API key.</li>
+  <li>On <strong>Map users</strong>, click <strong>Auto-map by e-mail</strong>, match anyone left and save. Calls by a user with no match are skipped.</li>
+  <li>On <strong>Settings</strong>, choose what each kind of call becomes and click <strong>Save changes</strong>.</li>
+</ol>
+<p>From then on, a call from the extension is written to the record with that phone number. What happens when no record has the number depends on the CRM's settings. In HubSpot, for example, <strong>Create a HubSpot contact if the number isn't found</strong> creates one so the call is still logged; with it off, the call isn't logged and Activity says the contact wasn't found. The <strong>Activity</strong> tab lists each call as logged, queued, failed or skipped, with the reason, and lets you retry.</p>
+<p>If reps used the extension before you connected the CRM, <strong>Log past calls</strong> sends up to a year of earlier calls. Each CRM's setup guide is on the <a href="/integrations">integrations page</a>; the <a href="/help/articles/hubspot-integration">HubSpot integration</a> guide is a good one to start with.</p>
+
+<h2 id="not-connected">When CallForges doesn't connect to your CRM</h2>
+<p>The extension works the same on any CRM's pages. It reads the page in your browser, so an industry CRM, an applicant tracker or a supplier portal all get Call buttons, as long as the number is on the page as text.</p>
+<p>Nothing reaches that CRM, though, so the CallForges side becomes your call record. Add the people you call often as CallForges contacts, and each contact's page lists every call with them, the notes and the outcome. A rep who also wants the call in the CRM pastes a line into the record by hand, the way they log calls from a desk phone today.</p>
+<p>We'd take that trade for a team that calls one person at a time from a CRM we don't connect. A team that runs most of its day from that CRM, and needs every call on the record, is better served by a CRM we connect or by the calling that CRM may have built in.</p>
+
+<h2 id="faq">Questions about calling from a CRM</h2>
+<h3>Does the extension work with my CRM?</h3>
+<p>If your CRM shows the phone number as text on the page, yes. The extension reads the page in your browser, so a website needs no integration for its numbers to get a Call button. It runs in Chrome and in Chromium browsers that add extensions from the Chrome Web Store, such as Edge and Brave.</p>
+<h3>Which plan do I need?</h3>
+<p>The extension is free with every CallForges account, including the free trial. Logging calls to a CRM needs the Business plan, $29 per user a month billed annually ($39 billed monthly), or Scale, $45 ($59 monthly). See <a href="/pricing">pricing</a>.</p>
+<h3>Can I call a whole CRM list instead of one record at a time?</h3>
+<p>Yes, with a connected CRM other than Clio. Import the list from the CRM into a CallForges list and run it with the <a href="/power-dialer">power dialer</a>, which calls one lead after another and logs each call back. The <a href="/blog/hubspot-power-dialer">HubSpot power dialer</a> post walks through it.</p>
+
+<p>Try it on your own CRM: start a 14-day free trial with no card, sign in, add the extension and open a record. <a href="https://app.callforges.com/signup">Start your free trial</a>.</p>
+<p>Read next: <a href="/blog/click-to-call-chrome-extension">Click to call Chrome extension: call any number on a page</a>, <a href="/blog/hubspot-power-dialer">HubSpot power dialer: call HubSpot lists, log every call</a> and <a href="/blog/pipedrive-auto-dialer">Pipedrive auto dialer: call Pipedrive people, log every call</a>.</p>
