@@ -87,16 +87,17 @@ var PROMO = {
 
 /*
  * Until 2026-12-13 the server sent an address it did not serve yet to the app with a permanent (301) redirect, and
- * browsers keep those for good. A visitor who opened /integrations, /chrome-extension or another page address before
- * that page was live would still be sent to the app. Once per browser, ask the server for each address again so the
+ * browsers keep those for good. A visitor who opened /integrations, /chrome-extension, a /solutions page or another
+ * page address before that page was live would still be sent to the app. A new name here bumps KEY so it runs again. Once per browser, ask the server for each address again so the
  * saved redirect is replaced; the body is not downloaded.
  */
 (function () {
-  var KEY = 'cf-stale-redirects-cleared-1';
+  var KEY = 'cf-stale-redirects-cleared-2';
   var PATHS = ['pricing', 'integrations', 'auto-dialer', 'auto-dialer-cost-calculator', 'parallel-dialer', 'power-dialer',
     'glossary', 'mcp', 'ai-agent', 'compare', 'contact', 'fair-usage', 'security', 'reliability', 'for-agents', 'terms',
     'privacy', 'call-scoring', 'call-recording', 'call-routing', 'business-texting', 'phone-numbers', 'call-analytics',
-    'chrome-extension', 'blog'];
+    'chrome-extension', 'blog', 'predictive-dialer', 'ai-phone-system', 'customers', 'solutions/ai-teams',
+    'solutions/contact-centers', 'solutions/enterprise', 'solutions/sales-teams', 'solutions/startups'];
   try {
     if (localStorage.getItem(KEY) || !window.fetch) return;
   } catch (e) {
