@@ -444,6 +444,92 @@ Start a 14-day free trial with no card. The power dialer starts with your plan, 
 
 ---
 
+URL: https://callforges.com/predictive-dialer
+
+# Predictive dialing, for small teams
+
+A predictive dialer calls more numbers than there are free agents and guesses when the next agent will be ready. CallForges does the same job for small teams a simpler way: its parallel dialer rings up to 5 leads at once for a rep who is already on the line and puts the first person who answers straight through.
+
+Three lines ring at once, and the first person to answer is put through.
+
+## At a glance
+
+How CallForges dials | Parallel dialing: up to 5 leads ring at once for one rep. You choose the number for each campaign.
+
+Who gets through | The first person who answers. The other lines hang up at once.
+
+Rep ready first | Yes. The rep's own line connects before the leads ring, so there is no guess about who is free.
+
+Voicemail drop | Yes. Your recorded message plays when an answering machine picks up, while the dialer moves on.
+
+Calling hours | Each lead is called only on the days and hours you set, in the lead's own time zone.
+
+Plans and price | Every plan: Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+Seat minimum | None. Start with one seat.
+
+## Predictive, parallel and power dialing
+
+Dialer | How it dials | Best for
+
+Predictive | Rings more numbers than there are free agents and predicts when one will be free. | Large floors with many agents on one list.
+
+Parallel (CallForges) | Rings up to 5 leads at once for one rep who is already on the line. | Reps and small teams working big cold or aged lists.
+
+Power (CallForges) | Calls one lead at a time, the next as soon as a call ends. | Warm leads, booked callbacks and short lists.
+
+Both terms are in our glossary.
+
+## Why parallel dialing suits a small team
+
+A predictive dialer needs many agents on one list for its guesses to work. With a handful of reps, it guesses wrong often, and the person who answers waits for an agent. A parallel dialer has no guess to make: each rep runs their own campaign, their line is already open, and the first answer goes straight to them.
+
+The trade-off is that the dialer hangs up on anyone who answers after the first person. On a lead you paid for, use the power dialer instead.
+
+## How it works
+
+- In Campaigns, click Create campaign and choose Parallel Dialer under Dialer Type.
+
+- Set Number of parallel calls, pick the number your leads see under Call Via and add your leads.
+
+- Click Start Campaign. The first person who answers is put through, and their contact page opens.
+
+Every setting is in the help article How the parallel dialer works.
+
+## Questions
+
+### Does CallForges have a predictive dialer?
+
+CallForges dials with a parallel dialer and a power dialer. The parallel dialer gives a small team the pace people look for in a predictive dialer: up to 5 leads ring at once for each rep, and the first answer is put through.
+
+### Is a parallel dialer the same as a predictive dialer?
+
+They do the same job, ringing several numbers so reps spend their time talking. A predictive dialer predicts when an agent will be free across a whole floor; a parallel dialer rings a set number of leads for one rep who is already on the line.
+
+### How many lines does the parallel dialer ring?
+
+Up to 5 at once for one rep. You choose the number for each campaign.
+
+### Which plans include it?
+
+Every plan, from Starter at $15 per user a month billed annually ($19 billed monthly), with no seat minimum. See pricing.
+
+## Learn more
+
+- Parallel dialer
+
+- Power dialer vs predictive dialer
+
+- What is a parallel dialer?
+
+- Auto dialer
+
+## Talk to the ones who answer.
+
+Start a 14-day free trial with no card. The parallel dialer starts with your plan, from $15 per user a month, billed annually.
+
+---
+
 URL: https://callforges.com/call-routing
 
 # Call routing and IVR
@@ -1359,6 +1445,86 @@ Yes, through the CallForges MCP server and with your own permissions. They can l
 ## Tonight's calls, answered.
 
 Add your help docs, pick your number, and let the agent take the night shift. Start a 14-day free trial with no card: it includes AI agents, with 10 AI minutes.
+
+---
+
+URL: https://callforges.com/ai-phone-system
+
+# The AI-native phone system
+
+An AI phone system is a business phone system where AI does part of the work on every call: answering, taking notes, scoring and following up. CallForges gives you business numbers in 56 countries, call routing and SMS, with an AI voice agent that answers 24/7, AI transcripts and summaries, AI call scoring and a connection to Claude and ChatGPT, from $15 per user a month.
+
+The AI voice agent answers from your own documents and hands callers to your team.
+
+## At a glance
+
+AI voice agent | Answers inbound calls 24/7 from your own documents, at about $0.10 a minute. 30 pooled minutes per user on Business and 60 on Scale.
+
+Transcripts | In 30+ languages, after the call on Starter and live on Business and Scale, billed per transcribed minute.
+
+AI summaries | On Business and Scale.
+
+Call scoring | AI call scoring, coaching and scorecards on Business and Scale. Keyword alerts and sentiment on Scale.
+
+AI tools | Claude, ChatGPT and other AI tools through the MCP server, on every plan.
+
+Phone system | Numbers in 56 countries and territories, call routing workflows, two-way SMS, the power and parallel dialer, and desktop, web and mobile apps.
+
+Plans and price | Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+Free trial | 14 days, no card to start, with 10 AI minutes for the whole workspace.
+
+## AI answers the phone
+
+The AI voice agent picks up when your team can't: after hours, when nobody answers, or on every call. It answers from your help documents, asks your questions, and passes the caller to a person when it should. You put it on a number with a step in your call routing.
+
+## AI takes the notes
+
+Calls can be recorded and transcribed, and on Business and Scale each call gets an AI summary with the next step. On a CRM-connected plan, the call logs to your CRM. See recording and transcripts.
+
+## AI coaches the team
+
+AI call scoring fills in your own scorecards on every call that matches your rules, so managers know which calls to listen to and what to coach.
+
+## AI in the tools you already use
+
+Connect Claude, ChatGPT or another AI tool to CallForges through MCP and ask in plain words: who called yesterday that we missed, build a campaign from this list, put the AI agent on the main line after 6pm. See MCP: what you can do.
+
+## A full phone system underneath
+
+Under the AI is a complete business phone system: local numbers, toll-free lines, porting, IVR menus, queues, a shared SMS Inbox, and the power and parallel dialer.
+
+## Questions
+
+### What is an AI phone system?
+
+A business phone system where AI does part of the work: an AI voice agent answers calls, AI writes transcripts and summaries, and AI scores calls for coaching. CallForges includes all of these on top of numbers, routing and SMS.
+
+### How much does the AI voice agent cost?
+
+About $0.10 a minute the agent spends talking, more with the Most human voices. Business includes 30 minutes per user a month and Scale 60, pooled; Starter pays from credits.
+
+### Can I keep my business number?
+
+Yes. Port your numbers into CallForges, including during the free trial. Porting a US number costs $10.
+
+### Does it work with Claude and ChatGPT?
+
+Yes, on every plan, through the CallForges MCP server.
+
+## Learn more
+
+- What is an AI voice agent?
+
+- Can AI answer phone calls?
+
+- Best business phone system
+
+- Help center: Put an AI agent on a number
+
+## Your reps, upgraded with AI.
+
+Start a 14-day free trial with no card. Plans start at $15 per user a month, billed annually.
 
 ---
 
@@ -2545,6 +2711,316 @@ The extension is built for Google Chrome. Browsers built on Chromium, such as Mi
 ## Call the number where you see it.
 
 Start a 14-day free trial with no card, then add the Chrome extension and call from any page.
+
+---
+
+URL: https://callforges.com/solutions/startups
+
+# Calling for founder-led sales
+
+Founder-led sales means the founder makes the first sales calls, long before there is a sales team. CallForges gives a founder a local business number, a power and parallel dialer, call recordings with AI notes and an AI voice agent for the calls you can't take, from $15 per user a month with no seat minimum.
+
+The power dialer calls your list one lead after another, so an hour of calling is an hour of calls.
+
+## At a glance
+
+Seats | Start with one. There is no seat minimum, and an added seat is charged only for the rest of the billing period.
+
+Your number | One free local US, UK, Canada or Australia number per user. Numbers in 56 countries and territories from $5 a month, and you can port the number you have.
+
+Dialer | Power dialer and parallel dialer on every plan, with voicemail drop. The parallel dialer rings up to 5 leads at once.
+
+After the call | Call recording on every plan. AI transcripts billed per minute, and AI summaries on Business and Scale.
+
+Calls you miss | An AI voice agent answers 24/7 from your own documents, at about $0.10 a minute, and hands the caller to you when you set it to.
+
+CRM | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist on Business and Scale. Slack, Zapier and Google Workspace on every plan.
+
+AI tools | Run CallForges from Claude, ChatGPT and other AI tools through the MCP server, on every plan.
+
+Plans and price | Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+Free trial | 14 days, no card to start. The trial covers calls and numbers; dialer campaigns start with your plan.
+
+## Your first hundred calls
+
+Block an hour, load a list and let the dialer do the dialing. For a cold or aged list, the parallel dialer rings several leads at once and puts the first answer through to you. For warm leads and booked callbacks, the power dialer calls one lead at a time, so nobody who answers hears silence.
+
+Each lead is called only on the days and between the hours you set, in the lead's own time zone, so a list across the US, UK and Australia is safe to work in one session.
+
+## Never miss the call that comes back
+
+Founders are in meetings, on flights and asleep. Put the AI voice agent on your number's call routing for after hours or for when nobody answers: it answers from your own documents, asks your questions and hands the caller to you when it should.
+
+A text back to the caller after a missed call is a step in the same call routing workflow, sent from the number they called. It starts with your plan.
+
+## Hand it over when you hire
+
+When the first sales hire starts, add a seat and give them a number. Your recordings and transcripts are the training material: on Business and Scale, AI call scoring, coaching and scorecards show what good calls have in common, and every call logs to your CRM.
+
+One workspace has one plan for every user, so the whole team moves up together when you need more free minutes or CRM logging.
+
+## When another tool fits better
+
+If your sales happen only in video meetings and you make a few calls a month, a dialer adds little; your phone and calendar are enough. If you need a predictive dialer for a large floor of agents, see how CallForges compares.
+
+## Questions
+
+### Can a founder start with one seat?
+
+Yes. CallForges has no seat minimum: start with one seat on any plan and add people when you hire. An added seat is charged only for the rest of the billing period.
+
+### Which CallForges plan suits founder-led sales?
+
+Starter ($15 per user a month, billed annually) has the power and parallel dialer, recording and 100 free minutes. Pick Business ($29) when you want calls logged in your CRM, AI summaries and 500 free minutes. See pricing.
+
+### Can I keep the number I already use?
+
+Yes. You can port your numbers into CallForges, including during the free trial. Porting a US number costs $10; fees for other countries vary by carrier.
+
+### Can I run CallForges from Claude or ChatGPT?
+
+Yes. Through the CallForges MCP server, Claude and ChatGPT can build dialer campaigns, read your call transcripts and draft texts for you to approve, on every plan. See MCP: what you can do.
+
+## Learn more
+
+- Cold calling vs warm calling
+
+- Power dialer vs parallel dialer: which should you use?
+
+- What is an AI receptionist?
+
+- Help center: Create a campaign
+
+## Make the first calls count.
+
+Start a 14-day free trial with no card. Plans start at $15 per user a month, billed annually, with no seat minimum.
+
+---
+
+URL: https://callforges.com/solutions/sales-teams
+
+# A dialer built for SDR teams
+
+SDR and BDR teams are measured on conversations: how many calls connect, and how many become meetings. CallForges gives every rep a power and parallel dialer, local caller ID, CRM call logging, AI call scoring and a live team leaderboard, from $15 per user a month with no seat minimum.
+
+The Team tab ranks every rep by goal, dials, answer rate, conversations and talk time.
+
+## At a glance
+
+Dialers | Power dialer and parallel dialer on every plan, with voicemail drop. The parallel dialer rings up to 5 leads at once for one rep.
+
+Campaigns | Calling hours in each lead's own time zone, your Do Not Call list respected, and retry rules: standard on Starter and Business, custom on Scale.
+
+Caller ID | Verified caller ID, spam-label protection and your company name (CNAM) on US numbers, every plan. Local caller ID on Business and Scale.
+
+CRM logging | HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist on Business and Scale.
+
+Coaching | AI call scoring, coaching and scorecards on Business and Scale. Keyword alerts and sentiment on Scale.
+
+Team view | Daily goals, the Team leaderboard with CSV export and the Live view. Advanced analytics and wallboards on Scale.
+
+Minutes | Calls to and from the US, UK, Canada and Australia use 100, 500 or 1,000 free minutes per user a month by plan, then per minute.
+
+Plans and price | Starter $15, Business $29 and Scale $45 per user a month, billed annually ($19, $39 and $59 billed monthly).
+
+## More conversations an hour
+
+Most of an SDR's day is ringing and voicemail. The parallel dialer rings up to 5 leads at once and puts the first person who answers through to the rep, so cold and aged lists move fast. The power dialer calls one lead at a time for warm leads and booked callbacks. Both drop your recorded voicemail when an answering machine picks up.
+
+## Keep your numbers answered
+
+On US numbers, CallForges signs your calls with verified caller ID and shows your company name, on every plan. On the Dashboard, Number health compares each number's pick-up rate with its own past and your other numbers, and marks a number that may be labelled spam so you can rest it. See phone numbers.
+
+## Every call in the CRM
+
+On Business and Scale, calls, outcomes and recordings log to HubSpot, Salesforce, Pipedrive, Zoho, Attio, HighLevel, Clio, ActiveCampaign, Freshsales, Capsule, Instantly, Close, Jobber and lemlist. If a CRM is down, the logs wait in a queue and reach it when it is back. Reps can also click to call from any web page with the Chrome extension.
+
+## Coach from real calls
+
+Every call can be recorded and transcribed. On Business and Scale, AI call scoring fills in your own scorecards, so managers coach from what was said rather than from memory.
+
+## Run the floor
+
+Set daily goals for dials, conversations, talk time and positive outcomes. The Team tab ranks every rep, My day shows each rep their own goal, and Live shows who is on a call right now. See call analytics.
+
+## When another tool fits better
+
+CallForges is built for small and medium-sized teams. A floor of dozens of agents that needs a predictive dialer with workforce management is better served by a contact-center suite; compare the options.
+
+## Questions
+
+### Can each SDR run their own parallel dialer campaign?
+
+Yes. One user runs a parallel campaign at a time, so each rep works their own campaign with their own list.
+
+### Which plan do SDR teams usually need?
+
+Business ($29 per user a month, billed annually) adds CRM call logging, local caller ID, AI summaries and AI call scoring to the dialers in Starter, with 500 free minutes per user. Scale ($45) adds custom retry rules, keyword alerts and wallboards.
+
+### Does CallForges log calls to Salesforce and HubSpot?
+
+Yes, on Business and Scale, along with Pipedrive, Zoho, Attio, HighLevel and the other CRMs listed on integrations.
+
+### Is there a seat minimum for a sales team?
+
+No. Start with the reps you have and add seats when you hire.
+
+## Learn more
+
+- How to make more calls per hour
+
+- What is connect rate?
+
+- Best parallel dialer
+
+- Phone number reputation
+
+- Help center: How the parallel dialer works
+
+## More conversations, every rep.
+
+Start a 14-day free trial with no card. The dialers start with your plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/solutions/ai-teams
+
+# Your phones, run from AI chat
+
+MCP (Model Context Protocol) is the open standard AI tools use to connect to other software. Your AI tool connects to the CallForges MCP server, you sign in and pick your workspace, and from then on the assistant works in CallForges as you: it reads your calls, builds dialer campaigns, drafts texts and changes call routing, within what your role allows.
+
+Signing in: you pick the workspace and approve the connection.
+
+## At a glance
+
+Server URL | `https://api.callforges.com/mcp`, for Claude, ChatGPT and other tools that sign in.
+
+Key URL | `https://api.callforges.com/mcp/key`, with a key, for Claude Code, Cursor, VS Code and n8n.
+
+Who can connect | People with the Connect AI tools (MCP) permission, which owners and admins have by default.
+
+What it can do | Whatever your role allows: no more. A change to your role applies to the assistant at once.
+
+Approvals | Texts are previewed and sent after your yes. Call routing and AI agent changes are drafts until you say yes.
+
+Audit | Every action shows in Settings → Activity with an MCP badge and the tool's name.
+
+Disconnect | Remove an app or revoke a key in Settings → MCP access at any time.
+
+Price | Included on every plan, Starter, Business and Scale, and in the 14-day free trial. What the assistant does is billed as in the app.
+
+## How the connection works
+
+- In CallForges, open Settings → MCP access and copy the Server URL.
+
+- In Claude, add a custom connector; in ChatGPT, add a custom MCP server. Paste the Server URL.
+
+- Your AI tool sends you to CallForges to sign in. Pick your workspace and click Approve.
+
+- Ask in plain words. The assistant calls CallForges tools such as `search_calls`, `create_campaign` or `preview_text`, and CallForges checks each request against your workspace and your role on the server.
+
+Code editors and automations don't sign in through a browser: create a key in Settings → MCP access and use the Key URL. Setup for each tool is on For AI agents.
+
+## What happens in the chat, and what opens in CallForges
+
+Reading and building happen in the chat: finding calls and reading their transcripts, daily totals, campaign results by rep, your contacts and lists, and drafts of texts, call routing and AI voice agents.
+
+Anything that rings a phone, spends money or changes your team opens CallForges in a new window, where you finish after signing in: placing a call in the dialer, starting a campaign, buying a number, topping up credits, changing your plan or inviting someone.
+
+## Safe by design
+
+- It works as you, within your role.
+
+- It shows you every text before it goes out and sends it after your yes.
+
+- It asks before it publishes a change to your call routing or an AI voice agent.
+
+- Every action is in Settings → Activity with an MCP badge.
+
+- You can disconnect it at any time.
+
+## Who it suits
+
+Teams that already spend their day in Claude or ChatGPT: a founder who wants a campaign built from a pasted list, a sales manager who asks how each rep did this week, or an operations lead who changes holiday hours in one sentence. The full list of what the assistant can do is on MCP: what you can do.
+
+## Questions
+
+### Do I need a developer to connect Claude or ChatGPT?
+
+No. Claude and ChatGPT connect with the Server URL and sign in with your CallForges account. Only code editors such as Cursor and VS Code use a key.
+
+### Can the AI place calls on its own?
+
+No. When you ask for a call, the CallForges dialer opens in a new window and you dial from your business number. Each call then lands in your call history, and the assistant can read its transcript back to you.
+
+### Can the AI see things my role can't?
+
+No. The assistant works as you and can do only what your role in CallForges allows.
+
+### What does MCP cost?
+
+Nothing extra. AI tools are included on every plan, from $15 per user a month billed annually. Texts and calls the assistant sends are billed as in the app.
+
+## Learn more
+
+- MCP: what you can do
+
+- For AI agents: URLs, keys and code samples
+
+- How to connect Claude or ChatGPT to your phone system
+
+- Can Claude or ChatGPT make phone calls for you?
+
+- Build a power dialer campaign with Claude
+
+## Your phone system, one message away.
+
+Start a 14-day free trial with no card. AI tools come with every plan, from $15 per user a month, billed annually.
+
+---
+
+URL: https://callforges.com/customers
+
+# Teams that call with CallForges
+
+Founders, sales teams and consultants use CallForges for local numbers, the dialer, AI call notes and an AI voice agent. Here is what four of them say, in their own words.
+
+## In their words
+
+> We set up local numbers and the power dialer in an afternoon, and our reps stopped losing time between calls. The AI call notes go straight into our CRM, so nobody writes up a call by hand any more.
+
+Abhinav Japesh CEO, Memoair
+
+> The parallel dialer changed how our team works a list: they spend the day talking to people, not listening to ringing. At $15 a seat with no minimum, we could put the whole team on it.
+
+Saksham Agarwal CEO, Kaplora Tech
+
+> The AI voice agent picks up when our team can't, answers from our own help docs and books a callback. Customers who call after hours still get an answer.
+
+Neelayan Sikdar CEO, Fore Runners
+
+> I work with clients in different countries, and a local number for each of them makes every call feel close to home. Setup took minutes, and the AI summary after each call saves me a page of notes.
+
+Amit Kumar Management consultant
+
+## What they use
+
+- Local numbers in 56 countries and territories, one free per user in the US, UK, Canada or Australia.
+
+- The power dialer and parallel dialer.
+
+- Recordings and AI call notes that log to the CRM.
+
+- The AI voice agent, answering from the team's own help documents.
+
+## Share your story
+
+Using CallForges? We'd like to hear how. Write to us, and we'll ask before anything you say goes on this page.
+
+## Make your team the next story.
+
+Start a 14-day free trial with no card. Plans start at $15 per user a month, billed annually.
 
 ---
 

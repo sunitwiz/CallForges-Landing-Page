@@ -254,7 +254,7 @@ def head(title, desc, path, ld, image=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/site.css?v=3">
+<link rel="stylesheet" href="/site.css?v=4">
 <link rel="stylesheet" href="/help/help.css">
 <script type="application/ld+json">{json.dumps(ld, separators=(",", ":"))}</script>
 </head>
@@ -830,13 +830,18 @@ open(sm_path, 'w').write('\n'.join(sm[:end] + urls + sm[end:]) + '\n')
 LLM_PAGES = [('Product', 'index.html', '/'), ('Product', 'auto-dialer.html', '/auto-dialer'),
              ('Product', 'parallel-dialer.html', '/parallel-dialer'),
              ('Product', 'power-dialer.html', '/power-dialer'),
+             ('Product', 'predictive-dialer.html', '/predictive-dialer'),
              ('Product', 'call-routing.html', '/call-routing'), ('Product', 'business-texting.html', '/business-texting'),
              ('Product', 'phone-numbers.html', '/phone-numbers'), ('Product', 'call-recording.html', '/call-recording'),
              ('Product', 'call-scoring.html', '/call-scoring'), ('Product', 'call-analytics.html', '/call-analytics'),
-             ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'pricing.html', '/pricing'),
+             ('Product', 'ai-agent.html', '/ai-agent'), ('Product', 'ai-phone-system.html', '/ai-phone-system'), ('Product', 'pricing.html', '/pricing'),
              ('Product', 'auto-dialer-cost-calculator.html', '/auto-dialer-cost-calculator'),
              ('Product', 'compare.html', '/compare'), ('Product', 'glossary.html', '/glossary'),
              ('Product', 'integrations.html', '/integrations'), ('Product', 'chrome-extension.html', '/chrome-extension'),
+             ('Solutions', 'solutions/startups.html', '/solutions/startups'),
+             ('Solutions', 'solutions/sales-teams.html', '/solutions/sales-teams'),
+             ('Solutions', 'solutions/ai-teams.html', '/solutions/ai-teams'),
+             ('Solutions', 'customers.html', '/customers'),
              ('For AI agents', 'mcp.html', '/mcp'), ('For AI agents', 'for-agents.html', '/for-agents'),
              ('Optional', 'contact.html', '/contact'), ('Optional', 'security.html', '/security'),
              ('Optional', 'reliability.html', '/reliability'),
@@ -931,7 +936,7 @@ def page_links(section):
     return '\n'.join(f'- [{t}]({SITE}{u}): {d}' for t, d, u in ((*page_meta(f), u) for s, f, u in LLM_PAGES if s == section))
 
 
-llms = [f'# CallForges\n\n> {LLM_SUMMARY}\n\n{LLM_ABOUT}', '## Product\n\n' + page_links('Product'),
+llms = [f'# CallForges\n\n> {LLM_SUMMARY}\n\n{LLM_ABOUT}', '## Product\n\n' + page_links('Product'), '## Solutions\n\n' + page_links('Solutions'),
         '## For AI agents\n\n' + page_links('For AI agents')
         + '\n- [MCP server](https://api.callforges.com/mcp): the MCP endpoint for AI tools; setup is on the For AI agents page.',
         '## Help center\n\n' + '\n'.join(f'- [{a["title"]}]({SITE}/help/articles/{a["slug"]}): {a["desc"]}' for a in ARTICLES)]
