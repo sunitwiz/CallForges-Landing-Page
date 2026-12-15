@@ -181,6 +181,8 @@ The app is at https://app.callforges.com (sign up at https://app.callforges.com/
 
 ## Blog
 
+- [Click to call Chrome extension: call any number on a page](https://callforges.com/blog/click-to-call-chrome-extension): A click to call Chrome extension puts a Call button on every phone number you see in your browser. How one works, what to check, and how ours works.
+- [Click to call from any CRM with a Chrome extension](https://callforges.com/blog/call-from-crm-chrome-extension): Call any number in your CRM with one click using the CallForges Chrome extension, and see what gets logged where, in a CRM we connect and one we don't.
 - [Call recording laws by state: one-party and all-party consent](https://callforges.com/blog/call-recording-laws-by-state): Which US states let one person on a call agree to a recording and which need everyone, state by state, each row checked against an official source.
 - [Can estate agents cold call? TPS, PECR and valuation calls](https://callforges.com/blog/can-estate-agents-cold-call): UK estate agents can make live calls to homeowners and landlords who aren't on the TPS, CTPS or their own do-not-call list. What PECR asks of valuation calls.
 - [Recording collection calls: consent and what to keep](https://callforges.com/blog/recording-collection-calls): Debt collectors don't have to record calls, but Regulation F says a recording you make is kept 3 years. Consent, the opening notice and who can listen.
