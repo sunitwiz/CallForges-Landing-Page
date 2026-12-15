@@ -209,6 +209,18 @@ def shot_figures(sec, slug):
     return re.sub(r'<figure data-shot="([^"]+)">(.*?)</figure>', render, sec, flags=re.S)
 
 
+# Bing flags a <title> over 70 characters ("Title too long"), and Google cuts it at about 60. Keep the site name
+# only while it fits: the long suffix, then the short one, then none (og:site_name still names CallForges).
+TITLE_MAX = 70
+
+
+def page_title(name, suffix):
+    for s in (suffix, ' | CallForges', ''):
+        if len(name + s) <= TITLE_MAX:
+            return name + s
+    return name
+
+
 def head(title, desc, path, ld, image=None):
     url = SITE + path
     image = image or SITE + '/og-image.png?v=2'
@@ -351,7 +363,7 @@ for c in LISTED:
     c_items = [('All collections', '/help'), (c['title'], None)]
     lis = ''.join(f'<li><a href="/help/articles/{a["slug"]}">{crm_icon(a["slug"])}<div><strong>{html.escape(a["title"])}</strong><span>{html.escape(a["desc"])}</span></div><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="#5f6677" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>' for a in arts)
     write(f'help/collections/{c["slug"]}.html',
-          head(f'{c["title"]} | CallForges Help Center', c['desc'], f'/help/collections/{c["slug"]}',
+          head(page_title(c['title'], ' | CallForges Help Center'), c['desc'], f'/help/collections/{c["slug"]}',
                {'@context': 'https://schema.org', '@graph': [breadcrumb_ld([('Help Center', '/help'), (c['title'], f'/help/collections/{c["slug"]}')])]})
           + body_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs(c_items)
           + f'<div class="collection-head"><h1>{c["title"]}</h1><p>{c["desc"]} {count(len(arts))}.</p></div>\n'
@@ -414,7 +426,7 @@ for a in ARTICLES:
          'author': {'@type': 'Organization', 'name': 'CallForges'}, 'publisher': {'@type': 'Organization', 'name': 'CallForges', 'logo': {'@type': 'ImageObject', 'url': SITE + '/logo.png'}}, 'mainEntityOfPage': SITE + path},
         breadcrumb_ld([('Help Center', '/help'), (c['title'], f'/help/collections/{c["slug"]}'), (a['title'], path)])]}
     toc_box = f'<nav class="toc" aria-label="In this article"><strong>In this article</strong><ol>{"".join(toc)}</ol></nav>\n' if len(toc) > 1 else ''
-    page = (head(f'{a["title"]} | CallForges Help Center', a['desc'], path, ld)
+    page = (head(page_title(a['title'], ' | CallForges Help Center'), a['desc'], path, ld)
             + body_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs(items)
             + '<article class="article">\n'
             + f'<h1>{html.escape(a["title"])}</h1>\n<p class="lead">{lead}</p>\n'
@@ -753,7 +765,7 @@ for p in POSTS:
          'image': p['image'], 'author': {'@type': 'Organization', 'name': 'CallForges'}, 'publisher': PUBLISHER, 'mainEntityOfPage': SITE + path},
         breadcrumb_ld([('Blog', '/blog'), (p['title'], path)])]}
     write(f'blog/{p["slug"]}.html',
-          head(f'{p["title"]} | CallForges', p['desc'], path, ld, p['image'])
+          head(page_title(p['title'], ' | CallForges'), p['desc'], path, ld, p['image'])
           + site_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs([('Blog', '/blog'), (p['title'], None)])
           + '<article class="article">\n'
           + f'<p class="post-topic"><a href="/blog/topics/{p["topic_id"]}">{html.escape(p["topic"])}</a></p>\n'
@@ -774,7 +786,7 @@ for h in HUBS:
     groups = ''.join(f'<section class="hub-group" aria-labelledby="{gid}"><h2 id="{gid}">{html.escape(name)}</h2>{hub_list(posts)}</section>\n'
                      for name, posts, gid in ((n, ps, re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')) for n, ps in h['groups']) if posts)
     write(f'blog/topics/{h["slug"]}.html',
-          head(f'{h["h1"]} | CallForges Blog', h['desc'], path,
+          head(page_title(h['h1'], ' | CallForges Blog'), h['desc'], path,
                {'@context': 'https://schema.org', '@graph': [breadcrumb_ld([('Blog', '/blog'), (h['name'], path)])]})
           + site_top + '<main id="main">\n' + '<div class="help-main">\n' + crumbs([('Blog', '/blog'), (h['name'], None)])
           + f'<div class="collection-head hub-head"><h1>{html.escape(h["h1"])}</h1><p>{html.escape(h["intro"])}</p></div>\n'

@@ -6673,7 +6673,7 @@ Next: rewrite the texts from your own description with Build with AI. More about
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-home-services
 
-# AI receptionist for plumbing, heating and cooling, electrical and roofing
+# AI receptionist for home services
 
 Pick Plumbing, Heating and cooling, Electrical or Roofing in the guided setup. The agent asks what the job is and where, passes emergencies to a person straight away, tells anyone in danger to call 911 first, and never says what is wrong or what it costs.
 
@@ -7371,7 +7371,7 @@ Ask past calls: how many calls and the price, charged per call (1), Which calls 
 
 URL: https://callforges.com/help/articles/ai-agent-advanced-settings
 
-# AI agent advanced settings: listening, call length, caller history, safety and privacy
+# AI agent advanced settings
 
 On Behaviour, click Advanced settings to tune how the agent sounds, listens and handles a call. The defaults suit most businesses: a 15-minute call limit, a check-in after 10 seconds of silence, and caller history on. Paid options show their price per minute on a badge, and some need the Business or Scale plan.
 

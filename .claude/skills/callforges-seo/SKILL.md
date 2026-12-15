@@ -219,7 +219,7 @@ Console.
 | 2026-12-02 | 28 days | 1,680 | 7 | 38 | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
 | 2026-12-02 (late) | 28 days | 1,680 | 7 | 38 | | impressions +35% since 12-01; P24 to P30 refreshes (searches at 8 to 35) and 3 queue posts (connect rate, number rotation, wrong person ringing) live |
 | 2026-12-03 | 7 days to 11-30 vs the 7 before | 1,300 vs 345 | 2 vs 2 | 35.3 vs 48 | sitemap resubmitted; indexing requested for the 10 URLs of 12-02 (late) plus fix-your-phone-menu, quota hit on the 12th; all 10 industry posts of 12-02 already "on Google" | searches with impressions 81 → 262, in the top 10: 3 → 20, in the top 20: 16 → 51. Bing: 0 impressions, 0 Copilot citations (AI Performance); only 7 URLs indexed and no blog post (`what-is-a-parallel-dialer`: "Discovered but not crawled", 28 Nov) although IndexNow and the sitemap (115 URLs, read 30 Nov) both arrive. robots.txt allows all; bingbot and OAI-SearchBot get 200. Later the same day: Google's Generative AI report shows 76 impressions in 28 days (the homepage and holiday-voicemail-greeting 16 each); Perplexity and ChatGPT did not name CallForges for "best parallel dialer for a small sales team" (they named Kixie, CloudTalk, Orum, Nooks, Trellus, Salesfinity); Perplexity describes CallForges correctly when asked by name; Bing: 100 URLs submitted, Site Scan started; Brave: 9 URLs submitted |
-| 2026-12-16 | 28 days | 9,650 | 28 | 37.3 | 269 indexed, 95 not (report of 11 Dec): 64 "Crawled, currently not indexed" (55 help articles, 5 help collections, /security, /privacy, 1 post, the status feed), 61 of them crawled 12 or 13 Dec while the site served empty files; inspected 12-16: power-or-parallel-dialer, connect-chatgpt-to-callforges and tcpa-basics (posted 12-14) all "on Google". The other 31 are expected (redirects, app login and sign-up pages, api.callforges.com) | 7 to 13 Dec vs 30 Nov to 6 Dec: 5,028 vs 3,418 impressions (+47%), 15 vs 9 clicks. 109 searches in the top 10, 232 in the top 20. Generative AI: 461 impressions, 8 clicks in 28 days (76 impressions on 12-03). Watch list: auto dialer cost 30.8 (14 on 11-29), auto dialer pricing 34.2 (17), what is cnam 22.3 (25), dialpad vs aircall 54.2 (70), parallel dialer 79.5 (81). Bing (read after the owner signed in): 0 clicks, 0 impressions to 13 Dec; 17 indexed, 3 excluded, 20 URLs known; the sitemap read on 14 Dec found 0 URLs ("The feed was empty", the blank window; live sitemap has 383); IndexNow received 1.3K URLs since 1 Dec; 0 Copilot citations; what-is-a-parallel-dialer now indexed, flagged "Title too long" (93 of 359 pages have a title over 70 characters) |
+| 2026-12-16 | 28 days | 9,650 | 28 | 37.3 | 269 indexed, 95 not (report of 11 Dec): 64 "Crawled, currently not indexed" (55 help articles, 5 help collections, /security, /privacy, 1 post, the status feed), 61 of them crawled 12 or 13 Dec while the site served empty files; inspected 12-16: power-or-parallel-dialer, connect-chatgpt-to-callforges and tcpa-basics (posted 12-14) all "on Google". The other 31 are expected (redirects, app login and sign-up pages, api.callforges.com) | 7 to 13 Dec vs 30 Nov to 6 Dec: 5,028 vs 3,418 impressions (+47%), 15 vs 9 clicks. 109 searches in the top 10, 232 in the top 20. Generative AI: 461 impressions, 8 clicks in 28 days (76 impressions on 12-03). Watch list: auto dialer cost 30.8 (14 on 11-29), auto dialer pricing 34.2 (17), what is cnam 22.3 (25), dialpad vs aircall 54.2 (70), parallel dialer 79.5 (81). Bing (read after the owner signed in): 0 clicks, 0 impressions to 13 Dec; 17 indexed, 3 excluded, 20 URLs known; the sitemap read on 14 Dec found 0 URLs ("The feed was empty", the blank window; live sitemap has 383); IndexNow received 1.3K URLs since 1 Dec; 0 Copilot citations; what-is-a-parallel-dialer now indexed, flagged "Title too long" (93 of 359 pages have a title over 70 characters). Root cause of both the 61 Google pages and Bing's empty sitemap: the 12 to 13 Dec publish that served 115 files empty (two pushes three minutes apart). Fixed 12-16: Validate fix started on "Crawled - currently not indexed"; Bing sitemap re-submitted; Live check now also runs daily; `page_title()` keeps every title at 70 or less (0 over); new-number-flagged-as-spam (left out since 26 Nov as a near-duplicate of phone-number-reputation and check-if-number-flagged-as-spam) rewritten around new numbers |
 
 The searches to watch, with their 2026-11-29 positions:
 
@@ -297,14 +297,33 @@ Links from other sites (authority) are the biggest gap, and more posts alone won
 | C5 | An about page with the people behind CallForges, for trust. The byline stays "CallForges team" | owner decides | idea |
 | C6 | Search Console: confirm the site is "included in Search generative AI features" and read the Generative AI report weekly next to Bing's AI Performance (`_blog/research/aeo-2026-12-03.md` B2 #8, with C2) | owner | 76 AI impressions in 28 days on 2026-12-03 (§4); weekly read todo |
 
-## 6. The routine
+## 6. The routine: one status check, then fix what it finds
 
-- **Weekly:**
-  - read Performance (28 days) and the Pages report;
-  - add a row to section 4;
-  - move any search now at positions 8 to 30 into `_blog/plan.md` → Priority as a refresh row;
-  - inspect the new posts.
-- **After each push of new or refreshed posts:**
-  - IndexNow runs by itself;
-  - ask the owner, then request Google indexing for the changed posts (about 10 a day).
+Run this whole list when the owner asks for "SEO status", "AEO status", "how is our SEO", or once a week. Every step's
+exact addresses and JavaScript are in section 3. Report the figures, the findings and what was fixed; add one row to
+section 4. The owner already said yes (2026-12-16) to every fix in the right-hand column marked **do**; the ones marked
+**ask** wait for a yes in chat.
+
+| Check | Where | What counts as a finding | Fix |
+|---|---|---|---|
+| Site served in full | the Live check runs (push and daily 04:30 UTC) | a red run, or a file served empty | **do**: republish (`gh api -X POST repos/sunitwiz/CallForges-Landing-Page/pages/builds`), then rerun the check; find which push caused it (README rule 12) |
+| Google search, 28 days and 7 vs 7 days | Performance, Queries and DAYS tabs | impressions or clicks down week on week; a watched search falling | look for a site problem first (Live check, Pages report); searches at positions 8 to 30 go into `_blog/plan.md` Priority as refresh rows (**do**) |
+| Not indexed | Pages report, each reason | "Crawled - currently not indexed" or "Discovered" growing; any site page (not the app or API) under another reason | group by crawl date. A cluster on one date is a site problem: fix it, then **do** "Validate fix" on that reason. A single page left out for weeks is a content problem, usually a near-duplicate of a sibling post: **do** give it its own angle and link the sibling instead of repeating it |
+| Pages that should be in Google | URL inspection of the newest posts and any page above | "URL is not on Google" | **do** request indexing, about 10 a day, most important first; stop at "Quota exceeded" |
+| Google AI features | Generative AI report | impressions falling | none directly; it follows search and the AEO items below |
+| Bing | Search Performance, Site Explorer, Sitemaps, IndexNow, AI Performance | sitemap "URLs discovered 0" or "The feed was empty"; indexed count not growing; IndexNow not receiving | **do** Re-submit the sitemap once the live one is full; check `_help/indexnow.py` ran (the IndexNow workflow) |
+| Bing SEO issues | URL inspection of a few pages | "Title too long" (over 70 characters) and similar | **do** fix at the source: `page_title()` in `_help/build.py` keeps every title at 70 or less; a page still over gets a shorter name, its cover remade and other posts' link text updated |
+| AEO files | `https://callforges.com/llms.txt`, `/llms-full.txt`, `/for-agents` | not 200, or missing the newest posts and articles | **do** rebuild with `_help/build.py` and push |
+| AI assistants (monthly) | ask ChatGPT, Perplexity, Gemini and Claude the buyer questions in the blog skill §5 | CallForges not named or cited | log it in section 4; the work is the backlog in section 5 (authority, listings, comparisons) |
+| AI crawlers and referrals | `aeo_log.py` over the Caddy log (the owner runs it, section 3) | AI crawlers blocked or absent | **ask** before any server change |
+
+**Ask first, always:** a change to the app or Caddy (app pull request), a new directory or listing submission,
+removing a feature claim, and anything not in the table.
+
+**Root cause, every time a finding comes from the site itself:** write what happened, when, why, and what now stops it,
+as a dated line in section 4's row (example: 2026-12-16, 61 pages "Crawled, currently not indexed" and Bing's empty
+sitemap read, both from the 12 to 13 December empty publish; stopped by the Live check on every push and once a day).
+
+- **After each push of new or refreshed posts:** IndexNow runs by itself; request Google indexing for the changed posts
+  (about 10 a day).
 - **Keep section 2 and section 5 true:** when an item is done, move it into section 2 with its date.

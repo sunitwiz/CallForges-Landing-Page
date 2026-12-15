@@ -8,6 +8,9 @@ name: Live check
 on:
   push:
     branches: [main]
+  # Once a day as well, so a publish that breaks without a push of ours is caught the same day.
+  schedule:
+    - cron: '30 4 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -30,6 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Wait for this commit's publish
+        if: github.event_name == 'push'
         run: |
           for i in $(seq 1 60); do
             s=$(gh api "repos/$REPO/actions/runs?head_sha=$SHA" \
