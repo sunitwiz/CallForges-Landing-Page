@@ -151,6 +151,46 @@ Console.
 - **`get_page_text` fails on Search Console** ("unparseable URL"). Use a screenshot or the JavaScript tool, and never
   put `location.href` in the output, because the tool blocks it.
 
+- **Why pages aren't indexed (the Pages report's "Not indexed" box).** Run this whenever the owner asks, Google
+  e-mails, or the weekly check shows "Not indexed" growing. Done first on 2026-12-16.
+  1. Open `https://search.google.com/search-console/index?resource_id=sc-domain%3Acallforges.com`. Note the totals and
+     the "Last update" date: the report runs about 5 days behind, though a reason's list can show newer crawl dates.
+     Read the reasons with JavaScript: `[...document.querySelectorAll('table tbody tr')].map(r=>r.innerText.replace(/\s+/g,' '))`.
+  2. Open one reason per call: click its row with JavaScript
+     (`[...document.querySelectorAll('table tbody tr')].find(r=>r.innerText.startsWith('<reason>')).click()`), wait
+     about 5 s in the next call, then read the URLs with their last-crawl dates from the rows that start with `http`.
+     The DOM holds every row even when the pager says "1-10 of 64". Never call `history.back()` inside the
+     JavaScript tool and never loop over several reasons in one call: the tool times out after 45 s or loses the page.
+     Navigate to the report's address again instead.
+  3. Group "Crawled - currently not indexed" by last-crawl date and by section (help article, blog post, page). A
+     cluster on one or two dates means something went wrong on the site that day, not with the pages: check
+     `README.md` rule 12 and the Live check runs for that date. On 2026-12-16, 61 of 64 had been crawled on 12 and 13
+     December, the window when a Pages publish served 115 files empty.
+  4. Inspect 2 or 3 of them (URL inspection above). "URL is on Google" means it has healed since the report's date:
+     nothing to do. Still "not on Google" with a later crawl than the site problem: ask the owner, then request
+     indexing for the most important ones (quota about 10 a day).
+  5. The other reasons are normally expected. Report them, change nothing:
+
+     | Reason | What it usually is | Action |
+     |---|---|---|
+     | Page with redirect | old `.html` addresses, `http://`, `www.`, `/login` and `/signup` sent to the app | none |
+     | Duplicate without user-selected canonical | `app.callforges.com/login` and `/signup` with `?next=` | none (app pages) |
+     | Soft 404 | app sign-up or forgot-password pages | none |
+     | Not found (404) | `api.callforges.com/` | none |
+     | Alternative page with proper canonical tag | a page reached by a second address | none |
+     | Duplicate, Google chose different canonical than user | a page reached with a `?ref=` parameter or an old address | check that the page's own `canonical` is right; request indexing only on the owner's yes |
+     | Discovered - currently not indexed | a page Google has not fetched yet | link it from more pages; wait |
+
+     Anything else, or a site page (not the app or API) under a reason marked "none", is a finding: show it to the owner.
+- **Daily figures:** open Performance, scroll to the table and click its DAYS tab with a screenshot click (a
+  JavaScript click on the tab does nothing). Read the rows whose first cell is a date; compare the last 7 days with
+  the 7 before. The newest 2 or 3 days are not in yet.
+- **Generative AI report:**
+  `https://search.google.com/search-console/performance/search-analytics/ai?resource_id=sc-domain%3Acallforges.com&num_of_days=28`.
+  Read "Total clicks" and "Total impressions" from `document.body.innerText`.
+- **Bing Webmaster** needs the owner signed in to Bing in their Chrome. If the page shows "Sign In", stop and ask
+  the owner to sign in: never enter a password.
+
 - **AI visitors and crawlers: the owner runs `aeo_log.py`** (in this folder), from the landing repo's root:
 
   ```
@@ -169,6 +209,7 @@ Console.
 | 2026-12-02 | 28 days | 1,680 | 7 | 38 | indexing requested (owner's yes) for power-dialer-pricing, cnam-registration, stir-shaken-verizon, 10dlc-for-law-firms, one-number-ring-multiple-phones, ivr-system-cost, what-is-business-texting, after-hours-answering-law-firms, campaign-retry-rules, sales-call-recording: all 10 accepted, no quota message; each said "No referring sitemaps detected" (Google last read the sitemap 28 Nov) | still to request: fix-your-phone-menu, the other 9 posts of 12-02, and the 11-26/11-28 posts left out of the index |
 | 2026-12-02 (late) | 28 days | 1,680 | 7 | 38 | | impressions +35% since 12-01; P24 to P30 refreshes (searches at 8 to 35) and 3 queue posts (connect rate, number rotation, wrong person ringing) live |
 | 2026-12-03 | 7 days to 11-30 vs the 7 before | 1,300 vs 345 | 2 vs 2 | 35.3 vs 48 | sitemap resubmitted; indexing requested for the 10 URLs of 12-02 (late) plus fix-your-phone-menu, quota hit on the 12th; all 10 industry posts of 12-02 already "on Google" | searches with impressions 81 → 262, in the top 10: 3 → 20, in the top 20: 16 → 51. Bing: 0 impressions, 0 Copilot citations (AI Performance); only 7 URLs indexed and no blog post (`what-is-a-parallel-dialer`: "Discovered but not crawled", 28 Nov) although IndexNow and the sitemap (115 URLs, read 30 Nov) both arrive. robots.txt allows all; bingbot and OAI-SearchBot get 200. Later the same day: Google's Generative AI report shows 76 impressions in 28 days (the homepage and holiday-voicemail-greeting 16 each); Perplexity and ChatGPT did not name CallForges for "best parallel dialer for a small sales team" (they named Kixie, CloudTalk, Orum, Nooks, Trellus, Salesfinity); Perplexity describes CallForges correctly when asked by name; Bing: 100 URLs submitted, Site Scan started; Brave: 9 URLs submitted |
+| 2026-12-16 | 28 days | 9,650 | 28 | 37.3 | 269 indexed, 95 not (report of 11 Dec): 64 "Crawled, currently not indexed" (55 help articles, 5 help collections, /security, /privacy, 1 post, the status feed), 61 of them crawled 12 or 13 Dec while the site served empty files; inspected 12-16: power-or-parallel-dialer, connect-chatgpt-to-callforges and tcpa-basics (posted 12-14) all "on Google". The other 31 are expected (redirects, app login and sign-up pages, api.callforges.com) | 7 to 13 Dec vs 30 Nov to 6 Dec: 5,028 vs 3,418 impressions (+47%), 15 vs 9 clicks. 109 searches in the top 10, 232 in the top 20. Generative AI: 461 impressions, 8 clicks in 28 days (76 impressions on 12-03). Watch list: auto dialer cost 30.8 (14 on 11-29), auto dialer pricing 34.2 (17), what is cnam 22.3 (25), dialpad vs aircall 54.2 (70), parallel dialer 79.5 (81). Bing not read: not signed in |
 
 The searches to watch, with their 2026-11-29 positions:
 
