@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#f6f7f9">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How CallForges Connects to Claude and ChatGPT Through MCP | CallForges</title>
+<meta name="description" content="How CallForges connects to Claude, ChatGPT and other AI tools through MCP: the sign-in, what runs in the chat, what opens in the app and who controls it.">
+<link rel="canonical" href="https://callforges.com/solutions/ai-teams">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CallForges">
+<meta property="og:title" content="How CallForges Connects to Claude and ChatGPT Through MCP | CallForges">
+<meta property="og:description" content="How CallForges connects to Claude, ChatGPT and other AI tools through MCP: the sign-in, what runs in the chat, what opens in the app and who controls it.">
+<meta property="og:url" content="https://callforges.com/solutions/ai-teams">
+<meta property="og:image" content="https://callforges.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CallForges: Your reps, upgraded with AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How CallForges Connects to Claude and ChatGPT Through MCP | CallForges">
+<meta name="twitter:description" content="How CallForges connects to Claude, ChatGPT and other AI tools through MCP: the sign-in, what runs in the chat, what opens in the app and who controls it.">
+<meta name="twitter:image" content="https://callforges.com/og-image.png?v=2">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/site.css?v=3">
+
+<style>
+.legal{max-width:760px;padding-block:clamp(48px,7vw,88px) clamp(40px,5vw,64px)}
+.legal h1{font-size:clamp(2.4rem,5vw,4rem);margin:14px 0 14px}
+.legal p,.legal li{color:var(--muted);line-height:1.7}
+.legal p{margin:0 0 16px}
+.legal strong{color:var(--fg);font-weight:600}
+.legal h2{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.01em;margin:48px 0 14px;color:var(--fg);scroll-margin-top:90px}
+.legal h3{font-size:1.12rem;letter-spacing:-.005em;margin:28px 0 8px;color:var(--fg)}
+.legal ul,.legal ol{padding-left:22px;margin:0 0 16px;display:grid;gap:10px}
+.legal a{color:var(--fg);text-underline-offset:3px}
+.legal .def{font-size:1.15rem;line-height:1.6;color:var(--fg)}
+.legal .cta-row{margin:24px 0 8px}
+.legal .cta-row .btn{text-decoration:none}
+.legal .cta-row .btn-primary{color:#fff}
+.legal table{min-width:0}
+.legal th,.legal td{padding:12px 14px}
+.legal tbody th{width:32%}
+.legal tbody td{color:var(--fg)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://callforges.com/#org", "name": "CallForges", "url": "https://callforges.com/", "logo": "https://callforges.com/logo.png", "email": "support@callforges.com"}, {"@type": "WebPage", "@id": "https://callforges.com/solutions/ai-teams", "url": "https://callforges.com/solutions/ai-teams", "name": "How CallForges Connects to Claude and ChatGPT Through MCP | CallForges", "description": "How CallForges connects to Claude, ChatGPT and other AI tools through MCP: the sign-in, what runs in the chat, what opens in the app and who controls it.", "publisher": {"@id": "https://callforges.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://callforges.com/"}, {"@type": "ListItem", "position": 2, "name": "AI Teams", "item": "https://callforges.com/solutions/ai-teams"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a developer to connect Claude or ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude and ChatGPT connect with the Server URL and sign in with your CallForges account. Only code editors such as Cursor and VS Code use a key."}}, {"@type": "Question", "name": "Can the AI place calls on its own?", "acceptedAnswer": {"@type": "Answer", "text": "No. When you ask for a call, the CallForges dialer opens in a new window and you dial from your business number. Each call then lands in your call history, and the assistant can read its transcript back to you."}}, {"@type": "Question", "name": "Can the AI see things my role can't?", "acceptedAnswer": {"@type": "Answer", "text": "No. The assistant works as you and can do only what your role in CallForges allows."}}, {"@type": "Question", "name": "What does MCP cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing extra. AI tools are included on every plan, from $15 per user a month billed annually. Texts and calls the assistant sends are billed as in the app."}}]}]}</script>
+</head>
+<body>
+<script>
+/* Open every page at the top unless a #section was requested */
+(function(){try{history.scrollRestoration='manual'}catch(e){}
+ if(location.hash)return;var moved=false;
+ function top(){if(!moved)window.scrollTo({top:0,left:0,behavior:'instant'})}
+ ['wheel','touchstart','keydown','pointerdown'].forEach(function(t){addEventListener(t,function(){moved=true},{once:true,passive:true})});
+ top();addEventListener('DOMContentLoaded',top);addEventListener('load',function(){top();setTimeout(top,120);setTimeout(top,400)});addEventListener('pageshow',top);})();
+</script>
+<a class="skip" href="#main">Skip to content</a>
+<script src="/promo.js"></script>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#features">Product</a><a href="/auto-dialer">Auto Dialer</a><a href="/business-texting">SMS</a><a href="/ai-agent">AI Agent</a><a href="/pricing">Pricing</a><a href="/help">Help</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-login" href="https://app.callforges.com/login">Log In</a>
+      <a class="btn btn-primary btn-sm" href="https://app.callforges.com/signup"><span class="lg">Start Free Trial</span><span class="sm">Try Free</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="#0b0d12" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap legal">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li>Solutions</li><li aria-current="page">AI Teams</li></ol></nav>
+<span class="eyebrow">For teams that work in AI</span>
+<h1>Your phones, run from AI chat</h1>
+<p class="def">MCP (Model Context Protocol) is the open standard AI tools use to connect to other software. Your AI tool connects to the CallForges MCP server, you sign in and pick your workspace, and from then on the assistant works in CallForges as you: it reads your calls, builds dialer campaigns, drafts texts and changes call routing, within what your role allows.</p>
+<div class="cta-row"><a class="btn btn-primary" href="https://app.callforges.com/signup">Start Free Trial</a><a class="btn btn-ghost" href="/for-agents">Connect AI Tools</a></div>
+<figure class="shot"><a href="/help/img/mcp-consent.png" target="_blank" rel="noopener" title="Open full size"><img src="/help/img/mcp-consent.png" alt="The CallForges sign-in screen for an AI tool: Read &amp; write access, the Workspace picker set to Summit Solar, and the Approve and Deny buttons." style="max-width:min(100%,760px)" width="912" height="1452" fetchpriority="high" decoding="async"></a><figcaption>Signing in: you pick the workspace and approve the connection.</figcaption></figure>
+
+<h2 id="facts">At a glance</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="AI Teams facts">
+<table>
+<tbody>
+<tr><th scope="row">Server URL</th><td><code>https://api.callforges.com/mcp</code>, for Claude, ChatGPT and other tools that sign in.</td></tr>
+<tr><th scope="row">Key URL</th><td><code>https://api.callforges.com/mcp/key</code>, with a key, for Claude Code, Cursor, VS Code and n8n.</td></tr>
+<tr><th scope="row">Who can connect</th><td>People with the Connect AI tools (MCP) permission, which owners and admins have by default.</td></tr>
+<tr><th scope="row">What it can do</th><td>Whatever your role allows: no more. A change to your role applies to the assistant at once.</td></tr>
+<tr><th scope="row">Approvals</th><td>Texts are previewed and sent after your yes. Call routing and AI agent changes are drafts until you say yes.</td></tr>
+<tr><th scope="row">Audit</th><td>Every action shows in Settings &rarr; Activity with an MCP badge and the tool's name.</td></tr>
+<tr><th scope="row">Disconnect</th><td>Remove an app or revoke a key in Settings &rarr; MCP access at any time.</td></tr>
+<tr><th scope="row">Price</th><td>Included on every plan, Starter, Business and Scale, and in the 14-day free trial. What the assistant does is billed as in the app.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="how">How the connection works</h2>
+<ol>
+<li>In CallForges, open <strong>Settings &rarr; MCP access</strong> and copy the <strong>Server URL</strong>.</li>
+<li>In Claude, add a custom connector; in ChatGPT, add a custom MCP server. Paste the Server URL.</li>
+<li>Your AI tool sends you to CallForges to sign in. Pick your workspace and click <strong>Approve</strong>.</li>
+<li>Ask in plain words. The assistant calls CallForges tools such as <code>search_calls</code>, <code>create_campaign</code> or <code>preview_text</code>, and CallForges checks each request against your workspace and your role on the server.</li>
+</ol><p>Code editors and automations don't sign in through a browser: create a key in Settings &rarr; MCP access and use the Key URL. Setup for each tool is on <a href="/for-agents">For AI agents</a>.</p>
+
+<h2 id="where">What happens in the chat, and what opens in CallForges</h2>
+<p>Reading and building happen in the chat: finding calls and reading their transcripts, daily totals, campaign results by rep, your contacts and lists, and drafts of texts, call routing and AI voice agents.</p>
+<p>Anything that rings a phone, spends money or changes your team opens CallForges in a new window, where you finish after signing in: placing a call in the dialer, starting a campaign, buying a number, topping up credits, changing your plan or inviting someone.</p>
+
+<h2 id="safe">Safe by design</h2>
+<ul>
+<li>It works as you, within your role.</li>
+<li>It shows you every text before it goes out and sends it after your yes.</li>
+<li>It asks before it publishes a change to your call routing or an AI voice agent.</li>
+<li>Every action is in Settings &rarr; Activity with an MCP badge.</li>
+<li>You can disconnect it at any time.</li>
+</ul>
+
+<h2 id="who">Who it suits</h2>
+<p>Teams that already spend their day in Claude or ChatGPT: a founder who wants a campaign built from a pasted list, a sales manager who asks how each rep did this week, or an operations lead who changes holiday hours in one sentence. The full list of what the assistant can do is on <a href="/mcp">MCP: what you can do</a>.</p>
+
+<h2 id="questions">Questions</h2>
+<h3>Do I need a developer to connect Claude or ChatGPT?</h3>
+<p>No. Claude and ChatGPT connect with the Server URL and sign in with your CallForges account. Only code editors such as Cursor and VS Code use a key.</p>
+<h3>Can the AI place calls on its own?</h3>
+<p>No. When you ask for a call, the CallForges dialer opens in a new window and you dial from your business number. Each call then lands in your call history, and the assistant can read its transcript back to you.</p>
+<h3>Can the AI see things my role can't?</h3>
+<p>No. The assistant works as you and can do only what your role in CallForges allows.</p>
+<h3>What does MCP cost?</h3>
+<p>Nothing extra. AI tools are included on every plan, from $15 per user a month billed annually. Texts and calls the assistant sends are billed as in the app.</p>
+
+<h2 id="learn-more">Learn more</h2>
+<ul>
+<li><a href="/mcp">MCP: what you can do</a></li>
+<li><a href="/for-agents">For AI agents: URLs, keys and code samples</a></li>
+<li><a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your phone system</a></li>
+<li><a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a></li>
+<li><a href="/blog/power-dialer-campaign-with-claude">Build a power dialer campaign with Claude</a></li>
+</ul>
+</article>
+
+<section class="sec final" style="padding-top:0">
+  <div class="wrap"><div class="panel">
+    <span class="eyebrow">Free for 14 days</span>
+    <h2>Your phone system, <span class="accent">one message away.</span></h2>
+    <p class="lede">Start a 14-day free trial with no card. AI tools come with every plan, from $15 per user a month, billed annually.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="https://app.callforges.com/signup">Start Free Trial</a><a class="btn btn-ghost" href="/contact">Talk to Sales</a></div>
+  </div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="/" aria-label="CallForges home"><img src="/callforge-mark.png" alt="" width="26" height="26">CallForges</a><p style="color:var(--muted);margin-top:12px;max-width:34ch;font-size:.93rem">Dialer, auto dialer and AI voice agent for teams calling the US, UK and Australia.</p></div>
+      <div><h4>Product</h4><ul><li><a href="/phone-numbers">Numbers</a></li><li><a href="/auto-dialer">Auto Dialer</a></li><li><a href="/parallel-dialer">Parallel Dialer</a></li><li><a href="/power-dialer">Power Dialer</a></li><li><a href="/call-recording">Recording and transcripts</a></li><li><a href="/ai-agent">AI Voice Agent</a></li><li><a href="/call-routing">Call Routing</a></li><li><a href="/business-texting">Business Texting</a></li><li><a href="/call-scoring">Call Scoring</a></li><li><a href="/call-analytics">Call Analytics</a></li><li><a href="/integrations">Integrations</a></li><li><a href="/chrome-extension">Chrome Extension</a></li><li><a href="/mcp">MCP</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="/pricing">Pricing</a></li><li><a href="/compare">Compare</a></li><li><a href="/pricing#rates">Rates</a></li><li><a href="/fair-usage">Fair Usage</a></li><li><a href="/help">Help Center</a></li><li><a href="/blog">Blog</a></li><li><a href="/glossary">Glossary</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/contact">Contact</a></li><li><a href="https://status.callforges.com" target="_blank" rel="noopener">Status</a></li><li><a href="/reliability">Reliability</a></li><li><a href="https://app.callforges.com/login">Log In</a></li><li><a href="https://app.callforges.com/signup">Start Free Trial</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/fair-usage">Fair Usage Policy</a></li></ul></div>
+      <div><h4>For AI agents</h4><ul><li><a href="/mcp" target="_blank" rel="noopener">MCP: what you can do</a></li><li><a href="/for-agents" target="_blank" rel="noopener">Connect AI tools</a></li><li><a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a></li><li><a href="/llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a></li><li><a href="/sitemap.xml" target="_blank" rel="noopener">Sitemap</a></li><li><a href="/robots.txt" target="_blank" rel="noopener">robots.txt</a></li></ul></div>
+    </div>
+    <div class="foot-note"><span>© 2026 CallForges</span></div>
+  </div>
+</footer>
+<script>
+(function(){var n=document.getElementById('nav'),b=document.getElementById('menuBtn');document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();
+</script>
+</body>
+</html>
