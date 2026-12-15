@@ -2,6 +2,7 @@
 title: ActiveCampaign calling: call contacts and log the call
 desc: ActiveCampaign has no phone. Connect CallForges to call an ActiveCampaign list with a dialer and log each call as a note on the contact.
 date: 2026-12-14
+updated: 2026-12-15
 kicker: Calling
 -->
 <p class="lead">ActiveCampaign calling works through a connected phone system, since ActiveCampaign doesn't place calls itself: connect CallForges with your API URL and key, import an ActiveCampaign list, and call it with a power or parallel dialer. Each call is logged as a note on the ActiveCampaign contact a few minutes after it ends, with the outcome, the disposition and the rep's notes. Picture a marketing manager whose automations flag 40 hot contacts every week, handing the list to sales, and never finding out which of them anyone called.</p>
@@ -40,6 +41,7 @@ kicker: Calling
   <li>In <strong>Campaigns</strong>, click <strong>Create campaign</strong>, choose <strong>Power Dialer</strong> or <strong>Parallel Dialer</strong> under <strong>Dialer Type</strong>, and pick the imported list under <strong>Audience</strong> (<a href="/help/articles/create-a-campaign">Create a campaign</a>).</li>
 </ol>
 <p>Imported contacts stay linked to their ActiveCampaign records, so every call logs on the same contact. Because the list changes as your automations run, import again before each calling block; <strong>Sync now</strong> brings in edits made in ActiveCampaign since the last import.</p>
+<p>An automation can flag someone at ten in the morning, and that person shouldn't wait for the next import. Open the contact in ActiveCampaign and the <a href="/blog/call-from-crm-chrome-extension">CallForges Chrome extension</a> shows <strong>Call</strong>, <strong>Text</strong> and <strong>Copy</strong> on their phone number. The call runs in the CallForges phone window with the contact page left open, and it's logged as a note on the contact, the same as a dialer call.</p>
 
 <h2 id="logged">What ActiveCampaign gets after each call</h2>
 <p>Each call becomes a note on the contact, with its direction, time and duration, how it ended, the disposition and the call notes. It goes in within a few minutes of the call ending, so wrap-up notes make it in. If the rep changes the call later, say a corrected disposition, the old note is replaced with a new one, so each contact keeps one note per call.</p>
