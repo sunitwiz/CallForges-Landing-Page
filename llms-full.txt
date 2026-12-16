@@ -7149,7 +7149,7 @@ Next: rewrite the texts from your own description with Build with AI. More about
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-home-services
 
-# AI receptionist for home services
+# Home services AI agent templates
 
 Pick Plumbing, Heating and cooling, Electrical or Roofing in the guided setup. The agent asks what the job is and where, passes emergencies to a person straight away, tells anyone in danger to call 911 first, and never says what is wrong or what it costs.
 
@@ -7213,7 +7213,7 @@ Most trades put the agent on their number with When nobody answers, so jobs aren
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-auto-repair-shops
 
-# AI receptionist for auto repair shops
+# Auto repair AI agent template
 
 Pick Auto repair in the guided setup. The agent asks what's going on with the vehicle, takes the make, the service needed and when they want it done, passes a caller who is broken down now to the shop, and never says what is wrong, what it costs or whether the car is safe to drive.
 
@@ -7261,7 +7261,7 @@ Then test it: call as a driver who is broken down, and as one who wants a quote.
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-law-firms
 
-# AI receptionist for law firms
+# Law firm AI agent template
 
 Pick Law firm in the guided setup. The agent takes calls from new clients, asks for the other party's name before the caller tells their story, so you can check for conflicts, asks about deadlines and court dates, and never gives legal advice or says whether they have a case.
 
@@ -7325,7 +7325,7 @@ The setup's Review: who takes urgent calls (1) and the questions answered after 
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-real-estate-and-property-management
 
-# AI receptionist for real estate agents and property managers
+# Real estate AI agent templates
 
 Pick Real estate agent to answer buyers, sellers and renters and find the ones ready to move, or Property management to take tenant repair requests, pass emergencies to a person and answer people asking about a rental. Neither gives a price opinion or promises a showing or a repair time.
 
@@ -7367,7 +7367,7 @@ Property management on the setup's Review: who takes urgent calls (1) and the qu
 
 URL: https://callforges.com/help/articles/ai-receptionist-for-insurance-agencies
 
-# AI receptionist for insurance agencies
+# Insurance agency AI agent template
 
 Pick Insurance agency in the guided setup. The agent takes quote requests, claims and policy questions, passes urgent matters to your team, and never says what a policy covers, whether a claim will be paid, or that cover has started.
 
