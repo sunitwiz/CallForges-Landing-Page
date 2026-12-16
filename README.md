@@ -130,6 +130,13 @@ goes to the app and shows its 404. Inside help and blog pages every link and fil
    (every served file, its size against the repo's). The **Live check** workflow runs it after every push once the publish is done, asks
    GitHub to publish again when a file is wrong, and fails so it is seen. To publish again by hand:
    `gh api -X POST repos/sunitwiz/CallForges-Landing-Page/pages/builds`.
+13. **One search, one page (2026-12-17).** Each search we target belongs to one page. Before a new page, a title or a
+   description goes live, grep the site for its main phrase: if another page already targets it, change the new one
+   or link to the owner instead. A tool or product page targets its own phrase ("auto dialer cost calculator"), never
+   a post's, and links to the post that owns the post's phrase. No two pages open their description with the same
+   words. Why: the calculator, live 2026-12-02, opened its description with the pricing post's words ("Auto dialer
+   pricing in the US") and its FAQ asked "How much does an auto dialer cost per month?" without linking the post.
+   The post fell from position 14 to 31 for "auto dialer cost" and from 17 to 34 for "auto dialer pricing".
 
 ## Before each push
 

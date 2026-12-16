@@ -1928,7 +1928,7 @@ URL: https://callforges.com/auto-dialer-cost-calculator
 
 # Auto dialer cost calculator.
 
-In the US, an auto dialer on CallForges costs from $15 per user a month billed annually ($19 monthly), with the power and parallel dialers on every plan, 100 free minutes per user and no seat minimum. Enter your team, its dials and its talk time to see what a month and a year cost on each plan: seats, calling minutes, AI agent minutes and extra numbers. Every price comes from our pricing page.
+Enter your team, its dials and its talk time to see what a month and a year of CallForges cost on each plan: seats, calling minutes, AI agent minutes and extra numbers. Plans start at $15 per user a month billed annually ($19 monthly), with the power and parallel dialers on every plan, 100 free minutes per user and no seat minimum. Every price comes from our pricing page. For what other auto dialers charge, read our auto dialer pricing guide.
 
 ## Your team
 
@@ -1986,7 +1986,7 @@ Cost per conversation | $0.15 + minutes | $0.27 600 a month | $0.40 600 a month
 
 Start from an ordinary day, not your best one. Count the dials one rep makes, the share that reach a person and how long those conversations last. Sixty dials at a 10% connect rate with two-minute conversations is 12 minutes of talk. Then add voicemail: a call a machine answers counts as at least a minute, so 12 voicemails add 12 more. Calls that ring out or get a busy signal aren’t billed. Add the calls your reps take too, because inbound minutes come out of the same pool, and count a forwarded call twice, once for each leg.
 
-## What drives dialer cost
+## What drives your CallForges bill
 
 Seats, minutes and numbers make up most of the bill. Seats are the easy part: the plan’s price times your reps, with no seat minimum. Minutes are where a bill surprises people, since a busy rep can talk through a small pool by the middle of the month. On CallForges the pool is shared, the plan’s minutes times your paid seats, so a quiet rep’s minutes cover a busy one’s. Every user gets one free local US, UK, Canada or Australia number, and extra numbers start at $5 a month. An AI voice agent’s minutes are counted apart from calling minutes and cost about $0.10 a minute, more with the Most human voices, once the plan’s agent minutes run out: 30 per user on Business, 60 on Scale. Starter includes none.
 
@@ -1994,11 +1994,11 @@ Seats, minutes and numbers make up most of the bill. Seats are the easy part: th
 
 The calculator opens on this team. Five reps make 60 dials a day for 20 working days. One dial in ten reaches a person for two minutes and one in five reaches voicemail, so each rep uses 24 minutes a day and the team uses 2,400 a month. Starter’s pool holds 500 of those minutes, leaving 1,900 to pay from credits. Business includes 2,500, so everything fits: five seats at $29 billed annually come to $145, three extra numbers add $15, and the month costs $160, or $1,920 a year. Those 6,000 dials buy 600 conversations, about 27 cents each.
 
-## Questions about auto dialer cost
+## Questions about your CallForges bill
 
-### How much does an auto dialer cost per month?
+### What does CallForges cost per user a month?
 
-In the US, an auto dialer on CallForges costs $15 to $45 per user a month billed annually, or $19 to $59 billed monthly, with no seat minimum and the power dialer, the parallel dialer and voicemail drop on every plan. Each seat adds 100 to 1,000 free minutes for calls to and from the US, UK, Canada and Australia to your team’s pool. Minutes past the pool, calls to other countries and extra numbers come on top.
+In the US, CallForges costs $15 to $45 per user a month billed annually, or $19 to $59 billed monthly, with no seat minimum and the power dialer, the parallel dialer and voicemail drop on every plan. Each seat adds 100 to 1,000 free minutes for calls to and from the US, UK, Canada and Australia to your team’s pool. Minutes past the pool, calls to other countries and extra numbers come on top. For what other dialers charge, see auto dialer pricing.
 
 ### Do unused minutes roll over?
 
