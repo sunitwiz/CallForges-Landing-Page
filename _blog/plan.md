@@ -1,6 +1,7 @@
 # Blog plan: the queue
 
 250 posts: 50 topics, each written in five kinds. Work the Queue below from the top.
+- **Paused since 2026-12-22 (owner): no new posts, Priority or Queue, until `_blog/merge-plan.md` is done.** Then at most 1 post a weekday, never in batches.
 - Monday to Friday, take the next `todo` row: about 1 post a day (owner, 2026-12-03).
 - Claim them with `writing (<name>)`.
 - When a post is live, its Status becomes `live: <date>`.
