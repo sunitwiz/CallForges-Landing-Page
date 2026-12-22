@@ -202,4 +202,17 @@ thead th.us{color:var(--amber)}
 .hub-group h2{margin:0 0 12px;font-size:1.2rem;letter-spacing:-.01em;line-height:1.25}
 @media (pointer:coarse),(max-width:900px){.article .post-topic a{display:inline-flex;align-items:center;min-height:44px}}
 /* App screenshots on the feature pages */
-.shot{margin:20px 0 28px}.shot a{display:block;cursor:zoom-in}.shot img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow);background:#fff}.shot figcaption{margin-top:10px;font-size:.86rem;line-height:1.5;color:var(--dim)}.legal>.shot{margin-inline:calc((100% - min(960px,100vw - 32px))/2)}
+.shot{margin:20px 0 28px}.shot a{display:block;cursor:zoom-in}.shot img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow);background:#fff}.shot figcaption{margin-top:10px;font-size:.86rem;line-height:1.5;color:var(--dim)}.legal>.shot{margin-inline:0}
+/* Text and product pages sit on the menu's grid: section headings start at its left edge, their content fills the
+   column beside them and ends at its right edge. The page styles load after this file, hence main>.wrap. */
+main>.wrap.legal,main>.wrap.simple{max-width:var(--wrap)}
+.legal>.def,.legal>p,.legal>ul,.legal>ol{max-width:760px}
+@media (min-width:1001px){
+  main>.wrap.legal{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,760px);column-gap:clamp(32px,4.7vw,60px);align-items:start}
+  .legal>*{grid-column:2;min-width:0}
+  main>.wrap.legal>h2{grid-column:1;grid-row-end:span 2;margin-bottom:0}
+  main>.wrap.legal>h2+*{margin-top:48px}
+  main>.legal>h3:not(h2+h3){margin-top:14px}
+  .legal>:not(h2):not(h2~*):not(.shot){grid-column:1/-1}
+  .legal>.eyebrow{justify-self:start}
+}
