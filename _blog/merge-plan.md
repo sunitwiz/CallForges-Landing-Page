@@ -15,8 +15,8 @@ Google already shows us (Priority rows), never in batches.
 
 ## What changes
 
-- 35 groups. In each, one post stays (the keeper). The others are merged into it, and each merged address
-  redirects permanently to its keeper. 62 posts go, so 185 posts become 123.
+- 34 groups. In each, one post stays (the keeper). The others are merged into it, and each merged address
+  redirects permanently to its keeper. 63 posts go, so 185 posts become 122.
 - The other 88 posts stay as they are: each answers a search of its own.
 - No external site links to any of the merged posts (Search Console Links report, 2026-12-22), so the redirects lose nothing.
 
@@ -33,15 +33,14 @@ Google already shows us (Priority rows), never in batches.
    the Caddy redirects, then push the removal of the merged posts' sources.
 5. **Request indexing** for the keepers, about 10 a day, and log the results in `callforges-seo` §4.
 
-Impressions in each line: 2 to 8 Dec → 14 to 20 Dec.
+Impressions in each line: 2 to 8 Dec → 14 to 20 Dec. The searches each AI agent group got in the last 3 months are in `_blog/merge-searches.md`.
 
-## Voice agents: 13 groups, 28 posts merged
+## Voice agents: 12 groups, 29 posts merged
 
 | Group | Keeps | Merges in | Note |
 |---|---|---|---|
 | What an AI receptionist is | `what-is-an-ai-receptionist` (0 → 890) | `what-is-an-ai-voice-agent` (98 → 0), `can-ai-answer-phone-calls` (0 → 0), `ai-receptionist-multiple-calls-at-once` (0 → 0) | the voice agent post fell from 98 to 0 while this one rose from 0 to 890; one page can answer both "what is an AI receptionist" and "what is an AI voice agent" |
-| AI receptionist cost | `ai-receptionist-cost` (2 → 0) | `ai-voice-agent-pricing` (5 → 0), `is-an-ai-receptionist-worth-it` (0 → 0) | "free" and "cheapest" stay separate: each has its own search and impressions |
-| AI receptionist vs a person or a service | `ai-receptionist-vs-human-receptionist` (21 → 4) | `ai-receptionist-vs-answering-service` (3 → 0) |  |
+| AI receptionist cost, vs a person or a service | `ai-receptionist-vs-human-receptionist` (21 → 4) | `ai-receptionist-cost` (2 → 0), `ai-voice-agent-pricing` (5 → 0), `is-an-ai-receptionist-worth-it` (0 → 0), `ai-receptionist-vs-answering-service` (3 → 0) | Google shows the vs post for "ai receptionist cost" (22 impressions in 3 months against 2 for the cost post), so its address stays; "free" and "cheapest" stay separate |
 | Setting up an AI receptionist | `how-to-set-up-an-ai-receptionist` (11 → 0) | `ai-receptionist-script` (1 → 0), `ai-receptionist-with-human-backup` (0 → 0) |  |
 | AI receptionist from Claude or ChatGPT | `create-ai-receptionist-with-chatgpt` (0 → 4) | `create-ai-voice-agent-with-claude` (0 → 0), `manage-ai-receptionist-from-claude` (0 → 2), `mcp-voice-agent` (0 → 1), `ai-agent-knowledge-base-from-claude` (0 → 8) | five posts on one task: building and running the agent from an AI tool |
 | When an AI receptionist goes wrong | `ai-receptionist-wrong-answers` (1 → 0) | `callers-hang-up-on-ai-receptionist` (0 → 0) |  |

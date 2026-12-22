@@ -1,46 +1,37 @@
 <!--
-title: How to create an AI receptionist with ChatGPT
-desc: Yes, ChatGPT can build an AI receptionist in CallForges through MCP. Which ChatGPT plans allow it, how it asks before each change, and a real estate example.
+title: Create an AI receptionist with ChatGPT or Claude
+desc: Yes, ChatGPT or Claude can build your AI receptionist in CallForges over MCP, then run it and fill its knowledge base. Plans, prompts, approvals and costs.
 date: 2026-12-08
+updated: 2026-12-23
 kicker: Voice agents
 -->
-<p class="lead">Yes, you can create an AI receptionist with ChatGPT. Add CallForges to ChatGPT as a custom MCP server, and ChatGPT builds the receptionist in your CallForges workspace from a description: the script, the questions it answers after each call, the hand-offs to your team and the number it answers. Making those changes needs a ChatGPT Business or Enterprise/Edu plan. Picture a five-person real estate team in Tampa with one lead line on every yard sign, ringing while everyone is out at showings. This is that team's receptionist, built from ChatGPT.</p>
+<p class="lead">Yes, you can create an AI receptionist with ChatGPT or Claude. Connect either one to CallForges as an MCP server and describe the receptionist in plain words: it writes the script, the after-call questions and the hand-offs to your team, then puts the agent on your number after your yes. The same chat runs it afterwards, from a holiday switch-off to its knowledge base. Picture a garage door company in Denver losing the 9pm calls from people whose door is stuck open.</p>
 
 <div class="takeaways"><strong>Key takeaways</strong><ul>
-  <li>ChatGPT builds and manages the receptionist; the CallForges agent answers the calls.</li>
-  <li>ChatGPT asks you to confirm each change by default, and the publish steps are the ones to read with care.</li>
-  <li>Qualified yes or no plus your own fields turn each call into a lead you can sort.</li>
+  <li>ChatGPT or Claude builds and runs the receptionist; the CallForges agent answers the calls.</li>
+  <li>Nothing reaches callers until you say yes twice: to publish the agent, then the number's call routing.</li>
+  <li>Building costs nothing. You pay for the minutes the agent talks.</li>
 </ul></div>
 
-<h2 id="chatgpt-side">What you need on the ChatGPT side</h2>
-<p>Your ChatGPT plan decides whether it can make changes at all. This is what OpenAI's help center said on 8 December 2026:</p>
+<h2 id="mcp">What an MCP voice agent is</h2>
+<p>An MCP voice agent is an AI voice agent you create and run from an AI assistant through an MCP server. MCP (Model Context Protocol) is "an open-source standard for connecting AI applications to external systems" (<a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">modelcontextprotocol.io</a>, checked 8 December 2026). Any assistant that speaks MCP, such as Claude, ChatGPT, Cursor or VS Code, can then act in a product that publishes an MCP server.</p>
+<p>The voice agent sits on your number and talks to callers. The MCP server at <code>https://api.callforges.com/mcp</code> is never on a call; it gives your assistant 30 tools for AI agents and knowledge bases, included in the trial and on every plan. We like that split: the agent handles the live call, the assistant the slower writing and checking.</p>
+
+<h2 id="connect">Connect ChatGPT or Claude to CallForges</h2>
+<p>Your CallForges role needs the Connect AI tools (MCP) permission, which owners and admins have, and the connection needs Read &amp; write access to build. Copy the <strong>Server URL</strong> from <strong>Settings → MCP access</strong> and add it on the assistant's side:</p>
 <table>
-  <thead><tr><th>ChatGPT plan</th><th>Custom MCP servers</th></tr></thead>
+  <thead><tr><th>Assistant</th><th>Plans that can build</th><th>Where to add it</th></tr></thead>
   <tbody>
-    <tr><td>Business, Enterprise/Edu</td><td>Full support on ChatGPT web, changes included</td></tr>
-    <tr><td>Pro</td><td>Read and fetch only, so it can look but not build</td></tr>
+    <tr><td>ChatGPT</td><td>Business, Enterprise/Edu. Pro is read and fetch only</td><td><strong>Plugins</strong>, plus, <strong>Add custom MCP server</strong>; paste under <strong>Connection</strong>, choose OAuth, <strong>I understand and want to continue</strong>, <strong>Create as a plugin</strong></td></tr>
+    <tr><td>Claude</td><td>Free (one custom connector), Pro, Max, Ultra, Team, Enterprise</td><td><strong>Customize</strong>, <strong>Connectors</strong>, <strong>+ Add</strong>, <strong>Add custom connector</strong>, then <strong>Sign in now</strong></td></tr>
   </tbody>
 </table>
-<p>The same page says you don't need to turn on developer mode first, and that in a Business workspace only admins and owners can create and publish a plugin for a custom MCP server (<a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">OpenAI help center</a>). The admin's steps there:</p>
-<ol>
-  <li>Open <strong>Plugins</strong>, click the plus button and choose <strong>Add custom MCP server</strong>.</li>
-  <li>Name it CallForges. Under <strong>Connection</strong>, paste the Server URL from CallForges, <code>https://api.callforges.com/mcp</code>.</li>
-  <li>Set up authentication: CallForges signs in with OAuth.</li>
-  <li>Tick <strong>I understand and want to continue</strong>, then <strong>Create as a plugin</strong>.</li>
-</ol>
-<p>Then sign in with CallForges, pick your workspace and click <strong>Approve</strong>. On the CallForges side you need a role that can connect AI tools and Read &amp; write access, and it works in the 14-day free trial too; <a href="/blog/connect-claude-chatgpt-to-phone-system">How to connect Claude or ChatGPT to your business phone system</a> covers it.</p>
+<p>Plans are from <a href="https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta" target="_blank" rel="noopener">OpenAI's help center</a> and <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" target="_blank" rel="noopener">Claude's</a>, checked 8 December 2026. ChatGPT needs no developer mode, and in a Business workspace only admins and owners create the plugin. On Claude's Team and Enterprise plans an Owner adds the connector; you switch it on in a chat from "+", then Connectors. A CallForges page opens: sign in, pick the workspace, click <strong>Approve</strong>. Claude Code, Cursor, VS Code and n8n use a personal MCP key instead (<a href="/for-agents#key">setup</a>).</p>
 
-<h2 id="confirm">How ChatGPT asks before it changes anything</h2>
-<p>OpenAI's developer docs say write actions require confirmation by default. You can let ChatGPT remember your approve or deny choice for one tool for the rest of a conversation, and a new conversation asks again (<a href="https://developers.openai.com/api/docs/guides/developer-mode" target="_blank" rel="noopener">OpenAI developer docs</a>, checked 8 December 2026). The help center adds that especially risky actions may be blocked instead of offered for approval.</p>
-<p>CallForges tells ChatGPT which of its tools only read, which only add something new, and which change or remove what's there. Reading your agents or your calls is a read. Creating a new agent is an addition. Saving a draft counts as a change, so ChatGPT may ask there too. Publishing an agent, turning it on or off, deleting it and publishing the workflow that puts it on a number change live calls, and CallForges tells ChatGPT to check with you before each one.</p>
-<p>Our advice: remember the choice for drafting tools if the prompts get tedious, and never for a publish. Read the confirmation card each time, because it shows what ChatGPT is about to send.</p>
-
-<h2 id="build">Build the lead line agent in one prompt</h2>
-<p>Give ChatGPT the business, who calls and what you need to know before calling back:</p>
-<pre class="note" style="white-space:pre-wrap;font:inherit">Create an AI receptionist for Bayline Realty's lead line in Tampa. Callers see our yard signs and ask about a listing, or want to sell. Ask if they're buying or selling, which property they called about, their timeline, their price range, whether they're pre-approved and whether they already work with an agent. Don't give out showing times; offer a callback. Use the lead intake template and show me the script first.</pre>
-<p>ChatGPT starts from the <strong>Lead intake</strong> template and runs <strong>Build with AI</strong>, which writes the first message, the personality, the call flow instructions and up to four fields. It saves nothing until you agree, and the draft it then creates takes no calls.</p>
-<p>Fields are what the AI fills in from the transcript after the call ends. The agent asks only what its instructions tell it to, which is why the prompt lists the questions. Then add the rest:</p>
-<pre class="note" style="white-space:pre-wrap;font:inherit">Make sure the agent has these after-call fields, and count a caller as qualified if they're buying or selling within 3 months, don't have an agent and left a number.</pre>
+<h2 id="chatgpt">Create an AI receptionist with ChatGPT</h2>
+<p>A five-person real estate team in Tampa has one lead line on every yard sign, ringing while everyone is at showings:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Create an AI receptionist for Bayline Realty's lead line in Tampa. Callers see our yard signs and ask about a listing, or want to sell. Ask if they're buying or selling, which property they called about, their timeline, their price range, whether they're pre-approved and whether they already work with an agent. Don't give out showing times; offer a callback. Use the lead intake template and show me the script first. Count a caller as qualified if they're buying or selling within 3 months, don't have an agent and left a number.</pre>
+<p>ChatGPT starts from the <strong>Lead intake</strong> template and runs <strong>Build with AI</strong>, which writes the first message, personality, call flow instructions and up to four fields. It saves nothing until you agree, and the draft takes no calls. The agent asks only what its instructions say, hence the list of questions; the fields are filled in from the transcript after the call. Then ask for these:</p>
 <table>
   <thead><tr><th>Field</th><th>Type</th><th>Why the team wants it</th></tr></thead>
   <tbody>
@@ -52,28 +43,51 @@ kicker: Voice agents
     <tr><td>Already has an agent</td><td>Yes/No</td><td>Skip the hard sell</td></tr>
   </tbody>
 </table>
-<p>Every call also gets <strong>Qualified</strong> yes or no by your rule, and an agent holds up to 20 fields with it. A field's type can't change once saved, so get Choice versus Text right now. A Text answer stays in the call's details; the other types can be filtered in Call History, and only they are sent to your CRM.</p>
+<p>Every call also gets <strong>Qualified</strong> yes or no by your rule, and an agent holds 20 fields at most, Qualified included. A type can't change once saved. Text answers stay in the call's details; the other types filter in Call History and reach your CRM. A buyer who wants a house today shouldn't wait, so add: "A hand-off called Ready to tour, for a caller who wants a showing this week. Ring our Buyer agents team, all at once, for 20 seconds, then voicemail." On <strong>Ring all users</strong> every free member rings, and whoever answers sees the reason on the incoming call card.</p>
+<p>Then ask ChatGPT to publish the agent and put it on the lead line with <strong>When nobody answers</strong>, so your phones ring first. It confirms the publish, writes a draft workflow and asks again before publishing that. Until then the line rings as before.</p>
 
-<h2 id="handoff">Send the hot leads to the team, then publish</h2>
-<p>A buyer who wants to see a house today shouldn't wait for a callback. Ask:</p>
-<pre class="note" style="white-space:pre-wrap;font:inherit">Add a hand-off called Ready to tour, for a caller who wants a showing this week. Ring our Buyer agents team, all at once, for 20 seconds, then voicemail.</pre>
-<p>A team on <strong>Ring all users</strong> rings every free member at once, and the person who answers sees the reason on the incoming call card. Now test it yourself: test calls run only in the CallForges app, from your browser, with <strong>Test</strong> on the agent. Call once as a seller and once as an eager buyer.</p>
-<p>Then ask ChatGPT to publish the agent and put it on the lead line with <strong>When nobody answers</strong>, so your team's phones ring first and the agent picks up the calls nobody gets to. ChatGPT asks you to confirm the publish, writes a draft workflow for the number, and asks again before it publishes that workflow. Until then the lead line rings the way it always has.</p>
+<h2 id="claude">Create an AI voice agent with Claude</h2>
+<p>Back in Denver, brief Claude:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Build me an AI receptionist for Summit Garage Doors in Denver. It answers after hours only. We're open Monday to Friday, 9 to 5. Callers usually have a broken spring, a door that won't close or want a quote for a new door. Take their name, number, address and what's wrong, and tell them the team calls back by 9am. A door stuck open or a car trapped inside is urgent. Show me the script before you save anything.</pre>
+<p>Claude picks the <strong>After hours</strong> template, which takes a message for the morning, runs Build with AI, and saves a draft on the <strong>AI agents</strong> page with the status Draft. The template's emergency hand-off rings the number's owner, then voicemail; at 9pm that's you. So: "Change the emergency hand-off to ring our on-call tech on +1 720 555 0148 for 25 seconds, then voicemail. Make the first message shorter and friendlier." For the greeting Claude uses <strong>Improve</strong>, which rewrites one box from a note. Build with AI and Improve are free, 30 requests an hour per workspace.</p>
+<p>Every call opens with locked words, such as "Hi, you've reached Summit Garage Doors. This is Ava, an AI assistant, and this call is recorded." Don't repeat them in the greeting. Turning that notice off needs a warning you accept in the app.</p>
+<p>Then "Publish the Summit agent, then put it on our main Denver number after hours." Claude asks before each of the two changes. The published agent then goes on the number with <strong>After hours</strong>: Monday to Friday, 9:00 to 17:00 in your time zone, the number's owner and teams ring first, then voicemail; any other time the agent answers. That's a draft workflow until Claude publishes it, which needs permission to publish AI agents and to edit and publish workflows. Different hours? Have Claude change the <strong>Time rule</strong> first (<a href="/help/articles/build-a-call-workflow">Build a call workflow</a>).</p>
+<p>A test call is the one step no assistant can do, because it uses your browser and microphone. Open the agent, click <strong>Test</strong>, then <strong>Start test call</strong>; the <strong>Live transcript</strong> shows both sides, and the assistant can read it afterwards for whoever made the call. For Summit we'd try a broken spring at 8pm, a quote, and "my door won't close and the car's inside", which should reach the on-call tech. <a href="/blog/how-to-test-an-ai-voice-agent">How to test an AI voice agent</a> has more.</p>
 
-<h2 id="read-back">Read the leads back in ChatGPT</h2>
-<p>On Friday afternoon, ask:</p>
-<pre class="note" style="white-space:pre-wrap;font:inherit">Which callers on the lead line this week were qualified and pre-approved? Give me their names, numbers and the property.</pre>
-<p>ChatGPT reads each call the agent answered, with Qualified, the summary and the answers. It finds Text answers, like the property, in the AI conversation, which needs a role that can listen to recordings. If you also log calls to a CRM, the same answers land there; <a href="/blog/ai-receptionist-crm-integration">AI receptionist CRM integration</a> shows what each CRM gets.</p>
+<h2 id="manage">Manage an AI receptionist from Claude</h2>
+<p>Once it's live, ask "What did the AI agent find out on last night's calls?", or Bayline's "Which callers this week were qualified and pre-approved? Give me names, numbers and the property." Claude reads each call: name, reason, summary, Qualified and your answers. Reading the AI conversation line by line, where Text answers sit, needs a role that can listen to recordings. If you log calls to a CRM, the same answers land there (<a href="/blog/ai-receptionist-crm-integration">what each CRM gets</a>).</p>
+<ul>
+  <li><strong>Off, then on.</strong> "Turn off the Summit agent until I say otherwise" covers Christmas week. New calls ring the number's owner, then voicemail; a call already with the agent finishes. The status reads <strong>Off</strong> and the agent stays in the workflow, so "Turn the Summit agent back on" restores it on January 2. Both work on a published agent only, ask first and cost nothing.</li>
+  <li><strong>Minutes.</strong> Claude reads AI minutes used and left this cycle, if your role sees billing, and the agent's calls in the last 7 days. Extra minutes come from credits as <strong>AI agent minutes</strong>. Example: three Business users pool 90; 120 minutes of talk costs about $3 for the other 30.</li>
+  <li><strong>A new question for old calls.</strong> "Add a Yes/No field called Asked about price, then publish it", then "Ask past calls for that field, for December 1 to 7. Tell me the cost first." <strong>Ask past calls</strong> shows calls read, calls skipped and the charge. Erased transcripts and edited answers are skipped free, test calls are never asked, and you need credits above zero. A run takes up to 10,000 calls; stop it and the answers made stay, paid for.</li>
+  <li><strong>A calmer greeting.</strong> After Improve, the agent shows <strong>Changes not published</strong> until you approve. A call in progress keeps its version. If someone edited the agent meanwhile, the save is refused and Claude re-reads the draft.</li>
+  <li><strong>Delete.</strong> Deleting is for good, after you confirm; CallForges refuses while a published workflow sends calls to the agent, and names those numbers. For a break, turn it off.</li>
+</ul>
+
+<h2 id="knowledge-base">Build an AI agent knowledge base from Claude</h2>
+<p>Short facts like hours fit in the call flow instructions for free. A knowledge base is for long text, like a services page or price list; when the answer isn't there, the agent offers a callback. Agents can share a knowledge base, and use several. A Portland vet clinic hears "do you see rabbits?" a dozen times a day:</p>
+<pre class="note" style="white-space:pre-wrap;font:inherit">Create a knowledge base called Riverside Animal Clinic. Add yourclinic.com/services and yourclinic.com/new-clients. Add a text called What we don't treat: we see dogs, cats, rabbits and guinea pigs, not birds, reptiles or horses, which we refer to an exotic animal vet. Add a Q&amp;A: Do you take walk-ins? Only for emergencies; everyone else calls to book. Then attach it to our after-hours agent and publish.</pre>
+<p>The first knowledge base is free on every paid plan. For another, Claude gets a quote, which charges nothing: $10 now, then $10 a month. It pays on your saved card after your yes, and with no card you pay an invoice in <strong>Billing</strong> within 10 minutes. Paying needs permission to manage billing. Each page, text and Q&amp;A becomes a source showing <strong>Ready</strong>, <strong>Updating</strong> or <strong>Failed</strong> with the reason. Write the way callers ask, say what you don't treat, and keep a long FAQ in one text, since each kind of source has a monthly add allowance and a Q&amp;A counts as a text. You upload PDFs and other files in the app.</p>
+<p>Test with "Do you treat parrots?", which should get the referral (<a href="/blog/ai-receptionist-wrong-answers">wrong answers</a> covers misses). Websites are re-read daily; "Refresh the new clients page" re-reads one at once, once a day per page, counting as a link add, and the old copy answers until then. Texts and Q&amp;As get replaced when you say what changed. Deleting a knowledge base removes it from every agent and stops the charge, with no refund for the month paid.</p>
+
+<h2 id="approvals">What asks you first</h2>
+<table>
+  <thead><tr><th>Job</th><th>From the chat?</th><th>Asks first?</th><th>Cost</th></tr></thead>
+  <tbody>
+    <tr><td>Script, draft, edits</td><td>Yes</td><td>Your app may ask</td><td>Free</td></tr>
+    <tr><td>Test call, file upload</td><td>No, in the app</td><td>No</td><td>Test is an AI call</td></tr>
+    <tr><td>Publish, off or on, put on a number</td><td>Yes</td><td>Yes</td><td>Free</td></tr>
+    <tr><td>Ask past calls</td><td>Yes</td><td>Yes</td><td>Credits per call</td></tr>
+    <tr><td>Another knowledge base</td><td>Yes, after a quote</td><td>Yes</td><td>$10 a month</td></tr>
+  </tbody>
+</table>
+<p>ChatGPT confirms write actions by default, and you can remember a choice for one tool for the rest of a conversation; a new conversation asks again, and risky actions may be blocked (<a href="https://developers.openai.com/api/docs/guides/developer-mode" target="_blank" rel="noopener">OpenAI</a>, checked 8 December 2026). CallForges marks each tool as a read, an addition or a change. Remember the choice for drafting tools if you like, never for a publish, and read each confirmation card. A custom role can let an office manager draft while an owner publishes; the assistant names any missing permission, for an owner to add in <strong>Settings → Roles &amp; permissions</strong>. Every change shows in <strong>Settings → Activity</strong> marked MCP, such as "Claude · connected app", and <strong>Settings → MCP access</strong> disconnects the assistant.</p>
 
 <h2 id="faq">FAQ</h2>
-<h3>Can ChatGPT be an AI receptionist?</h3>
-<p>Not on its own, because ChatGPT has no phone line. Connected to CallForges, it builds an AI receptionist that answers your number, and it manages that receptionist afterwards.</p>
 <h3>Does this work on ChatGPT Plus or Pro?</h3>
-<p>OpenAI's help center lists full custom MCP support for Business and Enterprise/Edu, and read and fetch only for Pro, so Pro can read your agents but not build one. It doesn't mention Plus; check your plan there.</p>
-<h3>Why does ChatGPT keep asking me to confirm?</h3>
-<p>ChatGPT confirms write actions by default. You can remember a choice for one tool for the rest of the conversation; a new conversation asks again.</p>
-<h3>What does the receptionist cost?</h3>
-<p>Building it is free. Calls cost about $0.10 a minute the agent talks, and Business includes 30 AI minutes per user a month, pooled. See <a href="/pricing">pricing</a> and the <a href="/ai-agent">AI voice agent</a>.</p>
+<p>Pro can read your agents but not build one: OpenAI lists read and fetch only for Pro, and doesn't mention Plus.</p>
+<h3>What does it cost?</h3>
+<p>Building is free, and MCP is included on every plan, from $15 per user a month billed annually. Calls cost about $0.10 a minute the agent talks, more with the Most human voices. Business includes 30 AI minutes per user a month and Scale 60, pooled; Starter pays from credits (<a href="/pricing">pricing</a>).</p>
 
-<p>Try CallForges free for 14 days with no card. The trial includes AI agents with 10 AI minutes, and you can connect ChatGPT in the trial too. Plans start at $15 per user a month billed annually. <a href="https://app.callforges.com/signup">Start your free trial</a>, and see what else an assistant can do on <a href="/mcp">CallForges MCP</a>.</p>
-<p>Read next: <a href="/blog/create-ai-voice-agent-with-claude">How to create an AI voice agent with Claude (MCP)</a>, <a href="/blog/mcp-voice-agent">MCP voice agent: what it is and how MCP builds one</a> and <a href="/blog/ai-receptionist-for-real-estate-agents">AI receptionist for real estate agents</a>.</p>
+<p>Try CallForges free for 14 days with no card: the <a href="/ai-agent">AI voice agent</a> comes with 10 AI minutes for the workspace, and ChatGPT or Claude connect in the trial. <a href="https://app.callforges.com/signup">Start your free trial</a>, or see what else an assistant can do on <a href="/mcp">CallForges MCP</a>.</p>
+<p>Read next: <a href="/blog/can-claude-make-phone-calls">Can Claude or ChatGPT make phone calls for you?</a> and <a href="/blog/how-to-set-up-an-ai-receptionist">How to build an AI receptionist</a>.</p>
