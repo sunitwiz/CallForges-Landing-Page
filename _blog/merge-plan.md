@@ -37,6 +37,8 @@ Impressions in each line: 2 to 8 Dec → 14 to 20 Dec. The searches each AI agen
 
 ## Voice agents: 12 groups, 29 posts merged
 
+**Done 2026-12-26.** The keepers are rewritten, the 29 redirects are live, and the merged posts are removed (step 4): their sources, pages, covers and own figures are deleted, and every link points at the keeper.
+
 | Group | Keeps | Merges in | Note |
 |---|---|---|---|
 | What an AI receptionist is | `what-is-an-ai-receptionist` (0 → 890) | `what-is-an-ai-voice-agent` (98 → 0), `can-ai-answer-phone-calls` (0 → 0), `ai-receptionist-multiple-calls-at-once` (0 → 0) | the voice agent post fell from 98 to 0 while this one rose from 0 to 890; one page can answer both "what is an AI receptionist" and "what is an AI voice agent" |

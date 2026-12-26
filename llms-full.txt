@@ -1426,19 +1426,13 @@ Yes, through the CallForges MCP server and with your own permissions. They can l
 
 ## Agent guides.
 
-- What is an AI voice agent?
-
 - What is an AI receptionist?
 
 - How to set up an AI receptionist
 
-- AI voice agent pricing
-
 - Best AI voice agents for small business
 
-- AI receptionist vs human receptionist
-
-- Is an AI receptionist worth it?
+- AI receptionist cost vs a human receptionist
 
 - Free AI receptionist: what the free options include
 
@@ -1514,9 +1508,7 @@ Yes, on every plan, through the CallForges MCP server.
 
 ## Learn more
 
-- What is an AI voice agent?
-
-- Can AI answer phone calls?
+- What is an AI receptionist?
 
 - Best business phone system
 
@@ -1912,9 +1904,7 @@ Monthly plans cancel anytime. Annual plans can change or downgrade at renewal.
 
 - Auto dialer pricing: what a dialer costs
 
-- AI voice agent pricing
-
-- How much does an AI receptionist cost?
+- AI receptionist cost vs a human receptionist
 
 - 10DLC registration fees and approval times
 
@@ -3098,7 +3088,7 @@ Describe the agent in plain words. The assistant builds it in CallForges and ask
 
 - In the app Test calls and file uploads stay here.
 
-Your role decides what the assistant may do, and each change shows in Settings → Activity. How to create an AI voice agent with Claude walks through one, from the first prompt to a live number.
+Your role decides what the assistant may do, and each change shows in Settings → Activity. Create an AI voice agent with Claude walks through one, from the first prompt to a live number.
 
 ## Your AI tools, connected.
 
@@ -3214,7 +3204,7 @@ AI tools cost nothing extra: they're included on every CallForges plan, Starter 
 
 - Build a power dialer campaign with Claude
 
-- How to create an AI voice agent with Claude
+- Create an AI receptionist with ChatGPT or Claude
 
 - For AI agents: URLs, keys and code samples
 
